@@ -24,6 +24,8 @@ import type {
     Legislature,
     LocalBody,
     MpladsRecord,
+    ActivityRecord,
+    FinanceRecord,
 } from '@/types';
 
 export interface InfoRequestData {
@@ -46,6 +48,8 @@ export interface CountryData {
     mplads: MpladsRecord[];
     localBodies: LocalBody[];
     elections: ElectionHistoryRecord[];
+    activity: ActivityRecord[];
+    finances: FinanceRecord[];
     infoRequests: InfoRequestData | null;
 }
 
@@ -70,6 +74,8 @@ function build(code: string): CountryData | null {
         mplads: [],
         localBodies: [],
         elections: [],
+        activity: [],
+        finances: [],
         infoRequests: (dataFiles[`${prefix}info-requests.json`] as InfoRequestData | undefined) ?? null,
     };
 
@@ -81,6 +87,10 @@ function build(code: string): CountryData | null {
             data.mplads.push(json as MpladsRecord);
         } else if (rel.startsWith('elections/')) {
             data.elections.push(json as ElectionHistoryRecord);
+        } else if (rel.startsWith('activity/')) {
+            data.activity.push(json as ActivityRecord);
+        } else if (rel.startsWith('finances/')) {
+            data.finances.push(json as FinanceRecord);
         } else if (rel.startsWith('local-bodies/')) {
             data.localBodies.push(json as LocalBody);
         } else if (rel.startsWith('representatives/')) {

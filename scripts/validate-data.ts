@@ -8,8 +8,8 @@
 
 import { existsSync, readdirSync, readFileSync, statSync } from 'fs';
 import { join, relative } from 'path';
-import type { ElectionHistoryRecord, Entity, Legislature, LocalBody, MpladsRecord, Overview, TollRoad } from '../src/types';
-import { validateRoad, validateEntity, validateOverview, validateElections, validateLegislature, validateLocalBody, validateMplads } from '../src/lib/data/validate';
+import type { ActivityRecord, ElectionHistoryRecord, FinanceRecord, Entity, Legislature, LocalBody, MpladsRecord, Overview, TollRoad } from '../src/types';
+import { validateRoad, validateEntity, validateOverview, validateActivity, validateElections, validateFinances, validateLegislature, validateLocalBody, validateMplads } from '../src/lib/data/validate';
 
 export { validateRoad, validateEntity, validateOverview };
 
@@ -34,6 +34,8 @@ function main(): void {
             else if (rel.includes('/elections/')) errors = validateElections(json as ElectionHistoryRecord);
             else if (rel.includes('/local-bodies/')) errors = validateLocalBody(json as LocalBody);
             else if (rel.includes('/mplads/')) errors = validateMplads(json as MpladsRecord);
+            else if (rel.includes('/activity/')) errors = validateActivity(json as ActivityRecord);
+            else if (rel.includes('/finances/')) errors = validateFinances(json as FinanceRecord);
             else if (rel.endsWith('overview.json')) errors = validateOverview(json as Overview);
             else if (Array.isArray(json)) {
                 json.forEach((e: Entity & Record<string, unknown>) =>

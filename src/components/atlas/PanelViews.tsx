@@ -13,9 +13,9 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { ArrowUpRight, Building2, ChevronDown, ChevronRight, CircleHelp, FileText, Plus, User, Route as RouteIcon, PenLine } from 'lucide-react';
-import type { ElectionContest, ElectionSummary, FactBasis, LegislatureSeat, LocalBody, MoneyValue, MpladsSeat, Person, SourceCitation, TollRoad } from '@/types';
+import type { ElectionContest, ElectionSummary, FactBasis, FinanceMeasure, LegislatureSeat, LocalBody, MoneyValue, MpladsSeat, Person, SourceCitation, TollRoad } from '@/types';
 import { partyColour } from '@/lib/parties';
-import type { AtlasRegion } from '@/services/country.service';
+import type { AtlasRegion, MemberActivityBrief } from '@/services/country.service';
 import { estimateRecoveryProgress, getDataGaps, isEstablished, REVENUE_ASSUMPTIONS } from '@/services/toll-road-analytics';
 
 // ---------- formatting ----------
@@ -448,7 +448,7 @@ export interface PlaceInfo {
     code?: string;
 }
 
-export function PlaceView({ place, region, roads, people, seats, seatsLoading, lokSabha, mlas, assembly, cities, country, onRoad, onPerson, onSeat }: {
+export function PlaceView({ place, region, roads, people, seats, seatsLoading, lokSabha, mlas, assembly, cities, finances, country, onRoad, onPerson, onSeat }: {
     place: PlaceInfo;
     region?: AtlasRegion;
     roads: TollRoad[];
@@ -462,6 +462,8 @@ export function PlaceView({ place, region, roads, people, seats, seatsLoading, l
     assembly: HouseInfo | null;
     /** Cities on record with part of this place in them. */
     cities: LocalBody[];
+    /** A state's accounts, or why there are none. */
+    finances?: FinanceInfo;
     country: string;
     onRoad: (slug: string) => void;
     onPerson: (slug: string) => void;
@@ -470,7 +472,7 @@ export function PlaceView({ place, region, roads, people, seats, seatsLoading, l
     const eyebrow = place.kind === 'district' ? `District · ${place.state}` : region?.level === 'union_territory' ? 'Union territory' : 'State';
     const questions = roads.flatMap(r => (r.analysis?.openQuestions ?? []).map(q => ({ q, road: shortName(r.name) }))).slice(0, 4);
     const part = place.kind === 'district';
-    const sources = [...(lokSabha && seats.length ? [lokSabha.source] : []), ...(assembly && mlas.length ? [assembly.source] : []), ...cities.flatMap(c => c.sources)];
+    const sources = [...(lokSabha && seats.length ? [lokSabha.source] : []), ...(assembly && mlas.length ? [assembly.source] : []), ...cities.flatMap(c => c.sources), ...(finances?.source ? [finances.source] : [])];
     const count = (n: number, one: string) => `${n} ${one}${n === 1 ? '' : 's'}`;
 
     return (
@@ -514,6 +516,8 @@ export function PlaceView({ place, region, roads, people, seats, seatsLoading, l
                 </ol>
             </Section>
 
+            {finances?.source && <FinanceSection info={finances} sources={sources} placeName={place.name} />}
+
             {roads.length > 0 && (
                 <Section title="Toll roads here">
                     <ul className="space-y-2">
@@ -542,6 +546,8 @@ export function PlaceView({ place, region, roads, people, seats, seatsLoading, l
                 ...questions.map(x => <>{x.q} <span className="text-ftw-faint">({x.road})</span></>),
                 ...cities.flatMap(c => c.openQuestions),
                 'Declared assets and criminal cases of every representative here.',
+                finances?.missing && `${place.name}'s audited accounts for ${finances.year}: ${finances.missing}.`,
+                place.kind === 'state' && `${place.name}'s income (state domestic product), and its budget for the current year.`,
                 `What is being built in ${place.name} with public money, by whom, and at what cost.`,
             ]} />
             {sources.length > 0 && <Sources fold sources={sources} lastVerified={[lokSabha?.asOf, assembly?.asOf].filter(Boolean).sort().pop()}
@@ -780,7 +786,7 @@ const vacancy = (v?: Seat['vacatedBy']) => {
     return `: ${v.name} ${how}${v.date ? ` on ${fmtDate(v.date)}` : ''}`;
 };
 
-export function SeatView({ seat, house, stateName, districts, parent, parentHouse, inside, insideHouse, cities, mplads, election, country, onPlace, onSeat }: {
+export function SeatView({ seat, house, stateName, districts, parent, parentHouse, inside, insideHouse, cities, mplads, activity, election, country, onPlace, onSeat }: {
     seat: Seat;
     house: HouseInfo;
     stateName: string;
@@ -796,6 +802,8 @@ export function SeatView({ seat, house, stateName, districts, parent, parentHous
     cities: LocalBody[];
     /** Lok Sabha seats: the seat's MPLADS figures, if the portal has them. */
     mplads?: MpladsInfo;
+    /** Lok Sabha seats: the member's attendance and questions, as the Secretariat records them. */
+    activity?: ActivityInfo;
     /** The member's election record, if they are matched to a person in the results archive. */
     election?: ElectionInfo;
     country: string;
@@ -805,7 +813,7 @@ export function SeatView({ seat, house, stateName, districts, parent, parentHous
     const m = seat.member;
     const assembly = isAssembly(house);
     const terms = m?.lokSabhaTerms ?? [];
-    const sources = [house.source, ...(parent && parentHouse ? [parentHouse.source] : []), ...(inside?.length && insideHouse ? [insideHouse.source] : []), ...(mplads ? [mplads.source] : []), ...(election ? [election.source] : []), ...cities.flatMap(c => c.sources)];
+    const sources = [house.source, ...(parent && parentHouse ? [parentHouse.source] : []), ...(inside?.length && insideHouse ? [insideHouse.source] : []), ...(mplads ? [mplads.source] : []), ...(activity ? [activity.source, activity.questionsSource] : []), ...(election ? [election.source] : []), ...cities.flatMap(c => c.sources)];
     const cite = <Cite ids={[house.source.id]} sources={sources} />;
     // The holder of this seat, on its own rung of the ladder.
     const holder = m ? (
@@ -831,6 +839,7 @@ export function SeatView({ seat, house, stateName, districts, parent, parentHous
                 sub={m ? `${assembly ? 'MLA' : 'MP'}: ${m.name} · ${m.partyShort ?? m.party}` : 'No sitting member'} />
 
             {mplads && <MpladsSection info={mplads} sources={sources} country={country} seatName={seat.name} stateName={stateName} />}
+            {activity && <ActivitySection info={activity} sources={sources} stateName={stateName} />}
             {election && <ElectionSection info={election} sources={sources} />}
 
             <Section title="Who governs here">
@@ -878,7 +887,7 @@ export function SeatView({ seat, house, stateName, districts, parent, parentHous
                 ] : [
                     !mplads && `MPLADS: the works this MP recommended in ${seat.name}, what they cost and whether they were finished.`,
                     mplads && !mplads.worksUrl && `The individual MPLADS works in ${seat.name}, and whether each one exists on the ground.`,
-                    'Attendance, questions asked and debates taken part in.',
+                    activity ? 'Debates taken part in, and private members\' bills.' : 'Attendance, questions asked and debates taken part in.',
                 ]),
                 ...cities.flatMap(c => c.openQuestions),
             ]} />
@@ -1196,6 +1205,147 @@ function MpladsSection({ info, sources, country, seatName, stateName }: { info: 
             <p className="mt-3 text-[11px] leading-snug text-ftw-faint">
                 From MoSPI&apos;s e-SAKSHI portal, read {fmtDate(info.asOf)}. &quot;Paid&quot; is what the portal calls expenditure on
                 completed and ongoing works: payments released to vendors. Whether each work exists on the ground is not checked here.
+            </p>
+        </Section>
+    );
+}
+
+// ---------- in the House ----------
+
+export interface ActivityInfo {
+    term: number;
+    asOf: string;
+    sessions: number;
+    source: SourceCitation;
+    questionsSource: SourceCitation;
+    /** The middle member among those with figures. */
+    median: { signedShare: number; questions: number };
+    member: MemberActivityBrief;
+    /** Where the member stands in their state on the share of days signed (1 is the highest). */
+    rank?: { n: number; of: number };
+}
+
+function ActivitySection({ info, sources, stateName }: { info: ActivityInfo; sources: SourceCitation[]; stateName: string }) {
+    const m = info.member;
+    const cite = <Cite ids={[info.source.id]} sources={sources} />;
+    const qcite = <Cite ids={[info.questionsSource.id]} sources={sources} />;
+    const title = `In the House, ${ordinal(info.term)} Lok Sabha`;
+    if (m.na) {
+        return (
+            <Section title={title}>
+                <p className="text-[13px] leading-snug">No attendance or question figures apply to this member.{cite}</p>
+                <p className="mt-1.5 text-xs leading-snug text-ftw-muted">{m.na}</p>
+            </Section>
+        );
+    }
+    const share = m.sitting ? Math.round(((m.signed ?? 0) / m.sitting) * 100) : null;
+    return (
+        <Section title={title}>
+            {share != null ? (
+                <>
+                    <div className="flex items-end gap-3">
+                        <span className="text-4xl font-semibold tabular-nums leading-none tracking-tight">{share}%</span>
+                        <span className="pb-0.5 text-[13px] leading-snug text-ftw-muted">of sitting days signed in:<br />{m.signed} of {m.sitting} days{cite}</span>
+                    </div>
+                    <div className="relative mt-3 h-2 rounded-full bg-ftw-raised" role="img" aria-label={`${share}% of days signed; the middle member ${info.median.signedShare}%`}>
+                        <div className="absolute inset-y-0 left-0 rounded-full bg-ftw-accent" style={{ width: `${Math.min(100, share)}%` }} />
+                        <div className="absolute -bottom-1 -top-1 w-0.5 rounded bg-ftw-text" style={{ left: `${Math.min(100, info.median.signedShare)}%` }} />
+                    </div>
+                    <p className="mt-2 text-xs leading-snug text-ftw-muted">
+                        The line marks the middle member of the House ({info.median.signedShare}%).
+                        {info.rank && <> In {stateName}: {ordinal(info.rank.n)} of {info.rank.of} members with figures, highest share first.</>}
+                        {m.notRequired ? <> The register marks this member &quot;not required&quot; to sign on {m.notRequired} other sitting days; those days are left out.</> : null}
+                    </p>
+                </>
+            ) : <Gap>The attendance register has no rows for this member.</Gap>}
+
+            {m.questions != null && (
+                <p className="mt-3 text-[13px] leading-snug">
+                    Questions in their name: <b className="font-semibold">{m.questions.toLocaleString('en-IN')}</b>
+                    {m.questions > 0 && <> ({m.starred ?? 0} starred, for oral answer)</>}. The middle member: {info.median.questions}.{qcite}
+                </p>
+            )}
+            <p className="mt-3 text-[11px] leading-snug text-ftw-faint">
+                From the Lok Sabha Secretariat&apos;s attendance register and question list, {info.sessions} sessions, read {fmtDate(info.asOf)}.
+                A signed day is a day the member signed the register. A question asked with other members counts for each of them.
+                Ministers and the Speaker do not sign or ask, and are left out of the comparison.
+            </p>
+        </Section>
+    );
+}
+
+// ---------- state accounts ----------
+
+export interface FinanceInfo {
+    year: string;
+    asOf: string;
+    /** Set when the state has no figures: the reason. */
+    missing?: string;
+    source?: SourceCitation;
+    now?: Partial<Record<FinanceMeasure, number>>;
+    prior?: { year: string; figures: Partial<Record<FinanceMeasure, number>> };
+    /** Capital outlay as a share of total spending, and where the state stands on it (1 is the highest). */
+    capitalShare?: { pct: number; n: number; of: number; median: number };
+}
+
+/** Rupees in lakh crore or crore, for state-sized sums. */
+const bigRupees = (n: number) => {
+    const cr = Math.abs(n) / 1e7;
+    const text = cr >= 1e5 ? `₹${(cr / 1e5).toLocaleString('en-IN', { maximumFractionDigits: 2 })} lakh crore` : `₹${Math.round(cr).toLocaleString('en-IN')} crore`;
+    return n < 0 ? `−${text}` : text;
+};
+
+function FinanceSection({ info, sources, placeName }: { info: FinanceInfo; sources: SourceCitation[]; placeName: string }) {
+    const f = info.now ?? {};
+    const cite = info.source ? <Cite ids={[info.source.id]} sources={sources} /> : null;
+    const c = info.capitalShare;
+    const deficit = f.fiscalDeficit;
+    const tiles: [string, string][] = [
+        ...(f.revenueReceipts != null ? [[bigRupees(f.revenueReceipts), 'revenue receipts'] as [string, string]] : []),
+        ...(f.totalExpenditure != null ? [[bigRupees(f.totalExpenditure), 'spent in all'] as [string, string]] : f.revenueExpenditure != null ? [[bigRupees(f.revenueExpenditure), 'revenue spending'] as [string, string]] : []),
+        ...(deficit != null ? [[bigRupees(Math.abs(deficit)), deficit < 0 ? 'fiscal surplus' : 'fiscal deficit'] as [string, string]] : []),
+    ];
+    const ownTax = f.ownTaxRevenue != null && f.revenueReceipts ? Math.round((f.ownTaxRevenue / f.revenueReceipts) * 100) : null;
+    const debtYears = f.outstandingLiabilities != null && f.revenueReceipts ? Math.round((f.outstandingLiabilities / f.revenueReceipts) * 10) / 10 : null;
+    const before = info.prior?.figures.totalExpenditure;
+    const growth = before && f.totalExpenditure != null ? Math.round(((f.totalExpenditure - before) / before) * 100) : null;
+    return (
+        <Section title={`The state's money, ${info.year}`}>
+            {c && (
+                <>
+                    <div className="flex items-end gap-3">
+                        <span className="text-4xl font-semibold tabular-nums leading-none tracking-tight">{c.pct}%</span>
+                        <span className="pb-0.5 text-[13px] leading-snug text-ftw-muted">of what the state spent went into<br />building assets (capital outlay){cite}</span>
+                    </div>
+                    <div className="relative mt-3 h-2 rounded-full bg-ftw-raised" role="img" aria-label={`${c.pct}% capital outlay; the middle state ${c.median}%`}>
+                        <div className="absolute inset-y-0 left-0 rounded-full bg-ftw-accent" style={{ width: `${Math.min(100, c.pct * 2.5)}%` }} />
+                        <div className="absolute -bottom-1 -top-1 w-0.5 rounded bg-ftw-text" style={{ left: `${Math.min(100, c.median * 2.5)}%` }} />
+                    </div>
+                    <p className="mt-2 text-xs leading-snug text-ftw-muted">
+                        The line marks the middle state ({c.median}%). {placeName}: {ordinal(c.n)} of {c.of} states with this figure, highest share first. The bar runs from 0 to 40%.
+                    </p>
+                </>
+            )}
+            {tiles.length > 0 && (
+                <dl className={`${c ? 'mt-4' : ''} grid grid-cols-3 gap-2 text-center`}>
+                    {tiles.map(([v, label]) => (
+                        <div key={label} className="rounded-lg bg-ftw-raised p-2">
+                            <dd className="text-[15px] font-semibold tabular-nums leading-tight">{v}</dd>
+                            <dt className="mt-0.5 text-[11px] text-ftw-muted">{label}</dt>
+                        </div>
+                    ))}
+                </dl>
+            )}
+            <p className="mt-3 text-[13px] leading-snug">
+                {ownTax != null && <>The state&apos;s own taxes made up <b className="font-semibold">{ownTax}%</b> of its revenue receipts. </>}
+                {debtYears != null && <>It owed <b className="font-semibold">{bigRupees(f.outstandingLiabilities!)}</b> at the end of the year, {debtYears} times a year&apos;s revenue receipts. </>}
+                {growth != null && info.prior && <>Spending {growth < 0 ? 'fell' : 'rose'} {Math.abs(growth)}% from {info.prior.year}.</>}
+                {!c && cite}
+            </p>
+            <p className="mt-3 text-[11px] leading-snug text-ftw-faint">
+                Audited accounts (Finance Accounts, Volume I) published by the Comptroller and Auditor General, read {fmtDate(info.asOf)}.
+                &quot;Spent in all&quot; is added up here: revenue spending, capital outlay, and loans and advances given.
+                Borrowing outside the budget is not in the amount owed.
             </p>
         </Section>
     );

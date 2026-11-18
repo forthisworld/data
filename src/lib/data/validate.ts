@@ -3,7 +3,7 @@
  * the site, the contribution endpoint and scripts/validate-data.ts share them.
  */
 
-import type { AnalysisPoint, ElectionHistoryRecord, Entity, Legislature, LocalBody, MoneyValue, MpladsRecord, Overview, SourceCitation, TollRoad } from '@/types';
+import type { ActivityRecord, AnalysisPoint, ElectionHistoryRecord, FinanceRecord, Entity, Legislature, LocalBody, MoneyValue, MpladsRecord, Overview, SourceCitation, TollRoad } from '@/types';
 
 const ESTABLISHED = new Set(['court_finding', 'audit_finding', 'official_record', 'company_filing']);
 const BASES = new Set([...ESTABLISHED, 'reported', 'claim']);
@@ -166,6 +166,59 @@ export function validateMplads(m: MpladsRecord): string[] {
         }
         if (s.sanctioned.count > s.recommended.count) errors.push(`${where}: more works sanctioned than recommended`);
         if (s.completed.count > s.recommended.count) errors.push(`${where}: more works completed than recommended`);
+    }
+    return errors;
+}
+
+/** Attendance and questions: every seat cites the source, and nobody without figures is shown as zero. */
+export function validateActivity(a: ActivityRecord): string[] {
+    const errors: string[] = [];
+    const ids = checkSources(a.sources, a.id, errors);
+    const seen = new Set<string>();
+    for (const s of a.seats) {
+        const where = `${a.id} / ${s.seat}`;
+        if (seen.has(s.seat)) errors.push(`${where}: duplicate seat`);
+        seen.add(s.seat);
+        checkRef(s.sourceId, where, ids, errors);
+        checkRef(s.questionsSourceId, where, ids, errors);
+        if (s.notApplicable && (s.attendance || s.questions || !s.notApplicableReason)) errors.push(`${where}: a member the figures do not apply to has no figures, and a reason`);
+        if (!s.notApplicable && !s.questions) errors.push(`${where}: no question count`);
+        const at = s.attendance;
+        if (at && (at.signedDays > at.sittingDays || at.signedDays + at.forgotToSignDays + at.notSignedDays !== at.sittingDays)) errors.push(`${where}: days signed, not signed and sitting days do not add up`);
+        const q = s.questions;
+        if (q && q.starred + q.unstarred + (q.other ?? 0) !== q.total) errors.push(`${where}: starred and unstarred questions do not add up to the total`);
+    }
+    return errors;
+}
+
+/** State finances: whole rupees, every figure cites a document we hold a hash of, and derived sums add up. */
+export function validateFinances(f: FinanceRecord): string[] {
+    const errors: string[] = [];
+    const ids = checkSources(f.sources, f.id, errors);
+    for (const s of f.sources) if (!s.sha256) errors.push(`${f.id}: source ${s.id} has no sha256 of the document read`);
+    const seen = new Set<string>();
+    const missing = new Set(f.missing.map(m => m.state));
+    for (const st of f.states) {
+        if (seen.has(st.state)) errors.push(`${f.id} / ${st.state}: duplicate state`);
+        seen.add(st.state);
+        if (missing.has(st.state)) errors.push(`${f.id} / ${st.state}: listed both with figures and as missing`);
+        const at = (measure: string, year: string) => st.figures.find(x => x.measure === measure && x.year === year)?.value;
+        const keys = new Set<string>();
+        for (const x of st.figures) {
+            const where = `${f.id} / ${st.state} / ${x.measure} ${x.year}`;
+            if (keys.has(`${x.measure}|${x.year}`)) errors.push(`${where}: duplicate figure`);
+            keys.add(`${x.measure}|${x.year}`);
+            checkRef(x.sourceId, where, ids, errors);
+            if (!(x.measure in f.measures)) errors.push(`${where}: unknown measure`);
+            if (!Number.isInteger(x.value)) errors.push(`${where}: not whole rupees`);
+            if (!/^\d{4}-\d{2}$/.test(x.year)) errors.push(`${where}: year is not like 2024-25`);
+            if (!BASES.has(x.basis)) errors.push(`${where}: unknown basis '${x.basis}'`);
+            if (!x.derived && !x.locator) errors.push(`${where}: no locator`);
+            if (x.measure === 'totalExpenditure' && x.derived) {
+                const parts = [at('revenueExpenditure', x.year), at('capitalOutlay', x.year), at('loansAndAdvances', x.year)];
+                if (parts.some(v => v == null) || parts.reduce<number>((t, v) => t + (v ?? 0), 0) !== x.value) errors.push(`${where}: is not the sum of its parts`);
+            }
+        }
     }
     return errors;
 }

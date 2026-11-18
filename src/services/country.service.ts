@@ -6,7 +6,7 @@
  */
 
 import { getCountryData, findEntity } from '@/lib/data/store';
-import { CountryConfig, ElectionSummary, LegislatureSeat, LocalBody, MpladsRecord, MpladsSeat, Overview, Person, SourceCitation, TollRoad } from '@/types';
+import { CountryConfig, ElectionSummary, FinanceMeasure, LegislatureSeat, LocalBody, MpladsRecord, MpladsSeat, Overview, Person, SourceCitation, TollRoad } from '@/types';
 
 export async function getCountryConfig(countryCode: string): Promise<CountryConfig> {
     const d = getCountryData(countryCode);
@@ -108,7 +108,36 @@ export interface AtlasData {
     elections: { bySeat: Record<string, Omit<ElectionSummary, 'seat' | 'sourceId'>>; source: SourceCitation; asOf: string } | null;
     /** MPLADS for the current Lok Sabha, by seat id. */
     mplads: { term: number; asOf: string; source: SourceCitation; totals: MpladsRecord['totals']; bySeat: Record<string, Omit<MpladsSeat, 'seat' | 'sourceId'>>; worksStates: string[] } | null;
+    /** Attendance and questions of the current Lok Sabha's members, by seat id. */
+    activity: {
+        term: number; asOf: string; sessions: number; sittingDays: number;
+        source: SourceCitation; questionsSource: SourceCitation;
+        /** The middle member, among those with figures: share of days signed (%) and questions. */
+        median: { signedShare: number; questions: number };
+        bySeat: Record<string, MemberActivityBrief>;
+    } | null;
+    /** State finances from audited accounts, by state slug: each year's figures in rupees. */
+    finances: {
+        year: string; asOf: string;
+        byState: Record<string, { source: SourceCitation; years: Record<string, Partial<Record<FinanceMeasure, number>>> }>;
+        /** States without figures, and why. */
+        missing: Record<string, string>;
+    } | null;
 }
+
+/** A member's attendance and questions; `na` (the reason) is set where the figures do not apply to them. */
+export interface MemberActivityBrief {
+    na?: string;
+    signed?: number;
+    /** Sitting days the register applied to this member. */
+    sitting?: number;
+    /** Sitting days the register marks "not required" for this member. */
+    notRequired?: number;
+    questions?: number;
+    starred?: number;
+}
+
+const median = (xs: number[]) => { const a = [...xs].sort((x, y) => x - y); return a.length ? a[Math.floor((a.length - 1) / 2)] : 0; };
 
 /** A house's seats for the atlas; every seat cites the same list, so the source is sent once. */
 export interface HouseData { house: string; term: number; asOf: string; source: SourceCitation; seats: Omit<LegislatureSeat, 'sourceId'>[] }
@@ -121,6 +150,8 @@ export async function getAtlasData(countryCode: string): Promise<AtlasData> {
     const d = getCountryData(countryCode);
     const ls = d?.legislatures.find(l => l.house === 'Lok Sabha');
     const mp = d?.mplads.find(m => m.house === 'Lok Sabha' && m.term === ls?.term);
+    const act = d?.activity.find(a => a.house === 'Lok Sabha' && a.term === ls?.term);
+    const fin = d?.finances[0];
     return {
         regions: await getAtlasRegions(countryCode),
         roads: d?.tollRoads ?? [],
@@ -138,6 +169,28 @@ export async function getAtlasData(countryCode: string): Promise<AtlasData> {
             bySeat: Object.fromEntries(mp.seats.map(({ seat, sourceId, ...rest }) => { void sourceId; return [seat, rest]; })),
             // States with a per-work list in public/data/mplads (scripts/fetch-mplads.mjs WORK_STATES).
             worksStates: ['karnataka'],
+        } : null,
+        activity: act ? {
+            term: act.term, asOf: act.asOf, sessions: act.sessions.length, sittingDays: act.sessions.reduce((t, x) => t + x.sittingDays, 0),
+            source: act.sources.find(x => x.id === act.seats[0]?.sourceId) ?? act.sources[0],
+            questionsSource: act.sources.find(x => x.id === act.seats[0]?.questionsSourceId) ?? act.sources[0],
+            median: {
+                signedShare: Math.round(median(act.seats.flatMap(x => (x.attendance?.sittingDays ? [(x.attendance.signedDays / x.attendance.sittingDays) * 100] : [])))),
+                questions: median(act.seats.flatMap(x => (x.questions ? [x.questions.total] : []))),
+            },
+            bySeat: Object.fromEntries(act.seats.map(x => [x.seat, x.notApplicable ? { na: x.notApplicableReason } : {
+                signed: x.attendance?.signedDays, sitting: x.attendance?.sittingDays, notRequired: x.attendance?.notRequiredDays || undefined,
+                questions: x.questions?.total, starred: x.questions?.starred,
+            }])),
+        } : null,
+        finances: fin ? {
+            year: fin.edition, asOf: fin.asOf,
+            byState: Object.fromEntries(fin.states.map(st => {
+                const years: Record<string, Partial<Record<FinanceMeasure, number>>> = {};
+                for (const x of st.figures) (years[x.year] ??= {})[x.measure] = x.value;
+                return [st.state, { source: fin.sources.find(x => x.id === st.sourceId) ?? fin.sources[0], years }];
+            })),
+            missing: Object.fromEntries(fin.missing.map(m => [m.state, m.reason])),
         } : null,
         assemblies: Object.fromEntries((d?.legislatures ?? []).filter(l => l.state).map(l => [l.state!, houseData(l)])),
     };

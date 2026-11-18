@@ -733,3 +733,103 @@ export interface MpladsRecord {
   seats: MpladsSeat[];
   lastVerified?: string;
 }
+
+// ============================================
+// What members do in the House: attendance and questions
+// ============================================
+
+/** One member's attendance and questions for a term, as the house's secretariat records them. */
+export interface MemberActivity {
+  /** A LegislatureSeat id. */
+  seat: string;
+  state?: string;
+  constituency?: string;
+  memberName: string;
+  /** The Lok Sabha Secretariat's member id. */
+  mpsno?: number;
+  /** Ministers and the Speaker do not sign the register or ask questions: no figures, never zero. */
+  notApplicable?: boolean;
+  notApplicableReason?: string;
+  attendance: {
+    /** Days the member signed the register. */
+    signedDays: number;
+    /** Sitting days on which the register applied to this member. */
+    sittingDays: number;
+    forgotToSignDays: number;
+    notSignedDays: number;
+    /** Sitting days the register marks "not required" for this member. */
+    notRequiredDays: number;
+    registerDays: number;
+  } | null;
+  /** Questions listed in the member's name; one with several members counts for each. */
+  questions: { total: number; starred: number; unstarred: number; other?: number } | null;
+  flags?: string[];
+  sourceId: string;
+  questionsSourceId: string;
+}
+
+export interface ActivityRecord {
+  id: string;
+  house: string;
+  term: number;
+  asOf: string;
+  sources: SourceCitation[];
+  sessions: { number: number; period: string[]; sittingDays: number }[];
+  seats: MemberActivity[];
+  lastVerified?: string;
+}
+
+// ============================================
+// State finances, from each state's audited accounts
+// ============================================
+
+export type FinanceMeasure =
+  | 'revenueReceipts' | 'ownTaxRevenue' | 'revenueExpenditure' | 'capitalOutlay' | 'loansAndAdvances'
+  | 'totalExpenditure' | 'revenueDeficit' | 'fiscalDeficit' | 'outstandingLiabilities';
+
+export interface FinanceFigure {
+  measure: FinanceMeasure;
+  /** Financial year as the source writes it, e.g. "2024-25". */
+  year: string;
+  /** Whole rupees. A negative deficit is a surplus. */
+  value: number;
+  /** accounts (audited actuals), revised (revised estimate) or budget (budget estimate). */
+  stage: 'accounts' | 'revised' | 'budget';
+  basis: FactBasis;
+  /** The unit the source prints the figure in. */
+  unit: string;
+  sourceValue?: string;
+  sourceLabel?: string;
+  /** Set when the figure is added up here from other figures, with the formula. */
+  derived?: string;
+  /** For a balance: the date it stood at. */
+  asAt?: string;
+  sourceId: string;
+  locator?: string;
+  note?: string;
+}
+
+export interface StateFinances {
+  /** State slug, as in the map's boundary files. */
+  state: string;
+  name: string;
+  sourceId: string;
+  figures: FinanceFigure[];
+  /** Figures the source has but that could not be read reliably, with the reason. */
+  gaps: { measure: string; year: string; reason: string }[];
+  /** The source's own arithmetic, done again: the difference in rupees. */
+  checks: { year: string; check: string; difference: number }[];
+}
+
+export interface FinanceRecord {
+  id: string;
+  asOf: string;
+  currency: string;
+  /** The latest financial year covered. */
+  edition: string;
+  measures: Record<FinanceMeasure, { label: string; definition: string }>;
+  sources: SourceCitation[];
+  states: StateFinances[];
+  /** States and union territories with no figures, and why. */
+  missing: { state: string; reason: string }[];
+}

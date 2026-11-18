@@ -20,6 +20,9 @@
     "geo:ac": "node scripts/build-assembly.mjs",
     "data:karnataka-assembly": "node scripts/fetch-karnataka-assembly.mjs",
     "data:elections": "node scripts/build-election-history.mjs",
+    "data:activity": "node scripts/fetch-lok-sabha-activity.mjs",
+    "data:finances": "node scripts/fetch-state-finances.mjs",
+    "data:affidavits": "node scripts/fetch-affidavits.mjs",
     "data:mplads": "node --max-old-space-size=4096 scripts/fetch-mplads.mjs",
     "deploy": "vinext-cloudflare deploy"
   },
