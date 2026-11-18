@@ -1,0 +1,572 @@
+{
+  "id": "lok-sabha-18-affidavits",
+  "house": "lok_sabha",
+  "state": "karnataka",
+  "election": "Lok Sabha general election, 2024 (Karnataka)",
+  "asOf": "2026-11-19",
+  "note": "Figures are as declared by each candidate on oath in the nomination affidavit (Form 26), before the election. They are the candidate's own statement and have not been checked against any other record. Amounts are in whole rupees with paise dropped; asWritten keeps the figure as printed. Sums marked computed are added up here and do not appear on the affidavit.",
+  "sources": [
+    {
+      "id": "eci-affidavit-portal",
+      "title": "Candidate Affidavit Management: candidate affidavits (Form 26)",
+      "publisher": "Election Commission of India (affidavit.eci.gov.in)",
+      "type": "government_portal",
+      "url": "https://affidavit.eci.gov.in/",
+      "retrievedAt": "2026-11-18",
+      "note": "Election \"General Election 2024, state Karnataka (filter value 24-PC-GENERAL-1-46)\". Each candidate's profile links the affidavit PDF; the PDFs are scans."
+    },
+    {
+      "id": "sansad-ls18-members",
+      "title": "Members of the 18th Lok Sabha",
+      "publisher": "Lok Sabha Secretariat (sansad.in)",
+      "type": "government_portal",
+      "url": "https://sansad.in/ls/members",
+      "retrievedAt": "2026-11-17",
+      "note": "Read from the member list's JSON API (https://sansad.in/api_ls/member?loksabha=18&locale=en&page=1&size=600). Only each seat's member, party, terms and status are kept."
+    },
+    {
+      "id": "eci-affidavit-lok-sabha-18-24-4153",
+      "title": "Form 26 affidavit of SHOBHA KARANDLAJE, 24-Bangalore North, Lok Sabha general election, 2024 (Karnataka), sworn 2024-04-02",
+      "publisher": "Election Commission of India (affidavit.eci.gov.in)",
+      "type": "government_portal",
+      "url": "https://affidavit.eci.gov.in/affidavit-pdf-download/eyJpdiI6IjRNNUwvRFVkbkdubFpsVk5VQnFBMFE9PSIsInZhbHVlIjoibE1DOHc2YktnVG1HM3hnSnhrWldyeTFVM1l6ek80NHhaVEQzMGNyekRzeURuN2IvRW9FVGd6akxEOWhiUGdjL1UxVlNBSWtjeWd6VUltUzFEV0Y0LzNScnBTZkJWWDcvRXo1Q2FaaWdqR1hycUx5cXFMMmo4eGEyYTU1akllZFdJVG83VXpMSTdlRXEyOThPYmhCTHVRPT0iLCJtYWMiOiJiNjMyODU2OGI2YzUxYjE4NzUwOTMyNzQzNDg1NTkwMzJjODkyZWY4NWU1NDY2OTc3NTgyYWM1ZWQzMDQwOTM0IiwidGFnIjoiIn0=",
+      "retrievedAt": "2026-11-18",
+      "sha256": "4db560ce0076d2219f339e4fb1315dfe50c3f2bc44e846a2f30ec32a982e9565",
+      "note": "Portal affidavit id 4153 (nomination 4097), uploaded 3rd April, 2024 13:16:37. 19 pages, scanned, in English, no text layer. Page locators are PDF page numbers. Typed; printed page numbers match the PDF page numbers. The summary table has columns for self, spouse, HUF and three dependants, all Nil except self."
+    }
+  ],
+  "seats": [
+    {
+      "seat": "karnataka:29-24",
+      "member": "Shobha Karandlaje",
+      "matchedBy": {
+        "rule": "Member for seat 24 in the 18th Lok Sabha, and the only candidate of that seat in the portal's 2024 general election with the member's party and name.",
+        "sourceIds": [
+          "sansad-ls18-members",
+          "eci-affidavit-portal"
+        ]
+      },
+      "affidavit": {
+        "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+        "candidateOnPortal": "SHOBHA KARANDLAJE",
+        "party": "Bharatiya Janata Party",
+        "asWritten": {
+          "name": "Shobha Karandlaje",
+          "constituency": "No.24, Bengaluru North, Karnataka State.",
+          "locator": "PDF p. 17 (Part B items 1 and 3)",
+          "sourceId": "eci-affidavit-lok-sabha-18-24-4153"
+        },
+        "sworn": {
+          "date": "2024-04-02",
+          "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+          "locator": "PDF p. 19",
+          "note": "Verification: 'Verified at Bengaluru this the 2nd day of April 2024' ('2nd' handwritten); notary date stamp 02 APR 2024 and register entry dated 02.04.2024."
+        }
+      },
+      "otherAffidavits": [
+        {
+          "portalAffidavitId": 4148,
+          "portalNominationId": 4092,
+          "uploadedOn": "3rd April, 2024 13:15:19",
+          "read": false,
+          "sourceId": "eci-affidavit-portal",
+          "relation": "Another affidavit filed with another nomination set of the same candidate; uploaded earlier. Not downloaded or read in this pilot."
+        },
+        {
+          "portalAffidavitId": 4145,
+          "portalNominationId": 4089,
+          "uploadedOn": "3rd April, 2024 13:13:42",
+          "read": false,
+          "sourceId": "eci-affidavit-portal",
+          "relation": "Another affidavit filed with another nomination set of the same candidate; uploaded earlier. Not downloaded or read in this pilot."
+        }
+      ],
+      "declared": {
+        "movable": {
+          "self": {
+            "rupees": 92366909,
+            "asWritten": "9,23,66,909.92",
+            "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+            "locator": "PDF p. 18"
+          },
+          "spouse": {
+            "rupees": 0,
+            "asWritten": "nil (Nil)",
+            "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+            "locator": "PDF p. 18"
+          },
+          "huf": {
+            "rupees": 0,
+            "asWritten": "nil (Nil)",
+            "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+            "locator": "PDF p. 18"
+          },
+          "dependants": [
+            {
+              "rupees": 0,
+              "asWritten": "nil (Nil)",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+              "locator": "PDF p. 18"
+            },
+            {
+              "rupees": 0,
+              "asWritten": "nil (Nil)",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+              "locator": "PDF p. 18"
+            },
+            {
+              "rupees": 0,
+              "asWritten": "nil (Nil)",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+              "locator": "PDF p. 18"
+            }
+          ],
+          "sumOfHolders": {
+            "rupees": 92366909,
+            "computed": true
+          }
+        },
+        "immovable": {
+          "purchasePrice": {
+            "self": {
+              "rupees": 21397090,
+              "asWritten": "2,13,97,090",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+              "locator": "PDF p. 18"
+            },
+            "spouse": {
+              "rupees": 0,
+              "asWritten": "nil (Nil)",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+              "locator": "PDF p. 18"
+            },
+            "huf": {
+              "rupees": 0,
+              "asWritten": "nil (Nil)",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+              "locator": "PDF p. 18"
+            },
+            "dependants": [
+              {
+                "rupees": 0,
+                "asWritten": "nil (Nil)",
+                "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+                "locator": "PDF p. 18"
+              },
+              {
+                "rupees": 0,
+                "asWritten": "nil (Nil)",
+                "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+                "locator": "PDF p. 18"
+              },
+              {
+                "rupees": 0,
+                "asWritten": "nil (Nil)",
+                "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+                "locator": "PDF p. 18"
+              }
+            ],
+            "sumOfHolders": {
+              "rupees": 21397090,
+              "computed": true
+            }
+          },
+          "developmentCost": {
+            "self": {
+              "rupees": 0,
+              "asWritten": "nil (Nil)",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+              "locator": "PDF p. 18"
+            },
+            "spouse": {
+              "rupees": 0,
+              "asWritten": "nil (Nil)",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+              "locator": "PDF p. 18"
+            },
+            "huf": {
+              "rupees": 0,
+              "asWritten": "nil (Nil)",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+              "locator": "PDF p. 18"
+            },
+            "dependants": [
+              {
+                "rupees": 0,
+                "asWritten": "nil (Nil)",
+                "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+                "locator": "PDF p. 18"
+              },
+              {
+                "rupees": 0,
+                "asWritten": "nil (Nil)",
+                "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+                "locator": "PDF p. 18"
+              },
+              {
+                "rupees": 0,
+                "asWritten": "nil (Nil)",
+                "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+                "locator": "PDF p. 18"
+              }
+            ],
+            "sumOfHolders": {
+              "rupees": 0,
+              "computed": true
+            }
+          },
+          "currentValueSelfAcquired": {
+            "self": {
+              "rupees": 46500000,
+              "asWritten": "4,65,00,000",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+              "locator": "PDF p. 18"
+            },
+            "spouse": {
+              "rupees": 0,
+              "asWritten": "nil (Nil)",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+              "locator": "PDF p. 18"
+            },
+            "huf": {
+              "rupees": 0,
+              "asWritten": "nil (Nil)",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+              "locator": "PDF p. 18"
+            },
+            "dependants": [
+              {
+                "rupees": 0,
+                "asWritten": "nil (Nil)",
+                "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+                "locator": "PDF p. 18"
+              },
+              {
+                "rupees": 0,
+                "asWritten": "nil (Nil)",
+                "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+                "locator": "PDF p. 18"
+              },
+              {
+                "rupees": 0,
+                "asWritten": "nil (Nil)",
+                "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+                "locator": "PDF p. 18"
+              }
+            ],
+            "sumOfHolders": {
+              "rupees": 46500000,
+              "computed": true
+            }
+          },
+          "currentValueInherited": {
+            "self": {
+              "rupees": 0,
+              "asWritten": "nil (Nil)",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+              "locator": "PDF p. 18"
+            },
+            "spouse": {
+              "rupees": 0,
+              "asWritten": "nil (Nil)",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+              "locator": "PDF p. 18"
+            },
+            "huf": {
+              "rupees": 0,
+              "asWritten": "nil (Nil)",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+              "locator": "PDF p. 18"
+            },
+            "dependants": [
+              {
+                "rupees": 0,
+                "asWritten": "nil (Nil)",
+                "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+                "locator": "PDF p. 18"
+              },
+              {
+                "rupees": 0,
+                "asWritten": "nil (Nil)",
+                "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+                "locator": "PDF p. 18"
+              },
+              {
+                "rupees": 0,
+                "asWritten": "nil (Nil)",
+                "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+                "locator": "PDF p. 18"
+              }
+            ],
+            "sumOfHolders": {
+              "rupees": 0,
+              "computed": true
+            }
+          },
+          "currentValueTotal": {
+            "rupees": 46500000,
+            "computed": true
+          }
+        },
+        "liabilities": {
+          "governmentDues": {
+            "self": {
+              "rupees": 0,
+              "asWritten": "nil (Nil)",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+              "locator": "PDF p. 18"
+            },
+            "spouse": {
+              "rupees": 0,
+              "asWritten": "nil (Nil)",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+              "locator": "PDF p. 18"
+            },
+            "huf": {
+              "rupees": 0,
+              "asWritten": "nil (Nil)",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+              "locator": "PDF p. 18"
+            },
+            "dependants": [
+              {
+                "rupees": 0,
+                "asWritten": "nil (Nil)",
+                "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+                "locator": "PDF p. 18"
+              },
+              {
+                "rupees": 0,
+                "asWritten": "nil (Nil)",
+                "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+                "locator": "PDF p. 18"
+              },
+              {
+                "rupees": 0,
+                "asWritten": "nil (Nil)",
+                "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+                "locator": "PDF p. 18"
+              }
+            ],
+            "sumOfHolders": {
+              "rupees": 0,
+              "computed": true
+            }
+          },
+          "loans": {
+            "self": {
+              "rupees": 40600640,
+              "asWritten": "4,06,00,640",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+              "locator": "PDF p. 18"
+            },
+            "spouse": {
+              "rupees": 0,
+              "asWritten": "nil (Nil)",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+              "locator": "PDF p. 18"
+            },
+            "huf": {
+              "rupees": 0,
+              "asWritten": "nil (Nil)",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+              "locator": "PDF p. 18"
+            },
+            "dependants": [
+              {
+                "rupees": 0,
+                "asWritten": "nil (Nil)",
+                "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+                "locator": "PDF p. 18"
+              },
+              {
+                "rupees": 0,
+                "asWritten": "nil (Nil)",
+                "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+                "locator": "PDF p. 18"
+              },
+              {
+                "rupees": 0,
+                "asWritten": "nil (Nil)",
+                "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+                "locator": "PDF p. 18"
+              }
+            ],
+            "sumOfHolders": {
+              "rupees": 40600640,
+              "computed": true
+            }
+          },
+          "disputedGovernmentDues": {
+            "self": {
+              "rupees": 0,
+              "asWritten": "nil (Nil)",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+              "locator": "PDF p. 18"
+            },
+            "spouse": {
+              "rupees": 0,
+              "asWritten": "nil (Nil)",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+              "locator": "PDF p. 18"
+            },
+            "huf": {
+              "rupees": 0,
+              "asWritten": "nil (Nil)",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+              "locator": "PDF p. 18"
+            },
+            "dependants": [
+              {
+                "rupees": 0,
+                "asWritten": "nil (Nil)",
+                "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+                "locator": "PDF p. 18"
+              },
+              {
+                "rupees": 0,
+                "asWritten": "nil (Nil)",
+                "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+                "locator": "PDF p. 18"
+              },
+              {
+                "rupees": 0,
+                "asWritten": "nil (Nil)",
+                "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+                "locator": "PDF p. 18"
+              }
+            ],
+            "sumOfHolders": {
+              "rupees": 0,
+              "computed": true
+            }
+          },
+          "disputedLoans": {
+            "self": {
+              "rupees": 0,
+              "asWritten": "nil (Nil)",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+              "locator": "PDF p. 18"
+            },
+            "spouse": {
+              "rupees": 0,
+              "asWritten": "nil (Nil)",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+              "locator": "PDF p. 18"
+            },
+            "huf": {
+              "rupees": 0,
+              "asWritten": "nil (Nil)",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+              "locator": "PDF p. 18"
+            },
+            "dependants": [
+              {
+                "rupees": 0,
+                "asWritten": "nil (Nil)",
+                "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+                "locator": "PDF p. 18"
+              },
+              {
+                "rupees": 0,
+                "asWritten": "nil (Nil)",
+                "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+                "locator": "PDF p. 18"
+              },
+              {
+                "rupees": 0,
+                "asWritten": "nil (Nil)",
+                "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+                "locator": "PDF p. 18"
+              }
+            ],
+            "sumOfHolders": {
+              "rupees": 0,
+              "computed": true
+            }
+          },
+          "total": {
+            "rupees": 40600640,
+            "computed": true
+          }
+        },
+        "criminal": {
+          "pending": {
+            "count": 5,
+            "asWritten": "5",
+            "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+            "locator": "PDF p. 17 (Part B item 5); details PDF p. 4-5 (Part A item 5(ii), five columns)"
+          },
+          "convictions": {
+            "count": 0,
+            "asWritten": "Nil",
+            "sourceId": "eci-affidavit-lok-sabha-18-24-4153",
+            "locator": "PDF p. 17 (Part B item 6)"
+          },
+          "pendingCases": [
+            {
+              "caseNumber": "CR.NO.45/2024",
+              "court": "Vth Additional CMM, Bengaluru",
+              "origin": "FIR CR.NO.45/2024 of Cottenpet Police Station, Bangalore",
+              "sections": "Sec 123(3), 123(3A) and 125 of RP Act",
+              "chargesFramed": false,
+              "chargesFramedAsWritten": "No",
+              "appealOrRevision": "Yes, quashing petition Crl.Pet No 2758/2024 before the High Court of Karnataka",
+              "locator": "PDF p. 4-5",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153"
+            },
+            {
+              "caseNumber": "Crime No 24/2024 of Madhurai City Police Station",
+              "court": "not stated (the case-number cell gives the police station)",
+              "origin": "Crime No 24/2024 of Madhurai City Cyber Crime police station, Madhurai",
+              "sections": "153, 153 A, 505 (1) (B), 505 (2) IPC",
+              "chargesFramed": false,
+              "chargesFramedAsWritten": "No",
+              "appealOrRevision": "NO",
+              "locator": "PDF p. 4-5",
+              "note": "The last characters of the sections cell are partly under the notary stamp.",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153"
+            },
+            {
+              "caseNumber": "CC No 37087/2021",
+              "court": "42 ACMM Court, Bengaluru",
+              "origin": "Private complaint; no FIR number",
+              "sections": "Sec 499 and 500 of IPC",
+              "chargesFramed": false,
+              "chargesFramedAsWritten": "No",
+              "appealOrRevision": "Not applicable",
+              "locator": "PDF p. 4-5",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153"
+            },
+            {
+              "caseNumber": "Crime No 33/2020",
+              "court": "Judicial First Class Magistrate, Tiruru",
+              "origin": "Crime No 33/2020, Kuttipuram Police Station, Malappuram District, Kerala",
+              "sections": "153 A and 34 of IPC",
+              "chargesFramed": false,
+              "chargesFramedAsWritten": "No",
+              "appealOrRevision": "NO",
+              "locator": "PDF p. 4-5",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153"
+            },
+            {
+              "caseNumber": "SPL Case No 124/2014",
+              "court": "LXXXI City Civil Court, Bengaluru (CCH 82)",
+              "origin": "Complaint filed by ED under the PML Act before the Designated Court",
+              "sections": "Sec 45(1) of PMLA Act read with section 200 of CrPC for offence under sections 3 and 4 of Prevention of Money Laundering Act",
+              "chargesFramed": false,
+              "chargesFramedAsWritten": "No",
+              "appealOrRevision": "Yes, writ petition WP No 48543/2014 (text continues on PDF p. 6, not read)",
+              "locator": "PDF p. 4-5",
+              "sourceId": "eci-affidavit-lok-sabha-18-24-4153"
+            }
+          ]
+        }
+      },
+      "notes": [
+        "Each case's 'brief description of offence' row (PDF p. 5) is not recorded here.",
+        "Part A item 6 (convictions) on PDF p. 6 was not read at high resolution; Part B item 6 reads Nil."
+      ]
+    }
+  ]
+}

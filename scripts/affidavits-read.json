@@ -1,0 +1,1791 @@
+{
+  "karnataka-assembly-16": {
+    "asOf": "2026-11-19",
+    "retrievedAt": "2026-11-18",
+    "seats": [
+      {
+        "seat": "karnataka:150",
+        "winnerInArchive": "S R VISHWANATH (BJP)",
+        "affidavit": {
+          "candidate": "S R VISHWANATH",
+          "party": "Bharatiya Janata Party",
+          "portalAffidavitId": 1785,
+          "portalNominationId": 2100,
+          "uploadedOn": "18th April, 2023 16:41:00",
+          "url": "https://affidavit.eci.gov.in/affidavit-pdf-download/eyJpdiI6Ilp1alEwUVI3VHJDc2w1Nmp0cGMrdmc9PSIsInZhbHVlIjoiaFhZUFNGcGlHa1BhTnljSHhDRnJ1MzNtUGl2MlRDNEo5K3QzazRURjJ6MGFZV0VRTjJ3U3dXYTdEendsbXVsc2NmaXh1ZTlZeXEyZ05YaG4xL3hTbTZiK0RWdlNBZkNETzdVeGVTK0xvSXBwbGtGclNHaHhTREFIZTNIY0d6dXQ1UXh5bjVJSFFhdnhRU3NoZmVGRktOS0k2TGFvY2NORVh1a3YxSUdCbVN3PSIsIm1hYyI6IjMxMDkxNjg1NzNmNTViMmY2YThjYmFkNDA5ODIzMTFhMzIzOGRlN2Q3YzE3NzE0ZGRlYzQ3Yjc5OTdhNmZiMzAiLCJ0YWciOiIifQ==",
+          "sha256": "311dffc08522ed37c741abc89a510496ffc6aac86247e23ebe5535e547e31850",
+          "pages": 22,
+          "language": "Kannada",
+          "file": "temp/affidavits/karnataka-assembly-16/150-1785.pdf",
+          "retrievedAt": "2026-11-18",
+          "note": "Printed page numbers match the PDF page numbers. The summary table has columns for self, spouse and one dependant (no HUF column)."
+        },
+        "sworn": {
+          "date": "2023-04-18",
+          "locator": "PDF p. 22",
+          "note": "Verification line dated 18 April 2023 at Yelahanka-Bengaluru; notary stamp 'SWORN TO BEFORE ME' dated 18 APR 2023."
+        },
+        "otherAffidavits": [
+          {
+            "portalAffidavitId": 2151,
+            "portalNominationId": 2486,
+            "uploadedOn": "19th April, 2023 13:08:20",
+            "url": "https://affidavit.eci.gov.in/affidavit-pdf-download/eyJpdiI6IjNHT2luOTZ5ZE9qNy9abW1qeDE3VkE9PSIsInZhbHVlIjoiemZDV0pSeDQrc2pMZXIxN3lpazVzRUsvbEgwdVlMbkphZlhxdXh6bmtqaTlHYVVWT3Z6RTV1YlYvMmY3K1NHOW0vOHByb0tjOGN5V0N4d0xHNlRSYUp3bUNNOVFQek52QW1Jc3prWHRpWW5VVHQ5dG9FY08zdFdoa0xrcWZrV0dwa3lCOFhQKzhHR1NUaStjZit2cmg1SFcwQmdrTEMzcUQ3QnZjbE90UUtNPSIsIm1hYyI6IjA4NDgzYmU5M2YxMmJmZjFjODg2MDQzZGUzYWFkOGUyNmE1OTdhZWYyYjllODAzYTA3N2IzZmM1MjljZTU3NGYiLCJ0YWciOiIifQ==",
+            "sha256": "9b957f3e6df20453257fbbcd1b42f68202720d1f25d3f857613411e415cd7940",
+            "pages": 23,
+            "language": "Kannada",
+            "file": "temp/affidavits/karnataka-assembly-16/150-2151.pdf",
+            "retrievedAt": "2026-11-18",
+            "sameFileAs": [
+              {
+                "portalAffidavitId": 2161,
+                "portalNominationId": 2500,
+                "uploadedOn": "19th April, 2023 13:10:32"
+              },
+              {
+                "portalAffidavitId": 2165,
+                "portalNominationId": 2506,
+                "uploadedOn": "19th April, 2023 13:11:52"
+              }
+            ],
+            "note": "Phone-camera scan. PDF page 1 is the e-stamp paper (printed page 1); printed page 3 is not in the file, so from PDF page 3 on the printed number is one higher than the PDF page number.",
+            "sworn": {
+              "date": "2023-04-19",
+              "locator": "PDF p. 22",
+              "note": "Verification line dated 19 April 2023; notary stamp dated 19 APR 2023."
+            },
+            "relation": "A later affidavit for another nomination. Its summary figures (movable, immovable, liabilities, items 5 and 6) were read and are the same as in the affidavit used here (PDF p. 21-22); it adds a HUF column marked nil. Its printed page 3, which holds the pending-case details, is missing from the file."
+          }
+        ],
+        "movable": {
+          "locator": "PDF p. 21",
+          "holders": {
+            "self": "38174806.41",
+            "spouse": "53693626.45",
+            "dependants": [
+              "12560304.85"
+            ]
+          }
+        },
+        "immovable": {
+          "locator": "PDF p. 21",
+          "purchasePrice": {
+            "self": "71932342.00",
+            "spouse": "52297449.00",
+            "dependants": [
+              "43310670.00"
+            ]
+          },
+          "developmentCost": {
+            "self": "33405145.00",
+            "spouse": "8000000.00",
+            "dependants": [
+              "nil (ಇಲ್ಲ)"
+            ]
+          },
+          "currentValueSelfAcquired": {
+            "self": "240794535.00",
+            "spouse": "126843225.00",
+            "dependants": [
+              "56584670.00"
+            ]
+          },
+          "currentValueInherited": {
+            "self": "32817500.00",
+            "spouse": "32982500.00",
+            "dependants": [
+              "nil (ಇಲ್ಲ)"
+            ]
+          }
+        },
+        "liabilities": {
+          "locator": "PDF p. 21",
+          "governmentDues": {
+            "self": "nil (ಇಲ್ಲ)",
+            "spouse": "nil (ಇಲ್ಲ)",
+            "dependants": [
+              "nil (ಇಲ್ಲ)"
+            ]
+          },
+          "loans": {
+            "self": "4250000.00",
+            "spouse": "3515280.00",
+            "dependants": [
+              "nil (ಇಲ್ಲ)"
+            ]
+          },
+          "disputedGovernmentDues": {
+            "self": "nil (ಇಲ್ಲ)",
+            "spouse": "nil (ಇಲ್ಲ)",
+            "dependants": [
+              "nil (ಇಲ್ಲ)"
+            ]
+          },
+          "disputedLoans": {
+            "self": "nil (ಇಲ್ಲ)",
+            "spouse": "nil (ಇಲ್ಲ)",
+            "dependants": [
+              "nil (ಇಲ್ಲ)"
+            ]
+          }
+        },
+        "criminal": {
+          "pending": {
+            "count": 2,
+            "asWritten": "02 ಪ್ರಕರಣ ಬಾಕಿಯಿರುತ್ತದೆ (02 cases pending)",
+            "locator": "PDF p. 21 (Part B item 5); details PDF p. 3 (Part A item 5)"
+          },
+          "convictions": {
+            "count": 0,
+            "asWritten": "ಇಲ್ಲ (nil); Part A item 6(i) ticked: not convicted of any offence",
+            "locator": "PDF p. 21 (Part B item 6); PDF p. 3 (Part A item 6)"
+          },
+          "cases": [
+            {
+              "caseNumber": "SPL.C 564/2021",
+              "court": "LXXXI Addl. City Civil and Sessions Judge (written '1386-CCH82 LXXXI ADDL. CITY CIVIL AND SESSIONS JUDGE')",
+              "origin": "PCR 77/2020 (private complaint)",
+              "sections": "U/s 202 of IPC, Secs. 7, 8, 12, 13(1)(b) & 13(2) of Prevention of Corruption Act",
+              "chargesFramed": false,
+              "chargesFramedAsWritten": "ಇಲ್ಲ (no)",
+              "appealOrRevision": "ಇಲ್ಲ (no)",
+              "locator": "PDF p. 3"
+            },
+            {
+              "caseNumber": "CC 37125/2021",
+              "court": "Addl. Chief Metropolitan Magistrate, Bangalore",
+              "origin": "Private complaint",
+              "sections": "U/s 499 & 500 IPC",
+              "chargesFramed": true,
+              "chargesFramedAsWritten": "ಹೌದು (yes) '(as this is a summary trial, plea recorded)'",
+              "chargesFramedOn": "2022-11-05",
+              "appealOrRevision": "ಇಲ್ಲ (no)",
+              "locator": "PDF p. 3",
+              "note": "The case number cell also reads '1354-42' twice after the number; its meaning is not stated."
+            }
+          ]
+        },
+        "asWritten": {
+          "name": "ಶ್ರೀ ಎಸ್.ಆರ್.ವಿಶ್ವನಾಥ್",
+          "constituency": "150–ಯಲಹಂಕ ವಿಧಾನಸಭಾಕ್ಷೇತ್ರ, ಕರ್ನಾಟಕ",
+          "locator": "PDF p. 21 (Part B items 1 and 3)"
+        }
+      },
+      {
+        "seat": "karnataka:156",
+        "winnerInArchive": "K. GOPALAIAH (BJP)",
+        "affidavit": {
+          "candidate": "K. GOPALAIAH",
+          "party": "Bharatiya Janata Party",
+          "portalAffidavitId": 646,
+          "portalNominationId": 850,
+          "uploadedOn": "17th April, 2023 14:35:34",
+          "url": "https://affidavit.eci.gov.in/affidavit-pdf-download/eyJpdiI6IjVUU015RVNMdUJ0cVBCUXNQa05kMGc9PSIsInZhbHVlIjoiVDg1dzZmT3FWeTdLeDUrbXloTStHVDRkNmdQTHBIVVJMMDM3eTJjdTgyWkVsSWVya0NETzVKM0lDY0xaN3dUSk5PMXBuQko4MTFUUkYzVnpUYlZtSzFSem9JUzVxTkhFOGR4M3dpMDA4ZlIzanNpMUdlZ200YnR1azhwT1VyWVhHaEFhVVFwdi8vcVpPR2ZtSDYzSm5PaXBWK1hXSmRqRHJ5Smw5Qno4WFNFPSIsIm1hYyI6IjVmOWEzMDUyMzY1M2ZlMTNlM2YxNmJiZWYwM2IyNjRiMzQ1NjdiNTM4NTQzNTZkYmViMWFlNzVhM2IyYzJiMmMiLCJ0YWciOiIifQ==",
+          "sha256": "8fd93cf0d6dd6c9eb6dda4c8653c59971e7a687ca265bba1074133d4697c073b",
+          "pages": 32,
+          "language": "Kannada",
+          "file": "temp/affidavits/karnataka-assembly-16/156-646.pdf",
+          "retrievedAt": "2026-11-18",
+          "note": "Typed and scanned; printed page numbers ('N of 28') match the PDF page numbers for pages 1-28; pages 29-32 are oath forms. Part A has columns for self, spouse, HUF and two dependants; the Part B summary has no HUF column."
+        },
+        "sworn": {
+          "date": "2023-04-14",
+          "locator": "PDF p. 28",
+          "note": "Verification line: 14th day of April 2023 at Bengaluru; notary stamp dated 14 APR 2023."
+        },
+        "movable": {
+          "locator": "PDF p. 9 (Part A item 7A(ix), gross total value)",
+          "holders": {
+            "self": "1,96,41,663",
+            "spouse": "12,43,12,967",
+            "huf": "nil (ಇಲ್ಲ)",
+            "dependants": [
+              "28,43,771",
+              "4,71,080"
+            ]
+          }
+        },
+        "immovable": {
+          "locator": "PDF p. 26-27",
+          "purchasePrice": {
+            "self": {
+              "v": "23,71,88,048",
+              "locator": "PDF p. 26"
+            },
+            "spouse": {
+              "v": "30,68,00,821",
+              "locator": "PDF p. 26"
+            },
+            "dependants": [
+              {
+                "v": "nil (ಇಲ್ಲ)",
+                "locator": "PDF p. 26"
+              },
+              {
+                "v": "nil (ಇಲ್ಲ)",
+                "locator": "PDF p. 26"
+              }
+            ]
+          },
+          "developmentCost": {
+            "self": {
+              "v": "nil (ಇಲ್ಲ)",
+              "locator": "PDF p. 26"
+            },
+            "spouse": {
+              "v": "5,55,000",
+              "locator": "PDF p. 26"
+            },
+            "dependants": [
+              {
+                "v": "nil (ಇಲ್ಲ)",
+                "locator": "PDF p. 26"
+              },
+              {
+                "v": "nil (ಇಲ್ಲ)",
+                "locator": "PDF p. 26"
+              }
+            ]
+          },
+          "currentValueSelfAcquired": {
+            "self": {
+              "v": "24,04,68,728",
+              "locator": "PDF p. 27"
+            },
+            "spouse": {
+              "v": "60,90,18,228",
+              "locator": "PDF p. 27"
+            },
+            "dependants": [
+              {
+                "v": "nil (ಇಲ್ಲ)",
+                "locator": "PDF p. 27"
+              },
+              {
+                "v": "nil (ಇಲ್ಲ)",
+                "locator": "PDF p. 27"
+              }
+            ]
+          },
+          "currentValueInherited": {
+            "self": {
+              "v": "10,97,02,000",
+              "locator": "PDF p. 27"
+            },
+            "spouse": {
+              "v": "nil (ಇಲ್ಲ)",
+              "locator": "PDF p. 27"
+            },
+            "dependants": [
+              {
+                "v": "nil (ಇಲ್ಲ)",
+                "locator": "PDF p. 27"
+              },
+              {
+                "v": "nil (ಇಲ್ಲ)",
+                "locator": "PDF p. 27"
+              }
+            ]
+          }
+        },
+        "liabilities": {
+          "locator": "PDF p. 27",
+          "governmentDues": {
+            "self": "nil (ಇಲ್ಲ)",
+            "spouse": "nil (ಇಲ್ಲ)",
+            "dependants": [
+              "nil (ಇಲ್ಲ)",
+              "nil (ಇಲ್ಲ)"
+            ]
+          },
+          "loans": {
+            "self": "22,49,19,854",
+            "spouse": "26,01,85,701",
+            "dependants": [
+              "nil (ಇಲ್ಲ)",
+              "nil (ಇಲ್ಲ)"
+            ]
+          },
+          "disputedGovernmentDues": {
+            "self": "nil (ಇಲ್ಲ)",
+            "spouse": "nil (ಇಲ್ಲ)",
+            "dependants": [
+              "nil (ಇಲ್ಲ)",
+              "nil (ಇಲ್ಲ)"
+            ]
+          },
+          "disputedLoans": {
+            "self": "nil (ಇಲ್ಲ)",
+            "spouse": "nil (ಇಲ್ಲ)",
+            "dependants": [
+              "nil (ಇಲ್ಲ)",
+              "nil (ಇಲ್ಲ)"
+            ]
+          }
+        },
+        "criminal": {
+          "pending": {
+            "count": 0,
+            "asWritten": "ಇಲ್ಲ (nil); Part A item 5 table: ಅನ್ವಯಿಸುವುದಿಲ್ಲ (not applicable) in every row",
+            "locator": "PDF p. 26 (Part B item 5); PDF p. 4 (Part A item 5)"
+          },
+          "convictions": {
+            "count": 0,
+            "asWritten": "ಇಲ್ಲ (nil); Part A item 6 table: ಅನ್ವಯಿಸುವುದಿಲ್ಲ (not applicable)",
+            "locator": "PDF p. 26 (Part B item 6); PDF p. 4 (Part A item 6)"
+          },
+          "cases": []
+        },
+        "asWritten": {
+          "name": "ಶ್ರೀ ಕೆ. ಗೋಪಾಲಯ್ಯ",
+          "constituency": "156 – ಮಹಾಲಕ್ಷ್ಮೀ ಲೇಔಟ್ ವಿಧಾನಸಭಾ ಕ್ಷೇತ್ರ – ಕರ್ನಾಟಕ",
+          "locator": "PDF p. 26 (Part B items 1 and 3)"
+        },
+        "notes": [
+          "The Part B summary (PDF p. 26) gives movable assets of Rs 34,56,165 (self), ಇಲ್ಲ (spouse), Rs 24,15,000 (dependant 1) and ಇಲ್ಲ (dependant 2). These do not match the Part A gross totals (PDF p. 9), which are used here.",
+          "The immovable and liability figures are from the Part B summary (PDF p. 26-27) and were not checked against Part A."
+        ]
+      },
+      {
+        "seat": "karnataka:159",
+        "winnerInArchive": "A C SRINIVASA (INC)",
+        "affidavit": {
+          "candidate": "A C SRINIVASA",
+          "party": "Indian National Congress",
+          "portalAffidavitId": 5011,
+          "portalNominationId": 5436,
+          "uploadedOn": "20th April, 2023 21:59:51",
+          "url": "https://affidavit.eci.gov.in/affidavit-pdf-download/eyJpdiI6Ilo1MG5ubENhNVhXbi9aN0x0elpXWEE9PSIsInZhbHVlIjoiaFYzeG8yam5TWDBVNzNUWGxKd2VtTFRyOXJmR2hBcVRISnJCeUYzcExjYWhFc1NlcUpERlJ4ZnlvMnRIbTFQUzA4OWJwWjlHbk4xUlVpRVppRE45a3NxZHlKaWwzb3hGWTJ2OEdqaVRFOUU3aEtDS3dXVld2dFVlanZNRllWRnNDZGlIdVFySGZqMmJYNzJIZHYyMmVPa3BlSlhoZ0NmZ3F5cWZGbTBIanZNPSIsIm1hYyI6ImFjN2JmN2ExMzI3YmFjMzQwNGE1NjFmMjZkMzk3ZGZjZDM2MjFiZmMxNjZlNzY4YzQ5ZGRhNzlhOTczYWMzMzIiLCJ0YWciOiIifQ==",
+          "sha256": "9f0ff336d172930837e6e3c5cdda3b6cb56982bd6ebabd9c703f05fefa78b62d",
+          "pages": 29,
+          "language": "Kannada",
+          "file": "temp/affidavits/karnataka-assembly-16/159-5011.pdf",
+          "retrievedAt": "2026-11-18",
+          "note": "Typed and scanned on stamp-office document sheets; printed page numbers match the PDF page numbers. The summary table has columns for self, spouse, HUF and two dependants."
+        },
+        "sworn": {
+          "date": "2023-04-18",
+          "locator": "PDF p. 29",
+          "note": "Verification line opens with a date stamp '18 APR 2023' (first digit partly overprinted) at Bengaluru; notary date stamp 18 APR 2023 and register entry dated 18/4/2023; 'No. of corrections 2'."
+        },
+        "otherAffidavits": [
+          {
+            "portalAffidavitId": 4927,
+            "portalNominationId": 5363,
+            "uploadedOn": "20th April, 2023 20:50:46",
+            "url": "https://affidavit.eci.gov.in/affidavit-pdf-download/eyJpdiI6ImE2TFdkVy8zL1dEbTBEZ1lwZjFaa1E9PSIsInZhbHVlIjoidXluUWtNRHRpVFpWc3NnVml5bVNzekFITlRCeEQ2bm9MeVRSMTlISWJkNERHRzNsQWVOWllYemQ1QmJCRk9ZN2ZhS0NwallMdEgwRVVXbTRBSE9rSkM0K0J3RHRBRWJ0SlBoNlpQQWpld1dHWkZOVmlSbnEvMFZBejRvd1A5QkVlKzdZTnZZSkRIM29pOFlINWhGS1FaQ0l3MFFUZitKYlZsNkdtbjJSTHQ0PSIsIm1hYyI6ImM3YmE1OGE5M2I0OWVkZmZmYzAxMmFjYjcxNDBmMmRhZmVlZjhlMTUxOTRmMjU2OGI2MWJlYTU3NmUwMjZiY2EiLCJ0YWciOiIifQ==",
+            "retrievedAt": "2026-11-18",
+            "relation": "Another affidavit filed with another nomination set of the same candidate; uploaded earlier. Not downloaded or read in this pilot."
+          }
+        ],
+        "movable": {
+          "locator": "PDF p. 27",
+          "holders": {
+            "self": "34,90,80,621",
+            "spouse": "4,54,95,507",
+            "huf": "nil (ಇಲ್ಲ)",
+            "dependants": [
+              "nil (ಇಲ್ಲ)",
+              "nil (ಇಲ್ಲ)"
+            ]
+          }
+        },
+        "immovable": {
+          "locator": "PDF p. 27-28",
+          "purchasePrice": {
+            "self": {
+              "v": "17,22,52,923",
+              "locator": "PDF p. 27"
+            },
+            "spouse": {
+              "v": "2,90,38,543",
+              "locator": "PDF p. 27"
+            },
+            "huf": {
+              "v": "nil (ಇಲ್ಲ)",
+              "locator": "PDF p. 27"
+            },
+            "dependants": [
+              {
+                "v": "nil (ಇಲ್ಲ)",
+                "locator": "PDF p. 27"
+              },
+              {
+                "v": "nil (ಇಲ್ಲ)",
+                "locator": "PDF p. 27"
+              }
+            ]
+          },
+          "developmentCost": {
+            "self": {
+              "v": "5,60,80,560",
+              "locator": "PDF p. 28"
+            },
+            "spouse": {
+              "v": "36,88,347",
+              "locator": "PDF p. 28"
+            },
+            "huf": {
+              "v": "nil (ಇಲ್ಲ)",
+              "locator": "PDF p. 28"
+            },
+            "dependants": [
+              {
+                "v": "nil (ಇಲ್ಲ)",
+                "locator": "PDF p. 28"
+              },
+              {
+                "v": "nil (ಇಲ್ಲ)",
+                "locator": "PDF p. 28"
+              }
+            ]
+          },
+          "currentValueSelfAcquired": {
+            "self": {
+              "v": "1,28,11,00,000",
+              "locator": "PDF p. 28"
+            },
+            "spouse": {
+              "v": "20,11,07,000",
+              "locator": "PDF p. 28"
+            },
+            "huf": {
+              "v": "nil (ಇಲ್ಲ)",
+              "locator": "PDF p. 28"
+            },
+            "dependants": [
+              {
+                "v": "nil (ಇಲ್ಲ)",
+                "locator": "PDF p. 28"
+              },
+              {
+                "v": "nil (ಇಲ್ಲ)",
+                "locator": "PDF p. 28"
+              }
+            ]
+          },
+          "currentValueInherited": {
+            "self": {
+              "v": "4,18,50,443",
+              "locator": "PDF p. 28"
+            },
+            "spouse": {
+              "v": "nil (ಇಲ್ಲ)",
+              "locator": "PDF p. 28"
+            },
+            "huf": {
+              "v": "nil (ಇಲ್ಲ)",
+              "locator": "PDF p. 28"
+            },
+            "dependants": [
+              {
+                "v": "nil (ಇಲ್ಲ)",
+                "locator": "PDF p. 28"
+              },
+              {
+                "v": "nil (ಇಲ್ಲ)",
+                "locator": "PDF p. 28"
+              }
+            ]
+          }
+        },
+        "liabilities": {
+          "locator": "PDF p. 28",
+          "governmentDues": {
+            "self": "nil (ಇಲ್ಲ)",
+            "spouse": "nil (ಇಲ್ಲ)",
+            "huf": "nil (ಇಲ್ಲ)",
+            "dependants": [
+              "nil (ಇಲ್ಲ)",
+              "nil (ಇಲ್ಲ)"
+            ]
+          },
+          "loans": {
+            "self": "64,13,24,626",
+            "spouse": "19,82,31,707",
+            "huf": "nil (ಇಲ್ಲ)",
+            "dependants": [
+              "nil (ಇಲ್ಲ)",
+              "nil (ಇಲ್ಲ)"
+            ]
+          },
+          "disputedGovernmentDues": {
+            "self": "nil (ಇಲ್ಲ)",
+            "spouse": "nil (ಇಲ್ಲ)",
+            "huf": "nil (ಇಲ್ಲ)",
+            "dependants": [
+              "nil (ಇಲ್ಲ)",
+              "nil (ಇಲ್ಲ)"
+            ]
+          },
+          "disputedLoans": {
+            "self": "nil (ಇಲ್ಲ)",
+            "spouse": "nil (ಇಲ್ಲ)",
+            "huf": "nil (ಇಲ್ಲ)",
+            "dependants": [
+              "nil (ಇಲ್ಲ)",
+              "nil (ಇಲ್ಲ)"
+            ]
+          }
+        },
+        "criminal": {
+          "pending": {
+            "count": 0,
+            "asWritten": "ಅನ್ವಯಿಸುವುದಿಲ್ಲ (ಯಾವುದೇ ಪ್ರಕರಣಗಳು ಇರುವುದಿಲ್ಲ) (not applicable; there are no cases)",
+            "locator": "PDF p. 27 (Part B item 5)"
+          },
+          "convictions": {
+            "count": 0,
+            "asWritten": "ಅನ್ವಯಿಸುವುದಿಲ್ಲ (ಯಾವುದೇ ಪ್ರಕರಣಗಳು ಇರುವುದಿಲ್ಲ) (not applicable; there are no cases)",
+            "locator": "PDF p. 27 (Part B item 6)"
+          },
+          "cases": []
+        },
+        "notes": [
+          "Part A items 5 and 6 (PDF p. 4-5) were seen only at low resolution, where they read ಅನ್ವಯಿಸುವುದಿಲ್ಲ (not applicable)."
+        ],
+        "asWritten": {
+          "name": "ಎ.ಸಿ. ಶ್ರೀನಿವಾಸ",
+          "constituency": "ಪುಲಕೇಶಿ ನಗರ – 159 ಪರಿಶಿಷ್ಟ ಜಾತಿ ಮೀಸಲು ವಿಧಾನಸಭಾ ಕ್ಷೇತ್ರ ಕರ್ನಾಟಕ ರಾಜ್ಯ",
+          "locator": "PDF p. 26 (Part B items 1 and 3)"
+        }
+      },
+      {
+        "seat": "karnataka:161",
+        "winnerInArchive": "S. RAGHU (BJP)",
+        "affidavit": {
+          "candidate": "S. RAGHU",
+          "party": "Bharatiya Janata Party",
+          "portalAffidavitId": 749,
+          "portalNominationId": 978,
+          "uploadedOn": "17th April, 2023 15:25:37",
+          "url": "https://affidavit.eci.gov.in/affidavit-pdf-download/eyJpdiI6IlFJQmFQQ3RHaEV1d2k5eGhBd043Q1E9PSIsInZhbHVlIjoiaHhhWlJtczU0T3RSL1RERjliNU9ITDQrVThpNGcvdUgzc0pIY0Ftc29BUXlObDJpaC9nWUpmOXZlZnRlakJGWUtoQStmUkJaVm54OU9WdHFqY1J4Mlk0b2hVRWNVc1hxZVVsUitmVXpKai81cEpwOEhITy9kd1BJUVZzamRKekVBL2d4TlNhZW9uSGZPWGhuSkVhR3FRcENsTU1zUVhaRFZpVjJtbFVYYlYwPSIsIm1hYyI6IjJkZDAzMmZkMGZmNjkwYmRmYjZkZTg3MjlmYTI5ZmRjNzkyOWFhZmYzZDM4ZTExN2NkOThhZTU0ODYyN2E4ZGIiLCJ0YWciOiIifQ==",
+          "sha256": "1f56f5be9402eb17b2a9da01de96882c6a94607b27d75e264d068fc382e18341",
+          "pages": 18,
+          "language": "English",
+          "file": "temp/affidavits/karnataka-assembly-16/161-749.pdf",
+          "retrievedAt": "2026-11-18",
+          "note": "Typed and scanned; printed page numbers match the PDF page numbers. The summary table has columns for self, spouse, HUF (marked NA) and three dependants."
+        },
+        "sworn": {
+          "date": "2023-04-16",
+          "locator": "PDF p. 18",
+          "note": "Verification: 'Verified at BANGALORE this the 16th day of April 2023'; notary 'SWORN TO BEFORE ME' date stamp 16 APR 2023 (last digit of the year faint)."
+        },
+        "otherAffidavits": [
+          {
+            "portalAffidavitId": 746,
+            "portalNominationId": 976,
+            "uploadedOn": "17th April, 2023 15:24:58",
+            "url": "https://affidavit.eci.gov.in/affidavit-pdf-download/eyJpdiI6InlYV2UwVE9VZWdxSlBzYnZVbFMvbHc9PSIsInZhbHVlIjoiMWczbWxSQjJSZUYwY2U5dFdZaExSbXBkQSt5ektxV1F5bHFYYmZwQVhpbTcvTFN6WFNMaURHbDVGeDFMKzVwNEFLSlJrN1k2d1dOSy9yZWxxSEpWc1ZPWm5ETm9FNStNTkFOc1IwRjJFTkEzRVMzZUFTZ1JJd24yajgvV2dya3ZoczNlTERTR21reFFIeSthaXRjUFRISHdwMjZuWDdPVGsvVk5LWVB0enQ0PSIsIm1hYyI6IjExODFlMTYwZjMzZGU4YzVmZjNhYWI0ZDM2YjU5Njc2MTM4YTEyZTBkM2I5ZDI5YTk0MzljYmNmOGRjMzA0ZjAiLCJ0YWciOiIifQ==",
+            "retrievedAt": "2026-11-18",
+            "relation": "Another affidavit filed with another nomination set of the same candidate; uploaded earlier. Not downloaded or read in this pilot."
+          }
+        ],
+        "movable": {
+          "locator": "PDF p. 16",
+          "holders": {
+            "self": "30863051.3",
+            "spouse": "3591500.00",
+            "huf": "nil (NA)",
+            "dependants": [
+              "nil (NIL)",
+              "3181500.00",
+              "nil (NIL)"
+            ]
+          }
+        },
+        "immovable": {
+          "locator": "PDF p. 16-17",
+          "purchasePrice": {
+            "self": {
+              "v": "nil (NIL)",
+              "locator": "PDF p. 16"
+            },
+            "spouse": {
+              "v": "nil (NIL)",
+              "locator": "PDF p. 16"
+            },
+            "huf": {
+              "v": "nil (NA)",
+              "locator": "PDF p. 16"
+            },
+            "dependants": [
+              {
+                "v": "nil (NIL)",
+                "locator": "PDF p. 16"
+              },
+              {
+                "v": "nil (NIL)",
+                "locator": "PDF p. 16"
+              },
+              {
+                "v": "nil (NIL)",
+                "locator": "PDF p. 16"
+              }
+            ]
+          },
+          "developmentCost": {
+            "self": {
+              "v": "nil (NIL)",
+              "locator": "PDF p. 16"
+            },
+            "spouse": {
+              "v": "nil (NIL)",
+              "locator": "PDF p. 16"
+            },
+            "huf": {
+              "v": "nil (NA)",
+              "locator": "PDF p. 16"
+            },
+            "dependants": [
+              {
+                "v": "nil (NIL)",
+                "locator": "PDF p. 16"
+              },
+              {
+                "v": "nil (NIL)",
+                "locator": "PDF p. 16"
+              },
+              {
+                "v": "nil (NIL)",
+                "locator": "PDF p. 16"
+              }
+            ]
+          },
+          "currentValueSelfAcquired": {
+            "self": {
+              "v": "blank",
+              "locator": "PDF p. 17",
+              "note": "Left blank in Part B; Part A lists the three properties as inherited (PDF p. 11)."
+            },
+            "spouse": {
+              "v": "nil (NIL)",
+              "locator": "PDF p. 17"
+            },
+            "huf": {
+              "v": "nil (NA)",
+              "locator": "PDF p. 17"
+            },
+            "dependants": [
+              {
+                "v": "nil (NIL)",
+                "locator": "PDF p. 17"
+              },
+              {
+                "v": "nil (NIL)",
+                "locator": "PDF p. 17"
+              },
+              {
+                "v": "nil (NIL)",
+                "locator": "PDF p. 17"
+              }
+            ]
+          },
+          "currentValueInherited": {
+            "self": {
+              "v": "38,34,00.000.00",
+              "rupees": 383400000,
+              "locator": "PDF p. 17 (Part B); PDF p. 11 (Part A total: 'Rs.38.34 Crore')",
+              "note": "Part B prints '38,34,00.0' and '00.00' on two lines, with broken digit grouping. Read as Rs 38,34,00,000 because the Part A total of current market value is printed as 'Rs.38.34 Crore' (PDF p. 11). The per-property values in Part A were not added up to check that total."
+            },
+            "spouse": {
+              "v": "blank",
+              "locator": "PDF p. 17",
+              "note": "The spouse's NIL in this block is printed once, at the self-acquired line."
+            },
+            "huf": {
+              "v": "blank",
+              "locator": "PDF p. 17",
+              "note": "The HUF's NA in this block is printed once, at the self-acquired line."
+            },
+            "dependants": [
+              {
+                "v": "blank",
+                "locator": "PDF p. 17",
+                "note": "NIL printed once for this block, at the self-acquired line."
+              },
+              {
+                "v": "blank",
+                "locator": "PDF p. 17",
+                "note": "NIL printed once for this block, at the self-acquired line."
+              },
+              {
+                "v": "blank",
+                "locator": "PDF p. 17",
+                "note": "NIL printed once for this block, at the self-acquired line."
+              }
+            ]
+          }
+        },
+        "liabilities": {
+          "locator": "PDF p. 17",
+          "governmentDues": {
+            "self": "nil (NIL)",
+            "spouse": "nil (NIL)",
+            "huf": "nil (NA)",
+            "dependants": [
+              "nil (NIL)",
+              "nil (NIL)",
+              "nil (NIL)"
+            ]
+          },
+          "loans": {
+            "self": {
+              "v": "2,75,85,783.00",
+              "locator": "PDF p. 17 (Part B, faint); PDF p. 12 (Part A grand total of liabilities: Rs.2,75,85,783.00)"
+            },
+            "spouse": "nil (NIL)",
+            "huf": "nil (NA)",
+            "dependants": [
+              "nil (NIL)",
+              "nil (NIL)",
+              "nil (NIL)"
+            ]
+          },
+          "disputedGovernmentDues": {
+            "self": "nil (NIL)",
+            "spouse": "nil (NIL)",
+            "huf": "nil (NA)",
+            "dependants": [
+              "nil (NIL)",
+              "nil (NIL)",
+              "nil (NIL)"
+            ]
+          },
+          "disputedLoans": {
+            "self": "nil (NIL)",
+            "spouse": "nil (NIL)",
+            "huf": "nil (NA)",
+            "dependants": [
+              "nil (NIL)",
+              "nil (NIL)",
+              "nil (NIL)"
+            ]
+          }
+        },
+        "criminal": {
+          "pending": {
+            "count": 0,
+            "asWritten": "NIL",
+            "locator": "PDF p. 16 (Part B item 5)"
+          },
+          "convictions": {
+            "count": 0,
+            "asWritten": "NIL",
+            "locator": "PDF p. 16 (Part B item 6)"
+          },
+          "cases": []
+        },
+        "notes": [
+          "Part A items 5 and 6 (PDF p. 4) were seen only at low resolution, where both read 'NOT APPLICABLE'."
+        ],
+        "asWritten": {
+          "name": "S Raghu",
+          "constituency": "No.161 C.V.Raman Nagar Constituency",
+          "locator": "PDF p. 16 (Part B items 1 and 3)"
+        }
+      },
+      {
+        "seat": "karnataka:164",
+        "winnerInArchive": "DINESH GUNDU RAO (INC)",
+        "affidavit": {
+          "candidate": "DINESH GUNDU RAO",
+          "party": "Indian National Congress",
+          "portalAffidavitId": 562,
+          "portalNominationId": 755,
+          "uploadedOn": "17th April, 2023 14:05:04",
+          "url": "https://affidavit.eci.gov.in/affidavit-pdf-download/eyJpdiI6IjBlK0NyVVFKb3l0SnIzNU9NMFhzS1E9PSIsInZhbHVlIjoieUhzUWVESG44aFNROE52dEE4RmlsRWNGM0JIWTJNaDVCa3NqbEtLdEd0d2NxdkowQWpaWGFZaU5rc3Z4MFQ0SkcvL0s3YmhmdExnN05uOXpRNmw1dXN3QmVCL0lQNzI5cGxYWHZWVUoyb3hTQi9DWDcxSE9QOVlXOVA5SGZld0dTTkxpeHdQUWZTckU4MFlnWm1hamJLYk9Od3pwQ0FJMWYzdGpOTk1SWCtrPSIsIm1hYyI6ImZlYTg5NjU1YWE2NjY4MDUxNGZkNjkzNTY0ZjUzZTc3MGU5OWQ5NDVlNmFkZjA4YTg2YzM4NmZhZjEyMDhlMTkiLCJ0YWciOiIifQ==",
+          "sha256": "b08b22223110ea1cb9f037d414aade24bf6736d9e6e1a1cd725dadbec2a24aba",
+          "pages": 19,
+          "language": "English",
+          "file": "temp/affidavits/karnataka-assembly-16/164-562.pdf",
+          "retrievedAt": "2026-11-18",
+          "note": "Typed and scanned; printed page numbers match the PDF page numbers. The summary table has columns for self, spouse, HUF and two dependants."
+        },
+        "sworn": {
+          "date": "2023-04-17",
+          "locator": "PDF p. 19",
+          "note": "Verification: 'Verified at Bangalore on this Monday the 17th day of April 2023'; notary 'Solemnly affirmed sworn to before me' dated 17/04/2023."
+        },
+        "movable": {
+          "locator": "PDF p. 17",
+          "holders": {
+            "self": "4,36,13,186",
+            "spouse": "1,34,75,389",
+            "huf": "16,45,475",
+            "dependants": [
+              "7,77,544",
+              "11,76,979"
+            ]
+          }
+        },
+        "immovable": {
+          "locator": "PDF p. 17-18",
+          "purchasePrice": {
+            "self": {
+              "v": "nil (NIL)",
+              "locator": "PDF p. 17"
+            },
+            "spouse": {
+              "v": "1,34,60,999",
+              "locator": "PDF p. 17"
+            },
+            "huf": {
+              "v": "nil (NIL)",
+              "locator": "PDF p. 17"
+            },
+            "dependants": [
+              {
+                "v": "nil (NIL)",
+                "locator": "PDF p. 17"
+              },
+              {
+                "v": "nil (NIL)",
+                "locator": "PDF p. 17"
+              }
+            ]
+          },
+          "developmentCost": {
+            "self": {
+              "v": "nil (NIL)",
+              "locator": "PDF p. 17"
+            },
+            "spouse": {
+              "v": "nil (NIL)",
+              "locator": "PDF p. 17"
+            },
+            "huf": {
+              "v": "nil (NIL)",
+              "locator": "PDF p. 17"
+            },
+            "dependants": [
+              {
+                "v": "nil (NIL)",
+                "locator": "PDF p. 17"
+              },
+              {
+                "v": "nil (NIL)",
+                "locator": "PDF p. 17"
+              }
+            ]
+          },
+          "currentValueSelfAcquired": {
+            "self": {
+              "v": "nil (NIL)",
+              "locator": "PDF p. 18"
+            },
+            "spouse": {
+              "v": "6,00,00,000",
+              "locator": "PDF p. 18"
+            },
+            "huf": {
+              "v": "nil (NIL)",
+              "locator": "PDF p. 18"
+            },
+            "dependants": [
+              {
+                "v": "nil (NIL)",
+                "locator": "PDF p. 18"
+              },
+              {
+                "v": "nil (NIL)",
+                "locator": "PDF p. 18"
+              }
+            ]
+          },
+          "currentValueInherited": {
+            "self": {
+              "v": "nil (NIL)",
+              "locator": "PDF p. 18"
+            },
+            "spouse": {
+              "v": "nil (NIL)",
+              "locator": "PDF p. 18"
+            },
+            "huf": {
+              "v": "36,00,00,000",
+              "locator": "PDF p. 18"
+            },
+            "dependants": [
+              {
+                "v": "nil (NIL)",
+                "locator": "PDF p. 18"
+              },
+              {
+                "v": "nil (NIL)",
+                "locator": "PDF p. 18"
+              }
+            ]
+          }
+        },
+        "liabilities": {
+          "locator": "PDF p. 18",
+          "governmentDues": {
+            "self": "nil (NIL)",
+            "spouse": "nil (NIL)",
+            "huf": "nil (NIL)",
+            "dependants": [
+              "nil (NIL)",
+              "nil (NIL)"
+            ]
+          },
+          "loans": {
+            "self": "2,22,14,240",
+            "spouse": "15,85,669",
+            "huf": "3,73,50,000",
+            "dependants": [
+              "15,02,000",
+              "5,00,000"
+            ]
+          },
+          "disputedGovernmentDues": {
+            "self": "nil (NIL)",
+            "spouse": "nil (NIL)",
+            "huf": "nil (NIL)",
+            "dependants": [
+              "nil (NIL)",
+              "nil (NIL)"
+            ]
+          },
+          "disputedLoans": {
+            "self": "nil (NIL)",
+            "spouse": "nil (NIL)",
+            "huf": "nil (NIL)",
+            "dependants": [
+              "nil (NIL)",
+              "nil (NIL)"
+            ]
+          }
+        },
+        "criminal": {
+          "pending": {
+            "count": 0,
+            "asWritten": "Not Applicable; Part A item 5 table: 'NIL & Not applicable' in every row",
+            "locator": "PDF p. 17 (Part B item 5); PDF p. 4 (Part A item 5)"
+          },
+          "convictions": {
+            "count": 0,
+            "asWritten": "Not Applicable",
+            "locator": "PDF p. 17 (Part B item 6)"
+          },
+          "cases": []
+        },
+        "asWritten": {
+          "name": "SRI. DINESH GUNDU RAO",
+          "constituency": "164- Gandhinagar Assembly Constituency KARNATAKA",
+          "locator": "PDF p. 17 (Part B items 1 and 3)"
+        }
+      },
+      {
+        "seat": "karnataka:165",
+        "winnerInArchive": "S.SURESH KUMAR (BJP)",
+        "affidavit": {
+          "candidate": "S.SURESH KUMAR",
+          "party": "Bharatiya Janata Party",
+          "portalAffidavitId": 1416,
+          "portalNominationId": 1679,
+          "uploadedOn": "18th April, 2023 14:06:49",
+          "url": "https://affidavit.eci.gov.in/affidavit-pdf-download/eyJpdiI6ImFDYmwyUFNaMjV6V1FobUxRODYyalE9PSIsInZhbHVlIjoiajkzODNLYUVGNzlaS3VibTBSRHJGdENsaysxdGFWYjJFaExGV0VCbFVxSXgrS21RbjJUTWtZeFQwK3pUZ1VVZ2hYK2hVekIzeGUybm5BSFVaZmNWaUxJeUJTNHB0ZFhwU1IwS1JZL2tKSHVXaWNqZ0c4bWxSdVgvVTVrT0NWWTgwZ3ZUN0ExNnphTlBnV1NWRkJGTCtnUncwUjY1aFhtUy91MVQxeFFOSmVRPSIsIm1hYyI6IjExYmQwYjQzMGQyNTIxY2Q4ZjlkNjIxOTM3ODlmNzI5NDkyYjU1OGEzMmY3NjU5NjMyMmY0ZTkxZmJlMjgyMjQiLCJ0YWciOiIifQ==",
+          "sha256": "22579c360f70366687bf18c5f2076407a03bd7c752e9723d633623faf311e244",
+          "pages": 23,
+          "language": "English",
+          "file": "temp/affidavits/karnataka-assembly-16/165-1416.pdf",
+          "retrievedAt": "2026-11-18",
+          "note": "Typed and scanned on stamp-office document sheets. Printed page numbers differ from the PDF page numbers (PDF p. 20 is printed 27). Columns for self, spouse and one dependant (no HUF column). In the Part B summary the movable row lists single items rather than totals, so the movable totals are taken from the Part A 'Gross total value' row."
+        },
+        "sworn": {
+          "date": "2023-04-17",
+          "locator": "PDF p. 23",
+          "note": "Verification: 'Verified at Bengaluru this 17th day of April 2023'; notary 'SWORN TO BEFORE ME' dated 17/04/23."
+        },
+        "movable": {
+          "locator": "PDF p. 13 (Part A item 7A(ix), gross total value)",
+          "holders": {
+            "self": "3857786",
+            "spouse": "39,62,714",
+            "dependants": [
+              "4,93,237"
+            ]
+          }
+        },
+        "immovable": {
+          "locator": "PDF p. 15-16 (Part A item 7B) and PDF p. 21-22 (Part B)",
+          "purchasePrice": {
+            "self": {
+              "v": "nil (NIL)",
+              "locator": "PDF p. 21"
+            },
+            "spouse": {
+              "v": "nil (-Nil-)",
+              "locator": "PDF p. 13-15",
+              "note": "Part A lists no property for the spouse (-Nil-); the Part B cell is blank."
+            },
+            "dependants": [
+              {
+                "v": "1,57,31,475",
+                "locator": "PDF p. 15",
+                "note": "Part A: cost of a residential building bought on 5/9/2011. In Part B (PDF p. 21) the same figure is printed in a cell shared by the purchase-price and development-cost lines, partly under the notary stamp."
+              }
+            ]
+          },
+          "developmentCost": {
+            "self": {
+              "v": "nil (NIL)",
+              "locator": "PDF p. 21"
+            },
+            "spouse": {
+              "v": "nil (NIL)",
+              "locator": "PDF p. 21"
+            },
+            "dependants": [
+              {
+                "v": "nil (Nil)",
+                "locator": "PDF p. 15"
+              }
+            ]
+          },
+          "currentValueSelfAcquired": {
+            "self": {
+              "v": "nil (-)",
+              "locator": "PDF p. 16",
+              "note": "Part A total row shows '-' and lists no property for self (-Nil-); the Part B cell is blank."
+            },
+            "spouse": {
+              "v": "nil (-)",
+              "locator": "PDF p. 16",
+              "note": "Part A total row shows '-'; the Part B cell is blank."
+            },
+            "dependants": [
+              {
+                "v": "3,95,00,000",
+                "locator": "PDF p. 16 (Part A total current market value); PDF p. 22 (Part B)"
+              }
+            ]
+          },
+          "currentValueInherited": {
+            "self": {
+              "v": "blank",
+              "locator": "PDF p. 22",
+              "note": "Left blank in Part B; Part A lists no inherited property."
+            },
+            "spouse": {
+              "v": "blank",
+              "locator": "PDF p. 22",
+              "note": "Left blank in Part B; Part A lists no inherited property."
+            },
+            "dependants": [
+              {
+                "v": "blank",
+                "locator": "PDF p. 22",
+                "note": "Left blank in Part B; Part A gives the dependant's property as not inherited (PDF p. 15)."
+              }
+            ]
+          }
+        },
+        "liabilities": {
+          "locator": "PDF p. 22 (Part B); PDF p. 16 (Part A grand total of liabilities: NIL)",
+          "governmentDues": {
+            "self": "nil (NIL)",
+            "spouse": "nil (NIL)",
+            "dependants": [
+              "nil (NIL)"
+            ]
+          },
+          "loans": {
+            "self": "nil (NIL)",
+            "spouse": "nil (NIL)",
+            "dependants": [
+              "nil (NIL)"
+            ]
+          },
+          "disputedGovernmentDues": {
+            "self": "nil (NIL)",
+            "spouse": "nil (NIL)",
+            "dependants": [
+              "nil (NIL)"
+            ]
+          },
+          "disputedLoans": {
+            "self": "nil (NIL)",
+            "spouse": "nil (NIL)",
+            "dependants": [
+              "nil (NIL)"
+            ]
+          }
+        },
+        "criminal": {
+          "pending": {
+            "count": 0,
+            "asWritten": "NIL",
+            "locator": "PDF p. 20 (Part B item 5)"
+          },
+          "convictions": {
+            "count": 0,
+            "asWritten": "NIL",
+            "locator": "PDF p. 20 (Part B item 6)"
+          },
+          "cases": []
+        },
+        "notes": [
+          "The Part B movable row (PDF p. 21) gives, for self, one vehicle at Rs.18,00,000/-; for the spouse, jewellery Rs.10,26,400/-, a car Rs.9,00,000/- and a scooter Rs.82,000/-; for the dependant, jewellery Rs.3,65,625/-. These are items, not totals, and do not match the Part A gross totals used here (PDF p. 13).",
+          "Part A items 5 and 6 (PDF p. 5-6) were seen only at low resolution, where they read 'NOT APPLICABLE'."
+        ],
+        "asWritten": {
+          "name": "Sri. S Sureshkumar",
+          "constituency": "165- RAJAJINAGAR KARNATAKA",
+          "locator": "PDF p. 20 (Part B items 1 and 3)"
+        }
+      },
+      {
+        "seat": "karnataka:174",
+        "winnerInArchive": "MANJULA S (BJP)",
+        "affidavit": {
+          "candidate": "MANJULA S",
+          "party": "Bharatiya Janata Party",
+          "portalAffidavitId": 1632,
+          "portalNominationId": 1948,
+          "uploadedOn": "18th April, 2023 15:33:53",
+          "url": "https://affidavit.eci.gov.in/affidavit-pdf-download/eyJpdiI6IkU4UlRURXRKeVBLZVU3cEVjaW03UGc9PSIsInZhbHVlIjoiR0M1ckV3K1JRbGEyM1Z4OVJubmMzTzZXc1U1ZGtIV2JzODZvMUcyZUUzSDZwbTJUVE5BS1BBMHp1UnRnSkViOWJUVWdDV3N0bHdBTS9mRFNHLzBBejVpMG9FbHNITGR3bFFleDZ3UHBVVS9tY3dJeExuMjNSZVhPTmJRTE9DR1pnVnRkcHhsbERmcWMrQWR0dFF4Uk9DZHdtWFZCU2lON2ZrTkRQUTg5dFFBPSIsIm1hYyI6Ijc3MWRkMmExMDQ0ODQyMTI1MGQyNzU4MmE4MDgwZDI0Y2RlYzY3NjgwOWZlMDcwZTgxNzYwMDZkOWYzMDllZDAiLCJ0YWciOiIifQ==",
+          "sha256": "d88fb486f9fa06fc057d0cb2b981998db352f436a11597c0ea01e0b9293c3e59",
+          "pages": 25,
+          "language": "English",
+          "file": "temp/affidavits/karnataka-assembly-16/174-1632.pdf",
+          "retrievedAt": "2026-11-18",
+          "note": "Typed and scanned; printed 'Page N of 25' matches the PDF page numbers. The summary table has columns for self, spouse, HUF (Not Applicable) and three dependants (dependants 2 and 3 Not Applicable). Part B adds a row 'Immovable Assets' with a total per holder, which equals the self-acquired plus inherited current values."
+        },
+        "sworn": {
+          "date": "2023-04-18",
+          "locator": "PDF p. 25",
+          "note": "Verification: 'Verified at Bangalore this the Eighteenth day of April Two Thousand Twenty Three. [18-04-2023]'; notary register stamp dated 18-04-2023 (handwritten)."
+        },
+        "otherAffidavits": [
+          {
+            "portalAffidavitId": 1627,
+            "portalNominationId": 1941,
+            "uploadedOn": "18th April, 2023 15:32:19",
+            "url": "https://affidavit.eci.gov.in/affidavit-pdf-download/eyJpdiI6Ijh5eGZOWXlnNTRUL0t4VE9UOWpoNWc9PSIsInZhbHVlIjoickpsMHdjYkFIbGVwS1g0VmE2YTFpUUEyWTJVR1k2ckVBSlM5WkZXT3pNaHJBaWhPc3g5N3hqR0V0a0tBTFMzU2ErMVFmbnVseXl0K2ZkS2pjdVIvMk9UcXV0QkRYejYrYkg5cGMrOVlyV1RhdDB2emZsM0UrK0RHeW5XRjF0MTRPeVFqamNhMlNQbFdWMGdhRG05ejE2RHo2Z3F1QlhZNHF1MEtMWEF2U044PSIsIm1hYyI6IjMwYjMxOGRkYjZlZGY0ODZiZDExOTZmOWNiNzMyZjcyZjEzOWRhNzRiMmZjMDJiMTdhODBlOWQxYmZhOWJjOTYiLCJ0YWciOiIifQ==",
+            "retrievedAt": "2026-11-18",
+            "relation": "Another affidavit filed with another nomination set of the same candidate; uploaded earlier. Not downloaded or read in this pilot."
+          }
+        ],
+        "movable": {
+          "locator": "PDF p. 23",
+          "holders": {
+            "self": "121156763.30",
+            "spouse": "75897245.27",
+            "huf": "nil (Not Applicable)",
+            "dependants": [
+              "3387623.00",
+              "nil (Not Applicable)",
+              "nil (Not Applicable)"
+            ]
+          }
+        },
+        "immovable": {
+          "locator": "PDF p. 23-24",
+          "totalAsDeclared": {
+            "self": {
+              "v": "249610000.00",
+              "locator": "PDF p. 23"
+            },
+            "spouse": {
+              "v": "35000000.00",
+              "locator": "PDF p. 23"
+            },
+            "huf": {
+              "v": "nil (Not Applicable)",
+              "locator": "PDF p. 23"
+            },
+            "dependants": [
+              {
+                "v": "4,50,00,000",
+                "locator": "PDF p. 23"
+              },
+              {
+                "v": "nil (Not Applicable)",
+                "locator": "PDF p. 23"
+              },
+              {
+                "v": "nil (Not Applicable)",
+                "locator": "PDF p. 23"
+              }
+            ]
+          },
+          "purchasePrice": {
+            "self": {
+              "v": "24360000",
+              "locator": "PDF p. 23"
+            },
+            "spouse": {
+              "v": "918931",
+              "locator": "PDF p. 23"
+            },
+            "huf": {
+              "v": "nil (Not Applicable)",
+              "locator": "PDF p. 23"
+            },
+            "dependants": [
+              {
+                "v": "nil (Nil)",
+                "locator": "PDF p. 23"
+              },
+              {
+                "v": "nil (Not Applicable)",
+                "locator": "PDF p. 23"
+              },
+              {
+                "v": "nil (Not Applicable)",
+                "locator": "PDF p. 23"
+              }
+            ]
+          },
+          "developmentCost": {
+            "self": {
+              "v": "3011670",
+              "locator": "PDF p. 23"
+            },
+            "spouse": {
+              "v": "20000000",
+              "locator": "PDF p. 23"
+            },
+            "huf": {
+              "v": "nil (Not Applicable)",
+              "locator": "PDF p. 23"
+            },
+            "dependants": [
+              {
+                "v": "nil (Nil)",
+                "locator": "PDF p. 23"
+              },
+              {
+                "v": "nil (Not Applicable)",
+                "locator": "PDF p. 23"
+              },
+              {
+                "v": "nil (Not Applicable)",
+                "locator": "PDF p. 23"
+              }
+            ]
+          },
+          "currentValueSelfAcquired": {
+            "self": {
+              "v": "9,63,60,000",
+              "locator": "PDF p. 24"
+            },
+            "spouse": {
+              "v": "3,50,00,000",
+              "locator": "PDF p. 24"
+            },
+            "huf": {
+              "v": "nil (Not Applicable)",
+              "locator": "PDF p. 24"
+            },
+            "dependants": [
+              {
+                "v": "4,50,00,000",
+                "locator": "PDF p. 24"
+              },
+              {
+                "v": "nil (Not Applicable)",
+                "locator": "PDF p. 24"
+              },
+              {
+                "v": "nil (Not Applicable)",
+                "locator": "PDF p. 24"
+              }
+            ]
+          },
+          "currentValueInherited": {
+            "self": {
+              "v": "15,32,50,000",
+              "locator": "PDF p. 24"
+            },
+            "spouse": {
+              "v": "nil (Nil)",
+              "locator": "PDF p. 24"
+            },
+            "huf": {
+              "v": "nil (Not Applicable)",
+              "locator": "PDF p. 24"
+            },
+            "dependants": [
+              {
+                "v": "nil (Nil)",
+                "locator": "PDF p. 24"
+              },
+              {
+                "v": "nil (Not Applicable)",
+                "locator": "PDF p. 24"
+              },
+              {
+                "v": "nil (Not Applicable)",
+                "locator": "PDF p. 24"
+              }
+            ]
+          }
+        },
+        "liabilities": {
+          "locator": "PDF p. 24",
+          "governmentDues": {
+            "self": "nil (Nil)",
+            "spouse": "nil (Nil)",
+            "huf": "nil (Not Applicable)",
+            "dependants": [
+              "nil (Nil)",
+              "nil (Not Applicable)",
+              "nil (Not Applicable)"
+            ]
+          },
+          "loans": {
+            "self": "9,99,54,931.40",
+            "spouse": "4,30,59,021.20",
+            "huf": "nil (Not Applicable)",
+            "dependants": [
+              "3,95,50,000",
+              "nil (Not Applicable)",
+              "nil (Not Applicable)"
+            ]
+          },
+          "disputedGovernmentDues": {
+            "self": "nil (Nil)",
+            "spouse": "nil (Nil)",
+            "huf": "nil (Not Applicable)",
+            "dependants": [
+              "nil (Nil)",
+              "nil (Not Applicable)",
+              "nil (Not Applicable)"
+            ]
+          },
+          "disputedLoans": {
+            "self": "nil (Nil)",
+            "spouse": "nil (Nil)",
+            "huf": "nil (Not Applicable)",
+            "dependants": [
+              "nil (Nil)",
+              "nil (Not Applicable)",
+              "nil (Not Applicable)"
+            ]
+          }
+        },
+        "criminal": {
+          "pending": {
+            "count": 0,
+            "asWritten": "Nil",
+            "locator": "PDF p. 23 (Part B item 5)"
+          },
+          "convictions": {
+            "count": 0,
+            "asWritten": "Nil",
+            "locator": "PDF p. 23 (Part B item 6)"
+          },
+          "cases": []
+        },
+        "notes": [
+          "Part A items 5 and 6 (PDF p. 4-7) were seen only at low resolution, where they read 'Not Applicable'."
+        ],
+        "asWritten": {
+          "name": "Smt. Manjula S",
+          "constituency": "No. 174, Mahadevapura constituency (SC), Karnataka",
+          "locator": "PDF p. 23 (Part B items 1 and 3)"
+        }
+      },
+      {
+        "seat": "karnataka:175",
+        "winnerInArchive": "SATHISH REDDY .M (BJP)",
+        "affidavit": {
+          "candidate": "SATHISH REDDY .M",
+          "party": "Bharatiya Janata Party",
+          "portalAffidavitId": 3628,
+          "portalNominationId": 4103,
+          "uploadedOn": "20th April, 2023 14:48:30",
+          "url": "https://affidavit.eci.gov.in/affidavit-pdf-download/eyJpdiI6InE5WmpuUnNQbHl3RXl1STB6T3BubkE9PSIsInZhbHVlIjoiVXhSdlc5c2JaMGJuV2RDUitnSFUrNHRTNmNkRm5lQU1ETXFqSTllc2RDUFVEUERlNnd4Z0NLcVRZTC85eEEvTUdHbFVsNzJBdDEzM1FiNVBpUXhWOVE5eTFWVVhWUFBNU3ZOUnZRTENGUUJaOXVaRmg5WTRMSEt5ajNuNlJ2UEQvZnhaMWdqSCtUZEI0cW5RcHIxVUpwNVY4QWpxbE9jcW5YUm5pWDhLWW9NPSIsIm1hYyI6Ijc2MzU4N2EzYTk0Mjg2YTViNjJiMTEyZmE2NjYxODE0MzcyNmU1NjRmZTU2ZDhlZGY0MDg2MGZjMTg4YmZmNmMiLCJ0YWciOiIifQ==",
+          "sha256": "d040d79e64cc42a6e8f4fc7b6769c3547bc0fede10aeecc0660b380e34e9c00b",
+          "pages": 36,
+          "language": "Kannada",
+          "file": "temp/affidavits/karnataka-assembly-16/175-3628.pdf",
+          "retrievedAt": "2026-11-18",
+          "note": "Typed and scanned; printed 'Page N of 36' matches the PDF page numbers. The summary table has columns for self, spouse and two dependants (no HUF column; Part B item 7 gives HUF as ಇಲ್ಲ)."
+        },
+        "sworn": {
+          "date": "2023-04-16",
+          "locator": "PDF p. 36",
+          "note": "Verification line: 16th day of April 2023 at Bengaluru (the day '16' is handwritten); notary stamp 'SWORN TO BEFORE ME' dated 16 APR 2023; 'No. of CORRECTIONS 1 (one)'."
+        },
+        "movable": {
+          "locator": "PDF p. 34",
+          "holders": {
+            "self": "32,58,07,044",
+            "spouse": "5,84,04,593",
+            "dependants": [
+              "47,61,555",
+              "46,65,294"
+            ]
+          }
+        },
+        "immovable": {
+          "locator": "PDF p. 34",
+          "purchasePrice": {
+            "self": "3,18,89,327",
+            "spouse": "7,44,60,275",
+            "dependants": [
+              "nil (ಇಲ್ಲ)",
+              "nil (ಇಲ್ಲ)"
+            ]
+          },
+          "developmentCost": {
+            "self": "18,12,01,746",
+            "spouse": "nil (ಇಲ್ಲ)",
+            "dependants": [
+              "nil (ಇಲ್ಲ)",
+              "nil (ಇಲ್ಲ)"
+            ]
+          },
+          "currentValueSelfAcquired": {
+            "self": {
+              "v": "73,30,41,200",
+              "note": "The second '0' of '30' is partly broken in the scan; read as 0."
+            },
+            "spouse": "9,83,01,415",
+            "dependants": [
+              "nil (ಇಲ್ಲ)",
+              "nil (ಇಲ್ಲ)"
+            ]
+          },
+          "currentValueInherited": {
+            "self": "nil (ಇಲ್ಲ)",
+            "spouse": "nil (ಇಲ್ಲ)",
+            "dependants": [
+              "nil (ಇಲ್ಲ)",
+              "nil (ಇಲ್ಲ)"
+            ]
+          }
+        },
+        "liabilities": {
+          "locator": "PDF p. 34-35",
+          "governmentDues": {
+            "self": {
+              "v": "nil (ಇಲ್ಲ)",
+              "locator": "PDF p. 34"
+            },
+            "spouse": {
+              "v": "nil (ಇಲ್ಲ)",
+              "locator": "PDF p. 34"
+            },
+            "dependants": [
+              {
+                "v": "nil (ಇಲ್ಲ)",
+                "locator": "PDF p. 34"
+              },
+              {
+                "v": "nil (ಇಲ್ಲ)",
+                "locator": "PDF p. 34"
+              }
+            ]
+          },
+          "loans": {
+            "self": {
+              "v": "39,82,80,306",
+              "locator": "PDF p. 34",
+              "note": "Printed as the total of a bank loan of Rs 23,50,55,936 and other loans of Rs 16,32,24,370."
+            },
+            "spouse": {
+              "v": "7,41,58,252",
+              "locator": "PDF p. 34"
+            },
+            "dependants": [
+              {
+                "v": "nil (ಇಲ್ಲ)",
+                "locator": "PDF p. 34"
+              },
+              {
+                "v": "nil (ಇಲ್ಲ)",
+                "locator": "PDF p. 34"
+              }
+            ]
+          },
+          "disputedGovernmentDues": {
+            "self": {
+              "v": "nil (ಇಲ್ಲ)",
+              "locator": "PDF p. 35"
+            },
+            "spouse": {
+              "v": "nil (ಇಲ್ಲ)",
+              "locator": "PDF p. 35"
+            },
+            "dependants": [
+              {
+                "v": "nil (ಇಲ್ಲ)",
+                "locator": "PDF p. 35"
+              },
+              {
+                "v": "nil (ಇಲ್ಲ)",
+                "locator": "PDF p. 35"
+              }
+            ]
+          },
+          "disputedLoans": {
+            "self": {
+              "v": "nil (ಇಲ್ಲ)",
+              "locator": "PDF p. 35"
+            },
+            "spouse": {
+              "v": "nil (ಇಲ್ಲ)",
+              "locator": "PDF p. 35"
+            },
+            "dependants": [
+              {
+                "v": "nil (ಇಲ್ಲ)",
+                "locator": "PDF p. 35"
+              },
+              {
+                "v": "nil (ಇಲ್ಲ)",
+                "locator": "PDF p. 35"
+              }
+            ]
+          }
+        },
+        "criminal": {
+          "pending": {
+            "count": 0,
+            "asWritten": "ಇಲ್ಲ (nil)",
+            "locator": "PDF p. 33 (Part B item 5)"
+          },
+          "convictions": {
+            "count": 0,
+            "asWritten": "ಇಲ್ಲ (nil)",
+            "locator": "PDF p. 33 (Part B item 6)"
+          },
+          "cases": []
+        },
+        "notes": [
+          "Part A items 5 and 6 (PDF p. 4-5) were seen only at low resolution, where the tables read ಅನ್ವಯವಾಗುವುದಿಲ್ಲ (not applicable)."
+        ],
+        "asWritten": {
+          "name": "ಶ್ರೀ ಸತೀಶ್ ರೆಡ್ಡಿ .ಎಮ್.",
+          "constituency": "175–ಬೊಮ್ಮನಹಳ್ಳಿ, ಕರ್ನಾಟಕ",
+          "locator": "PDF p. 33 (Part B items 1 and 3)"
+        }
+      }
+    ]
+  },
+  "lok-sabha-18": {
+    "asOf": "2026-11-19",
+    "retrievedAt": "2026-11-18",
+    "seats": [
+      {
+        "seat": "karnataka:29-24",
+        "affidavit": {
+          "candidate": "SHOBHA KARANDLAJE",
+          "party": "Bharatiya Janata Party",
+          "portalAffidavitId": 4153,
+          "portalNominationId": 4097,
+          "uploadedOn": "3rd April, 2024 13:16:37",
+          "url": "https://affidavit.eci.gov.in/affidavit-pdf-download/eyJpdiI6IjRNNUwvRFVkbkdubFpsVk5VQnFBMFE9PSIsInZhbHVlIjoibE1DOHc2YktnVG1HM3hnSnhrWldyeTFVM1l6ek80NHhaVEQzMGNyekRzeURuN2IvRW9FVGd6akxEOWhiUGdjL1UxVlNBSWtjeWd6VUltUzFEV0Y0LzNScnBTZkJWWDcvRXo1Q2FaaWdqR1hycUx5cXFMMmo4eGEyYTU1akllZFdJVG83VXpMSTdlRXEyOThPYmhCTHVRPT0iLCJtYWMiOiJiNjMyODU2OGI2YzUxYjE4NzUwOTMyNzQzNDg1NTkwMzJjODkyZWY4NWU1NDY2OTc3NTgyYWM1ZWQzMDQwOTM0IiwidGFnIjoiIn0=",
+          "sha256": "4db560ce0076d2219f339e4fb1315dfe50c3f2bc44e846a2f30ec32a982e9565",
+          "pages": 19,
+          "language": "English",
+          "file": "temp/affidavits/lok-sabha-18/24-4153.pdf",
+          "retrievedAt": "2026-11-18",
+          "note": "Typed; printed page numbers match the PDF page numbers. The summary table has columns for self, spouse, HUF and three dependants, all Nil except self."
+        },
+        "sworn": {
+          "date": "2024-04-02",
+          "locator": "PDF p. 19",
+          "note": "Verification: 'Verified at Bengaluru this the 2nd day of April 2024' ('2nd' handwritten); notary date stamp 02 APR 2024 and register entry dated 02.04.2024."
+        },
+        "otherAffidavits": [
+          {
+            "portalAffidavitId": 4148,
+            "portalNominationId": 4092,
+            "uploadedOn": "3rd April, 2024 13:15:19",
+            "url": "https://affidavit.eci.gov.in/affidavit-pdf-download/eyJpdiI6InFwamthUkxDOHVyYmN0UCs2QkNiRVE9PSIsInZhbHVlIjoiaktQaUgrRi9iNEZNWHVIVVZ5UDJqRS9md1BYUW5RaHVRYUpYbzczK2M0OWZlOXlNcFpZQjlETEpaVGhQa3FOY1JzR29jS1hWODdTbXFGM1Z3amUzbE5qWVJ1ZEZwQUVBMTZiZ0tyMW9NYTJIMm5kMVdCUmNmRU9PYVhENjhib1BIS241b3ZYcEhzQlc0V2lSMmRieGhBPT0iLCJtYWMiOiJjYjAzN2I5MmY1ZGRkODI3ZWE5OTU0Y2ViZTVhMmNlYTZjMjk3YWVhNGU0NjIwMTM1YWE1OTJjOTdiOTBjNDEwIiwidGFnIjoiIn0=",
+            "retrievedAt": "2026-11-18",
+            "relation": "Another affidavit filed with another nomination set of the same candidate; uploaded earlier. Not downloaded or read in this pilot."
+          },
+          {
+            "portalAffidavitId": 4145,
+            "portalNominationId": 4089,
+            "uploadedOn": "3rd April, 2024 13:13:42",
+            "url": "https://affidavit.eci.gov.in/affidavit-pdf-download/eyJpdiI6ImVuTnNQYjF2aXpOMlQ4aGJOSzM5NlE9PSIsInZhbHVlIjoieWxYalo0QUFYaDlFMHF2ZXA1NiszZUdXY2pCbVA0WmR6N2xPMUFIS2YzZENVaEZINEc3VXhPMnJKWWZsNFVvY0hyWUVWWHJvRmNySGFQQTFFbWNLYkd3NjRzOHhXN0RtRE9jTWF3aktsZXU1cENSNjEvTUFPQUpvc3pGZEFIeUxxRWF4dnlHRFJmVVRNOUhXVjJZK3lnPT0iLCJtYWMiOiJkMThiYmU3NzdkMDcyNmFjMjQ1ZTc1NjZiYTkzZmQzY2UzMTE2ODkxMWFhMGEzYjFlMWJhOGQ3MDIwOWJmYjUyIiwidGFnIjoiIn0=",
+            "retrievedAt": "2026-11-18",
+            "relation": "Another affidavit filed with another nomination set of the same candidate; uploaded earlier. Not downloaded or read in this pilot."
+          }
+        ],
+        "movable": {
+          "locator": "PDF p. 18",
+          "holders": {
+            "self": "9,23,66,909.92",
+            "spouse": "nil (Nil)",
+            "huf": "nil (Nil)",
+            "dependants": [
+              "nil (Nil)",
+              "nil (Nil)",
+              "nil (Nil)"
+            ]
+          }
+        },
+        "immovable": {
+          "locator": "PDF p. 18",
+          "purchasePrice": {
+            "self": "2,13,97,090",
+            "spouse": "nil (Nil)",
+            "huf": "nil (Nil)",
+            "dependants": [
+              "nil (Nil)",
+              "nil (Nil)",
+              "nil (Nil)"
+            ]
+          },
+          "developmentCost": {
+            "self": "nil (Nil)",
+            "spouse": "nil (Nil)",
+            "huf": "nil (Nil)",
+            "dependants": [
+              "nil (Nil)",
+              "nil (Nil)",
+              "nil (Nil)"
+            ]
+          },
+          "currentValueSelfAcquired": {
+            "self": "4,65,00,000",
+            "spouse": "nil (Nil)",
+            "huf": "nil (Nil)",
+            "dependants": [
+              "nil (Nil)",
+              "nil (Nil)",
+              "nil (Nil)"
+            ]
+          },
+          "currentValueInherited": {
+            "self": "nil (Nil)",
+            "spouse": "nil (Nil)",
+            "huf": "nil (Nil)",
+            "dependants": [
+              "nil (Nil)",
+              "nil (Nil)",
+              "nil (Nil)"
+            ]
+          }
+        },
+        "liabilities": {
+          "locator": "PDF p. 18",
+          "governmentDues": {
+            "self": "nil (Nil)",
+            "spouse": "nil (Nil)",
+            "huf": "nil (Nil)",
+            "dependants": [
+              "nil (Nil)",
+              "nil (Nil)",
+              "nil (Nil)"
+            ]
+          },
+          "loans": {
+            "self": "4,06,00,640",
+            "spouse": "nil (Nil)",
+            "huf": "nil (Nil)",
+            "dependants": [
+              "nil (Nil)",
+              "nil (Nil)",
+              "nil (Nil)"
+            ]
+          },
+          "disputedGovernmentDues": {
+            "self": "nil (Nil)",
+            "spouse": "nil (Nil)",
+            "huf": "nil (Nil)",
+            "dependants": [
+              "nil (Nil)",
+              "nil (Nil)",
+              "nil (Nil)"
+            ]
+          },
+          "disputedLoans": {
+            "self": "nil (Nil)",
+            "spouse": "nil (Nil)",
+            "huf": "nil (Nil)",
+            "dependants": [
+              "nil (Nil)",
+              "nil (Nil)",
+              "nil (Nil)"
+            ]
+          }
+        },
+        "criminal": {
+          "pending": {
+            "count": 5,
+            "asWritten": "5",
+            "locator": "PDF p. 17 (Part B item 5); details PDF p. 4-5 (Part A item 5(ii), five columns)"
+          },
+          "convictions": {
+            "count": 0,
+            "asWritten": "Nil",
+            "locator": "PDF p. 17 (Part B item 6)"
+          },
+          "cases": [
+            {
+              "caseNumber": "CR.NO.45/2024",
+              "court": "Vth Additional CMM, Bengaluru",
+              "origin": "FIR CR.NO.45/2024 of Cottenpet Police Station, Bangalore",
+              "sections": "Sec 123(3), 123(3A) and 125 of RP Act",
+              "chargesFramed": false,
+              "chargesFramedAsWritten": "No",
+              "appealOrRevision": "Yes, quashing petition Crl.Pet No 2758/2024 before the High Court of Karnataka",
+              "locator": "PDF p. 4-5"
+            },
+            {
+              "caseNumber": "Crime No 24/2024 of Madhurai City Police Station",
+              "court": "not stated (the case-number cell gives the police station)",
+              "origin": "Crime No 24/2024 of Madhurai City Cyber Crime police station, Madhurai",
+              "sections": "153, 153 A, 505 (1) (B), 505 (2) IPC",
+              "chargesFramed": false,
+              "chargesFramedAsWritten": "No",
+              "appealOrRevision": "NO",
+              "locator": "PDF p. 4-5",
+              "note": "The last characters of the sections cell are partly under the notary stamp."
+            },
+            {
+              "caseNumber": "CC No 37087/2021",
+              "court": "42 ACMM Court, Bengaluru",
+              "origin": "Private complaint; no FIR number",
+              "sections": "Sec 499 and 500 of IPC",
+              "chargesFramed": false,
+              "chargesFramedAsWritten": "No",
+              "appealOrRevision": "Not applicable",
+              "locator": "PDF p. 4-5"
+            },
+            {
+              "caseNumber": "Crime No 33/2020",
+              "court": "Judicial First Class Magistrate, Tiruru",
+              "origin": "Crime No 33/2020, Kuttipuram Police Station, Malappuram District, Kerala",
+              "sections": "153 A and 34 of IPC",
+              "chargesFramed": false,
+              "chargesFramedAsWritten": "No",
+              "appealOrRevision": "NO",
+              "locator": "PDF p. 4-5"
+            },
+            {
+              "caseNumber": "SPL Case No 124/2014",
+              "court": "LXXXI City Civil Court, Bengaluru (CCH 82)",
+              "origin": "Complaint filed by ED under the PML Act before the Designated Court",
+              "sections": "Sec 45(1) of PMLA Act read with section 200 of CrPC for offence under sections 3 and 4 of Prevention of Money Laundering Act",
+              "chargesFramed": false,
+              "chargesFramedAsWritten": "No",
+              "appealOrRevision": "Yes, writ petition WP No 48543/2014 (text continues on PDF p. 6, not read)",
+              "locator": "PDF p. 4-5"
+            }
+          ]
+        },
+        "notes": [
+          "Each case's 'brief description of offence' row (PDF p. 5) is not recorded here.",
+          "Part A item 6 (convictions) on PDF p. 6 was not read at high resolution; Part B item 6 reads Nil."
+        ],
+        "asWritten": {
+          "name": "Shobha Karandlaje",
+          "constituency": "No.24, Bengaluru North, Karnataka State.",
+          "locator": "PDF p. 17 (Part B items 1 and 3)"
+        }
+      }
+    ]
+  }
+}
