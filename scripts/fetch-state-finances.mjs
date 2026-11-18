@@ -499,7 +499,7 @@ function readState(e) {
         id: sourceId,
         title: `Finance Accounts ${EDITION}, ${e.doc.title}: ${e.name}`,
         publisher: 'Comptroller and Auditor General of India (cag.gov.in)',
-        type: 'audited_accounts',
+        type: 'statistics',
         url: e.doc.url,
         listedAt: e.url,
         retrievedAt: today,

@@ -16,7 +16,7 @@
  * constituency. The attendance and question APIs use the same id. The constituency is matched to the seat in the
  * representatives file and the member's name must equal the name stored there; any difference stops the run.
  */
-import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync, statSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 const ROOT = resolve(import.meta.dirname, '..');
@@ -26,7 +26,8 @@ const CACHE = resolve(ROOT, 'temp/ls-activity/raw');
 const OUT = resolve(ROOT, `data/in/activity/lok-sabha-${TERM}.json`);
 const DETAIL = resolve(ROOT, `public/data/activity/lok-sabha-${TERM}.json`);
 const REPS =resolve(ROOT, `data/in/representatives/lok-sabha-${TERM}.json`);
-const today = new Date().toISOString().slice(0, 10);
+/** When the newest response used was fetched: a run from the cache keeps the date of the fetch. */
+let readAt = 0;
 const UA = 'data-ftw-fetch';
 const WAIT_MS = 2100;
 const PAGE = 1000;
@@ -56,6 +57,7 @@ async function get(url, name, { json = true } = {}) {
         cached = { status: res.status, body };
         writeFileSync(file, JSON.stringify(cached));
     }
+    readAt = Math.max(readAt, statSync(file).mtimeMs);
     if (cached.status !== 200) throw new Error(`${url}: ${cached.status} ${cached.body.slice(0, 200)}`);
     return json ? JSON.parse(cached.body) : cached.body;
 }
@@ -269,6 +271,7 @@ const sessionOut = term.sessions.map(s => {
 });
 
 const na = seats.filter(s => s.notApplicable);
+const today = new Date(readAt).toISOString().slice(0, 10);
 const src = (id, title, url, note) => ({ id, title, publisher: 'Lok Sabha Secretariat (sansad.in)', type: 'government_portal', url, retrievedAt: today, note });
 mkdirSync(resolve(OUT, '..'), { recursive: true });
 const record = {
