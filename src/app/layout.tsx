@@ -4,6 +4,7 @@ import "./globals.css";
 import NavBar from "@/components/NavBar";
 import Footer from "@/components/Footer";
 import ServiceWorker from "@/components/ServiceWorker";
+import { SITE_URL } from "@/lib/site";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -15,14 +16,23 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const DESCRIPTION = "India on a map: who represents each place, what they did with their local fund, what each state spends, and who built and earns from its toll roads, with every fact linked to its source. File RTIs, contribute data, or connect your AI assistant.";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "data.ftw: an open atlas of public money",
     template: "%s | data.ftw",
   },
-  description: "India's governance data on a map: toll roads, who built them, what they cost and what they earned, with every fact linked to its source. File RTIs, contribute data, or connect your AI assistant.",
-  keywords: ["India", "government data", "RTI", "toll roads", "open data", "transparency", "atlas"],
+  description: DESCRIPTION,
+  keywords: ["India", "government data", "MP", "MLA", "MPLADS", "RTI", "toll roads", "open data", "transparency", "atlas"],
   applicationName: "data.ftw",
+  openGraph: {
+    type: "website",
+    siteName: "data.ftw",
+    images: [{ url: "/icons/icon-512.png", width: 512, height: 512, alt: "data.ftw" }],
+  },
+  twitter: { card: "summary" },
   appleWebApp: { capable: true, title: "data.ftw", statusBarStyle: "default" },
   icons: {
     icon: [{ url: "/icons/icon.svg", type: "image/svg+xml" }, { url: "/icons/icon-192.png", sizes: "192x192" }],

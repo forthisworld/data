@@ -34,7 +34,12 @@ const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
 /** Path segments after the country code → a route, or null if the path is not an atlas view. */
 export function parseAtlasPath(segments: string[]): AtlasRoute | null {
-    const s = segments.filter(Boolean).map(decodeURIComponent);
+    let s: string[];
+    try {
+        s = segments.filter(Boolean).map(decodeURIComponent);
+    } catch {
+        return null; // broken percent-encoding: not an address of ours
+    }
     if (s.length === 0) return { kind: 'home' };
     if (s[0] === 'person') return s.length === 2 && SLUG.test(s[1]) ? { kind: 'person', slug: s[1] } : null;
     if (s[0] === 'infrastructure') {

@@ -10,6 +10,7 @@ const compat = new FlatCompat({
 });
 
 const eslintConfig = [
+  { ignores: [".cloudflare/**", ".vinext/**", ".next/**", "dist/**", "mcp-server/dist/**", "**/*.generated.ts"] },
   ...compat.extends("next/core-web-vitals", "next/typescript"),
 ];
 

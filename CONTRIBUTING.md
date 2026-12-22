@@ -60,6 +60,7 @@ npm install          # also generates the data index
 npm run dev          # http://localhost:3000/in
 npm run typecheck
 npm run data:validate
+npm test
 npm run build
 ```
 
@@ -72,8 +73,7 @@ npm run build
   && npx tsc`, then run `node dist/index.js`; set `FTW_SITE_URL` to send contributions).
 - Contributions open pull requests through `src/lib/contrib/contribute.ts`; the server needs `GITHUB_CONTRIB_TOKEN`.
 
-**Branches.** Until the site is live, everything goes to `main`. After launch: `develop` for code, `data` for data,
-`main` for the live site (a merge to `main` deploys). Open code PRs against `develop` and data PRs against `data`.
+**Branches.** `develop` is for code, `data` is for data, and `main` is the live site (a merge to `main` deploys). Open code PRs against `develop` and data PRs against `data`.
 
 Keep pull requests small and say what you checked. Don't add a number to the UI that isn't in `data/` with a source.
 

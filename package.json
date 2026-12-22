@@ -1,5 +1,5 @@
 {
-  "name": "temp-app",
+  "name": "data-ftw",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -9,6 +9,8 @@
     "prebuild": "npm run -s data:index",
     "start": "vite preview",
     "lint": "vinext lint",
+    "pretest": "npm run -s data:index",
+    "test": "node --import tsx --test \"tests/*.test.ts\"",
     "typecheck": "npm run -s data:index && tsc --noEmit",
     "postinstall": "npm run -s data:index",
     "data:index": "tsx scripts/gen-data-index.ts",

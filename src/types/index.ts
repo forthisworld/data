@@ -180,7 +180,8 @@ export interface Overview {
  */
 export interface SearchResult {
   id: string;
-  type: EntityType;
+  /** 'seat' is a constituency and whoever holds it; 'city' is a city's government. */
+  type: EntityType | 'toll_road' | 'seat' | 'district' | 'city';
   name: string;
   slug: string;
   description?: string;
@@ -816,7 +817,7 @@ export interface StateFinances {
   sourceId: string;
   figures: FinanceFigure[];
   /** Figures the source has but that could not be read reliably, with the reason. */
-  gaps: { measure: string; year: string; reason: string }[];
+  gaps?: { measure: string; year: string; reason: string }[];
   /** The source's own arithmetic, done again: the difference in rupees. */
   checks: { year: string; check: string; difference: number }[];
 }

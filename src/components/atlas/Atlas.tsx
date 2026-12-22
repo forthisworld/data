@@ -29,7 +29,8 @@ import QuickSettings from './QuickSettings';
 import { addBasemap, paintBasemap, BASEMAP_GLYPHS, BASEMAP_PALETTE } from './basemap';
 import { PlaceView, RoadView, PersonView, RoadsView, SeatView, SpotView, ROLE, shortName, type MpladsInfo, type ElectionInfo, type ActivityInfo, type FinanceInfo } from './PanelViews';
 import { loadSeats, paintSeats, showLines, seatFillLayers, seatAt, pointIn, SEAT_PALETTE, SEAT_ZOOM, type SeatGeo, type SeatPrefix } from './seats';
-import { PLACE_ALIASES } from '@/lib/place-aliases';
+import { PLACE_ALIASES, seatSpellings } from '@/lib/place-aliases';
+import { activityStanding, financeStanding, fundStanding } from '@/lib/standing';
 import { atlasPath, parseAtlasPath, parseAtlasHash, type AtlasRoute } from '@/lib/atlas-route';
 import { geoUrl } from '@/lib/geo-url';
 
@@ -205,12 +206,12 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
         ...seats.map(x => ({
             type: 'seat' as const, label: x.member?.name ?? `${x.name} (vacant)`, slug: x.id,
             sub: `MP for ${x.name}, ${placeName(x.state)}${x.member ? ` · ${x.member.partyShort ?? x.member.party}` : ''}`,
-            extra: [x.name, x.member?.party ?? '', x.member?.partyShort ?? ''],
+            extra: [x.name, ...seatSpellings(x.state, x.name), x.member?.party ?? '', x.member?.partyShort ?? ''],
         })),
         ...acSeats.map(x => ({
             type: 'seat' as const, label: x.member?.name ?? `${x.name} (vacant)`, slug: x.id,
             sub: `MLA for ${x.name}, ${placeName(x.state)}${x.member ? ` · ${x.member.partyShort ?? x.member.party}` : ''}`,
-            extra: [x.name, x.member?.party ?? '', x.member?.partyShort ?? ''],
+            extra: [x.name, ...seatSpellings(x.state, x.name), x.member?.party ?? '', x.member?.partyShort ?? ''],
         })),
         ...roads.map(r => ({ type: 'road' as const, label: shortName(r.name), sub: `Toll road · ${r.regionIds.map(placeName).join(', ')}`, extra: [r.name, r.officialName ?? '', r.operatorCompany ?? ''], slug: r.slug })),
         ...people.map(p => ({ type: 'person' as const, label: p.name, sub: [ROLE[p.role] || p.role, p.party].filter(Boolean).join(' · '), extra: [p.party ?? '', p.role], slug: p.slug })),
@@ -684,48 +685,10 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
         if (selectedRef.current) map.setFeatureState(selectedRef.current, { selected: true });
     }, [spot, mode, ready, isAc]);
 
-    // The MPLADS figures of a seat, with how it stands among the seats of its state.
-    const fundOf = useCallback((seat: { id: string; state: string }): MpladsInfo | undefined => {
-        const m = mplads?.bySeat[seat.id];
-        if (!mplads || !m) return undefined;
-        const share = (x: { allocated: number; recommended: { amount: number } }) => (x.allocated > 0 ? x.recommended.amount / x.allocated : 0);
-        const peers = Object.entries(mplads.bySeat).filter(([id]) => id.startsWith(`${seat.state}:`)).map(([, x]) => share(x)).sort((a, b) => b - a);
-        return {
-            term: mplads.term, asOf: mplads.asOf, source: mplads.source, seat: m,
-            nationalPaidShare: Math.round((mplads.totals.paid / mplads.totals.allocated) * 100),
-            nationalProposedShare: Math.round((mplads.totals.recommended.amount / mplads.totals.allocated) * 100),
-            rank: { n: peers.indexOf(share(m)) + 1, of: peers.length },
-            worksUrl: mplads.worksStates.includes(seat.state) ? `/data/mplads/lok-sabha-${mplads.term}/${seat.state}/${seat.id.slice(seat.id.indexOf(':') + 1)}.json` : undefined,
-        };
-    }, [mplads]);
-
-    // An MP's attendance and questions, with where they stand among the members of their state.
-    const activityOf = useCallback((seat: { id: string; state: string }): ActivityInfo | undefined => {
-        const m = activity?.bySeat[seat.id];
-        if (!activity || !m) return undefined;
-        const share = (x: { signed?: number; sitting?: number }) => (x.sitting ? (x.signed ?? 0) / x.sitting : -1);
-        const peers = Object.entries(activity.bySeat).filter(([id, x]) => id.startsWith(`${seat.state}:`) && x.sitting).map(([, x]) => share(x)).sort((a, b) => b - a);
-        return {
-            term: activity.term, asOf: activity.asOf, sessions: activity.sessions, source: activity.source, questionsSource: activity.questionsSource,
-            median: activity.median, member: m,
-            rank: m.sitting && peers.length > 1 ? { n: peers.indexOf(share(m)) + 1, of: peers.length } : undefined,
-        };
-    }, [activity]);
-
-    // A state's accounts, with where it stands among the states on the share of spending that built assets.
-    const financeOf = useCallback((stateSlug: string): FinanceInfo | undefined => {
-        if (!finances) return undefined;
-        const st = finances.byState[stateSlug];
-        if (!st) return finances.missing[stateSlug] ? { year: finances.year, asOf: finances.asOf, missing: finances.missing[stateSlug] } : undefined;
-        const share = (y?: { capitalOutlay?: number; totalExpenditure?: number }) => (y?.capitalOutlay != null && y.totalExpenditure ? y.capitalOutlay / y.totalExpenditure : null);
-        const all = Object.values(finances.byState).map(x => share(x.years[finances.year])).filter((x): x is number => x != null).sort((a, b) => b - a);
-        const mine = share(st.years[finances.year]);
-        const prior = Object.keys(st.years).filter(y => y < finances.year).sort().pop();
-        return {
-            year: finances.year, asOf: finances.asOf, source: st.source, now: st.years[finances.year] ?? {}, prior: prior ? { year: prior, figures: st.years[prior] } : undefined,
-            capitalShare: mine == null ? undefined : { pct: Math.round(mine * 1000) / 10, n: all.indexOf(mine) + 1, of: all.length, median: Math.round(all[Math.floor((all.length - 1) / 2)] * 1000) / 10 },
-        };
-    }, [finances]);
+    // Shares, ranks and middle values are worked out in src/lib/standing.ts, which the AI tools use too.
+    const fundOf = useCallback((seat: { id: string; state: string }): MpladsInfo | undefined => fundStanding(mplads, seat), [mplads]);
+    const activityOf = useCallback((seat: { id: string; state: string }): ActivityInfo | undefined => activityStanding(activity, seat), [activity]);
+    const financeOf = useCallback((stateSlug: string): FinanceInfo | undefined => financeStanding(finances, stateSlug), [finances]);
 
     // A sitting member's election record, where they are matched to a person in the results archive.
     const electionOf = useCallback((seat: { id: string; state: string; number?: number }): ElectionInfo | undefined => {
