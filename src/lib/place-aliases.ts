@@ -51,3 +51,24 @@ export const PLACE_ALIASES: Record<string, string[]> = {
     'rajasthan/Dhaulpur': ['Dholpur'],
     'rajasthan/Jhunjhunun': ['Jhunjhunu'],
 };
+
+/**
+ * Other spellings of a seat's name, for search only: "Bangalore South" is also "Bengaluru South",
+ * and "Mysore" is also "Mysuru". Seats keep the names the houses use; people search for the names
+ * they know. Worked out from the names above, one word for one word, so "Ramanagara" (the district
+ * now called Bengaluru South) does not turn its seat into another seat's name.
+ */
+export function seatSpellings(state: string, seatName: string): string[] {
+    const found = new Set<string>();
+    for (const [key, aliases] of Object.entries(PLACE_ALIASES)) {
+        if (!key.startsWith(`${state}/`)) continue;
+        const names = [key.slice(state.length + 1), ...aliases];
+        for (const from of names) {
+            const at = ` ${seatName} `.toLowerCase().indexOf(` ${from.toLowerCase()} `);
+            if (at < 0) continue;
+            for (const to of names) if (to !== from && !to.includes(' ')) found.add(seatName.slice(0, at) + to + seatName.slice(at + from.length));
+        }
+    }
+    found.delete(seatName);
+    return [...found];
+}

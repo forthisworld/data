@@ -1,7 +1,8 @@
 # data.ftw
 
-An open atlas of public money in India, by [ForThisWorld](https://forthis.world). It starts with toll roads: for
-each one, who built it, what it cost, who sanctioned it, how much it has earned, and why it is still tolled. Every
+An open atlas of public money in India, by [ForThisWorld](https://forthis.world), at
+[data.forthis.world](https://data.forthis.world). It shows who represents each place, what they did with their local
+fund, and what each state spends. For each toll road on record it shows who built it, what it cost, who sanctioned it, how much it has earned, and why it is still tolled. Every
 number links to its source, and claims are kept apart from findings. Anything unknown becomes an RTI question.
 
 The atlas is the app: a map of India in light or dark, where zooming in reveals districts and the roads on record.
@@ -16,10 +17,10 @@ See **[CONTRIBUTING.md](CONTRIBUTING.md)**. Every change is reviewed by a person
 
 ## Use it from your AI assistant
 
-data.ftw is an MCP server at `https://<site>/api/mcp` (`http://localhost:3000/api/mcp` in development). Add it as
+data.ftw is an MCP server at `https://data.forthis.world/api/mcp` (`http://localhost:3000/api/mcp` in development). Add it as
 a custom connector in Claude, with `claude mcp add --transport http data-ftw <url>` in Claude Code, or as a `url`
 entry in Cursor's `mcp.json`. The site's `/connect` page has the details and starter prompts. Tools: `search`,
-`get_entity`, `list_toll_roads`, `get_data_gaps`, `draft_rti`, `submit_contribution` (opens a pull request).
+`get_representative`, `list_representatives`, `get_state_finances`, `get_entity`, `list_toll_roads`, `get_data_gaps`, `draft_rti`, `submit_contribution` (opens a pull request).
 
 ## What's here
 
@@ -40,12 +41,13 @@ entry in Cursor's `mcp.json`. The site's `/connect` page has the details and sta
 npm install             # also generates the data index
 npm run dev             # http://localhost:3000/in
 npm run data:validate   # every fact must cite a source it was read from
+npm test                # search, AI tools, contributions, page summaries
 npm run build
 ```
 
 There is no database. The site reads the published record in `data/` through a module generated at build time
 (`npm run data:index`, run automatically by `dev`, `build` and `npm install`), so nothing reads the filesystem or a
-database at request time. That is meant to let the same build run on Cloudflare Workers; not yet tested there.
+database at request time. The site runs on Cloudflare Workers.
 
 To let the site open pull requests for contributions, set `GITHUB_CONTRIB_TOKEN` (contents and pull-request write
 access to the repository). Without it, contributions are still checked and the contributor is told how to open the

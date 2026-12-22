@@ -1,9 +1,15 @@
+import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { getCountryConfig, getAtlasData } from '@/services/country.service';
 import AtlasLoader from '@/components/atlas/AtlasLoader';
 
 interface CountryPageProps {
     params: Promise<{ country: string }>;
+}
+
+export async function generateMetadata({ params }: CountryPageProps): Promise<Metadata> {
+    // The title and description come from the root layout; only the address is this page's own.
+    return { alternates: { canonical: `/${(await params).country}` } };
 }
 
 /** The country's home, and the app: the atlas. */

@@ -3,7 +3,7 @@
  * file in the published record (data/<country>/...).
  *
  * The site reads data through this module instead of the filesystem, so it
- * needs no runtime fs (meant for Cloudflare Workers; not yet tested there).
+ * needs no runtime fs (it runs on Cloudflare Workers).
  * Runs automatically before `dev` and `build`; run by hand with
  *   npm run data:index
  */

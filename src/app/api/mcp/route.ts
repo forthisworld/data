@@ -1,5 +1,6 @@
 import { WebStandardStreamableHTTPServerTransport } from '@modelcontextprotocol/sdk/server/webStandardStreamableHttp.js';
 import { createMcpServer } from '@/lib/mcp/server';
+import { addressOf } from '@/lib/contrib/limit';
 
 /**
  * MCP over Streamable HTTP, stateless: each request gets a fresh server and
@@ -7,7 +8,7 @@ import { createMcpServer } from '@/lib/mcp/server';
  */
 async function handle(req: Request): Promise<Response> {
     const transport = new WebStandardStreamableHTTPServerTransport({ sessionIdGenerator: undefined, enableJsonResponse: true });
-    const server = createMcpServer();
+    const server = createMcpServer(addressOf(req));
     await server.connect(transport);
     return transport.handleRequest(req);
 }

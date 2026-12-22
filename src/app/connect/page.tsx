@@ -8,6 +8,8 @@ export const metadata = {
 };
 
 const PROMPTS = [
+    'Who is the MP for Bengaluru South? Using data.ftw, compare their local fund, attendance and questions with the other MPs in Karnataka, with sources and caveats.',
+    'Using data.ftw, compare how much of their spending Karnataka, Tamil Nadu and Maharashtra put into building assets.',
     'Using data.ftw, explain why NICE Road in Bengaluru is still tolled. Cite every source and keep claims separate from findings.',
     'What does data.ftw know about the DND Flyway? Compare the project cost with the toll collected, and say where each number comes from.',
     'List the data gaps for nice-bmic on data.ftw and draft an RTI application for the most important one.',
@@ -57,7 +59,10 @@ export default async function ConnectPage() {
 
                 <h2 className="mt-10 text-xl font-semibold tracking-tight">What it can do</h2>
                 <ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-ftw-muted">
-                    <li><b>search</b> states, people, toll roads and infrastructure</li>
+                    <li><b>search</b>: MPs, MLAs, their seats, states, districts, cities and toll roads, by old or new names</li>
+                    <li><b>get_representative</b>: one seat and who holds it, with the local fund, attendance, questions, elections and what is not on record</li>
+                    <li><b>list_representatives</b>: a state&apos;s MPs (or Karnataka&apos;s MLAs) side by side</li>
+                    <li><b>get_state_finances</b>: a state&apos;s audited accounts</li>
                     <li><b>get_entity</b>: a full record, with every number&apos;s source and how firm it is (court finding, audit, official record, filing, press report, or claim)</li>
                     <li><b>list_toll_roads</b> and <b>get_data_gaps</b>: what is still unknown, with RTI drafts</li>
                     <li><b>draft_rti</b>: a Right to Information application ready to file</li>
