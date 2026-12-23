@@ -61,7 +61,7 @@ const BASIS: Record<FactBasis, { label: string; title: string; tone: 'firm' | 'p
     audit_finding: { label: 'Audit finding', title: 'Found by the CAG or another statutory auditor', tone: 'firm' },
     official_record: { label: 'Official record', title: 'Gazette, census, legislature or other government record', tone: 'firm' },
     company_filing: { label: 'Company filing', title: "The company's own audited or legal disclosure", tone: 'firm' },
-    reported: { label: 'Press report', title: 'Reported by the press; not yet confirmed by a primary source', tone: 'press' },
+    reported: { label: 'Reported', title: 'Reported by the press or a credit rating agency; not yet confirmed by a primary source', tone: 'press' },
     claim: { label: 'Claim', title: 'Asserted by a named party; not confirmed', tone: 'claim' },
 };
 const TONE = {
@@ -275,7 +275,7 @@ export function RoadView({ road, country, stateNames }: { road: TollRoad; countr
                 ) : (
                     <ul className="space-y-2">
                         <Gap><b>Project cost:</b> no established figure on record here yet.</Gap>
-                        <Gap><b>Toll collected:</b> no established figure on record here yet{road.claims?.length ? '; the figures below are claims, not findings' : ''}.</Gap>
+                        <Gap><b>Toll collected in all:</b> no established figure on record here yet{road.annualRevenue?.length ? '; some single years are below' : road.claims?.length ? '; the figures below are claims, not findings' : ''}.</Gap>
                     </ul>
                 )}
             </Section>

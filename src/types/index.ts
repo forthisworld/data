@@ -368,6 +368,7 @@ export interface SourceCitation {
     | 'rti_response'
     | 'annual_report'
     | 'company_filing'
+    | 'credit_rating'
     | 'government_portal'
     | 'news';
   /** Our archived copy of the document (R2). */
@@ -390,7 +391,7 @@ export type FactBasis =
   | 'audit_finding'   // CAG or another statutory auditor
   | 'official_record' // government record, gazette, census, legislature
   | 'company_filing'  // the company's own audited/legal disclosure
-  | 'reported'        // reported by the press, not yet confirmed by a primary source
+  | 'reported'        // reported by the press or a rating agency, not yet confirmed by a primary source
   | 'claim';          // asserted by a named party (politician, company, litigant)
 
 /**

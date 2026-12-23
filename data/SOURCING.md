@@ -15,7 +15,7 @@ knowledge".
    | `audit_finding` | CAG or another statutory auditor | yes |
    | `official_record` | Gazette, census, legislature, government record | yes |
    | `company_filing` | The company's own audited or legal disclosure | yes |
-   | `reported` | Press report not yet confirmed by a primary source | no, shown with attribution |
+   | `reported` | Report by the press or a credit rating agency, not yet confirmed by a primary source | no, shown with attribution |
    | `claim` | Asserted by a named party (politician, company, litigant) | no, shown as a claim |
 
 3. **What a litigant argued is not a finding.** A party's submission quoted in a judgment is a `claim` by that
