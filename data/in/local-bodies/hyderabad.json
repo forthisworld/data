@@ -1,0 +1,225 @@
+{
+ "id": "hyderabad",
+ "slug": "hyderabad",
+ "name": "Hyderabad",
+ "state": "telangana",
+ "asOf": "2026-12-23",
+ "body": "Three corporations: Greater Hyderabad, Cyberabad and Malkajgiri",
+ "bodyShort": "City corporation",
+ "council": {
+  "status": "none",
+  "label": "No elected council since February 2026",
+  "runBy": "Run by appointed officials",
+  "lastElection": "2020-12-01"
+ },
+ "does": {
+  "text": "City matters, such as roads, solid waste, building rules and parks.",
+  "sourceIds": [
+   "twelfth-schedule"
+  ]
+ },
+ "facts": [
+  {
+   "label": "Who runs the city",
+   "text": "On 11 February 2026, when the council's term ended, Telangana split the Greater Hyderabad Municipal Corporation (GHMC) into three: GHMC, Cyberabad and Malkajgiri. Jayesh Ranjan, a senior state official, is the special officer of all three. Each also has a commissioner: R. V. Karnan, G. Srijana and T. Vinay Krishna Reddy, as named that day.",
+   "sourceIds": [
+    "tt-2026-02-11",
+    "dc-2026-02-11"
+   ]
+  },
+  {
+   "label": "The city grew first",
+   "text": "On 2 December 2025 the state added 20 municipalities and 7 corporations around the city, out to the Outer Ring Road, to GHMC.",
+   "sourceIds": [
+    "ordinance-11-2025"
+   ]
+  },
+  {
+   "label": "Wards",
+   "text": "300: GHMC 150, Cyberabad 76 and Malkajgiri 74. In June 2026 the state began to redraw them, with 100 planned for each of the last two.",
+   "sourceIds": [
+    "etv-2026-06-19",
+    "tt-2026-02-11"
+   ]
+  },
+  {
+   "label": "Next election",
+   "text": "No date has been announced that we could find. In June 2026 the state aimed to hold all three before the end of the year.",
+   "sourceIds": [
+    "etv-2026-06-19"
+   ]
+  },
+  {
+   "label": "Last election",
+   "text": "Held on 1 December 2020, for 150 wards. The TRS won 55, the BJP 48, the AIMIM 44 and the Congress 2. The result of one ward was held up at first.",
+   "sourceIds": [
+    "zeebiz-2020-12-07"
+   ]
+  },
+  {
+   "label": "What a corporation does",
+   "text": "The Constitution lists 18 subjects that a state may hand to its cities. Among them are building rules, roads and bridges, water supply, solid waste, parks, burial grounds, street lighting, and the registration of births and deaths. The state decides which of them a city gets.",
+   "sourceIds": [
+    "twelfth-schedule"
+   ]
+  }
+ ],
+ "services": [
+  {
+   "service": "Water and sewerage",
+   "body": "HMWSSB",
+   "bodyName": "Hyderabad Metropolitan Water Supply and Sewerage Board",
+   "sourceId": "hmwssb-site"
+  },
+  {
+   "service": "Electricity",
+   "body": "TGSPDCL",
+   "bodyName": "Southern Power Distribution Company of Telangana",
+   "sourceId": "tgspdcl-site"
+  },
+  {
+   "service": "City buses",
+   "body": "TGSRTC",
+   "bodyName": "Telangana State Road Transport Corporation",
+   "sourceId": "tgsrtc-site"
+  },
+  {
+   "service": "Metro",
+   "body": "HMRL",
+   "bodyName": "Hyderabad Metro Rail",
+   "sourceId": "hmrl-site"
+  }
+ ],
+ "seats": {
+  "ids": [
+   "telangana:57",
+   "telangana:58",
+   "telangana:60",
+   "telangana:61",
+   "telangana:62",
+   "telangana:63",
+   "telangana:65",
+   "telangana:66",
+   "telangana:69",
+   "telangana:40",
+   "telangana:43",
+   "telangana:44",
+   "telangana:45",
+   "telangana:46",
+   "telangana:47",
+   "telangana:48",
+   "telangana:49",
+   "telangana:50",
+   "telangana:51",
+   "telangana:52",
+   "telangana:59",
+   "telangana:64",
+   "telangana:67",
+   "telangana:68",
+   "telangana:70"
+  ],
+  "note": "Assembly seats with at least a twentieth of their land in the city as enlarged in December 2025, by the mapped boundaries of Greater Hyderabad and 23 of the 27 towns added to it.",
+  "sourceId": "sbm-towns"
+ },
+ "openQuestions": [
+  "Which of the three corporations covers each address: their map is not drawn here yet.",
+  "When the three councils will be elected.",
+  "What the corporation raises and spends each year.",
+  "Which of the 18 subjects in the Constitution's list the state has handed to this city."
+ ],
+ "sources": [
+  {
+   "id": "tt-2026-02-11",
+   "title": "GHMC split into three corporations; Jayesh Ranjan appointed Special Officer",
+   "publisher": "Telangana Today",
+   "type": "news",
+   "url": "https://telanganatoday.com/ghmc-split-into-three-corporations-jayesh-ranjan-appointed-special-officer",
+   "date": "2026-02-11",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "dc-2026-02-11",
+   "title": "Hyderabad Formally Split Into 3 Civic Bodies",
+   "publisher": "Deccan Chronicle",
+   "type": "news",
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-splits-ghmc-into-three-corporations-1936447",
+   "date": "2026-02-11",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "ordinance-11-2025",
+   "title": "Telangana Ordinance No. 11 of 2025: Greater Hyderabad Municipal Corporation (Second Amendment)",
+   "publisher": "Telangana Gazette, copy at PRS Legislative Research",
+   "type": "legislative_record",
+   "url": "https://prsindia.org/files/bills_acts/bills_states/telangana/2025/Ord11of2025TS.pdf",
+   "date": "2025-12-02",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "etv-2026-06-19",
+   "title": "GHMC, Cyberabad And Malkajgiri Set For Major Ward Reorganisation Ahead Of Civic Polls",
+   "publisher": "ETV Bharat",
+   "type": "news",
+   "url": "https://www.etvbharat.com/en/state/ghmc-cyberabad-and-malkajgiri-set-for-major-ward-reorganisation-ahead-of-civic-polls-enn26061903806",
+   "date": "2026-06-19",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "zeebiz-2020-12-07",
+   "title": "GHMC Election Results 2020: full list of BJP, TRS, AIMIM, Congress, TDP seats",
+   "publisher": "Zee Business",
+   "type": "news",
+   "url": "https://zeebiz.com/india/news-ghmc-election-results-2020-full-list-of-bjp-trs-aimim-congress-tdp-seats-check-who-bagged-how-many-wards-in-greater-hyderabad-civic-polls-143050",
+   "date": "2020-12-07",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "hmwssb-site",
+   "title": "Hyderabad Metropolitan Water Supply and Sewerage Board",
+   "publisher": "HMWSSB, Government of Telangana",
+   "type": "government_portal",
+   "url": "https://www.hyderabadwater.gov.in/en/",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "tgspdcl-site",
+   "title": "Southern Power Distribution Company of Telangana Limited",
+   "publisher": "TGSPDCL, Government of Telangana",
+   "type": "government_portal",
+   "url": "https://tgsouthernpower.org/",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "tgsrtc-site",
+   "title": "TGSRTC",
+   "publisher": "TGSRTC, Government of Telangana",
+   "type": "government_portal",
+   "url": "https://www.tgsrtc.telangana.gov.in/",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "hmrl-site",
+   "title": "Hyderabad Metro Rail Limited",
+   "publisher": "HMRL",
+   "type": "government_portal",
+   "url": "https://hmrl.co.in/",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "twelfth-schedule",
+   "title": "Constitution of India, Twelfth Schedule (Article 243W)",
+   "publisher": "Centre for Law and Policy Research, constitutionofindia.net",
+   "type": "legislative_record",
+   "url": "https://www.constitutionofindia.net/schedules/twelfth-schedule/",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "sbm-towns",
+   "title": "Swachh Bharat Mission: boundaries of urban local bodies",
+   "publisher": "Ministry of Housing and Urban Affairs, collected by ramSeraph",
+   "type": "statistics",
+   "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+   "retrievedAt": "2026-12-23"
+  }
+ ]
+}

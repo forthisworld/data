@@ -25,6 +25,9 @@ The owner's plan is `PLAN.md`; it is personal, kept on their machines only, and 
   the Commission has published it: add its page to `scripts/lib/elections.mjs`, run, and read `temp/eci/doubtful.txt`, the
   names that matched loosely. Until then a new member is shown without a result. Only www.eci.gov.in may be read by a script:
   old.eci.gov.in forbids it (robots.txt). Do not use the Trivedi Centre's Lok Dhaba archive: its terms are non-commercial.
+- Cities (`data/in/local-bodies/`) are written by hand, each fact about a person from two sources. `data:cities` fills in their
+  assembly seats; run it after adding a city or redrawing a state. A city's slug may not be a state's (Delhi is
+  `delhi-corporation`). Kolkata's next hearing is on 6 January 2027; the three Hyderabad corporations have no poll date yet.
 - One party has one name and one short name everywhere, from `scripts/lib/party-names.mjs`; `data:validate` checks it.
 - `.github/workflows/refresh.yml` does this on a schedule (`scripts/refresh.mjs`): member lists every Monday, the rest on the
   2nd of each month. It opens an issue with what changed; a person opens and merges the pull request into `data`.
