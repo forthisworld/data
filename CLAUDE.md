@@ -19,11 +19,13 @@ The owner's plan is `PLAN.md`; it is personal, kept on their machines only, and 
 - Every fact needs a source someone has read. If a refresh changes something about a named person (a death, a resignation, a
   new party), confirm it in a second, independent source before publishing.
 - Refresh with the scripts, never by hand, in this order: `data:lok-sabha`, `data:karnataka-assembly`,
-  `data:tamil-nadu-assembly`, `data:mplads`,
+  `data:tamil-nadu-assembly`, `data:assemblies` (23 states; `-- --check <state>` compares with a second list), `data:mplads`,
   `data:activity` (about 1,300 requests; run it after a session of Parliament ends). Read the diff before committing.
 - `.github/workflows/refresh.yml` does this on a schedule (`scripts/refresh.mjs`): member lists every Monday, the rest on the
   2nd of each month. It opens an issue with what changed; a person opens and merges the pull request into `data`.
 - Office-holders must have been read in the last six months, or `data:validate` fails for everyone.
+- After a state election the assembly has a new number and `data:assemblies` stops for that state: check the new list, run it
+  with `--new-assembly`, and delete the old file. If seats were redrawn, take the state out of `scripts/lib/assembly-seats.mjs`.
 - A renamed state goes in `scripts/lib/state-names.mjs` and, with its gazette source, in `data/in/regions/states.json`.
   Its slug stays the same, so links keep working.
 - Folders starting with `_` are drafts and are not published. `data/in/affidavits/_pilot/` is waiting for a decision and a

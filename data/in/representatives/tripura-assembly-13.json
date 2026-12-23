@@ -1,0 +1,921 @@
+{
+ "id": "tripura-assembly-13",
+ "house": "Tripura Legislative Assembly",
+ "state": "tripura",
+ "term": 13,
+ "asOf": "2026-12-23",
+ "sources": [
+  {
+   "id": "neva-tripura-13",
+   "title": "Tripura Legislative Assembly: members",
+   "publisher": "Tripura Legislative Assembly, on the National e-Vidhan Application (neva.gov.in)",
+   "type": "government_portal",
+   "url": "https://tripura.neva.gov.in/ContactDirectory/MenuContactDirec",
+   "retrievedAt": "2026-12-23",
+   "note": "A seat that the list leaves out, or marks vacant, is shown as vacant."
+  }
+ ],
+ "seats": [
+  {
+   "id": "tripura:1",
+   "state": "tripura",
+   "name": "Simna",
+   "number": 1,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Brishaketu Debbarma",
+    "party": "Tipra Motha Party",
+    "partyShort": "TMP"
+   },
+   "lokSabhaSeat": "tripura:16-1",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:2",
+   "state": "tripura",
+   "name": "Mohanpur",
+   "number": 2,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ratan Lal Nath",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-1",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:3",
+   "state": "tripura",
+   "name": "Bamutia",
+   "number": 3,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nayan Sarkar",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "tripura:16-1",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:4",
+   "state": "tripura",
+   "name": "Barjala",
+   "number": 4,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sudip Sarkar",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "tripura:16-1",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:5",
+   "state": "tripura",
+   "name": "Khayerpur",
+   "number": 5,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ratan Chakraborty",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-1",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:6",
+   "state": "tripura",
+   "name": "Agartala",
+   "number": 6,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sudip Roy Barman",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "tripura:16-1",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:7",
+   "state": "tripura",
+   "name": "Ramnagar",
+   "number": 7,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dipak Majumder",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-1",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:8",
+   "state": "tripura",
+   "name": "Town Bordowali",
+   "number": 8,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prof. (Dr.) Manik Saha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-1",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:9",
+   "state": "tripura",
+   "name": "Banamalipur",
+   "number": 9,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gopal Chandra Roy",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "tripura:16-1",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:10",
+   "state": "tripura",
+   "name": "Majlishpur",
+   "number": 10,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sushanta Chowdhury",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-1",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:11",
+   "state": "tripura",
+   "name": "Mandaibazar",
+   "number": 11,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Swapna Debbarma",
+    "party": "Tipra Motha Party",
+    "partyShort": "TMP"
+   },
+   "lokSabhaSeat": "tripura:16-1",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:12",
+   "state": "tripura",
+   "name": "Takarjala",
+   "number": 12,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Biswajit Kalai",
+    "party": "Tipra Motha Party",
+    "partyShort": "TMP"
+   },
+   "lokSabhaSeat": "tripura:16-1",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:13",
+   "state": "tripura",
+   "name": "Pratapgarh",
+   "number": 13,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramu Das",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "tripura:16-1",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:14",
+   "state": "tripura",
+   "name": "Badharghat",
+   "number": 14,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mina Rani Sarkar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-1",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:15",
+   "state": "tripura",
+   "name": "Kamalasagar",
+   "number": 15,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Antara Sarkar Deb",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-1",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:16",
+   "state": "tripura",
+   "name": "Bishalgarh",
+   "number": 16,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sushanta Deb",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-1",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:17",
+   "state": "tripura",
+   "name": "Golaghati",
+   "number": 17,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manab Debbarma",
+    "party": "Tipra Motha Party",
+    "partyShort": "TMP"
+   },
+   "lokSabhaSeat": "tripura:16-1",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:18",
+   "state": "tripura",
+   "name": "Suryamaninagar",
+   "number": 18,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ram Prasad Paul",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-1",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:19",
+   "state": "tripura",
+   "name": "Charilam",
+   "number": 19,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Subodh Deb Barma",
+    "party": "Tipra Motha Party",
+    "partyShort": "TMP"
+   },
+   "lokSabhaSeat": "tripura:16-1",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:20",
+   "state": "tripura",
+   "name": "Boxanagar",
+   "number": 20,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tafajjal Hossain",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-1",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:21",
+   "state": "tripura",
+   "name": "Nalchar",
+   "number": 21,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kishor Barman",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-1",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:22",
+   "state": "tripura",
+   "name": "Sonamura",
+   "number": 22,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shyamal Chakraborty",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "tripura:16-1",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:23",
+   "state": "tripura",
+   "name": "Dhanpur",
+   "number": 23,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bindu Debnath",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-1",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:24",
+   "state": "tripura",
+   "name": "Ramchandraghat",
+   "number": 24,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ranjit Debbarma",
+    "party": "Tipra Motha Party",
+    "partyShort": "TMP"
+   },
+   "lokSabhaSeat": "tripura:16-2",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:25",
+   "state": "tripura",
+   "name": "Khowai",
+   "number": 25,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nirmal Biswas",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "tripura:16-2",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:26",
+   "state": "tripura",
+   "name": "Asharambari",
+   "number": 26,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Animesh Debbarma",
+    "party": "Tipra Motha Party",
+    "partyShort": "TMP"
+   },
+   "lokSabhaSeat": "tripura:16-2",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:27",
+   "state": "tripura",
+   "name": "Kalyanpur-Pramodenagar",
+   "number": 27,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pinaki Das Chowdhury",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-2",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:28",
+   "state": "tripura",
+   "name": "Teliamura",
+   "number": 28,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kalyani Saha Roy",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-2",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:29",
+   "state": "tripura",
+   "name": "Krishnapur",
+   "number": 29,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bikash Debbarma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-2",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:30",
+   "state": "tripura",
+   "name": "Bagma",
+   "number": 30,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ram Pada Jamatia",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-1",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:31",
+   "state": "tripura",
+   "name": "Radhakishorepur",
+   "number": 31,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pranajit Singha Roy",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-1",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:32",
+   "state": "tripura",
+   "name": "Matarbari",
+   "number": 32,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Abhishek Debroy",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-1",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:33",
+   "state": "tripura",
+   "name": "Kakraban-Salgarah",
+   "number": 33,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jitendra Majumder",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-1",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:34",
+   "state": "tripura",
+   "name": "Rajnagar",
+   "number": 34,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Swapna Majumder",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-1",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:35",
+   "state": "tripura",
+   "name": "Belonia",
+   "number": 35,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dipankar Sen",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "tripura:16-1",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:36",
+   "state": "tripura",
+   "name": "Santirbazar",
+   "number": 36,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pramod Reang",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-1",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:37",
+   "state": "tripura",
+   "name": "Hrishyamukh",
+   "number": 37,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Asoke Chandra Mitra",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "tripura:16-2",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:38",
+   "state": "tripura",
+   "name": "Jolaibari",
+   "number": 38,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sukla Charan Noatia",
+    "party": "Indigenous People's Front of Tripura",
+    "partyShort": "IPFT"
+   },
+   "lokSabhaSeat": "tripura:16-2",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:39",
+   "state": "tripura",
+   "name": "Manu",
+   "number": 39,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mailafru Mog",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-2",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:40",
+   "state": "tripura",
+   "name": "Sabroom",
+   "number": 40,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jitendra Chaudhury",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "tripura:16-2",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:41",
+   "state": "tripura",
+   "name": "Ampinagar",
+   "number": 41,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pathan Lal Jamatia",
+    "party": "Tipra Motha Party",
+    "partyShort": "TMP"
+   },
+   "lokSabhaSeat": "tripura:16-2",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:42",
+   "state": "tripura",
+   "name": "Amarpur",
+   "number": 42,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ranjit Das",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-2",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:43",
+   "state": "tripura",
+   "name": "Karbook",
+   "number": 43,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjoy Manik Tripura",
+    "party": "Tipra Motha Party",
+    "partyShort": "TMP"
+   },
+   "lokSabhaSeat": "tripura:16-2",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:44",
+   "state": "tripura",
+   "name": "Raima Valley",
+   "number": 44,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nandita Debbarma (Reang)",
+    "party": "Tipra Motha Party",
+    "partyShort": "TMP"
+   },
+   "lokSabhaSeat": "tripura:16-2",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:45",
+   "state": "tripura",
+   "name": "Kamalpur",
+   "number": 45,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manoj Kanti Deb",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-2",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:46",
+   "state": "tripura",
+   "name": "Surma",
+   "number": 46,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Swapna Das Paul",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-2",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:47",
+   "state": "tripura",
+   "name": "Ambassa",
+   "number": 47,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chitta Ranjan Debbarma",
+    "party": "Tipra Motha Party",
+    "partyShort": "TMP"
+   },
+   "lokSabhaSeat": "tripura:16-2",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:48",
+   "state": "tripura",
+   "name": "Karamchhara",
+   "number": 48,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Paul Dangshu",
+    "party": "Tipra Motha Party",
+    "partyShort": "TMP"
+   },
+   "lokSabhaSeat": "tripura:16-2",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:49",
+   "state": "tripura",
+   "name": "Chawamanu",
+   "number": 49,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sambhu Lal Chakma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-2",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:50",
+   "state": "tripura",
+   "name": "Pabiachhara",
+   "number": 50,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bhagaban Ch. Das",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-2",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:51",
+   "state": "tripura",
+   "name": "Fatikroy",
+   "number": 51,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sudhangshu Das",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-2",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:52",
+   "state": "tripura",
+   "name": "Chandipur",
+   "number": 52,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tinku Roy",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-2",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:53",
+   "state": "tripura",
+   "name": "Kailashahar",
+   "number": 53,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Birajit Sinha",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "tripura:16-2",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:54",
+   "state": "tripura",
+   "name": "Kadamtala-Kurti",
+   "number": 54,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Islam Uddin",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "tripura:16-2",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:55",
+   "state": "tripura",
+   "name": "Bagbassa",
+   "number": 55,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jadab Lal Debnath",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-2",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:56",
+   "state": "tripura",
+   "name": "Dharmanagar",
+   "number": 56,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jahar Chakraborti",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-2",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:57",
+   "state": "tripura",
+   "name": "Jubarajnagar",
+   "number": 57,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sailendra Chandra Nath",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "tripura:16-2",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:58",
+   "state": "tripura",
+   "name": "Panisagar",
+   "number": 58,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Binay Bhushan Das",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-2",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:59",
+   "state": "tripura",
+   "name": "Pencharthal",
+   "number": 59,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Santana Chakma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tripura:16-2",
+   "sourceId": "neva-tripura-13"
+  },
+  {
+   "id": "tripura:60",
+   "state": "tripura",
+   "name": "Kanchanpur",
+   "number": 60,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Philip Kumar Reang",
+    "party": "Tipra Motha Party",
+    "partyShort": "TMP"
+   },
+   "lokSabhaSeat": "tripura:16-2",
+   "sourceId": "neva-tripura-13"
+  }
+ ],
+ "lastVerified": "2026-12-23"
+}

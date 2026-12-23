@@ -1,0 +1,1721 @@
+{
+ "id": "punjab-assembly-16",
+ "house": "Punjab Legislative Assembly",
+ "state": "punjab",
+ "term": 16,
+ "asOf": "2026-12-23",
+ "sources": [
+  {
+   "id": "neva-pvs-16",
+   "title": "Punjab Legislative Assembly: members",
+   "publisher": "Punjab Legislative Assembly, on the National e-Vidhan Application (neva.gov.in)",
+   "type": "government_portal",
+   "url": "https://pvs.neva.gov.in/ContactDirectory/MenuContactDirec",
+   "retrievedAt": "2026-12-23",
+   "note": "A seat that the list leaves out, or marks vacant, is shown as vacant."
+  }
+ ],
+ "seats": [
+  {
+   "id": "punjab:1",
+   "state": "punjab",
+   "name": "Sujanpur",
+   "number": 1,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Naresh Puri",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "punjab:3-1",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:2",
+   "state": "punjab",
+   "name": "Bhoa",
+   "number": 2,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lal Chand",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-1",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:3",
+   "state": "punjab",
+   "name": "Pathankot",
+   "number": 3,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ashwani Kumar Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "punjab:3-1",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:4",
+   "state": "punjab",
+   "name": "Gurdaspur",
+   "number": 4,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Barindermeet Singh Pahra",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "punjab:3-1",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:5",
+   "state": "punjab",
+   "name": "Dina Nagar",
+   "number": 5,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Aruna Chaudhary",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "punjab:3-1",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:6",
+   "state": "punjab",
+   "name": "Qadian",
+   "number": 6,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Partap Singh Bajwa",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "punjab:3-1",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:7",
+   "state": "punjab",
+   "name": "Batala",
+   "number": 7,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Amansher Singh (Shery Kalsi)",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-1",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:8",
+   "state": "punjab",
+   "name": "Sri Hargobindpur",
+   "number": 8,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Amarpal Singh",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-5",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:9",
+   "state": "punjab",
+   "name": "Fatehgarh Churian",
+   "number": 9,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tript Rajinder Singh Bajwa",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "punjab:3-1",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:10",
+   "state": "punjab",
+   "name": "Dera Baba Nanak",
+   "number": 10,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gurdeep Singh Randhawa",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-1",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:11",
+   "state": "punjab",
+   "name": "Ajnala",
+   "number": 11,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kuldeep Singh Dhaliwal",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-2",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:12",
+   "state": "punjab",
+   "name": "Raja Sansi",
+   "number": 12,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sukhbinder Singh Sarkaria",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "punjab:3-2",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:13",
+   "state": "punjab",
+   "name": "Majitha",
+   "number": 13,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ganieve Kaur Majithia",
+    "party": "Shiromani Akali Dal",
+    "partyShort": "SAD"
+   },
+   "lokSabhaSeat": "punjab:3-2",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:14",
+   "state": "punjab",
+   "name": "Jandiala",
+   "number": 14,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "E.T.O. Harbhajan Singh",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-3",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:15",
+   "state": "punjab",
+   "name": "Amritsar North",
+   "number": 15,
+   "drawn": true,
+   "status": "vacant",
+   "lokSabhaSeat": "punjab:3-2",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:16",
+   "state": "punjab",
+   "name": "Amritsar West",
+   "number": 16,
+   "drawn": true,
+   "status": "vacant",
+   "lokSabhaSeat": "punjab:3-2",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:17",
+   "state": "punjab",
+   "name": "Amritsar Central",
+   "number": 17,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ajay Gupta",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-2",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:18",
+   "state": "punjab",
+   "name": "Amritsar East",
+   "number": 18,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jeevan Jyot Kaur",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-2",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:19",
+   "state": "punjab",
+   "name": "Amritsar South",
+   "number": 19,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Inderbir Singh Nijjar",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-2",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:20",
+   "state": "punjab",
+   "name": "Attari",
+   "number": 20,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "ADC Jaswinder Singh Ramdas",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-2",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:21",
+   "state": "punjab",
+   "name": "Tarn Taran",
+   "number": 21,
+   "drawn": true,
+   "status": "vacant",
+   "lokSabhaSeat": "punjab:3-3",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:22",
+   "state": "punjab",
+   "name": "Khem Karan",
+   "number": 22,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sarvan Singh Dhun",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-3",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:23",
+   "state": "punjab",
+   "name": "Patti",
+   "number": 23,
+   "drawn": true,
+   "status": "vacant",
+   "lokSabhaSeat": "punjab:3-3",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:24",
+   "state": "punjab",
+   "name": "Khadoor Sahib",
+   "number": 24,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manjinder Singh Lalpura",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-3",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:25",
+   "state": "punjab",
+   "name": "Baba Bakala",
+   "number": 25,
+   "drawn": true,
+   "status": "vacant",
+   "lokSabhaSeat": "punjab:3-3",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:26",
+   "state": "punjab",
+   "name": "Bholath",
+   "number": 26,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sukhpal Singh Khaira",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "punjab:3-5",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:27",
+   "state": "punjab",
+   "name": "Kapurthala",
+   "number": 27,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rana Gurjeet Singh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "punjab:3-3",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:28",
+   "state": "punjab",
+   "name": "Sultanpur Lodhi",
+   "number": 28,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rana Inder Partap Singh",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "punjab:3-3",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:29",
+   "state": "punjab",
+   "name": "Phagwara",
+   "number": 29,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Balwinder Singh Dhaliwal",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "punjab:3-5",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:30",
+   "state": "punjab",
+   "name": "Phillaur",
+   "number": 30,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vikramjit Singh Chaudhary",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "punjab:3-4",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:31",
+   "state": "punjab",
+   "name": "Nakodar",
+   "number": 31,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Inderjit Kaur Mann",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-4",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:32",
+   "state": "punjab",
+   "name": "Shahkot",
+   "number": 32,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Hardev Singh Laddi",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "punjab:3-4",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:33",
+   "state": "punjab",
+   "name": "Kartarpur",
+   "number": 33,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Balkar Singh",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-4",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:34",
+   "state": "punjab",
+   "name": "Jalandhar West",
+   "number": 34,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mohinder Paul",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-4",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:35",
+   "state": "punjab",
+   "name": "Jalandhar Central",
+   "number": 35,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Raman Arora",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-4",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:36",
+   "state": "punjab",
+   "name": "Jalandhar North",
+   "number": 36,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Avtar Singh Junior",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "punjab:3-4",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:37",
+   "state": "punjab",
+   "name": "Jalandhar Cantt.",
+   "number": 37,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pargat Singh Powar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "punjab:3-4",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:38",
+   "state": "punjab",
+   "name": "Adampur",
+   "number": 38,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sukhwinder Singh Kotli",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "punjab:3-4",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:39",
+   "state": "punjab",
+   "name": "Mukerian",
+   "number": 39,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jangi Lal Mahajan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "punjab:3-5",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:40",
+   "state": "punjab",
+   "name": "Dasuya",
+   "number": 40,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Karambir Singh",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-5",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:41",
+   "state": "punjab",
+   "name": "Urmar",
+   "number": 41,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jasvir Singh Raja Gill",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-5",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:42",
+   "state": "punjab",
+   "name": "Sham Chaurasi",
+   "number": 42,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Ravjot Singh",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-5",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:43",
+   "state": "punjab",
+   "name": "Hoshiarpur",
+   "number": 43,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bram Shankar Sharma (Jimpa)",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-5",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:44",
+   "state": "punjab",
+   "name": "Chabbewal",
+   "number": 44,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Ishank Kumar",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-5",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:45",
+   "state": "punjab",
+   "name": "Garhshankar",
+   "number": 45,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jai Krishan Singh Rouri",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-6",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:46",
+   "state": "punjab",
+   "name": "Banga",
+   "number": 46,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Sukhwinder Kumar Sukhi",
+    "party": "Shiromani Akali Dal",
+    "partyShort": "SAD"
+   },
+   "lokSabhaSeat": "punjab:3-6",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:47",
+   "state": "punjab",
+   "name": "Nawan Shahr",
+   "number": 47,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Nachhatar Pal",
+    "party": "Bahujan Samaj Party",
+    "partyShort": "BSP"
+   },
+   "lokSabhaSeat": "punjab:3-6",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:48",
+   "state": "punjab",
+   "name": "Balachaur",
+   "number": 48,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Santosh Kumari Kataria",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-6",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:49",
+   "state": "punjab",
+   "name": "Anandpur Sahib",
+   "number": 49,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Harjot Singh Bains",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-6",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:50",
+   "state": "punjab",
+   "name": "Rupnagar",
+   "number": 50,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dinesh Kumar Chadha",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-6",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:51",
+   "state": "punjab",
+   "name": "Chamkaur Sahib",
+   "number": 51,
+   "drawn": true,
+   "status": "vacant",
+   "lokSabhaSeat": "punjab:3-6",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:52",
+   "state": "punjab",
+   "name": "Kharar",
+   "number": 52,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anmol Gagan Mann",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-6",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:53",
+   "state": "punjab",
+   "name": "S.A.S. Nagar",
+   "number": 53,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kulwant Singh",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-6",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:54",
+   "state": "punjab",
+   "name": "Bassi Pathana",
+   "number": 54,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rupinder Singh Happy",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-8",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:55",
+   "state": "punjab",
+   "name": "Fatehgarh Sahib",
+   "number": 55,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lakhbir Singh Rai",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-8",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:56",
+   "state": "punjab",
+   "name": "Amloh",
+   "number": 56,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gurinder Singh Garry Birring",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-8",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:57",
+   "state": "punjab",
+   "name": "Khanna",
+   "number": 57,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tarunpreet Singh Sond",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-8",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:58",
+   "state": "punjab",
+   "name": "Samrala",
+   "number": 58,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jagtar Singh Diyalpura",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-8",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:59",
+   "state": "punjab",
+   "name": "Sahnewal",
+   "number": 59,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Hardip Singh Mundian",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-8",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:60",
+   "state": "punjab",
+   "name": "Ludhiana East",
+   "number": 60,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Daljit Singh Grewal Bhola",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-7",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:61",
+   "state": "punjab",
+   "name": "Ludhiana South",
+   "number": 61,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajinder Pal Kaur",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-7",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:62",
+   "state": "punjab",
+   "name": "Atam Nagar",
+   "number": 62,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kulwant Singh Sidhu",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-7",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:63",
+   "state": "punjab",
+   "name": "Ludhiana Central",
+   "number": 63,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ashok Parashar (Pappi)",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-7",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:64",
+   "state": "punjab",
+   "name": "Ludhiana West",
+   "number": 64,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjeev Arora",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-7",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:65",
+   "state": "punjab",
+   "name": "Ludhiana North",
+   "number": 65,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Madan Lal Bagga",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-7",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:66",
+   "state": "punjab",
+   "name": "Gill",
+   "number": 66,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jiwan Singh Sangowal",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-7",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:67",
+   "state": "punjab",
+   "name": "Payal",
+   "number": 67,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manwinder Singh Giaspura",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-8",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:68",
+   "state": "punjab",
+   "name": "Dakha",
+   "number": 68,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manpreet Singh Ayali",
+    "party": "Shiromani Akali Dal",
+    "partyShort": "SAD"
+   },
+   "lokSabhaSeat": "punjab:3-7",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:69",
+   "state": "punjab",
+   "name": "Raikot",
+   "number": 69,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Hakam Singh Thekedar",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-8",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:70",
+   "state": "punjab",
+   "name": "Jagraon",
+   "number": 70,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Saravjit Kaur Manuke",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-7",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:71",
+   "state": "punjab",
+   "name": "Nihal Singh Wala",
+   "number": 71,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manjit Singh Bilaspur",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-9",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:72",
+   "state": "punjab",
+   "name": "Bagha Purana",
+   "number": 72,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Amritpal Singh Sukhanand",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-9",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:73",
+   "state": "punjab",
+   "name": "Moga",
+   "number": 73,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Amandeep Kaur",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-9",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:74",
+   "state": "punjab",
+   "name": "Dharamkot",
+   "number": 74,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Devinderjeet Singh Laddi Dhose",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-9",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:75",
+   "state": "punjab",
+   "name": "Zira",
+   "number": 75,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Naresh Kataria",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-3",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:76",
+   "state": "punjab",
+   "name": "Firozpur City",
+   "number": 76,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ranbir Singh Bhullar",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-10",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:77",
+   "state": "punjab",
+   "name": "Firozpur Rural",
+   "number": 77,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajneesh Kumar Dahiya",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-10",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:78",
+   "state": "punjab",
+   "name": "Guru Har Sahai",
+   "number": 78,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Fauja Singh Sarari",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-10",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:79",
+   "state": "punjab",
+   "name": "Jalalabad",
+   "number": 79,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jagdeep Kamboj Goldy",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-10",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:80",
+   "state": "punjab",
+   "name": "Fazilka",
+   "number": 80,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Narinder Pal Singh Sawna",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-10",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:81",
+   "state": "punjab",
+   "name": "Abohar",
+   "number": 81,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sandeep Jakhar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "punjab:3-10",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:82",
+   "state": "punjab",
+   "name": "Balluana",
+   "number": 82,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Amandeep Singh Musafir",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-10",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:83",
+   "state": "punjab",
+   "name": "Lambi",
+   "number": 83,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gurmeet Singh Khudian",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-11",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:84",
+   "state": "punjab",
+   "name": "Gidderbaha",
+   "number": 84,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Hardeep Singh Dimpy Dhillon",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-9",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:85",
+   "state": "punjab",
+   "name": "Malout",
+   "number": 85,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Baljit Kaur",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-10",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:86",
+   "state": "punjab",
+   "name": "Muktsar",
+   "number": 86,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jagdeep Singh Kaka Brar",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-10",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:87",
+   "state": "punjab",
+   "name": "Faridkot",
+   "number": 87,
+   "drawn": true,
+   "status": "vacant",
+   "lokSabhaSeat": "punjab:3-9",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:88",
+   "state": "punjab",
+   "name": "Kotkapura",
+   "number": 88,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kultar Singh Sandhwan",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-9",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:89",
+   "state": "punjab",
+   "name": "Jaitu",
+   "number": 89,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Amolak Singh",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-9",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:90",
+   "state": "punjab",
+   "name": "Rampura Phul",
+   "number": 90,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Balkar Singh Sidhu",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-9",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:91",
+   "state": "punjab",
+   "name": "Bhucho Mandi",
+   "number": 91,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jagsir Singh",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-11",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:92",
+   "state": "punjab",
+   "name": "Bathinda Urban",
+   "number": 92,
+   "drawn": true,
+   "status": "vacant",
+   "lokSabhaSeat": "punjab:3-11",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:93",
+   "state": "punjab",
+   "name": "Bathinda Rural",
+   "number": 93,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Amit Rattan Kotfatta",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-11",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:94",
+   "state": "punjab",
+   "name": "Talwandi Sabo",
+   "number": 94,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prof. Baljinder Kaur",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-11",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:95",
+   "state": "punjab",
+   "name": "Maur",
+   "number": 95,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sukhveer Singh Maiserkhana",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-11",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:96",
+   "state": "punjab",
+   "name": "Mansa",
+   "number": 96,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Vijay Singla",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-11",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:97",
+   "state": "punjab",
+   "name": "Sardulgarh",
+   "number": 97,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gurpreet Singh Banawali",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-11",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:98",
+   "state": "punjab",
+   "name": "Budhlada",
+   "number": 98,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Principal Budh Ram",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-11",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:99",
+   "state": "punjab",
+   "name": "Lehra",
+   "number": 99,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Barinder Kumar Goyal",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-12",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:100",
+   "state": "punjab",
+   "name": "Dirba",
+   "number": 100,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Harpal Singh Cheema",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-12",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:101",
+   "state": "punjab",
+   "name": "Sunam",
+   "number": 101,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Aman Arora",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-12",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:102",
+   "state": "punjab",
+   "name": "Bhadaur",
+   "number": 102,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Labh Singh Ugoke",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-12",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:103",
+   "state": "punjab",
+   "name": "Barnala",
+   "number": 103,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kuldeep Singh Dhillon Kala Dhillon",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "punjab:3-12",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:104",
+   "state": "punjab",
+   "name": "Mehal Kalan",
+   "number": 104,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kulwant Singh Pandori",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-12",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:105",
+   "state": "punjab",
+   "name": "Malerkotla",
+   "number": 105,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mohd. Jamil Ur Rahman",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-12",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:106",
+   "state": "punjab",
+   "name": "Amargarh",
+   "number": 106,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prof. Jaswant Singh Gajjan Majra",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-8",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:107",
+   "state": "punjab",
+   "name": "Dhuri",
+   "number": 107,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bhagwant Mann",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-12",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:108",
+   "state": "punjab",
+   "name": "Sangrur",
+   "number": 108,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Narinder Kaur Bharaj",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-12",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:109",
+   "state": "punjab",
+   "name": "Nabha",
+   "number": 109,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gurdev Singh Dev Maan",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-13",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:110",
+   "state": "punjab",
+   "name": "Patiala Rural",
+   "number": 110,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Balbir Singh",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-13",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:111",
+   "state": "punjab",
+   "name": "Rajpura",
+   "number": 111,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Neena Mittal",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-13",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:112",
+   "state": "punjab",
+   "name": "Dera Bassi",
+   "number": 112,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kuljit Singh Randhawa",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-13",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:113",
+   "state": "punjab",
+   "name": "Ghanaur",
+   "number": 113,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gurlal Singh",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-13",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:114",
+   "state": "punjab",
+   "name": "Sanour",
+   "number": 114,
+   "drawn": true,
+   "status": "vacant",
+   "lokSabhaSeat": "punjab:3-13",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:115",
+   "state": "punjab",
+   "name": "Patiala",
+   "number": 115,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ajit Pal Singh Kohli",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "punjab:3-13",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:116",
+   "state": "punjab",
+   "name": "Samana",
+   "number": 116,
+   "drawn": true,
+   "status": "vacant",
+   "lokSabhaSeat": "punjab:3-13",
+   "sourceId": "neva-pvs-16"
+  },
+  {
+   "id": "punjab:117",
+   "state": "punjab",
+   "name": "Shutrana",
+   "number": 117,
+   "drawn": true,
+   "status": "vacant",
+   "lokSabhaSeat": "punjab:3-13",
+   "sourceId": "neva-pvs-16"
+  }
+ ],
+ "lastVerified": "2026-12-23"
+}

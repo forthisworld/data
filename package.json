@@ -22,6 +22,7 @@
     "geo:ac": "node scripts/build-assembly.mjs",
     "data:karnataka-assembly": "node scripts/fetch-karnataka-assembly.mjs",
     "data:tamil-nadu-assembly": "node scripts/fetch-tamil-nadu-assembly.mjs",
+    "data:assemblies": "node scripts/fetch-assemblies.mjs",
     "data:elections": "node scripts/build-election-history.mjs",
     "data:activity": "node scripts/fetch-lok-sabha-activity.mjs",
     "data:finances": "node scripts/fetch-state-finances.mjs",

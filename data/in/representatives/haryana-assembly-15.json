@@ -1,0 +1,1371 @@
+{
+ "id": "haryana-assembly-15",
+ "house": "Haryana Legislative Assembly",
+ "state": "haryana",
+ "term": 15,
+ "asOf": "2026-12-23",
+ "sources": [
+  {
+   "id": "neva-hrla-15",
+   "title": "Haryana Legislative Assembly: members",
+   "publisher": "Haryana Legislative Assembly, on the National e-Vidhan Application (neva.gov.in)",
+   "type": "government_portal",
+   "url": "https://hrla.neva.gov.in/ContactDirectory/MenuContactDirec",
+   "retrievedAt": "2026-12-23",
+   "note": "A seat that the list leaves out, or marks vacant, is shown as vacant."
+  }
+ ],
+ "seats": [
+  {
+   "id": "haryana:1",
+   "state": "haryana",
+   "name": "Kalka",
+   "number": 1,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shakti Rani Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-1",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:2",
+   "state": "haryana",
+   "name": "Panchkula",
+   "number": 2,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chander Mohan",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-1",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:3",
+   "state": "haryana",
+   "name": "Naraingarh",
+   "number": 3,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shalley Chaudhary",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-1",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:4",
+   "state": "haryana",
+   "name": "Ambala Cantt",
+   "number": 4,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anil Vij",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-1",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:5",
+   "state": "haryana",
+   "name": "Ambala City",
+   "number": 5,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nirmal Singh Mohra",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-1",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:6",
+   "state": "haryana",
+   "name": "Mulana",
+   "number": 6,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pooja",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-1",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:7",
+   "state": "haryana",
+   "name": "Sadhaura",
+   "number": 7,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Renu Bala",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-1",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:8",
+   "state": "haryana",
+   "name": "Jagadhri",
+   "number": 8,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chaudhary Akram Khan",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-1",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:9",
+   "state": "haryana",
+   "name": "Yamunanagar",
+   "number": 9,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ghanshyam Dass",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-1",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:10",
+   "state": "haryana",
+   "name": "Radaur",
+   "number": 10,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shyam Singh Rana",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-2",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:11",
+   "state": "haryana",
+   "name": "Ladwa",
+   "number": 11,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nayab Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-2",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:12",
+   "state": "haryana",
+   "name": "Shahbad",
+   "number": 12,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ram Karan",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-2",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:13",
+   "state": "haryana",
+   "name": "Thanesar",
+   "number": 13,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ashok Kumar Arora",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-2",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:14",
+   "state": "haryana",
+   "name": "Pehowa",
+   "number": 14,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mandeep Chatha",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-2",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:15",
+   "state": "haryana",
+   "name": "Guhla",
+   "number": 15,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Devender Hans",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-2",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:16",
+   "state": "haryana",
+   "name": "Kalayat",
+   "number": 16,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vikas Saharan",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-2",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:17",
+   "state": "haryana",
+   "name": "Kaithal",
+   "number": 17,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Aditya Surjewala",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-2",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:18",
+   "state": "haryana",
+   "name": "Pundri",
+   "number": 18,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Satpal Jamba",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-2",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:19",
+   "state": "haryana",
+   "name": "Nilokheri",
+   "number": 19,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bhagwan Dass",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-5",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:20",
+   "state": "haryana",
+   "name": "Indri",
+   "number": 20,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ram Kumar Kashyap",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-5",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:21",
+   "state": "haryana",
+   "name": "Karnal",
+   "number": 21,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jagmohan Anand",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-5",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:22",
+   "state": "haryana",
+   "name": "Gharaunda",
+   "number": 22,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Harvinder Kalyan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-5",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:23",
+   "state": "haryana",
+   "name": "Assandh",
+   "number": 23,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Yoginder Singh Rana",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-5",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:24",
+   "state": "haryana",
+   "name": "Panipat Rural",
+   "number": 24,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mahipal Dhanda",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-5",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:25",
+   "state": "haryana",
+   "name": "Panipat City",
+   "number": 25,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Parmod Kumar Vij",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-5",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:26",
+   "state": "haryana",
+   "name": "Israna",
+   "number": 26,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Krishan Lal Panwar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-5",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:27",
+   "state": "haryana",
+   "name": "Samalkha",
+   "number": 27,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manmohan Bhadana",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-5",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:28",
+   "state": "haryana",
+   "name": "Ganaur",
+   "number": 28,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Devender Kadyan",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "haryana:6-6",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:29",
+   "state": "haryana",
+   "name": "Rai",
+   "number": 29,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Krishna Gahlawat",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-6",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:30",
+   "state": "haryana",
+   "name": "Kharkhauda",
+   "number": 30,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pawan Kharkhoda",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-6",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:31",
+   "state": "haryana",
+   "name": "Sonipat",
+   "number": 31,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nikhil Madaan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-6",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:32",
+   "state": "haryana",
+   "name": "Gohana",
+   "number": 32,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Arvind Kumar Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-6",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:33",
+   "state": "haryana",
+   "name": "Baroda",
+   "number": 33,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Induraj Singh Narwal",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-6",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:34",
+   "state": "haryana",
+   "name": "Julana",
+   "number": 34,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vinesh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-6",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:35",
+   "state": "haryana",
+   "name": "Safidon",
+   "number": 35,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ram Kumar Gautam",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-6",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:36",
+   "state": "haryana",
+   "name": "Jind",
+   "number": 36,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Krishan Lal Middha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-6",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:37",
+   "state": "haryana",
+   "name": "Uchana Kalan",
+   "number": 37,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Devender Chatar Bhuj Attri",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-4",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:38",
+   "state": "haryana",
+   "name": "Narwana",
+   "number": 38,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Krishan Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-3",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:39",
+   "state": "haryana",
+   "name": "Tohana",
+   "number": 39,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Paramvir Singh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-3",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:40",
+   "state": "haryana",
+   "name": "Fatehabad",
+   "number": 40,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Balwan Singh Doulatpuria",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-3",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:41",
+   "state": "haryana",
+   "name": "Ratia",
+   "number": 41,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jarnail Singh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-3",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:42",
+   "state": "haryana",
+   "name": "Kalanwali",
+   "number": 42,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shishpal Keharwala",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-3",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:43",
+   "state": "haryana",
+   "name": "Dabwali",
+   "number": 43,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Aditya Devilal",
+    "party": "Indian National Lok Dal",
+    "partyShort": "INLD"
+   },
+   "lokSabhaSeat": "haryana:6-3",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:44",
+   "state": "haryana",
+   "name": "Rania",
+   "number": 44,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Arjun Chautala",
+    "party": "Indian National Lok Dal",
+    "partyShort": "INLD"
+   },
+   "lokSabhaSeat": "haryana:6-3",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:45",
+   "state": "haryana",
+   "name": "Sirsa",
+   "number": 45,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gokul Setia",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-3",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:46",
+   "state": "haryana",
+   "name": "Ellenabad",
+   "number": 46,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bharat Singh Beniwal",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-3",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:47",
+   "state": "haryana",
+   "name": "Adampur",
+   "number": 47,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chander Parkash",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-4",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:48",
+   "state": "haryana",
+   "name": "Uklana",
+   "number": 48,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Naresh Selwal",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-4",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:49",
+   "state": "haryana",
+   "name": "Narnaund",
+   "number": 49,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jassi Petwar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-4",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:50",
+   "state": "haryana",
+   "name": "Hansi",
+   "number": 50,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vinod Bhayana",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-4",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:51",
+   "state": "haryana",
+   "name": "Barwala",
+   "number": 51,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ranbir Gangwa",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-4",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:52",
+   "state": "haryana",
+   "name": "Hisar",
+   "number": 52,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Savitri Jindal",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "haryana:6-4",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:53",
+   "state": "haryana",
+   "name": "Nalwa",
+   "number": 53,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Randhir Panihar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-4",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:54",
+   "state": "haryana",
+   "name": "Loharu",
+   "number": 54,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajbir Fartia",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-8",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:55",
+   "state": "haryana",
+   "name": "Badhra",
+   "number": 55,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Umed Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-8",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:56",
+   "state": "haryana",
+   "name": "Dadri",
+   "number": 56,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sunil Satpal Sangwan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-8",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:57",
+   "state": "haryana",
+   "name": "Bhiwani",
+   "number": 57,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ghanshyam Saraf",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-8",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:58",
+   "state": "haryana",
+   "name": "Tosham",
+   "number": 58,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shruti Choudhry",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-8",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:59",
+   "state": "haryana",
+   "name": "Bawani Khera",
+   "number": 59,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kapoor Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-4",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:60",
+   "state": "haryana",
+   "name": "Meham",
+   "number": 60,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Balram Dangi",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-7",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:61",
+   "state": "haryana",
+   "name": "Garhi Sampla-Kiloi",
+   "number": 61,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chaudhary Bhupinder Singh Hooda",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-7",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:62",
+   "state": "haryana",
+   "name": "Rohtak",
+   "number": 62,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bharat Bhushan Batra",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-7",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:63",
+   "state": "haryana",
+   "name": "Kalanaur",
+   "number": 63,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shakuntla Khatak",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-7",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:64",
+   "state": "haryana",
+   "name": "Bahadurgarh",
+   "number": 64,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajesh Joon",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "haryana:6-7",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:65",
+   "state": "haryana",
+   "name": "Badli",
+   "number": 65,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kuldeep Vats",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-7",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:66",
+   "state": "haryana",
+   "name": "Jhajjar",
+   "number": 66,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Geeta Bhukkal",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-7",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:67",
+   "state": "haryana",
+   "name": "Beri",
+   "number": 67,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Raghuvir Singh Kadian",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-7",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:68",
+   "state": "haryana",
+   "name": "Ateli",
+   "number": 68,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Arti Singh Rao",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-8",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:69",
+   "state": "haryana",
+   "name": "Mahendragarh",
+   "number": 69,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kanwar Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-8",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:70",
+   "state": "haryana",
+   "name": "Narnaul",
+   "number": 70,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Om Prakash Yadav",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-8",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:71",
+   "state": "haryana",
+   "name": "Nangal Chaudhry",
+   "number": 71,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manju Choudhary",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-8",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:72",
+   "state": "haryana",
+   "name": "Bawal",
+   "number": 72,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Krishan Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-9",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:73",
+   "state": "haryana",
+   "name": "Kosli",
+   "number": 73,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anil Yadav",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-7",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:74",
+   "state": "haryana",
+   "name": "Rewari",
+   "number": 74,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Laxman Singh Yadav",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-9",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:75",
+   "state": "haryana",
+   "name": "Pataudi",
+   "number": 75,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bimla Chaudhary",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-9",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:76",
+   "state": "haryana",
+   "name": "Badshahpur",
+   "number": 76,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rao Narbir Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-9",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:77",
+   "state": "haryana",
+   "name": "Gurgaon",
+   "number": 77,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mukesh Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-9",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:78",
+   "state": "haryana",
+   "name": "Sohna",
+   "number": 78,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tejpal Tanwar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-9",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:79",
+   "state": "haryana",
+   "name": "Nuh",
+   "number": 79,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ch. Aftab Ahmed",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-9",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:80",
+   "state": "haryana",
+   "name": "Ferozepur Jhirka",
+   "number": 80,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ch. Mamman Khan",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-9",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:81",
+   "state": "haryana",
+   "name": "Punahana",
+   "number": 81,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mohd. Ilyas",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-9",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:82",
+   "state": "haryana",
+   "name": "Hathin",
+   "number": 82,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mohd. Israil",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-10",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:83",
+   "state": "haryana",
+   "name": "Hodal",
+   "number": 83,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Harinder Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-10",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:84",
+   "state": "haryana",
+   "name": "Palwal",
+   "number": 84,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gaurav Gautam",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-10",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:85",
+   "state": "haryana",
+   "name": "Prithla",
+   "number": 85,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Raghubir Tewatia",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "haryana:6-10",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:86",
+   "state": "haryana",
+   "name": "Faridabad NIT",
+   "number": 86,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Satish Kumar Phagna",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-10",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:87",
+   "state": "haryana",
+   "name": "Badkhal",
+   "number": 87,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dhanesh Adlakha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-10",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:88",
+   "state": "haryana",
+   "name": "Ballabgarh",
+   "number": 88,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mool Chand Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-10",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:89",
+   "state": "haryana",
+   "name": "Faridabad",
+   "number": 89,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vipul Goel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-10",
+   "sourceId": "neva-hrla-15"
+  },
+  {
+   "id": "haryana:90",
+   "state": "haryana",
+   "name": "Tigaon",
+   "number": 90,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajesh Nagar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "haryana:6-10",
+   "sourceId": "neva-hrla-15"
+  }
+ ],
+ "lastVerified": "2026-12-23"
+}

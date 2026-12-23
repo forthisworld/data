@@ -1,0 +1,1231 @@
+{
+ "id": "jharkhand-assembly-6",
+ "house": "Jharkhand Legislative Assembly",
+ "state": "jharkhand",
+ "term": 6,
+ "asOf": "2026-12-23",
+ "sources": [
+  {
+   "id": "neva-jhla-6",
+   "title": "Jharkhand Legislative Assembly: members",
+   "publisher": "Jharkhand Legislative Assembly, on the National e-Vidhan Application (neva.gov.in)",
+   "type": "government_portal",
+   "url": "https://jhla.neva.gov.in/ContactDirectory/MenuContactDirec",
+   "retrievedAt": "2026-12-23",
+   "note": "A seat that the list leaves out, or marks vacant, is shown as vacant."
+  }
+ ],
+ "seats": [
+  {
+   "id": "jharkhand:1",
+   "state": "jharkhand",
+   "name": "Rajmahal",
+   "number": 1,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mohd. Tajuddin",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-1",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:2",
+   "state": "jharkhand",
+   "name": "Borio",
+   "number": 2,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dhananjay Soren",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-1",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:3",
+   "state": "jharkhand",
+   "name": "Barhait",
+   "number": 3,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Hemant Soren",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-1",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:4",
+   "state": "jharkhand",
+   "name": "Litipara",
+   "number": 4,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Hemlal Murmu",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-1",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:5",
+   "state": "jharkhand",
+   "name": "Pakur",
+   "number": 5,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nisat Alam",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "jharkhand:20-1",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:6",
+   "state": "jharkhand",
+   "name": "Maheshpur",
+   "number": 6,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prof. Stephen Marandi",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-1",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:7",
+   "state": "jharkhand",
+   "name": "Sikaripara",
+   "number": 7,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Alok Kumar Soren",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-2",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:8",
+   "state": "jharkhand",
+   "name": "Nala",
+   "number": 8,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rabindra Nath Mahato",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-2",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:9",
+   "state": "jharkhand",
+   "name": "Jamtara",
+   "number": 9,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Irfan Ansari",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "jharkhand:20-2",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:10",
+   "state": "jharkhand",
+   "name": "Dumka",
+   "number": 10,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Basant Soren",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-2",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:11",
+   "state": "jharkhand",
+   "name": "Jama",
+   "number": 11,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Lois Marandi",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-2",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:12",
+   "state": "jharkhand",
+   "name": "Jarmundi",
+   "number": 12,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Devendra Kunwar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "jharkhand:20-3",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:13",
+   "state": "jharkhand",
+   "name": "Madhupur",
+   "number": 13,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Hafizul Hasan",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-3",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:14",
+   "state": "jharkhand",
+   "name": "Sarath",
+   "number": 14,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Uday Shankar Singh",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-2",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:15",
+   "state": "jharkhand",
+   "name": "Deoghar",
+   "number": 15,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Suresh Paswan",
+    "party": "Rashtriya Janata Dal",
+    "partyShort": "RJD"
+   },
+   "lokSabhaSeat": "jharkhand:20-3",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:16",
+   "state": "jharkhand",
+   "name": "Poreyahat",
+   "number": 16,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pradeep Yadav",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "jharkhand:20-3",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:17",
+   "state": "jharkhand",
+   "name": "Godda",
+   "number": 17,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjay Prasad Yadav",
+    "party": "Rashtriya Janata Dal",
+    "partyShort": "RJD"
+   },
+   "lokSabhaSeat": "jharkhand:20-3",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:18",
+   "state": "jharkhand",
+   "name": "Mahagama",
+   "number": 18,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Deepika Pandey Singh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "jharkhand:20-3",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:19",
+   "state": "jharkhand",
+   "name": "Kodarma",
+   "number": 19,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Neera Yadav",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "jharkhand:20-5",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:20",
+   "state": "jharkhand",
+   "name": "Barkatha",
+   "number": 20,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Amit Kumar Yadav",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "jharkhand:20-5",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:21",
+   "state": "jharkhand",
+   "name": "Barhi",
+   "number": 21,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manoj Kumar Yadav",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "jharkhand:20-14",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:22",
+   "state": "jharkhand",
+   "name": "Barkagaon",
+   "number": 22,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Roshan Lal Choudhary",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "jharkhand:20-14",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:23",
+   "state": "jharkhand",
+   "name": "Ramgarh",
+   "number": 23,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mamta Devi",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "jharkhand:20-14",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:24",
+   "state": "jharkhand",
+   "name": "Mandu",
+   "number": 24,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nirmal Mahato",
+    "party": "AJSU Party",
+    "partyShort": "AJSU"
+   },
+   "lokSabhaSeat": "jharkhand:20-14",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:25",
+   "state": "jharkhand",
+   "name": "Hazaribagh",
+   "number": 25,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pradip Prasad",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "jharkhand:20-14",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:26",
+   "state": "jharkhand",
+   "name": "Simaria",
+   "number": 26,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kumar Ujjwal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "jharkhand:20-4",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:27",
+   "state": "jharkhand",
+   "name": "Chatra",
+   "number": 27,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Janardan Paswan",
+    "party": "Lok Jan Shakti Party (Ram Vilas)",
+    "partyShort": "LJSP(RV)"
+   },
+   "lokSabhaSeat": "jharkhand:20-4",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:28",
+   "state": "jharkhand",
+   "name": "Dhanwar",
+   "number": 28,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Babulal Marandi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "jharkhand:20-5",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:29",
+   "state": "jharkhand",
+   "name": "Bagodar",
+   "number": 29,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nagendra Mahto",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "jharkhand:20-5",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:30",
+   "state": "jharkhand",
+   "name": "Jamua",
+   "number": 30,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manju Kumari",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "jharkhand:20-5",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:31",
+   "state": "jharkhand",
+   "name": "Gandey",
+   "number": 31,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kalpana Murmu Soren",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-5",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:32",
+   "state": "jharkhand",
+   "name": "Giridih",
+   "number": 32,
+   "drawn": true,
+   "status": "vacant",
+   "lokSabhaSeat": "jharkhand:20-6",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:33",
+   "state": "jharkhand",
+   "name": "Dumri",
+   "number": 33,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jairam Kumar Mahato",
+    "party": "Jharkhand Loktantrik Krantikari Morcha",
+    "partyShort": "JLKM"
+   },
+   "lokSabhaSeat": "jharkhand:20-6",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:34",
+   "state": "jharkhand",
+   "name": "Gomia",
+   "number": 34,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Yogendra Prasad",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-6",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:35",
+   "state": "jharkhand",
+   "name": "Bermo",
+   "number": 35,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kumar Jaymangal",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "jharkhand:20-6",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:36",
+   "state": "jharkhand",
+   "name": "Bokaro",
+   "number": 36,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shwettaa Singh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "jharkhand:20-7",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:37",
+   "state": "jharkhand",
+   "name": "Chandankiyari",
+   "number": 37,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Umakant Rajak",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-7",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:38",
+   "state": "jharkhand",
+   "name": "Sindri",
+   "number": 38,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chandradev Mahto",
+    "party": "Communist Party of India (Marxist-Leninist) Liberation",
+    "partyShort": "CPI(ML)(L)"
+   },
+   "lokSabhaSeat": "jharkhand:20-7",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:39",
+   "state": "jharkhand",
+   "name": "Nirsa",
+   "number": 39,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Arup Chaterjee",
+    "party": "Communist Party of India (Marxist-Leninist) Liberation",
+    "partyShort": "CPI(ML)(L)"
+   },
+   "lokSabhaSeat": "jharkhand:20-7",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:40",
+   "state": "jharkhand",
+   "name": "Dhanbad",
+   "number": 40,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Raj Sinha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "jharkhand:20-7",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:41",
+   "state": "jharkhand",
+   "name": "Jharia",
+   "number": 41,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ragini Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "jharkhand:20-7",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:42",
+   "state": "jharkhand",
+   "name": "Tundi",
+   "number": 42,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mathura Prasad Mahto",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-6",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:43",
+   "state": "jharkhand",
+   "name": "Baghmara",
+   "number": 43,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shatrudhan Mahto",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "jharkhand:20-6",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:44",
+   "state": "jharkhand",
+   "name": "Baharagora",
+   "number": 44,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Samir Kumar Mohanty",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-9",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:45",
+   "state": "jharkhand",
+   "name": "Ghatsila",
+   "number": 45,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Somesh Chandra Soren",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-9",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:46",
+   "state": "jharkhand",
+   "name": "Potka",
+   "number": 46,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjiv Sardar",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-9",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:47",
+   "state": "jharkhand",
+   "name": "Jugsalai",
+   "number": 47,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mangal Kalindi",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-9",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:48",
+   "state": "jharkhand",
+   "name": "Jamshedpur (East)",
+   "number": 48,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Purnima Sahu",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "jharkhand:20-9",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:49",
+   "state": "jharkhand",
+   "name": "Jamshedpur (West)",
+   "number": 49,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Saryu Roy",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "jharkhand:20-9",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:50",
+   "state": "jharkhand",
+   "name": "Ichagarh",
+   "number": 50,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sabita Mahato",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-8",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:51",
+   "state": "jharkhand",
+   "name": "Seraikella",
+   "number": 51,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Champai Soren",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "jharkhand:20-10",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:52",
+   "state": "jharkhand",
+   "name": "Chaibasa",
+   "number": 52,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Deepak Birua",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-10",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:53",
+   "state": "jharkhand",
+   "name": "Majhgaon",
+   "number": 53,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Niral Purty",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-10",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:54",
+   "state": "jharkhand",
+   "name": "Jaganathpur",
+   "number": 54,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sona Ram Sinku",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "jharkhand:20-10",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:55",
+   "state": "jharkhand",
+   "name": "Manoharpur",
+   "number": 55,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jagat Majhi",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-10",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:56",
+   "state": "jharkhand",
+   "name": "Chakradharpur",
+   "number": 56,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sukhram Oraon",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-10",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:57",
+   "state": "jharkhand",
+   "name": "Kharsawan",
+   "number": 57,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dashrath Gagrai",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-11",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:58",
+   "state": "jharkhand",
+   "name": "Tamar",
+   "number": 58,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vikas Kumar Munda",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-11",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:59",
+   "state": "jharkhand",
+   "name": "Torpa",
+   "number": 59,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sudeep Gudiya",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-11",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:60",
+   "state": "jharkhand",
+   "name": "Khunti",
+   "number": 60,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ram Surya Munda",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-11",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:61",
+   "state": "jharkhand",
+   "name": "Silli",
+   "number": 61,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Amit Kumar",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-8",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:62",
+   "state": "jharkhand",
+   "name": "Khijri",
+   "number": 62,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajesh Kachhap",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "jharkhand:20-8",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:63",
+   "state": "jharkhand",
+   "name": "Ranchi",
+   "number": 63,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chandrashwar Prasad Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "jharkhand:20-8",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:64",
+   "state": "jharkhand",
+   "name": "Hatia",
+   "number": 64,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Navin Jaiswal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "jharkhand:20-8",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:65",
+   "state": "jharkhand",
+   "name": "Kanke",
+   "number": 65,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Suresh Kumar Baitha",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "jharkhand:20-8",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:66",
+   "state": "jharkhand",
+   "name": "Mandar",
+   "number": 66,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shilpi Neha Tirkey",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "jharkhand:20-12",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:67",
+   "state": "jharkhand",
+   "name": "Sisai",
+   "number": 67,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jiga Susaran Horo",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-12",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:68",
+   "state": "jharkhand",
+   "name": "Gumla",
+   "number": 68,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bhushan Tirkey",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-12",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:69",
+   "state": "jharkhand",
+   "name": "Bishunpur",
+   "number": 69,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chamara Linda",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-12",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:70",
+   "state": "jharkhand",
+   "name": "Simdega",
+   "number": 70,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bhushan Bara",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "jharkhand:20-11",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:71",
+   "state": "jharkhand",
+   "name": "Kolebira",
+   "number": 71,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Naman Bixal Kongari",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "jharkhand:20-11",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:72",
+   "state": "jharkhand",
+   "name": "Lohardaga",
+   "number": 72,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rameshwar Oraon",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "jharkhand:20-12",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:73",
+   "state": "jharkhand",
+   "name": "Manika",
+   "number": 73,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramchandra Singh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "jharkhand:20-4",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:74",
+   "state": "jharkhand",
+   "name": "Latehar",
+   "number": 74,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prakash Ram",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "jharkhand:20-4",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:75",
+   "state": "jharkhand",
+   "name": "Panki",
+   "number": 75,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Kushwaha Shashi Bhushan Mehta",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "jharkhand:20-4",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:76",
+   "state": "jharkhand",
+   "name": "Daltonganj",
+   "number": 76,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Alok Kumar Chourasiya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "jharkhand:20-13",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:77",
+   "state": "jharkhand",
+   "name": "Bishrampur",
+   "number": 77,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Naresh Prasad Singh",
+    "party": "Rashtriya Janata Dal",
+    "partyShort": "RJD"
+   },
+   "lokSabhaSeat": "jharkhand:20-13",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:78",
+   "state": "jharkhand",
+   "name": "Chhatarpur",
+   "number": 78,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Radha Krishan Kishor",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "jharkhand:20-13",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:79",
+   "state": "jharkhand",
+   "name": "Hussainabad",
+   "number": 79,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjay Kumar Singh Yadav",
+    "party": "Rashtriya Janata Dal",
+    "partyShort": "RJD"
+   },
+   "lokSabhaSeat": "jharkhand:20-13",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:80",
+   "state": "jharkhand",
+   "name": "Garhwa",
+   "number": 80,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Satyendra Nath Tiwari",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "jharkhand:20-13",
+   "sourceId": "neva-jhla-6"
+  },
+  {
+   "id": "jharkhand:81",
+   "state": "jharkhand",
+   "name": "Bhawanathpur",
+   "number": 81,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anant Pratap Deo",
+    "party": "Jharkhand Mukti Morcha",
+    "partyShort": "JMM"
+   },
+   "lokSabhaSeat": "jharkhand:20-13",
+   "sourceId": "neva-jhla-6"
+  }
+ ],
+ "lastVerified": "2026-12-23"
+}

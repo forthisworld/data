@@ -602,7 +602,8 @@ export interface LegislatureSeat {
     /** As the house lists it, e.g. "Un-attached member". */
     note?: string;
   };
-  vacatedBy?: { name: string; reason: string; date?: string };
+  /** `sourceId`: where it was read, when the house's own list does not say so yet. */
+  vacatedBy?: { name: string; reason: string; date?: string; sourceId?: string };
   /** Assembly seats: the Lok Sabha seat it lies in (a pc.geojson key). */
   lokSabhaSeat?: string;
   sourceId: string;

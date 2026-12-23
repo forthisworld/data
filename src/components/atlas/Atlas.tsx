@@ -506,8 +506,8 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
             map.addSource('india', { type: 'geojson', data: india });
             map.addSource('routes', { type: 'geojson', data: routes });
 
-            // States with something on record get a light tint.
-            const withData = new Set(Object.values(regions).filter(r => r.tollRoads.length || r.people.length).map(r => r.slug));
+            // States with a toll road on record get a light tint. (Members are on record nearly everywhere, so they do not count.)
+            const withData = new Set(Object.values(regions).filter(r => r.tollRoads.length).map(r => r.slug));
             for (const r of routesRef.current.values()) r.states.forEach(s => withData.add(s));
             for (const slug of withData) map.setFeatureState({ source: 'states', id: slug }, { data: true });
 
@@ -989,7 +989,7 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
                 <div className="absolute bottom-4 left-4 z-10 space-y-1.5 rounded-xl border border-ftw-line bg-ftw-surface/95 px-3 py-2.5 text-xs text-ftw-muted shadow-sm backdrop-blur">
                     <p className="flex items-center gap-2"><span className="h-1 w-6 rounded-full bg-ftw-tolled" />Tolled road</p>
                     <p className="flex items-center gap-2"><span className="h-1 w-6 rounded-full bg-ftw-free" />Toll-free road</p>
-                    <p className="flex items-center gap-2"><span className="h-3 w-6 rounded-sm border border-ftw-accent/40 bg-ftw-accent/10" />State with records</p>
+                    <p className="flex items-center gap-2"><span className="h-3 w-6 rounded-sm border border-ftw-accent/40 bg-ftw-accent/10" />State with a toll road on record</p>
                 </div>
             )}
 

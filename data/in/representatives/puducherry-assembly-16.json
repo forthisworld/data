@@ -1,0 +1,471 @@
+{
+ "id": "puducherry-assembly-16",
+ "house": "Puducherry Legislative Assembly",
+ "state": "puducherry",
+ "term": 16,
+ "asOf": "2026-12-23",
+ "sources": [
+  {
+   "id": "neva-puddu-16",
+   "title": "Puducherry Legislative Assembly: members",
+   "publisher": "Puducherry Legislative Assembly, on the National e-Vidhan Application (neva.gov.in)",
+   "type": "government_portal",
+   "url": "https://puddu.neva.gov.in/ContactDirectory/MenuContactDirec",
+   "retrievedAt": "2026-12-23",
+   "note": "A seat that the list leaves out, or marks vacant, is shown as vacant."
+  }
+ ],
+ "seats": [
+  {
+   "id": "puducherry:1",
+   "state": "puducherry",
+   "name": "Mannadipet",
+   "number": 1,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "A. Namassivayam",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "puducherry:34-1",
+   "sourceId": "neva-puddu-16"
+  },
+  {
+   "id": "puducherry:2",
+   "state": "puducherry",
+   "name": "Thirubhuvanai",
+   "number": 2,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "AK. Sai J Saravanan Kumar",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "puducherry:34-1",
+   "sourceId": "neva-puddu-16"
+  },
+  {
+   "id": "puducherry:3",
+   "state": "puducherry",
+   "name": "Oussudu",
+   "number": 3,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P. Karthikeyan",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "puducherry:34-1",
+   "sourceId": "neva-puddu-16"
+  },
+  {
+   "id": "puducherry:4",
+   "state": "puducherry",
+   "name": "Mangalam",
+   "number": 4,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "N. Rangasamy",
+    "party": "All India N.R. Congress",
+    "partyShort": "AINRC"
+   },
+   "lokSabhaSeat": "puducherry:34-1",
+   "sourceId": "neva-puddu-16"
+  },
+  {
+   "id": "puducherry:5",
+   "state": "puducherry",
+   "name": "Villianur",
+   "number": 5,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "B. Ravicoumar",
+    "party": "All India N.R. Congress",
+    "partyShort": "AINRC"
+   },
+   "lokSabhaSeat": "puducherry:34-1",
+   "sourceId": "neva-puddu-16"
+  },
+  {
+   "id": "puducherry:6",
+   "state": "puducherry",
+   "name": "Ozhukarai",
+   "number": 6,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Narayanasamy alias Nithyanandam",
+    "party": "All India N.R. Congress",
+    "partyShort": "AINRC"
+   },
+   "lokSabhaSeat": "puducherry:34-1",
+   "sourceId": "neva-puddu-16"
+  },
+  {
+   "id": "puducherry:7",
+   "state": "puducherry",
+   "name": "Kadirgamam",
+   "number": 7,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S.S. Azhagu alias Azhaganantham",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "puducherry:34-1",
+   "sourceId": "neva-puddu-16"
+  },
+  {
+   "id": "puducherry:8",
+   "state": "puducherry",
+   "name": "Indira Nagar",
+   "number": 8,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P.V. Aroumougame alias AKD",
+    "party": "All India N.R. Congress",
+    "partyShort": "AINRC"
+   },
+   "lokSabhaSeat": "puducherry:34-1",
+   "sourceId": "neva-puddu-16"
+  },
+  {
+   "id": "puducherry:9",
+   "state": "puducherry",
+   "name": "Thattanchavady",
+   "number": 9,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ashok Anand",
+    "party": "All India N.R. Congress",
+    "partyShort": "AINRC"
+   },
+   "lokSabhaSeat": "puducherry:34-1",
+   "sourceId": "neva-puddu-16"
+  },
+  {
+   "id": "puducherry:10",
+   "state": "puducherry",
+   "name": "Kamaraj Nagar",
+   "number": 10,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jose Charles Martin",
+    "party": "Latchiya Jananayaka Katchi",
+    "partyShort": "LJK"
+   },
+   "lokSabhaSeat": "puducherry:34-1",
+   "sourceId": "neva-puddu-16"
+  },
+  {
+   "id": "puducherry:11",
+   "state": "puducherry",
+   "name": "Lawspet",
+   "number": 11,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "V.P. Sivakolundhu",
+    "party": "All India N.R. Congress",
+    "partyShort": "AINRC"
+   },
+   "lokSabhaSeat": "puducherry:34-1",
+   "sourceId": "neva-puddu-16"
+  },
+  {
+   "id": "puducherry:12",
+   "state": "puducherry",
+   "name": "Kalapet",
+   "number": 12,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Senthil alias Ramesh",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "puducherry:34-1",
+   "sourceId": "neva-puddu-16"
+  },
+  {
+   "id": "puducherry:13",
+   "state": "puducherry",
+   "name": "Muthialpet",
+   "number": 13,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vaiyapuri Manikandan",
+    "party": "All India N.R. Congress",
+    "partyShort": "AINRC"
+   },
+   "lokSabhaSeat": "puducherry:34-1",
+   "sourceId": "neva-puddu-16"
+  },
+  {
+   "id": "puducherry:14",
+   "state": "puducherry",
+   "name": "Raj Bhavan",
+   "number": 14,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vignesh Kannan",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "puducherry:34-1",
+   "sourceId": "neva-puddu-16"
+  },
+  {
+   "id": "puducherry:15",
+   "state": "puducherry",
+   "name": "Oupalam",
+   "number": 15,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "A. Anbalagan",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "puducherry:34-1",
+   "sourceId": "neva-puddu-16"
+  },
+  {
+   "id": "puducherry:16",
+   "state": "puducherry",
+   "name": "Orleampeth",
+   "number": 16,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "G. Nehru alias Couppoussamy",
+    "party": "Neyam Makkal Kazhagam",
+    "partyShort": "NMK"
+   },
+   "lokSabhaSeat": "puducherry:34-1",
+   "sourceId": "neva-puddu-16"
+  },
+  {
+   "id": "puducherry:17",
+   "state": "puducherry",
+   "name": "Nellithope",
+   "number": 17,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "V. Cartigueyane",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "puducherry:34-1",
+   "sourceId": "neva-puddu-16"
+  },
+  {
+   "id": "puducherry:18",
+   "state": "puducherry",
+   "name": "Mudaliarpet",
+   "number": 18,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "A. Johnkumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "puducherry:34-1",
+   "sourceId": "neva-puddu-16"
+  },
+  {
+   "id": "puducherry:19",
+   "state": "puducherry",
+   "name": "Ariankuppam",
+   "number": 19,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "C. Aiyappan alias Mouttayappan",
+    "party": "All India N.R. Congress",
+    "partyShort": "AINRC"
+   },
+   "lokSabhaSeat": "puducherry:34-1",
+   "sourceId": "neva-puddu-16"
+  },
+  {
+   "id": "puducherry:20",
+   "state": "puducherry",
+   "name": "Manavely",
+   "number": 20,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "B. Ramu",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "puducherry:34-1",
+   "sourceId": "neva-puddu-16"
+  },
+  {
+   "id": "puducherry:21",
+   "state": "puducherry",
+   "name": "Embalam",
+   "number": 21,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "E. Mohandoss",
+    "party": "All India N.R. Congress",
+    "partyShort": "AINRC"
+   },
+   "lokSabhaSeat": "puducherry:34-1",
+   "sourceId": "neva-puddu-16"
+  },
+  {
+   "id": "puducherry:22",
+   "state": "puducherry",
+   "name": "Nettapakkam",
+   "number": 22,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P. Rajavelu",
+    "party": "All India N.R. Congress",
+    "partyShort": "AINRC"
+   },
+   "lokSabhaSeat": "puducherry:34-1",
+   "sourceId": "neva-puddu-16"
+  },
+  {
+   "id": "puducherry:23",
+   "state": "puducherry",
+   "name": "Bahour",
+   "number": 23,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "R. Senthil Kumar",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "puducherry:34-1",
+   "sourceId": "neva-puddu-16"
+  },
+  {
+   "id": "puducherry:24",
+   "state": "puducherry",
+   "name": "Nedungadu",
+   "number": 24,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. V. Vigneswaran",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "puducherry:34-1",
+   "sourceId": "neva-puddu-16"
+  },
+  {
+   "id": "puducherry:25",
+   "state": "puducherry",
+   "name": "Thirunallar",
+   "number": 25,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "G.N.S. Rajasekaran",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "puducherry:34-1",
+   "sourceId": "neva-puddu-16"
+  },
+  {
+   "id": "puducherry:26",
+   "state": "puducherry",
+   "name": "Karaikal North",
+   "number": 26,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P.R.N. Thirumurugan",
+    "party": "All India N.R. Congress",
+    "partyShort": "AINRC"
+   },
+   "lokSabhaSeat": "puducherry:34-1",
+   "sourceId": "neva-puddu-16"
+  },
+  {
+   "id": "puducherry:27",
+   "state": "puducherry",
+   "name": "Karaikal South",
+   "number": 27,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "A.M.H. Nazeem",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "puducherry:34-1",
+   "sourceId": "neva-puddu-16"
+  },
+  {
+   "id": "puducherry:28",
+   "state": "puducherry",
+   "name": "Neravy-T.R Pattinam",
+   "number": 28,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tksm Meenatchisundaram",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "puducherry:34-1",
+   "sourceId": "neva-puddu-16"
+  },
+  {
+   "id": "puducherry:29",
+   "state": "puducherry",
+   "name": "Mahe",
+   "number": 29,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "T. Ashok Kumar",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "puducherry:34-1",
+   "sourceId": "neva-puddu-16"
+  },
+  {
+   "id": "puducherry:30",
+   "state": "puducherry",
+   "name": "Yanam",
+   "number": 30,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Malladi Krishna Rao",
+    "party": "All India N.R. Congress",
+    "partyShort": "AINRC"
+   },
+   "lokSabhaSeat": "puducherry:34-1",
+   "sourceId": "neva-puddu-16"
+  }
+ ],
+ "lastVerified": "2026-12-23"
+}

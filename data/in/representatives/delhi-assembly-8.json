@@ -1,0 +1,1071 @@
+{
+ "id": "delhi-assembly-8",
+ "house": "Delhi Legislative Assembly",
+ "state": "delhi",
+ "term": 8,
+ "asOf": "2026-12-23",
+ "sources": [
+  {
+   "id": "neva-dla-8",
+   "title": "Delhi Legislative Assembly: members",
+   "publisher": "Delhi Legislative Assembly, on the National e-Vidhan Application (neva.gov.in)",
+   "type": "government_portal",
+   "url": "https://dla.neva.gov.in/ContactDirectory/MenuContactDirec",
+   "retrievedAt": "2026-12-23",
+   "note": "A seat that the list leaves out, or marks vacant, is shown as vacant."
+  }
+ ],
+ "seats": [
+  {
+   "id": "delhi:1",
+   "state": "delhi",
+   "name": "Narela",
+   "number": 1,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Raj Karan Khatri",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-5",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:2",
+   "state": "delhi",
+   "name": "Burari",
+   "number": 2,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjeev Jha",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "delhi:7-2",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:3",
+   "state": "delhi",
+   "name": "Timarpur",
+   "number": 3,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Surya Prakash Khatri",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-2",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:4",
+   "state": "delhi",
+   "name": "Adarsh Nagar",
+   "number": 4,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Raj Kumar Bhatia",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-1",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:5",
+   "state": "delhi",
+   "name": "Badli",
+   "number": 5,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Aahir Deepak Chaudharyy",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-5",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:6",
+   "state": "delhi",
+   "name": "Rithala",
+   "number": 6,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kulwant Rana",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-5",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:7",
+   "state": "delhi",
+   "name": "Bawana",
+   "number": 7,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ravinder Indraj Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-5",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:8",
+   "state": "delhi",
+   "name": "Mundka",
+   "number": 8,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gajender Drall",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-5",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:9",
+   "state": "delhi",
+   "name": "Kirari",
+   "number": 9,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anil Jha",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "delhi:7-5",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:10",
+   "state": "delhi",
+   "name": "Sultan Pur Majra",
+   "number": 10,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mukesh Kumar Ahlawat",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "delhi:7-5",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:11",
+   "state": "delhi",
+   "name": "Nangloi Jat",
+   "number": 11,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manoj Kumar Shokeen",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-5",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:12",
+   "state": "delhi",
+   "name": "Mangol Puri",
+   "number": 12,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Raj Kumar Chauhan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-5",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:13",
+   "state": "delhi",
+   "name": "Rohini",
+   "number": 13,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vijender Gupta",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-5",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:14",
+   "state": "delhi",
+   "name": "Shalimar Bagh",
+   "number": 14,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rekha Gupta",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-1",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:15",
+   "state": "delhi",
+   "name": "Shakur Basti",
+   "number": 15,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Karnail Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-1",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:16",
+   "state": "delhi",
+   "name": "Tri Nagar",
+   "number": 16,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tilak Ram Gupta",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-1",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:17",
+   "state": "delhi",
+   "name": "Wazirpur",
+   "number": 17,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Poonam Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-1",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:18",
+   "state": "delhi",
+   "name": "Model Town",
+   "number": 18,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ashok Goel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-1",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:19",
+   "state": "delhi",
+   "name": "Sadar Bazar",
+   "number": 19,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Som Dutt",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "delhi:7-1",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:20",
+   "state": "delhi",
+   "name": "Chandni Chowk",
+   "number": 20,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Punardeep Singh Sawhney",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "delhi:7-1",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:21",
+   "state": "delhi",
+   "name": "Matia Mahal",
+   "number": 21,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Aaley Mohammed Iqbal",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "delhi:7-1",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:22",
+   "state": "delhi",
+   "name": "Ballimaran",
+   "number": 22,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Imran Hussain",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "delhi:7-1",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:23",
+   "state": "delhi",
+   "name": "Karol Bagh",
+   "number": 23,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vishesh Ravi",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "delhi:7-4",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:24",
+   "state": "delhi",
+   "name": "Patel Nagar",
+   "number": 24,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pravesh Ratn",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "delhi:7-4",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:25",
+   "state": "delhi",
+   "name": "Moti Nagar",
+   "number": 25,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Harish Khurana",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-4",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:26",
+   "state": "delhi",
+   "name": "Madipur",
+   "number": 26,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kailash Gangwal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-6",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:27",
+   "state": "delhi",
+   "name": "Rajouri Garden",
+   "number": 27,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manjinder Singh Sirsa",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-6",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:28",
+   "state": "delhi",
+   "name": "Hari Nagar",
+   "number": 28,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shyam Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-6",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:29",
+   "state": "delhi",
+   "name": "Tilak Nagar",
+   "number": 29,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jarnail Singh",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "delhi:7-6",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:30",
+   "state": "delhi",
+   "name": "Janakpuri",
+   "number": 30,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ashish Sood",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-6",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:31",
+   "state": "delhi",
+   "name": "Vikaspuri",
+   "number": 31,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Pankaj Kumar Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-6",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:32",
+   "state": "delhi",
+   "name": "Uttam Nagar",
+   "number": 32,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pawan Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-6",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:33",
+   "state": "delhi",
+   "name": "Dwarka",
+   "number": 33,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Parduymn Singh Rajput",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-6",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:34",
+   "state": "delhi",
+   "name": "Matiala",
+   "number": 34,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sandeep Sehrawat",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-6",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:35",
+   "state": "delhi",
+   "name": "Najafgarh",
+   "number": 35,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Neelam Pahalwan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-6",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:36",
+   "state": "delhi",
+   "name": "Bijwasan",
+   "number": 36,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kailash Gahlot",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-7",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:37",
+   "state": "delhi",
+   "name": "Palam",
+   "number": 37,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kuldeep Solanki",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-7",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:38",
+   "state": "delhi",
+   "name": "Delhi Cantt",
+   "number": 38,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Virender Singh Kadian",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "delhi:7-4",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:39",
+   "state": "delhi",
+   "name": "Rajinder Nagar",
+   "number": 39,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Umang Bajaj",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-4",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:40",
+   "state": "delhi",
+   "name": "New Delhi",
+   "number": 40,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Parvesh Sahib Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-4",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:41",
+   "state": "delhi",
+   "name": "Jangpura",
+   "number": 41,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tarvinder Singh Marwah",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-3",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:42",
+   "state": "delhi",
+   "name": "Kasturba Nagar",
+   "number": 42,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Neeraj Basoya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-4",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:43",
+   "state": "delhi",
+   "name": "Malviya Nagar",
+   "number": 43,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Satish Upadhyay",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-4",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:44",
+   "state": "delhi",
+   "name": "R K Puram",
+   "number": 44,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anil Kumar Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-4",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:45",
+   "state": "delhi",
+   "name": "Mehrauli",
+   "number": 45,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gajender Singh Yadav",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-7",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:46",
+   "state": "delhi",
+   "name": "Chhatarpur",
+   "number": 46,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kartar Singh Tanwar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-7",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:47",
+   "state": "delhi",
+   "name": "Deoli",
+   "number": 47,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prem Chauhan",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "delhi:7-7",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:48",
+   "state": "delhi",
+   "name": "Ambedkar Nagar",
+   "number": 48,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Ajay Dutt",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "delhi:7-7",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:49",
+   "state": "delhi",
+   "name": "Sangam Vihar",
+   "number": 49,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chandan Kumar Choudhary",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-7",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:50",
+   "state": "delhi",
+   "name": "Greater Kailash",
+   "number": 50,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shikha Roy",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-4",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:51",
+   "state": "delhi",
+   "name": "Kalkaji",
+   "number": 51,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Atishi",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "delhi:7-7",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:52",
+   "state": "delhi",
+   "name": "Tughlakabad",
+   "number": 52,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sahi Ram",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "delhi:7-7",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:53",
+   "state": "delhi",
+   "name": "Badarpur",
+   "number": 53,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ram Singh Netaji",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "delhi:7-7",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:54",
+   "state": "delhi",
+   "name": "Okhla",
+   "number": 54,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Amanatullah Khan",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "delhi:7-3",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:55",
+   "state": "delhi",
+   "name": "Trilokpuri",
+   "number": 55,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ravi Kant",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-3",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:56",
+   "state": "delhi",
+   "name": "Kondli",
+   "number": 56,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kuldeep Kumar",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "delhi:7-3",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:57",
+   "state": "delhi",
+   "name": "Patparganj",
+   "number": 57,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ravinder Singh Negi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-3",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:58",
+   "state": "delhi",
+   "name": "Laxmi Nagar",
+   "number": 58,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Abhay Kumar Verma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-3",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:59",
+   "state": "delhi",
+   "name": "Vishwas Nagar",
+   "number": 59,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Om Prakash Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-3",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:60",
+   "state": "delhi",
+   "name": "Krishna Nagar",
+   "number": 60,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Anil Goyal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-3",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:61",
+   "state": "delhi",
+   "name": "Gandhi Nagar",
+   "number": 61,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Arvinder Singh Lovely",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-3",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:62",
+   "state": "delhi",
+   "name": "Shahdara",
+   "number": 62,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjay Goyal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-3",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:63",
+   "state": "delhi",
+   "name": "Seema Puri",
+   "number": 63,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Veer Singh Dhingan",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "delhi:7-2",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:64",
+   "state": "delhi",
+   "name": "Rohtas Nagar",
+   "number": 64,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jitender Mahajan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-2",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:65",
+   "state": "delhi",
+   "name": "Seelampur",
+   "number": 65,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chaudhary Zubair Ahmad",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "delhi:7-2",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:66",
+   "state": "delhi",
+   "name": "Ghonda",
+   "number": 66,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ajay Kumar Mahawar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-2",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:67",
+   "state": "delhi",
+   "name": "Babarpur",
+   "number": 67,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gopal Rai",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "delhi:7-2",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:68",
+   "state": "delhi",
+   "name": "Gokalpur",
+   "number": 68,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Surendra Kumar",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "delhi:7-2",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:69",
+   "state": "delhi",
+   "name": "Mustafabad",
+   "number": 69,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mohan Singh Bisht",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-2",
+   "sourceId": "neva-dla-8"
+  },
+  {
+   "id": "delhi:70",
+   "state": "delhi",
+   "name": "Karawal Nagar",
+   "number": 70,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kapil Mishra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "delhi:7-2",
+   "sourceId": "neva-dla-8"
+  }
+ ],
+ "lastVerified": "2026-12-23"
+}

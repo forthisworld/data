@@ -10,8 +10,9 @@
  * `review` is true when there is something to publish, `failed` is true when a source could not be read.
  */
 import { execFileSync } from 'node:child_process';
-import { appendFileSync, readFileSync, writeFileSync } from 'node:fs';
+import { appendFileSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { ASSEMBLIES } from './lib/assemblies.mjs';
 import { attendanceChanges, attendanceDue, fundChanges, memberChanges } from './lib/record-changes.mjs';
 
 const ROOT = resolve(import.meta.dirname, '..');
@@ -21,6 +22,7 @@ const monthly = args.includes('--monthly');
 const report = args.includes('--report') ? args[args.indexOf('--report') + 1] : undefined;
 
 const read = f => JSON.parse(readFileSync(resolve(ROOT, f), 'utf8'));
+const recordOf = state => `data/in/representatives/${readdirSync(resolve(ROOT, 'data/in/representatives')).find(f => f.startsWith(`${state}-assembly-`))}`;
 const run = (cmd, a) => execFileSync(cmd, a, { cwd: ROOT, stdio: 'inherit' });
 
 async function sittingEnded(record) {
@@ -36,6 +38,9 @@ const SOURCES = [
     { title: 'Lok Sabha members', script: 'data:lok-sabha', paths: [`data/in/representatives/lok-sabha-${TERM}.json`], compare: memberChanges, people: true },
     { title: 'Karnataka MLAs', script: 'data:karnataka-assembly', paths: ['data/in/representatives/karnataka-assembly-16.json'], compare: memberChanges, people: true },
     { title: 'Tamil Nadu MLAs', script: 'data:tamil-nadu-assembly', paths: ['data/in/representatives/tamil-nadu-assembly-17.json'], compare: memberChanges, people: true },
+    ...Object.entries(ASSEMBLIES).map(([state, a]) => ({
+        title: a.name, script: 'data:assemblies', args: [state], paths: [recordOf(state)], compare: memberChanges, people: true,
+    })),
     { title: 'Local fund (MPLADS)', script: 'data:mplads', paths: [`data/in/mplads/lok-sabha-${TERM}.json`, 'public/data/mplads'], compare: fundChanges, monthly: true },
     { title: 'Attendance and questions', script: 'data:activity', paths: [`data/in/activity/lok-sabha-${TERM}.json`, 'public/data/activity'], compare: attendanceChanges, monthly: true, due: sittingEnded },
 ];
@@ -52,7 +57,7 @@ for (const s of SOURCES.filter(x => monthly || !x.monthly)) {
             lines.push('Not read: no sitting of Parliament has ended since the last time, or one is under way.', '');
             continue;
         }
-        run('npm', ['run', '-s', s.script]);
+        run('npm', ['run', '-s', s.script, ...(s.args ? ['--', ...s.args] : [])]);
         const changes = s.compare(before, read(s.paths[0]));
         if (s.people && changes.length) peopleChanged = true;
         lines.push(...(changes.length ? ['```', ...changes, '```'] : ['No changes.']), '');

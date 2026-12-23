@@ -822,7 +822,8 @@ export function SeatView({ seat, house, stateName, districts, parent, parentHous
     const assembly = isAssembly(house);
     const terms = m?.lokSabhaTerms ?? [];
     const bySource = m?.sinceSourceId ? house.otherSources?.find(s => s.id === m.sinceSourceId) : undefined;
-    const sources = [house.source, ...(bySource ? [bySource] : []), ...(parent && parentHouse ? [parentHouse.source] : []), ...(inside?.length && insideHouse ? [insideHouse.source] : []), ...(mplads ? [mplads.source] : []), ...(activity ? [activity.source, activity.questionsSource] : []), ...(election ? [election.source] : []), ...cities.flatMap(c => c.sources)];
+    const leftSource = seat.vacatedBy?.sourceId ? house.otherSources?.find(s => s.id === seat.vacatedBy!.sourceId) : undefined;
+    const sources = [house.source, ...(bySource ? [bySource] : []), ...(leftSource ? [leftSource] : []), ...(parent && parentHouse ? [parentHouse.source] : []), ...(inside?.length && insideHouse ? [insideHouse.source] : []), ...(mplads ? [mplads.source] : []), ...(activity ? [activity.source, activity.questionsSource] : []), ...(election ? [election.source] : []), ...cities.flatMap(c => c.sources)];
     const cite = <Cite ids={[house.source.id]} sources={sources} />;
     // The holder of this seat, on its own rung of the ladder.
     const holder = m ? (
@@ -840,7 +841,7 @@ export function SeatView({ seat, house, stateName, districts, parent, parentHous
                 </p>
             </div>
         </div>
-    ) : <p className="p-1.5 text-[13px]">Vacant{vacancy(seat.vacatedBy)}, according to the member list.{cite}</p>;
+    ) : <p className="p-1.5 text-[13px]">Vacant{vacancy(seat.vacatedBy)}{leftSource ? <>. The house&apos;s list still had {seat.vacatedBy!.name} when it was read<Cite ids={[leftSource.id]} sources={sources} />.</> : ', according to the member list.'}{cite}</p>;
 
     return (
         <article>
@@ -884,7 +885,7 @@ export function SeatView({ seat, house, stateName, districts, parent, parentHous
             )}
             {!seat.drawn && (
                 <Section title="Boundary">
-                    <p className="text-[13px] text-ftw-muted">Not drawn: this seat was redrawn by the delimitation after 2019, and the map does not have the new boundaries yet.</p>
+                    <p className="text-[13px] text-ftw-muted">{assembly ? 'Not drawn: the map does not have the current boundary of this seat yet.' : 'Not drawn: this seat was redrawn by the delimitation after 2019, and the map does not have the new boundaries yet.'}</p>
                 </Section>
             )}
 
