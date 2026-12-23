@@ -2,7 +2,7 @@
  "id": "lok-sabha-18",
  "house": "Lok Sabha",
  "term": 18,
- "asOf": "2026-12-22",
+ "asOf": "2026-12-23",
  "sources": [
   {
    "id": "sansad-ls18-members",
@@ -10,7 +10,7 @@
    "publisher": "Lok Sabha Secretariat (sansad.in)",
    "type": "government_portal",
    "url": "https://sansad.in/ls/members",
-   "retrievedAt": "2026-12-22",
+   "retrievedAt": "2026-12-23",
    "note": "Read from the member list's JSON API (https://sansad.in/api_ls/member?loksabha=18&locale=en&page=1&size=600). Only each seat's member, party, terms and status are kept."
   }
  ],
@@ -9236,5 +9236,5 @@
    "sourceId": "sansad-ls18-members"
   }
  ],
- "lastVerified": "2026-12-22"
+ "lastVerified": "2026-12-23"
 }

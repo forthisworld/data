@@ -3,7 +3,7 @@
  "house": "Karnataka Legislative Assembly",
  "state": "karnataka",
  "term": 16,
- "asOf": "2026-12-22",
+ "asOf": "2026-12-23",
  "sources": [
   {
    "id": "kla-members-16",
@@ -11,7 +11,7 @@
    "publisher": "Karnataka Legislative Assembly Secretariat (kla.kar.nic.in)",
    "type": "government_portal",
    "url": "https://kla.kar.nic.in/assembly/member/16assemblymemberslist.htm",
-   "retrievedAt": "2026-12-22",
+   "retrievedAt": "2026-12-23",
    "note": "Linked from https://kla.kar.nic.in/assembly/member/members.htm. By-election winners and members who left are marked in the list itself."
   }
  ],
@@ -3386,5 +3386,5 @@
    "sourceId": "kla-members-16"
   }
  ],
- "lastVerified": "2026-12-22"
+ "lastVerified": "2026-12-23"
 }
