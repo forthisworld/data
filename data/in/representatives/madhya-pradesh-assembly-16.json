@@ -1,0 +1,3241 @@
+{
+ "id": "madhya-pradesh-assembly-16",
+ "house": "Madhya Pradesh Legislative Assembly",
+ "state": "madhya-pradesh",
+ "term": 16,
+ "asOf": "2026-12-23",
+ "sources": [
+  {
+   "id": "neva-mpla-16",
+   "title": "Madhya Pradesh Legislative Assembly: members",
+   "publisher": "Madhya Pradesh Legislative Assembly, on the National e-Vidhan Application (neva.gov.in)",
+   "type": "government_portal",
+   "url": "https://mpla.neva.gov.in/ContactDirectory/MenuContactDirec",
+   "retrievedAt": "2026-12-23",
+   "note": "A seat that the list leaves out, or marks vacant, is shown as vacant."
+  }
+ ],
+ "seats": [
+  {
+   "id": "madhya-pradesh:1",
+   "state": "madhya-pradesh",
+   "name": "Sheopur",
+   "number": 1,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Babu Jandel",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:2",
+   "state": "madhya-pradesh",
+   "name": "Vijaypur",
+   "number": 2,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Ramniwas Rawat",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:3",
+   "state": "madhya-pradesh",
+   "name": "Sabalgarh",
+   "number": 3,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sarla Bijendra Rawat",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:4",
+   "state": "madhya-pradesh",
+   "name": "Joura",
+   "number": 4,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Pankaj Upadhyay",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:5",
+   "state": "madhya-pradesh",
+   "name": "Sumawali",
+   "number": 5,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Adal Singh Kansana",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:6",
+   "state": "madhya-pradesh",
+   "name": "Morena",
+   "number": 6,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dinesh Gurjar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:7",
+   "state": "madhya-pradesh",
+   "name": "Dimani",
+   "number": 7,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Narendra Singh Tomar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:8",
+   "state": "madhya-pradesh",
+   "name": "Ambah",
+   "number": 8,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Devendra Ramnarayan Sakhwar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:9",
+   "state": "madhya-pradesh",
+   "name": "Ater",
+   "number": 9,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Hemant Satyadev Katare",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:10",
+   "state": "madhya-pradesh",
+   "name": "Bhind",
+   "number": 10,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Narendra Singh Kushwaha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:11",
+   "state": "madhya-pradesh",
+   "name": "Lahar",
+   "number": 11,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Ambrish Sharma Guddu",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:12",
+   "state": "madhya-pradesh",
+   "name": "Mehgaon",
+   "number": 12,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rakesh Shukla",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:13",
+   "state": "madhya-pradesh",
+   "name": "Gohad",
+   "number": 13,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Keshav Desai (Jatav)",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:14",
+   "state": "madhya-pradesh",
+   "name": "Gwalior Rural",
+   "number": 14,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sahab Singh Gurjar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:15",
+   "state": "madhya-pradesh",
+   "name": "Gwalior",
+   "number": 15,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Pradhuman Singh Tomar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:16",
+   "state": "madhya-pradesh",
+   "name": "Gwalior East",
+   "number": 16,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Satish Sikarwar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:17",
+   "state": "madhya-pradesh",
+   "name": "Gwalior South",
+   "number": 17,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Narayan Singh Kushwaha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:18",
+   "state": "madhya-pradesh",
+   "name": "Bhitarwar",
+   "number": 18,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Mohan Singh Rathore",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:19",
+   "state": "madhya-pradesh",
+   "name": "Dabra",
+   "number": 19,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Suresh Raje",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:20",
+   "state": "madhya-pradesh",
+   "name": "Sewda",
+   "number": 20,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Pradeep Agrawal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:21",
+   "state": "madhya-pradesh",
+   "name": "Bhander",
+   "number": 21,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Phool Singh Baraiya",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:22",
+   "state": "madhya-pradesh",
+   "name": "Datia",
+   "number": 22,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Ghanshyam Singh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:23",
+   "state": "madhya-pradesh",
+   "name": "Karera",
+   "number": 23,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Ramesh Prasad Khatik",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:24",
+   "state": "madhya-pradesh",
+   "name": "Pohari",
+   "number": 24,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kailash Kushwaha",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:25",
+   "state": "madhya-pradesh",
+   "name": "Shivpuri",
+   "number": 25,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Devendra Kumar Jain",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:26",
+   "state": "madhya-pradesh",
+   "name": "Pichhore",
+   "number": 26,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Preetam Lodhi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:27",
+   "state": "madhya-pradesh",
+   "name": "Kolaras",
+   "number": 27,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Mahendra Ramsingh Yadav Khatora",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:28",
+   "state": "madhya-pradesh",
+   "name": "Bamori",
+   "number": 28,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rishi Agrawal",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:29",
+   "state": "madhya-pradesh",
+   "name": "Guna",
+   "number": 29,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Pannalal Shakya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:30",
+   "state": "madhya-pradesh",
+   "name": "Chachoura",
+   "number": 30,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Priyanka Penchi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:31",
+   "state": "madhya-pradesh",
+   "name": "Raghogarh",
+   "number": 31,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Jaywardhan Singh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:32",
+   "state": "madhya-pradesh",
+   "name": "Ashok Nagar",
+   "number": 32,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Engineer Haribaboo Rai",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:33",
+   "state": "madhya-pradesh",
+   "name": "Chanderi",
+   "number": 33,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Jagannath Singh Raghuvanshi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:34",
+   "state": "madhya-pradesh",
+   "name": "Mungaoli",
+   "number": 34,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Brijendra Singh Yadav",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:35",
+   "state": "madhya-pradesh",
+   "name": "Bina",
+   "number": 35,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Nirmla Sapre",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:36",
+   "state": "madhya-pradesh",
+   "name": "Khurai",
+   "number": 36,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Bhupendra Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:37",
+   "state": "madhya-pradesh",
+   "name": "Surkhi",
+   "number": 37,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Govind Singh Rajput",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:38",
+   "state": "madhya-pradesh",
+   "name": "Deori",
+   "number": 38,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Brij Bihari Pateria",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:39",
+   "state": "madhya-pradesh",
+   "name": "Rehli",
+   "number": 39,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Gopal Bhargav",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:40",
+   "state": "madhya-pradesh",
+   "name": "Naryoli",
+   "number": 40,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Pradeep Lariya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:41",
+   "state": "madhya-pradesh",
+   "name": "Sagar",
+   "number": 41,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Shailendra Kumar Jain",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:42",
+   "state": "madhya-pradesh",
+   "name": "Banda",
+   "number": 42,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Veerendra Singh Lodhi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:43",
+   "state": "madhya-pradesh",
+   "name": "Tikamgarh",
+   "number": 43,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Yadvendra Singh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:44",
+   "state": "madhya-pradesh",
+   "name": "Jatara",
+   "number": 44,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Harishankar Khatik",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:45",
+   "state": "madhya-pradesh",
+   "name": "Prithvipur",
+   "number": 45,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Nitendra Brajendra Singh Rathore",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:46",
+   "state": "madhya-pradesh",
+   "name": "Niwari",
+   "number": 46,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Anil Jain",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:47",
+   "state": "madhya-pradesh",
+   "name": "Khargapur",
+   "number": 47,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Chanda Surendra Singh Gour",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:48",
+   "state": "madhya-pradesh",
+   "name": "Maharajpur",
+   "number": 48,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kamakhya Pratap Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:49",
+   "state": "madhya-pradesh",
+   "name": "Chandla",
+   "number": 49,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dileep Ahirwar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:50",
+   "state": "madhya-pradesh",
+   "name": "Rajnagar",
+   "number": 50,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Arvind Pateriya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:51",
+   "state": "madhya-pradesh",
+   "name": "Chhatarpur",
+   "number": 51,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Lalita Yadav",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:52",
+   "state": "madhya-pradesh",
+   "name": "Bijawar",
+   "number": 52,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rajesh Kumar Shukla (Bablu Bhaiya)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:53",
+   "state": "madhya-pradesh",
+   "name": "Malhara",
+   "number": 53,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Ramshri (Bahin Ramsiya Bharti) Rajput",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:54",
+   "state": "madhya-pradesh",
+   "name": "Pathariya",
+   "number": 54,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Lakhan Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:55",
+   "state": "madhya-pradesh",
+   "name": "Damoh",
+   "number": 55,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Jayant Malaiya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:56",
+   "state": "madhya-pradesh",
+   "name": "Jabera",
+   "number": 56,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dharmendra Singh Lodhi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:57",
+   "state": "madhya-pradesh",
+   "name": "Hatta",
+   "number": 57,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Umadevi Khatik",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:58",
+   "state": "madhya-pradesh",
+   "name": "Pawai",
+   "number": 58,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Prahlad Lodhi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:59",
+   "state": "madhya-pradesh",
+   "name": "Gunnaor",
+   "number": 59,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rajesh Kumar Verma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:60",
+   "state": "madhya-pradesh",
+   "name": "Panna",
+   "number": 60,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Brijendra Pratap Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:61",
+   "state": "madhya-pradesh",
+   "name": "Chitrakoot",
+   "number": 61,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Surendra Singh Geharwar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:62",
+   "state": "madhya-pradesh",
+   "name": "Raigaon",
+   "number": 62,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Pratima Baagri",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:63",
+   "state": "madhya-pradesh",
+   "name": "Satna",
+   "number": 63,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Siddharth Sukhlal Kushwaha",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:64",
+   "state": "madhya-pradesh",
+   "name": "Nagod",
+   "number": 64,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Nagendra Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:65",
+   "state": "madhya-pradesh",
+   "name": "Maihar",
+   "number": 65,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Shrikant Chaturvedi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:66",
+   "state": "madhya-pradesh",
+   "name": "Amarpatan",
+   "number": 66,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Rajendra Kumar Singh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:67",
+   "state": "madhya-pradesh",
+   "name": "Rampur-Baghelan",
+   "number": 67,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Vikram Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:68",
+   "state": "madhya-pradesh",
+   "name": "Sirmour",
+   "number": 68,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Divyaraj Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:69",
+   "state": "madhya-pradesh",
+   "name": "Semariya",
+   "number": 69,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Abhay Kumar Mishra",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:70",
+   "state": "madhya-pradesh",
+   "name": "Teonthar",
+   "number": 70,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Siddharth Tiwari (Raj)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:71",
+   "state": "madhya-pradesh",
+   "name": "Mauganj",
+   "number": 71,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Pradeep Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:72",
+   "state": "madhya-pradesh",
+   "name": "Deotalab",
+   "number": 72,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Girish Gautam",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:73",
+   "state": "madhya-pradesh",
+   "name": "Mangawan",
+   "number": 73,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Engineer Narendra Prajapati",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:74",
+   "state": "madhya-pradesh",
+   "name": "Rewa",
+   "number": 74,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rajendra Shukla",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:75",
+   "state": "madhya-pradesh",
+   "name": "Gurh",
+   "number": 75,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Nagendra Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:76",
+   "state": "madhya-pradesh",
+   "name": "Churhat",
+   "number": 76,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Ajay Arjun Singh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:77",
+   "state": "madhya-pradesh",
+   "name": "Sidhi",
+   "number": 77,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Riti Pathak",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:78",
+   "state": "madhya-pradesh",
+   "name": "Sihawal",
+   "number": 78,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Vishwamitra Pathak",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:79",
+   "state": "madhya-pradesh",
+   "name": "Chitrangi",
+   "number": 79,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Radha Ravindra Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:80",
+   "state": "madhya-pradesh",
+   "name": "Singrauli",
+   "number": 80,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Ram Niwas Shah",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:81",
+   "state": "madhya-pradesh",
+   "name": "Devsar",
+   "number": 81,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rajendra Meshram",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:82",
+   "state": "madhya-pradesh",
+   "name": "Dhauhani",
+   "number": 82,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kunwar Singh Tekam",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:83",
+   "state": "madhya-pradesh",
+   "name": "Beohari",
+   "number": 83,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sharad Juglal Kol",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:84",
+   "state": "madhya-pradesh",
+   "name": "Jaisinghnagar",
+   "number": 84,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Manisha Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:85",
+   "state": "madhya-pradesh",
+   "name": "Jaitpur",
+   "number": 85,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Jaisingh Maravi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:86",
+   "state": "madhya-pradesh",
+   "name": "Kotma",
+   "number": 86,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dileep Jaiswal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:87",
+   "state": "madhya-pradesh",
+   "name": "Anuppur",
+   "number": 87,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Bisahulal Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:88",
+   "state": "madhya-pradesh",
+   "name": "Pushprajgarh",
+   "number": 88,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Phundelal Singh Marko",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:89",
+   "state": "madhya-pradesh",
+   "name": "Bandhavgarh",
+   "number": 89,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Shivnarayan Singh (Lallu Bhaiya)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:90",
+   "state": "madhya-pradesh",
+   "name": "Manpur",
+   "number": 90,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Meena Singh Mandwe",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:91",
+   "state": "madhya-pradesh",
+   "name": "Barwara",
+   "number": 91,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dhirendra Bahadur Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:92",
+   "state": "madhya-pradesh",
+   "name": "Vijayraghavgarh",
+   "number": 92,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjay Pathak",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:93",
+   "state": "madhya-pradesh",
+   "name": "Murwara",
+   "number": 93,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sandip Shriprasad Jaiswal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:94",
+   "state": "madhya-pradesh",
+   "name": "Bahoriband",
+   "number": 94,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Pranay Prabhat Pandey (Guddu Bhaiya)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:95",
+   "state": "madhya-pradesh",
+   "name": "Patan",
+   "number": 95,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Ajay Vishnoi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:96",
+   "state": "madhya-pradesh",
+   "name": "Bargi",
+   "number": 96,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Neeraj Singh Thakur",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:97",
+   "state": "madhya-pradesh",
+   "name": "Jabalpur Purba",
+   "number": 97,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Lakhan Ghanghoriya",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:98",
+   "state": "madhya-pradesh",
+   "name": "Jabalpur Uttar",
+   "number": 98,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Abhilash Pandey",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:99",
+   "state": "madhya-pradesh",
+   "name": "Jabalpur Cantt.",
+   "number": 99,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Ashok Ishwardas Rohani",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:100",
+   "state": "madhya-pradesh",
+   "name": "Jabalpur Paschim",
+   "number": 100,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rakesh Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:101",
+   "state": "madhya-pradesh",
+   "name": "Panagar",
+   "number": 101,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Susheel Kumar Tiwari (Indu Bhaiya)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:102",
+   "state": "madhya-pradesh",
+   "name": "Sihora",
+   "number": 102,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Santosh Varkade",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:103",
+   "state": "madhya-pradesh",
+   "name": "Shahpura",
+   "number": 103,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Om Prakash Dhurwey",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:104",
+   "state": "madhya-pradesh",
+   "name": "Dindori",
+   "number": 104,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Omkar Singh Markam",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:105",
+   "state": "madhya-pradesh",
+   "name": "Bichhiya",
+   "number": 105,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Narayan Singh Patta",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:106",
+   "state": "madhya-pradesh",
+   "name": "Niwas",
+   "number": 106,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Chain Singh Warkade",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:107",
+   "state": "madhya-pradesh",
+   "name": "Mandla",
+   "number": 107,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sampatiya Uikey",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:108",
+   "state": "madhya-pradesh",
+   "name": "Baihar",
+   "number": 108,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjay Uikey",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:109",
+   "state": "madhya-pradesh",
+   "name": "Lanji",
+   "number": 109,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rajkumar Karrahe",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:110",
+   "state": "madhya-pradesh",
+   "name": "Paraswada",
+   "number": 110,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Madhu Bhagat",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:111",
+   "state": "madhya-pradesh",
+   "name": "Balaghat",
+   "number": 111,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Anubha Munjare",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:112",
+   "state": "madhya-pradesh",
+   "name": "Waraseoni",
+   "number": 112,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Vivek Vicky Patel",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:113",
+   "state": "madhya-pradesh",
+   "name": "Katangi",
+   "number": 113,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Gaurav Singh Pardhi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:114",
+   "state": "madhya-pradesh",
+   "name": "Barghat",
+   "number": 114,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kamal Marskole",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:115",
+   "state": "madhya-pradesh",
+   "name": "Seoni",
+   "number": 115,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dinesh Rai Munmun",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:116",
+   "state": "madhya-pradesh",
+   "name": "Keolari",
+   "number": 116,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rajneesh Harvansh Singh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:117",
+   "state": "madhya-pradesh",
+   "name": "Lakhnadon",
+   "number": 117,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Yogendra Singh (Baba)",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:118",
+   "state": "madhya-pradesh",
+   "name": "Gotegaon",
+   "number": 118,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Mahendra Nagesh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:119",
+   "state": "madhya-pradesh",
+   "name": "Narsingpur",
+   "number": 119,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Prahlad Singh Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:120",
+   "state": "madhya-pradesh",
+   "name": "Tendukheda",
+   "number": 120,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Vishwanath Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:121",
+   "state": "madhya-pradesh",
+   "name": "Gadarwara",
+   "number": 121,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Uday Pratap Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:122",
+   "state": "madhya-pradesh",
+   "name": "Junnardeo",
+   "number": 122,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sunil Uikey",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:123",
+   "state": "madhya-pradesh",
+   "name": "Amarwara",
+   "number": 123,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kamlesh Pratap Shah",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:124",
+   "state": "madhya-pradesh",
+   "name": "Churai",
+   "number": 124,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Chaudhary Sujeet Mer Singh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:125",
+   "state": "madhya-pradesh",
+   "name": "Saunsar",
+   "number": 125,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Vijay Revnath Chore",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:126",
+   "state": "madhya-pradesh",
+   "name": "Chhindwara",
+   "number": 126,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kamal Nath",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:127",
+   "state": "madhya-pradesh",
+   "name": "Parasia",
+   "number": 127,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sohanlal Balmik",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:128",
+   "state": "madhya-pradesh",
+   "name": "Pandhurna",
+   "number": 128,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Nilesh Pusaram Uikey",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:129",
+   "state": "madhya-pradesh",
+   "name": "Multai",
+   "number": 129,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Chandrashekhar Deshmukh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:130",
+   "state": "madhya-pradesh",
+   "name": "Amla",
+   "number": 130,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Yogesh Pandagre",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:131",
+   "state": "madhya-pradesh",
+   "name": "Betul",
+   "number": 131,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Hemant Vijay Khandelwal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:132",
+   "state": "madhya-pradesh",
+   "name": "Ghoradongri",
+   "number": 132,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Ganga Sajjan Singh Uikey",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:133",
+   "state": "madhya-pradesh",
+   "name": "Bhainsdehi",
+   "number": 133,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Mahendra Keshar Singh Chauhan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:134",
+   "state": "madhya-pradesh",
+   "name": "Timarni",
+   "number": 134,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kunwar Abhijeet Shah (Ankit Baba)",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:135",
+   "state": "madhya-pradesh",
+   "name": "Harda",
+   "number": 135,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Ramkishor Dogne",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:136",
+   "state": "madhya-pradesh",
+   "name": "Seoni-Malwa",
+   "number": 136,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Premshanker Kunjilal Verma (Baghwara)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:137",
+   "state": "madhya-pradesh",
+   "name": "Hoshangabad",
+   "number": 137,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Sitasaran Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:138",
+   "state": "madhya-pradesh",
+   "name": "Sohagpur",
+   "number": 138,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Vijaypal Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:139",
+   "state": "madhya-pradesh",
+   "name": "Pipariya",
+   "number": 139,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Thakur Das Nagwanshi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:140",
+   "state": "madhya-pradesh",
+   "name": "Udaipura",
+   "number": 140,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Narendra Shivaji Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:141",
+   "state": "madhya-pradesh",
+   "name": "Bhojpur",
+   "number": 141,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Surendra Patwa",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:142",
+   "state": "madhya-pradesh",
+   "name": "Sanchi",
+   "number": 142,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Prabhuram Choudhary",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:143",
+   "state": "madhya-pradesh",
+   "name": "Silwani",
+   "number": 143,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Devendra Patel",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:144",
+   "state": "madhya-pradesh",
+   "name": "Vidisha",
+   "number": 144,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Mukesh Tandon",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:145",
+   "state": "madhya-pradesh",
+   "name": "Basoda",
+   "number": 145,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Hari Singh Raghuvanshi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:146",
+   "state": "madhya-pradesh",
+   "name": "Kurwai",
+   "number": 146,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Harisingh Sapre",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:147",
+   "state": "madhya-pradesh",
+   "name": "Sironj",
+   "number": 147,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Umakant Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:148",
+   "state": "madhya-pradesh",
+   "name": "Shamshabad",
+   "number": 148,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Suryaprakash Meena",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:149",
+   "state": "madhya-pradesh",
+   "name": "Berasia",
+   "number": 149,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Vishnu Khatri",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:150",
+   "state": "madhya-pradesh",
+   "name": "Bhopal Uttar",
+   "number": 150,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Atif Arif Aqueel",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:151",
+   "state": "madhya-pradesh",
+   "name": "Narela",
+   "number": 151,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Vishwas Kailash Sarang",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:152",
+   "state": "madhya-pradesh",
+   "name": "Bhopal Dakshin-Paschim",
+   "number": 152,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Bhagwandas Sabnani",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:153",
+   "state": "madhya-pradesh",
+   "name": "Bhopal Madhya",
+   "number": 153,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Arif Masood",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:154",
+   "state": "madhya-pradesh",
+   "name": "Govindpura",
+   "number": 154,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Krishna Gaur",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:155",
+   "state": "madhya-pradesh",
+   "name": "Huzur",
+   "number": 155,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rameshwar Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:156",
+   "state": "madhya-pradesh",
+   "name": "Budhni",
+   "number": 156,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Ramakant Bhargav",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:157",
+   "state": "madhya-pradesh",
+   "name": "Ashta",
+   "number": 157,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Gopal Singh Engineer",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:158",
+   "state": "madhya-pradesh",
+   "name": "Ichhawar",
+   "number": 158,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Karan Singh Verma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:159",
+   "state": "madhya-pradesh",
+   "name": "Sehore",
+   "number": 159,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sudesh Rai",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:160",
+   "state": "madhya-pradesh",
+   "name": "Narsinghgarh",
+   "number": 160,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Mohan Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:161",
+   "state": "madhya-pradesh",
+   "name": "Biaora",
+   "number": 161,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Narayan Singh Panwar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:162",
+   "state": "madhya-pradesh",
+   "name": "Rajgarh",
+   "number": 162,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Amar Singh Yadav",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:163",
+   "state": "madhya-pradesh",
+   "name": "Khilchipur",
+   "number": 163,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Hajarilal Dangi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:164",
+   "state": "madhya-pradesh",
+   "name": "Sarangpur",
+   "number": 164,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Gautam Tetwal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:165",
+   "state": "madhya-pradesh",
+   "name": "Susner",
+   "number": 165,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Bhairon Singh Bapu",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:166",
+   "state": "madhya-pradesh",
+   "name": "Agar",
+   "number": 166,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Madhav Singh Madhu Gehlot",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:167",
+   "state": "madhya-pradesh",
+   "name": "Shajapur",
+   "number": 167,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Arun Bhimawad",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:168",
+   "state": "madhya-pradesh",
+   "name": "Shujalpur",
+   "number": 168,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Indar Singh Parmar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:169",
+   "state": "madhya-pradesh",
+   "name": "Kalapipal",
+   "number": 169,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Ghanshyam Chandrvanshi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:170",
+   "state": "madhya-pradesh",
+   "name": "Sonkatch",
+   "number": 170,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Rajesh Sonkar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:171",
+   "state": "madhya-pradesh",
+   "name": "Dewas",
+   "number": 171,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Gayatri Raje Pawar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:172",
+   "state": "madhya-pradesh",
+   "name": "Hatpipliya",
+   "number": 172,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Manoj Narayan Singh Choudhary",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:173",
+   "state": "madhya-pradesh",
+   "name": "Khategaon",
+   "number": 173,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Aashish Govind Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:174",
+   "state": "madhya-pradesh",
+   "name": "Bagali",
+   "number": 174,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Murli Bhawara",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:175",
+   "state": "madhya-pradesh",
+   "name": "Mandhata",
+   "number": 175,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Narayan Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:176",
+   "state": "madhya-pradesh",
+   "name": "Harsud",
+   "number": 176,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Kunwar Vijay Shah",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:177",
+   "state": "madhya-pradesh",
+   "name": "Khandwa",
+   "number": 177,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kanchan Mukesh Tanve",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:178",
+   "state": "madhya-pradesh",
+   "name": "Pandhana",
+   "number": 178,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Chhaya Govind More",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:179",
+   "state": "madhya-pradesh",
+   "name": "Nepanagar",
+   "number": 179,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Manju Rajendra Dadu",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:180",
+   "state": "madhya-pradesh",
+   "name": "Burhanpur",
+   "number": 180,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Archna Chitnis",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:181",
+   "state": "madhya-pradesh",
+   "name": "Bhikangaon",
+   "number": 181,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Jhuma Dr Dhyan Singh Solanki",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:182",
+   "state": "madhya-pradesh",
+   "name": "Badwah",
+   "number": 182,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sachin Birla",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:183",
+   "state": "madhya-pradesh",
+   "name": "Maheshwar",
+   "number": 183,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rajkumar Mev",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:184",
+   "state": "madhya-pradesh",
+   "name": "Kasrawad",
+   "number": 184,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sachin Shubhash Yadav",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:185",
+   "state": "madhya-pradesh",
+   "name": "Khargone",
+   "number": 185,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Balkrishna Patidar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:186",
+   "state": "madhya-pradesh",
+   "name": "Bhagwanpura",
+   "number": 186,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kedar Chidabhai Dawar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:187",
+   "state": "madhya-pradesh",
+   "name": "Sendhawa",
+   "number": 187,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Montu Solanki",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:188",
+   "state": "madhya-pradesh",
+   "name": "Rajpur",
+   "number": 188,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Bala Bachchan",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:189",
+   "state": "madhya-pradesh",
+   "name": "Pansemal",
+   "number": 189,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Shyam Barde",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:190",
+   "state": "madhya-pradesh",
+   "name": "Barwani",
+   "number": 190,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rajan Mandloi",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:191",
+   "state": "madhya-pradesh",
+   "name": "Alirajpur",
+   "number": 191,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Nagar Singh Chouhan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:192",
+   "state": "madhya-pradesh",
+   "name": "Jobat",
+   "number": 192,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sena Mahesh Patel",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:193",
+   "state": "madhya-pradesh",
+   "name": "Jhabua",
+   "number": 193,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Vikrant Bhuria",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:194",
+   "state": "madhya-pradesh",
+   "name": "Thandla",
+   "number": 194,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Veersingh Bhuriya",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:195",
+   "state": "madhya-pradesh",
+   "name": "Petlawad",
+   "number": 195,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Nirmala Bhuriya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:196",
+   "state": "madhya-pradesh",
+   "name": "Sardarpur",
+   "number": 196,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Pratap Grewal",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:197",
+   "state": "madhya-pradesh",
+   "name": "Gandhwani",
+   "number": 197,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Umang Singhar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:198",
+   "state": "madhya-pradesh",
+   "name": "Kukshi",
+   "number": 198,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Surendra Singh Honey Baghel",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:199",
+   "state": "madhya-pradesh",
+   "name": "Manawar",
+   "number": 199,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Hiralal Alawa",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:200",
+   "state": "madhya-pradesh",
+   "name": "Dharampuri",
+   "number": 200,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kalu Singh Thakur",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:201",
+   "state": "madhya-pradesh",
+   "name": "Dhar",
+   "number": 201,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Neena Vikram Verma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:202",
+   "state": "madhya-pradesh",
+   "name": "Badnawar",
+   "number": 202,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Bhanwar Singh Shekhawat (Babuji)",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:203",
+   "state": "madhya-pradesh",
+   "name": "Depalpur",
+   "number": 203,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Manoj Nirbhay Singh Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:204",
+   "state": "madhya-pradesh",
+   "name": "Indore",
+   "number": 204,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kailash Vijayvargiya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:205",
+   "state": "madhya-pradesh",
+   "name": "Indore",
+   "number": 205,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Ramesh Mendola",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:206",
+   "state": "madhya-pradesh",
+   "name": "Indore",
+   "number": 206,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Golu Rakesh Shukla",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:207",
+   "state": "madhya-pradesh",
+   "name": "Indore",
+   "number": 207,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Malini Laxman Singh Gaur",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:208",
+   "state": "madhya-pradesh",
+   "name": "Indore",
+   "number": 208,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Mahendra Hardia",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:209",
+   "state": "madhya-pradesh",
+   "name": "Dr. Ambedkar Nagar-Mhow",
+   "number": 209,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Usha Thakur",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:210",
+   "state": "madhya-pradesh",
+   "name": "Rau",
+   "number": 210,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Mahadev Verma (Madhu Verma)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:211",
+   "state": "madhya-pradesh",
+   "name": "Sanwer",
+   "number": 211,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Tulsiram Silawat",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:212",
+   "state": "madhya-pradesh",
+   "name": "Nagda-Khachrod",
+   "number": 212,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Tejbahadur Singh Chauhan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:213",
+   "state": "madhya-pradesh",
+   "name": "Mahidpur",
+   "number": 213,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dinesh Jain Bose",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:214",
+   "state": "madhya-pradesh",
+   "name": "Tarana",
+   "number": 214,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Mahesh Parmar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:215",
+   "state": "madhya-pradesh",
+   "name": "Ghatiya",
+   "number": 215,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Satish Malviya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:216",
+   "state": "madhya-pradesh",
+   "name": "Ujjain Uttar",
+   "number": 216,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Anil Jain Kaluheda",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:217",
+   "state": "madhya-pradesh",
+   "name": "Ujjain Dakshin",
+   "number": 217,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Mohan Yadav",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:218",
+   "state": "madhya-pradesh",
+   "name": "Badnagar",
+   "number": 218,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Jitendra Uday Singh Pandya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:219",
+   "state": "madhya-pradesh",
+   "name": "Ratlam Rural",
+   "number": 219,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Mathuralal Damar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:220",
+   "state": "madhya-pradesh",
+   "name": "Ratlam City",
+   "number": 220,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Chetanya Kumar Kashyap",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:221",
+   "state": "madhya-pradesh",
+   "name": "Sailana",
+   "number": 221,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kamleshwar Dodiyar",
+    "party": "Bharat Adivasi Party",
+    "partyShort": "BAP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:222",
+   "state": "madhya-pradesh",
+   "name": "Jaora",
+   "number": 222,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Rajendra Pandey (Raju Bhaiya)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:223",
+   "state": "madhya-pradesh",
+   "name": "Alot",
+   "number": 223,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Chintamani Malviya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:224",
+   "state": "madhya-pradesh",
+   "name": "Mandsour",
+   "number": 224,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Vipin Jain",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:225",
+   "state": "madhya-pradesh",
+   "name": "Malhargarh",
+   "number": 225,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Jagdish Devda",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:226",
+   "state": "madhya-pradesh",
+   "name": "Suwasra",
+   "number": 226,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Hardeepsingh Dang",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:227",
+   "state": "madhya-pradesh",
+   "name": "Garoth",
+   "number": 227,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Chandar Singh Sisodiya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:228",
+   "state": "madhya-pradesh",
+   "name": "Manasa",
+   "number": 228,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Anirudha (Madhav) Maroo",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:229",
+   "state": "madhya-pradesh",
+   "name": "Neemuch",
+   "number": 229,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dilip Singh Parihar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  },
+  {
+   "id": "madhya-pradesh:230",
+   "state": "madhya-pradesh",
+   "name": "Jawad",
+   "number": 230,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Omprakash Sakhlecha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-mpla-16"
+  }
+ ],
+ "lastVerified": "2026-12-23"
+}

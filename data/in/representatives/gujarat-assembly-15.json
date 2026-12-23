@@ -1,0 +1,2569 @@
+{
+ "id": "gujarat-assembly-15",
+ "house": "Gujarat Legislative Assembly",
+ "state": "gujarat",
+ "term": 15,
+ "asOf": "2026-12-23",
+ "sources": [
+  {
+   "id": "neva-gujarat-15",
+   "title": "Gujarat Legislative Assembly: members",
+   "publisher": "Gujarat Legislative Assembly, on the National e-Vidhan Application (neva.gov.in)",
+   "type": "government_portal",
+   "url": "https://gujarat.neva.gov.in/ContactDirectory/MenuContactDirec",
+   "retrievedAt": "2026-12-23",
+   "note": "A seat that the list leaves out, or marks vacant, is shown as vacant."
+  }
+ ],
+ "seats": [
+  {
+   "id": "gujarat:1",
+   "state": "gujarat",
+   "name": "Abdasa",
+   "number": 1,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Pradhyumansinh Mahipatsinh Jadeja",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:2",
+   "state": "gujarat",
+   "name": "Mandvi",
+   "number": 2,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Aniruddh Bhailal Dave",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:3",
+   "state": "gujarat",
+   "name": "Bhuj",
+   "number": 3,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Keshubhai Shivdas Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:4",
+   "state": "gujarat",
+   "name": "Anjar",
+   "number": 4,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Trikam Bijal Chhanga",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:5",
+   "state": "gujarat",
+   "name": "Gandhidham",
+   "number": 5,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Malti Kishor Maheshwari",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:6",
+   "state": "gujarat",
+   "name": "Rapar",
+   "number": 6,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Virendrasinh Bahadursinh Jadeja",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:7",
+   "state": "gujarat",
+   "name": "Vav",
+   "number": 7,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Swaroopji Sardarji Thakor",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:8",
+   "state": "gujarat",
+   "name": "Tharad",
+   "number": 8,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Shankarbhai Chaudhary",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:9",
+   "state": "gujarat",
+   "name": "Dhanera",
+   "number": 9,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Mavjibhai Maganbhai Desai",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:10",
+   "state": "gujarat",
+   "name": "Danta",
+   "number": 10,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kantibhai Kalabhai Kharadi",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:11",
+   "state": "gujarat",
+   "name": "Vadgam",
+   "number": 11,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Jignesh Mevani",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:12",
+   "state": "gujarat",
+   "name": "Palanpur",
+   "number": 12,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Aniket Girishbhai Thaker",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:13",
+   "state": "gujarat",
+   "name": "Deesa",
+   "number": 13,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Pravinkumar Gordhanji Mali",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:14",
+   "state": "gujarat",
+   "name": "Deodar",
+   "number": 14,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Keshaji Shivaji Chauhan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:15",
+   "state": "gujarat",
+   "name": "Kankrej",
+   "number": 15,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Amrutji Motiji Thakor",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:16",
+   "state": "gujarat",
+   "name": "Radhanpur",
+   "number": 16,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Lavingji Muljiji Solanki",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:17",
+   "state": "gujarat",
+   "name": "Chanasma",
+   "number": 17,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dineshbhai Ataji Thakor",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:18",
+   "state": "gujarat",
+   "name": "Patan",
+   "number": 18,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Kiritkumar Chimanlal Patel",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:19",
+   "state": "gujarat",
+   "name": "Sidhpur",
+   "number": 19,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Balvantsinh Chandansinh Rajput",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:20",
+   "state": "gujarat",
+   "name": "Kheralu",
+   "number": 20,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sardarbhai Shamalbhai Chaudhary",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:21",
+   "state": "gujarat",
+   "name": "Unjha",
+   "number": 21,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kiritkumar Keshavlal Patel (K.K. Patel)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:22",
+   "state": "gujarat",
+   "name": "Visnagar",
+   "number": 22,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rushikesh Ganeshbhai Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:23",
+   "state": "gujarat",
+   "name": "Becharaji",
+   "number": 23,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sukhaji Somaji Thakor",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:24",
+   "state": "gujarat",
+   "name": "Kadi",
+   "number": 24,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rajendrakumar Daneshwar Chavda",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:25",
+   "state": "gujarat",
+   "name": "Mahesana",
+   "number": 25,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Mukeshkumar Dwarkadas Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:26",
+   "state": "gujarat",
+   "name": "Vijapur",
+   "number": 26,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. C.J. Chavda",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:27",
+   "state": "gujarat",
+   "name": "Himatnagar",
+   "number": 27,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Vinendrasinh Dilipsinh Zala",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:28",
+   "state": "gujarat",
+   "name": "Idar",
+   "number": 28,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Ramanlal Vora",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:29",
+   "state": "gujarat",
+   "name": "Khedbrahma",
+   "number": 29,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Tushar Amarsinh Chaudhary",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:30",
+   "state": "gujarat",
+   "name": "Bhiloda",
+   "number": 30,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "P. C. Baranda",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:31",
+   "state": "gujarat",
+   "name": "Modasa",
+   "number": 31,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Bhikhusinhji Chatursinhji Parmar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:32",
+   "state": "gujarat",
+   "name": "Bayad",
+   "number": 32,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dhavalsinh Narendrasinh Zala",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:33",
+   "state": "gujarat",
+   "name": "Prantij",
+   "number": 33,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Gajendrasinh Udesinh Parmar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:34",
+   "state": "gujarat",
+   "name": "Dahegam",
+   "number": 34,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Balarajsinh Kalyansinh Chauhan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:35",
+   "state": "gujarat",
+   "name": "Gandhinagar South",
+   "number": 35,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Alpesh Khodaji Thakor",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:36",
+   "state": "gujarat",
+   "name": "Gandhinagar North",
+   "number": 36,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Ritaben Ketankumar Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:37",
+   "state": "gujarat",
+   "name": "Mansa",
+   "number": 37,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Jayantibhai Somabhai Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:38",
+   "state": "gujarat",
+   "name": "Kalol",
+   "number": 38,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Laxmanji Punjaji Thakor",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:39",
+   "state": "gujarat",
+   "name": "Viramgam",
+   "number": 39,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Hardik Bharatbhai Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:40",
+   "state": "gujarat",
+   "name": "Sanand",
+   "number": 40,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kanubhai Karamshibhai Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:41",
+   "state": "gujarat",
+   "name": "Ghatlodia",
+   "number": 41,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Bhupendrabhai Rajnikant Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:42",
+   "state": "gujarat",
+   "name": "Vejalpur",
+   "number": 42,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Amit Thaker",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:43",
+   "state": "gujarat",
+   "name": "Vatva",
+   "number": 43,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Babusinh Sarabhai Jadav",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:44",
+   "state": "gujarat",
+   "name": "Ellisbridge",
+   "number": 44,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Amitbhai Popatlal Shah",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:45",
+   "state": "gujarat",
+   "name": "Naranpura",
+   "number": 45,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Jitendrakumar Ramanlal Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:46",
+   "state": "gujarat",
+   "name": "Nikol",
+   "number": 46,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Jagdish Vishwakarma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:47",
+   "state": "gujarat",
+   "name": "Naroda",
+   "number": 47,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Payal Manojkumar Kukrani",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:48",
+   "state": "gujarat",
+   "name": "Thakkarbapanagar",
+   "number": 48,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kanchanben Vinubhai Radadiya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:49",
+   "state": "gujarat",
+   "name": "Bapunagar",
+   "number": 49,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dineshsinh Rajendrasinh Kushwaha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:50",
+   "state": "gujarat",
+   "name": "Amraiwadi",
+   "number": 50,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Hasmukh Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:51",
+   "state": "gujarat",
+   "name": "Dariapur",
+   "number": 51,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kaushikbhai Sukhlal Jain",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:52",
+   "state": "gujarat",
+   "name": "Jamalpur-Khadiya",
+   "number": 52,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Imran Yusufbhai Khedawala",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:53",
+   "state": "gujarat",
+   "name": "Maninagar",
+   "number": 53,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Amul Bhatt",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:54",
+   "state": "gujarat",
+   "name": "Danilimda",
+   "number": 54,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Shailesh Manubhai Parmar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:55",
+   "state": "gujarat",
+   "name": "Sabarmati",
+   "number": 55,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Harshadbhai Ranchhodbhai Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:56",
+   "state": "gujarat",
+   "name": "Asarwa",
+   "number": 56,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Darshna M. Vaghela",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:57",
+   "state": "gujarat",
+   "name": "Daskroi",
+   "number": 57,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Babubhai Jamnadas Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:58",
+   "state": "gujarat",
+   "name": "Dholka",
+   "number": 58,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kiritsinh Sardarsang Dabhi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:59",
+   "state": "gujarat",
+   "name": "Dhandhuka",
+   "number": 59,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kalubhai Rupabhai Dabhi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:60",
+   "state": "gujarat",
+   "name": "Dasada",
+   "number": 60,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Parsottambhai Khengarbhai Parmar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:61",
+   "state": "gujarat",
+   "name": "Limbdi",
+   "number": 61,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kiritsinh Jitubha Rana",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:62",
+   "state": "gujarat",
+   "name": "Wadhwan",
+   "number": 62,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Jagdishbhai Prabhubhai Makwana",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:63",
+   "state": "gujarat",
+   "name": "Chotila",
+   "number": 63,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Shamjibhai Bhimajibhai Chauhan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:64",
+   "state": "gujarat",
+   "name": "Dhrangadhra",
+   "number": 64,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Prakashbhai Parsotambhai Varmora",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:65",
+   "state": "gujarat",
+   "name": "Morbi",
+   "number": 65,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kantilal Shivlal Amrutiya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:66",
+   "state": "gujarat",
+   "name": "Tankara",
+   "number": 66,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Durlabhjibhai Harakhjibhai Dethariya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:67",
+   "state": "gujarat",
+   "name": "Wankaner",
+   "number": 67,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Jitendra Kantilal Somani (Jitu Somani)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:68",
+   "state": "gujarat",
+   "name": "Rajkot East",
+   "number": 68,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Uday Kangad",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:69",
+   "state": "gujarat",
+   "name": "Rajkot West",
+   "number": 69,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Darshita Shah",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:70",
+   "state": "gujarat",
+   "name": "Rajkot South",
+   "number": 70,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rameshbhai Virjibhai Tilala",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:71",
+   "state": "gujarat",
+   "name": "Rajkot Rural",
+   "number": 71,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Bhanuben Manoharbhai Babariya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:72",
+   "state": "gujarat",
+   "name": "Jasdan",
+   "number": 72,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kunvarjibhai Mohanbhai Bavaliya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:73",
+   "state": "gujarat",
+   "name": "Gondal",
+   "number": 73,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Geetaba Jayrajsinh Jadeja",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:74",
+   "state": "gujarat",
+   "name": "Jetpur",
+   "number": 74,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Jayeshbhai Vitthalbhai Radadiya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:75",
+   "state": "gujarat",
+   "name": "Dhoraji",
+   "number": 75,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Mahendrabhai Padalia",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:76",
+   "state": "gujarat",
+   "name": "Kalavad",
+   "number": 76,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Meghjibhai Amarabhai Chavda",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:77",
+   "state": "gujarat",
+   "name": "Jamnagar Rural",
+   "number": 77,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Raghavjibhai Hansrajbhai Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:78",
+   "state": "gujarat",
+   "name": "Jamnagar North",
+   "number": 78,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rivabaa Ravindrasinh Jadeja",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:79",
+   "state": "gujarat",
+   "name": "Jamnagar South",
+   "number": 79,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Divyeshbhai Ranchhodbhai Akbari",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:80",
+   "state": "gujarat",
+   "name": "Jamjodhpur",
+   "number": 80,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Hemantbhai Hardasbhai Ahir",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:81",
+   "state": "gujarat",
+   "name": "Khambhalia",
+   "number": 81,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Mulubhai Hardasbhai Bera",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:82",
+   "state": "gujarat",
+   "name": "Dwarka",
+   "number": 82,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Pabubha Virambha Manek",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:83",
+   "state": "gujarat",
+   "name": "Porbandar",
+   "number": 83,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Arjunbhai Devabhai Modhwadia",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:84",
+   "state": "gujarat",
+   "name": "Kutiyana",
+   "number": 84,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kandhalbhai Sarmanbhai Jadeja",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:85",
+   "state": "gujarat",
+   "name": "Manavadar",
+   "number": 85,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Arvindbhai Jinabhai Ladani",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:86",
+   "state": "gujarat",
+   "name": "Junagadh",
+   "number": 86,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjay Sukhabhai Koradia",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:87",
+   "state": "gujarat",
+   "name": "Visavadar",
+   "number": 87,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Gopalbhai Gordhanbhai Italia",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:88",
+   "state": "gujarat",
+   "name": "Keshod",
+   "number": 88,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Devabhai Punjabhai Malam",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:89",
+   "state": "gujarat",
+   "name": "Mangrol",
+   "number": 89,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Bhagvanjibhai Lakhabhai Kargatiya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:90",
+   "state": "gujarat",
+   "name": "Somnath",
+   "number": 90,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Vimalbhai Kanabhai Chudasama",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:91",
+   "state": "gujarat",
+   "name": "Talala",
+   "number": 91,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Bhagabhai Dhanabhai Barad",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:92",
+   "state": "gujarat",
+   "name": "Kodinar",
+   "number": 92,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Pradyuman Ganubhai Vaja",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:93",
+   "state": "gujarat",
+   "name": "Una",
+   "number": 93,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kalubhai Chanabhai Rathod",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:94",
+   "state": "gujarat",
+   "name": "Dhari",
+   "number": 94,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Jaysukhbhai Vallabhbhai Kakadiya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:95",
+   "state": "gujarat",
+   "name": "Amreli",
+   "number": 95,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kaushikbhai Kantibhai Vekariya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:96",
+   "state": "gujarat",
+   "name": "Lathi",
+   "number": 96,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Janakbhai Talaviya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:97",
+   "state": "gujarat",
+   "name": "Savarkundla",
+   "number": 97,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Maheshkumar Laljibhai Kaswala",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:98",
+   "state": "gujarat",
+   "name": "Rajula",
+   "number": 98,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Hirabhai Odhavjibhai Solanki",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:99",
+   "state": "gujarat",
+   "name": "Mahuva",
+   "number": 99,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Shivabhai Jerambhai Gohil",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:100",
+   "state": "gujarat",
+   "name": "Talaja",
+   "number": 100,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Gautambhai Gopabhai Chauhan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:101",
+   "state": "gujarat",
+   "name": "Gariadhar",
+   "number": 101,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sudhirbhai Vaghani",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:102",
+   "state": "gujarat",
+   "name": "Palitana",
+   "number": 102,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Bhikhabhai Ravajibhai Baraiya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:103",
+   "state": "gujarat",
+   "name": "Bhavnagar Rural",
+   "number": 103,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Parshottambhai Odhavjibhai Solanki",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:104",
+   "state": "gujarat",
+   "name": "Bhavnagar East",
+   "number": 104,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sejalben Rajivakumar Pandya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:105",
+   "state": "gujarat",
+   "name": "Bhavnagar West",
+   "number": 105,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Jitendrabhai Savjibhai Vaghani",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:106",
+   "state": "gujarat",
+   "name": "Gadhada",
+   "number": 106,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Mahant Shri Shambhunathji Tundiya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:107",
+   "state": "gujarat",
+   "name": "Botad",
+   "number": 107,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Umeshbhai Naranbhai Makwana",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:108",
+   "state": "gujarat",
+   "name": "Khambhat",
+   "number": 108,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Chiragkumar Arvindbhai Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:109",
+   "state": "gujarat",
+   "name": "Borsad",
+   "number": 109,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Ramanbhai Bhikhabhai Solanki",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:110",
+   "state": "gujarat",
+   "name": "Anklav",
+   "number": 110,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Amit Chavda",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:111",
+   "state": "gujarat",
+   "name": "Umreth",
+   "number": 111,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Harshadbhai Govindbhai Parmar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:112",
+   "state": "gujarat",
+   "name": "Anand",
+   "number": 112,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Yogesh R. Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:113",
+   "state": "gujarat",
+   "name": "Petlad",
+   "number": 113,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kamleshbhai Rameshbhai Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:114",
+   "state": "gujarat",
+   "name": "Sojitra",
+   "number": 114,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Vipulkumar Vinubhai Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:115",
+   "state": "gujarat",
+   "name": "Matar",
+   "number": 115,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kalpeshbhai Ashabhai Parmar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:116",
+   "state": "gujarat",
+   "name": "Nadiad",
+   "number": 116,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Pankajbhai Desai",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:117",
+   "state": "gujarat",
+   "name": "Mehmedabad",
+   "number": 117,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Arjunsinh Udesinh Chauhan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:118",
+   "state": "gujarat",
+   "name": "Mahudha",
+   "number": 118,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjaysinh Vijaysinh Mahida",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:119",
+   "state": "gujarat",
+   "name": "Thasra",
+   "number": 119,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Yogendrasinh Parmar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:120",
+   "state": "gujarat",
+   "name": "Kapadvanj",
+   "number": 120,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rajeshkumar Maganbhai Zala",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:121",
+   "state": "gujarat",
+   "name": "Balasinor",
+   "number": 121,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Mansinh Kohyabhai Chauhan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:122",
+   "state": "gujarat",
+   "name": "Lunawada",
+   "number": 122,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Gulabsinh Somsinh Chauhan",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:123",
+   "state": "gujarat",
+   "name": "Santrampur",
+   "number": 123,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Kuberbhai Mansukhbhai Dindor",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:124",
+   "state": "gujarat",
+   "name": "Shehra",
+   "number": 124,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Jethabhai Ghelabhai Ahir (Bharwad)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:125",
+   "state": "gujarat",
+   "name": "Morva Hadaf",
+   "number": 125,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Nimishaben Manharsinh Suthar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:126",
+   "state": "gujarat",
+   "name": "Godhra",
+   "number": 126,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "C.K. Raulji",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:127",
+   "state": "gujarat",
+   "name": "Kalol",
+   "number": 127,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Fatesinh Vakhatsinh Chauhan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:128",
+   "state": "gujarat",
+   "name": "Halol",
+   "number": 128,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Jaydrathsinhji Parmar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:129",
+   "state": "gujarat",
+   "name": "Fatepura",
+   "number": 129,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rameshbhai Bhurabhai Katara",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:130",
+   "state": "gujarat",
+   "name": "Jhalod",
+   "number": 130,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Maheshbhai Bhuriya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:131",
+   "state": "gujarat",
+   "name": "Limkheda",
+   "number": 131,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Shaileshbhai Sumanbhai Bhabhor",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:132",
+   "state": "gujarat",
+   "name": "Dahod",
+   "number": 132,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kanaiyalal Bachubhai Kishori",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:133",
+   "state": "gujarat",
+   "name": "Garbada",
+   "number": 133,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Mahendrabhai Rameshbhai Bhabhor",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:134",
+   "state": "gujarat",
+   "name": "Devgadhbaria",
+   "number": 134,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Bachubhai Maganbhai Khabad",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:135",
+   "state": "gujarat",
+   "name": "Savli",
+   "number": 135,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Ketanbhai Mahendrabhai Inamdar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:136",
+   "state": "gujarat",
+   "name": "Vaghodia",
+   "number": 136,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dharmendrasinh Ranubha Vaghela",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:137",
+   "state": "gujarat",
+   "name": "Chhotaudaipur",
+   "number": 137,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rajendrasinh Mohansinh Rathava",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:138",
+   "state": "gujarat",
+   "name": "Jetpur",
+   "number": 138,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Jayantibhai Savjibhai Rathwa",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:139",
+   "state": "gujarat",
+   "name": "Sankheda",
+   "number": 139,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Abhesinh Motibhai Tadvi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:140",
+   "state": "gujarat",
+   "name": "Dabhoi",
+   "number": 140,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Shaileshbhai Kanaiyalal Mehta",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:141",
+   "state": "gujarat",
+   "name": "Vadodara City",
+   "number": 141,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Manisha Rajeevbhai Vakil",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:142",
+   "state": "gujarat",
+   "name": "Sayajigunj",
+   "number": 142,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Keyur Narayandas Rokadia",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:143",
+   "state": "gujarat",
+   "name": "Akota",
+   "number": 143,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Chaitanya Makarandhbhai Desai",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:144",
+   "state": "gujarat",
+   "name": "Raopura",
+   "number": 144,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Balkrushna Khanderao Shukla",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:145",
+   "state": "gujarat",
+   "name": "Manjalpur",
+   "number": 145,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Satendrabhai Govindbhai Patel (Satish Patel)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:146",
+   "state": "gujarat",
+   "name": "Padra",
+   "number": 146,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Chaitanyasinh Pratapsinh Zala",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:147",
+   "state": "gujarat",
+   "name": "Karjan",
+   "number": 147,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Akshaykumar Ishvarbhai Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:148",
+   "state": "gujarat",
+   "name": "Nandod",
+   "number": 148,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Darshna Chandubhai Deshmukh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:149",
+   "state": "gujarat",
+   "name": "Dediapada",
+   "number": 149,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Chaitarbhai Damjibhai Vasava",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:150",
+   "state": "gujarat",
+   "name": "Jambusar",
+   "number": 150,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "D.K. Swami",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:151",
+   "state": "gujarat",
+   "name": "Vagra",
+   "number": 151,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Arunsinh Ajitsinh Rana",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:152",
+   "state": "gujarat",
+   "name": "Jhagadia",
+   "number": 152,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Riteshkumar Ramanbhai Vasava",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:153",
+   "state": "gujarat",
+   "name": "Bharuch",
+   "number": 153,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rameshbhai Narandas Mistry",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:154",
+   "state": "gujarat",
+   "name": "Ankleshwar",
+   "number": 154,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Ishwarsinh Thakorbhai Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:155",
+   "state": "gujarat",
+   "name": "Olpad",
+   "number": 155,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Mukeshbhai Zinabhai Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:156",
+   "state": "gujarat",
+   "name": "Mangrol",
+   "number": 156,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Ganpatsinh Vasava",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:157",
+   "state": "gujarat",
+   "name": "Mandvi",
+   "number": 157,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kunvarjibhai Narsinhbhai Halpati",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:158",
+   "state": "gujarat",
+   "name": "Kamrej",
+   "number": 158,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Praful Pansheriya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:159",
+   "state": "gujarat",
+   "name": "Surat East",
+   "number": 159,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Arvind Shantilal Rana",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:160",
+   "state": "gujarat",
+   "name": "Surat North",
+   "number": 160,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kantibhai Himmatbhai Balar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:161",
+   "state": "gujarat",
+   "name": "Varachha Road",
+   "number": 161,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kishor Kanani (Kumar)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:162",
+   "state": "gujarat",
+   "name": "Karanj",
+   "number": 162,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Pravinbhai Manjibhai Ghoghari",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:163",
+   "state": "gujarat",
+   "name": "Limbayat",
+   "number": 163,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sangitaben Rajendrabhai Patil",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:164",
+   "state": "gujarat",
+   "name": "Udhna",
+   "number": 164,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Manubhai M. Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:165",
+   "state": "gujarat",
+   "name": "Majura",
+   "number": 165,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Harsh Sanghavi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:166",
+   "state": "gujarat",
+   "name": "Katargam",
+   "number": 166,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Vinodbhai Amarshibhai Moradiya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:167",
+   "state": "gujarat",
+   "name": "Surat West",
+   "number": 167,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Purnesh Modi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:168",
+   "state": "gujarat",
+   "name": "Choryasi",
+   "number": 168,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sandip Desai",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:169",
+   "state": "gujarat",
+   "name": "Bardoli",
+   "number": 169,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Ishvarbhai Ramanbhai Parmar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:170",
+   "state": "gujarat",
+   "name": "Mahuva",
+   "number": 170,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Mohanbhai Dhanjibhai Dhodiya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:171",
+   "state": "gujarat",
+   "name": "Vyara",
+   "number": 171,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Mohanbhai Dhedabhai Kokani",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:172",
+   "state": "gujarat",
+   "name": "Nizar",
+   "number": 172,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Jayrambhai Chemabhai Gamit",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:173",
+   "state": "gujarat",
+   "name": "Dangs",
+   "number": 173,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Vijaybhai Rameshbhai Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:174",
+   "state": "gujarat",
+   "name": "Jalalpore",
+   "number": 174,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "R.C. Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:175",
+   "state": "gujarat",
+   "name": "Navsari",
+   "number": 175,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rakesh Gunvantbhai Desai",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:176",
+   "state": "gujarat",
+   "name": "Gandevi",
+   "number": 176,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Nareshbhai Maganbhai Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:177",
+   "state": "gujarat",
+   "name": "Vansda",
+   "number": 177,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Anantkumar Hasmukhbhai Patel",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:178",
+   "state": "gujarat",
+   "name": "Dharampur",
+   "number": 178,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Arvind Chhotubhai Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:179",
+   "state": "gujarat",
+   "name": "Valsad",
+   "number": 179,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Bharatbhai Kikubhai Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:180",
+   "state": "gujarat",
+   "name": "Pardi",
+   "number": 180,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kanubhai Mohanlal Desai",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:181",
+   "state": "gujarat",
+   "name": "Kaprada",
+   "number": 181,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Jitubhai Harjibhai Chaudhari",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  },
+  {
+   "id": "gujarat:182",
+   "state": "gujarat",
+   "name": "Umbergaon",
+   "number": 182,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Ramanlal Nanubhai Patkar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-gujarat-15"
+  }
+ ],
+ "lastVerified": "2026-12-23"
+}

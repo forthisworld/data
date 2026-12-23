@@ -1,0 +1,906 @@
+{
+ "id": "manipur-assembly-12",
+ "house": "Manipur Legislative Assembly",
+ "state": "manipur",
+ "term": 12,
+ "asOf": "2026-12-23",
+ "sources": [
+  {
+   "id": "neva-manipur-12",
+   "title": "Manipur Legislative Assembly: members",
+   "publisher": "Manipur Legislative Assembly, on the National e-Vidhan Application (neva.gov.in)",
+   "type": "government_portal",
+   "url": "https://manipur.neva.gov.in/ContactDirectory/MenuContactDirec",
+   "retrievedAt": "2026-12-23",
+   "note": "A seat that the list leaves out, or marks vacant, is shown as vacant."
+  }
+ ],
+ "seats": [
+  {
+   "id": "manipur:1",
+   "state": "manipur",
+   "name": "Khundrakpam",
+   "number": 1,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Thokchom Lokeshwar Singh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:2",
+   "state": "manipur",
+   "name": "Heingang",
+   "number": 2,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nongthombam Biren Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:3",
+   "state": "manipur",
+   "name": "Khurai",
+   "number": 3,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Leishangthem Susindro Meitei",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:4",
+   "state": "manipur",
+   "name": "Kshetrigao",
+   "number": 4,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sheikh Noorul Hassan",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:5",
+   "state": "manipur",
+   "name": "Thongju",
+   "number": 5,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Thongam Biswajit Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:6",
+   "state": "manipur",
+   "name": "Keirao",
+   "number": 6,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lourembam Rameshwor Meetei",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:7",
+   "state": "manipur",
+   "name": "Andro",
+   "number": 7,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Thounaojam Shyamkumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:8",
+   "state": "manipur",
+   "name": "Lamlai",
+   "number": 8,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Khongbantabam Ibomcha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:9",
+   "state": "manipur",
+   "name": "Thangmeiband",
+   "number": 9,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Khumukcham Joykisan Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:10",
+   "state": "manipur",
+   "name": "Uripok",
+   "number": 10,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Khwairakpam Raghumani Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:11",
+   "state": "manipur",
+   "name": "Sagolband",
+   "number": 11,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "R.K. Imo Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:12",
+   "state": "manipur",
+   "name": "Keishamthong",
+   "number": 12,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nishikant Sapam",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:13",
+   "state": "manipur",
+   "name": "Singjamei",
+   "number": 13,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Yumnam Khemchand Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:14",
+   "state": "manipur",
+   "name": "Yaiskul",
+   "number": 14,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Thokchom Satyabrata Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:15",
+   "state": "manipur",
+   "name": "Wangkhei",
+   "number": 15,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Thangjam Arunkumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:16",
+   "state": "manipur",
+   "name": "Sekmai",
+   "number": 16,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Heikham Dingo Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:17",
+   "state": "manipur",
+   "name": "Lamsang",
+   "number": 17,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sorokhaibam Rajen Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:18",
+   "state": "manipur",
+   "name": "Konthoujam",
+   "number": 18,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Sapam Ranjan Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:19",
+   "state": "manipur",
+   "name": "Patsoi",
+   "number": 19,
+   "drawn": true,
+   "status": "vacant",
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:20",
+   "state": "manipur",
+   "name": "Langthabal",
+   "number": 20,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Karam Shyam",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:21",
+   "state": "manipur",
+   "name": "Naoriya Pakhanglakpa",
+   "number": 21,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sagolsem Kebi Devi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:22",
+   "state": "manipur",
+   "name": "Wangoi",
+   "number": 22,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Khuraijam Loken Singh",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:23",
+   "state": "manipur",
+   "name": "Mayang Imphal",
+   "number": 23,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kongkham Robindro Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:24",
+   "state": "manipur",
+   "name": "Nambol",
+   "number": 24,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Thounaojam Basanta Kumar Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:25",
+   "state": "manipur",
+   "name": "Oinam",
+   "number": 25,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Irengbam Nalini Devi",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:26",
+   "state": "manipur",
+   "name": "Bishnupur",
+   "number": 26,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Govindas Konthoujam",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:27",
+   "state": "manipur",
+   "name": "Moirang",
+   "number": 27,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Thongam Shanti Singh",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:28",
+   "state": "manipur",
+   "name": "Thanga",
+   "number": 28,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tongbram Robindro Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:29",
+   "state": "manipur",
+   "name": "Kumbi",
+   "number": 29,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanasam Premchandra Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:30",
+   "state": "manipur",
+   "name": "Lilong",
+   "number": 30,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mohd Abdul Nasir",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:31",
+   "state": "manipur",
+   "name": "Thoubal",
+   "number": 31,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Okram Ibobi Singh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:32",
+   "state": "manipur",
+   "name": "Wangkhem",
+   "number": 32,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Keisham Meghachandra Singh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "manipur:14-1",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:33",
+   "state": "manipur",
+   "name": "Heirok",
+   "number": 33,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Thokchom Radheshyam Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-2",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:34",
+   "state": "manipur",
+   "name": "Wangjing Tentha",
+   "number": 34,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Paonam Brojen Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-2",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:35",
+   "state": "manipur",
+   "name": "Khangabok",
+   "number": 35,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Surjakumar Okram",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "manipur:14-2",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:36",
+   "state": "manipur",
+   "name": "Wabgai",
+   "number": 36,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Usham Deben Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-2",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:37",
+   "state": "manipur",
+   "name": "Kakching",
+   "number": 37,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mayanglambam Rameshwar Singh",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "manipur:14-2",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:38",
+   "state": "manipur",
+   "name": "Hiyanglam",
+   "number": 38,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Radheshyam Yumnam",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-2",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:39",
+   "state": "manipur",
+   "name": "Sugnoo",
+   "number": 39,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kangujam Ranjit Singh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "manipur:14-2",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:40",
+   "state": "manipur",
+   "name": "Jiribam",
+   "number": 40,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Md. Achab Uddin",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-2",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:41",
+   "state": "manipur",
+   "name": "Chandel",
+   "number": 41,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "SS. Olish",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-2",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:42",
+   "state": "manipur",
+   "name": "Tengnoupal",
+   "number": 42,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Letpao Haokip",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-2",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:43",
+   "state": "manipur",
+   "name": "Phungyar",
+   "number": 43,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Leishiyo Keishing",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "manipur:14-2",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:44",
+   "state": "manipur",
+   "name": "Ukhrul",
+   "number": 44,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ram Muivah",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "manipur:14-2",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:45",
+   "state": "manipur",
+   "name": "Chingai",
+   "number": 45,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Khashim Vashum",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "manipur:14-2",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:46",
+   "state": "manipur",
+   "name": "Saikul",
+   "number": 46,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kimneo Haokip Hangshing",
+    "party": "Kuki People's Alliance",
+    "partyShort": "KPA"
+   },
+   "lokSabhaSeat": "manipur:14-2",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:47",
+   "state": "manipur",
+   "name": "Karong",
+   "number": 47,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "J Kumo Sha",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "manipur:14-2",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:48",
+   "state": "manipur",
+   "name": "Mao",
+   "number": 48,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Losii Dikho",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "manipur:14-2",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:49",
+   "state": "manipur",
+   "name": "Tadubi",
+   "number": 49,
+   "drawn": true,
+   "status": "vacant",
+   "lokSabhaSeat": "manipur:14-2",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:50",
+   "state": "manipur",
+   "name": "Kangpokpi",
+   "number": 50,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nemcha Kipgen",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-2",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:51",
+   "state": "manipur",
+   "name": "Saitu",
+   "number": 51,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Haokholet Kipgen",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "manipur:14-2",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:52",
+   "state": "manipur",
+   "name": "Tamei",
+   "number": 52,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Awangbow Newmai",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "manipur:14-2",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:53",
+   "state": "manipur",
+   "name": "Tamenglong",
+   "number": 53,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Janghemlung Panmei",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "manipur:14-2",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:54",
+   "state": "manipur",
+   "name": "Nungba",
+   "number": 54,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dinganglung Gangmei",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-2",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:55",
+   "state": "manipur",
+   "name": "Tipaimukh",
+   "number": 55,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ngursanglur Sanate",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-2",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:56",
+   "state": "manipur",
+   "name": "Thanlon",
+   "number": 56,
+   "drawn": true,
+   "status": "vacant",
+   "lokSabhaSeat": "manipur:14-2",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:57",
+   "state": "manipur",
+   "name": "Henglep",
+   "number": 57,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Letzamang Haokip",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-2",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:58",
+   "state": "manipur",
+   "name": "Churachandpur",
+   "number": 58,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "LM. Khaute",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-2",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:59",
+   "state": "manipur",
+   "name": "Saikot",
+   "number": 59,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Paolienlal Haokip",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "manipur:14-2",
+   "sourceId": "neva-manipur-12"
+  },
+  {
+   "id": "manipur:60",
+   "state": "manipur",
+   "name": "Singhat",
+   "number": 60,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chinlunthang",
+    "party": "Kuki People's Alliance",
+    "partyShort": "KPA"
+   },
+   "lokSabhaSeat": "manipur:14-2",
+   "sourceId": "neva-manipur-12"
+  }
+ ],
+ "lastVerified": "2026-12-23"
+}

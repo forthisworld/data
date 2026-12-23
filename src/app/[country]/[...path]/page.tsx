@@ -4,6 +4,7 @@ import { getCountryConfig, getAtlasData } from '@/services/country.service';
 import AtlasLoader from '@/components/atlas/AtlasLoader';
 import { atlasPath, parseAtlasPath } from '@/lib/atlas-route';
 import { describeRoute, pageMetadata } from '@/lib/atlas-about';
+import { recordUrls } from '@/lib/data/record.generated';
 
 /**
  * Every record has its own URL, and every URL opens the atlas with that record in the panel.
@@ -24,9 +25,8 @@ async function load(country: string, path: string[]) {
     } catch {
         return null;
     }
-    const data = await getAtlasData(country);
-    const about = describeRoute(country, route, data);
-    return about ? { route, config, data, about } : null;
+    const about = describeRoute(country, route, await getAtlasData(country));
+    return about ? { route, config, about } : null;
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -40,13 +40,17 @@ export default async function AtlasRoutePage({ params }: Props) {
     const { country, path } = await params;
     const r = await load(country, path);
     if (!r) notFound();
+    const { atlas, assemblies } = recordUrls[country];
+    // The files this view starts with, so the browser asks for them before the map's code has arrived.
+    const files = [atlas, 'state' in r.route ? assemblies[r.route.state] : r.route.kind === 'state' ? assemblies[r.route.slug] : undefined];
     return (
         <>
+            {files.map(f => f && <link key={f} rel="preload" as="fetch" crossOrigin="anonymous" href={f} />)}
             <article className="sr-only">
                 <h1>{r.about.title}</h1>
                 {r.about.summary && <p>{r.about.summary}</p>}
             </article>
-            <AtlasLoader countryCode={country} countryName={r.config.name} data={r.data} initial={r.route} />
+            <AtlasLoader countryCode={country} countryName={r.config.name} dataUrl={atlas} initial={r.route} />
         </>
     );
 }

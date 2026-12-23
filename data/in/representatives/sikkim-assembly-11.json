@@ -1,0 +1,469 @@
+{
+ "id": "sikkim-assembly-11",
+ "house": "Sikkim Legislative Assembly",
+ "state": "sikkim",
+ "term": 11,
+ "asOf": "2026-12-23",
+ "sources": [
+  {
+   "id": "neva-sikkim-11",
+   "title": "Sikkim Legislative Assembly: members",
+   "publisher": "Sikkim Legislative Assembly, on the National e-Vidhan Application (neva.gov.in)",
+   "type": "government_portal",
+   "url": "https://sikkim.neva.gov.in/ContactDirectory/MenuContactDirec",
+   "retrievedAt": "2026-12-23",
+   "note": "A seat that the list leaves out, or marks vacant, is shown as vacant."
+  }
+ ],
+ "seats": [
+  {
+   "id": "sikkim:1",
+   "state": "sikkim",
+   "name": "Yoksam-Tashiding",
+   "number": 1,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Tshering Thendup Bhutia",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:2",
+   "state": "sikkim",
+   "name": "Yangthang",
+   "number": 2,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Bhim Hang Limboo",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:3",
+   "state": "sikkim",
+   "name": "Maneybung-Dentam",
+   "number": 3,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sudesh Kumar Subba",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:4",
+   "state": "sikkim",
+   "name": "Gyalshing-Barnyak",
+   "number": 4,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Lok Nath Sharma",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:5",
+   "state": "sikkim",
+   "name": "Rinchenpong",
+   "number": 5,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Erung Tenzing Lepcha",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:6",
+   "state": "sikkim",
+   "name": "Daramdin",
+   "number": 6,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Mingma Norbu Sherpa",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:7",
+   "state": "sikkim",
+   "name": "Soreng-Chakung",
+   "number": 7,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Aditya Golay",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:8",
+   "state": "sikkim",
+   "name": "Salghari-Zoom",
+   "number": 8,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Madan Cintury",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:9",
+   "state": "sikkim",
+   "name": "Barfung",
+   "number": 9,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Riksal Dorjee Bhutia",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:10",
+   "state": "sikkim",
+   "name": "Poklok-Kamrang",
+   "number": 10,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Bhoj Raj Rai",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:11",
+   "state": "sikkim",
+   "name": "Namchi-Singhithang",
+   "number": 11,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Satish Chandra Rai",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:12",
+   "state": "sikkim",
+   "name": "Melli",
+   "number": 12,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Nar Bahadur Pradhan",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:13",
+   "state": "sikkim",
+   "name": "Namthang-Rateypani",
+   "number": 13,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjeet Kharel",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:14",
+   "state": "sikkim",
+   "name": "Temi-Namphing",
+   "number": 14,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Bedu Singh Panth",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:15",
+   "state": "sikkim",
+   "name": "Rangang-Yangang",
+   "number": 15,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Raj Kumari Thapa",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:16",
+   "state": "sikkim",
+   "name": "Tumen-Lingi",
+   "number": 16,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Samdup Tshering Bhutia",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:17",
+   "state": "sikkim",
+   "name": "Khamdong-Singtam",
+   "number": 17,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Nar Bahadur Dahal",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:18",
+   "state": "sikkim",
+   "name": "West-Pendam",
+   "number": 18,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Lall Bahadur Das",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:19",
+   "state": "sikkim",
+   "name": "Rhenock",
+   "number": 19,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Prem Singh Tamang",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:20",
+   "state": "sikkim",
+   "name": "Chujachen",
+   "number": 20,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Puran Kumar Gurung",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:21",
+   "state": "sikkim",
+   "name": "Gnathang-Machong",
+   "number": 21,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Pamin Lepcha",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:22",
+   "state": "sikkim",
+   "name": "Namcheybung",
+   "number": 22,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Raju Basnet",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:23",
+   "state": "sikkim",
+   "name": "Shyari",
+   "number": 23,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Tenzing Norbu Lamtha",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:24",
+   "state": "sikkim",
+   "name": "Martam-Rumtek",
+   "number": 24,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sonam Tshering Venchungpa",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:25",
+   "state": "sikkim",
+   "name": "Upper Tadong",
+   "number": 25,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Gay Tshering Dhungel",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:26",
+   "state": "sikkim",
+   "name": "Arithang",
+   "number": 26,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Arun Kumar Upreti",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:27",
+   "state": "sikkim",
+   "name": "Gangtok",
+   "number": 27,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Delay Namgyal Barfungpa",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:28",
+   "state": "sikkim",
+   "name": "Upper Burtuk",
+   "number": 28,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kala Rai",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:29",
+   "state": "sikkim",
+   "name": "Kabi Lungchuk",
+   "number": 29,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Thenlay Tshering Bhutia",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:30",
+   "state": "sikkim",
+   "name": "Djongu",
+   "number": 30,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Pintso Namgyal Lepcha",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:31",
+   "state": "sikkim",
+   "name": "Lachen-Mangan",
+   "number": 31,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Samdup Lepcha",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  },
+  {
+   "id": "sikkim:32",
+   "state": "sikkim",
+   "name": "Sangha",
+   "number": 32,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sonam Lama",
+    "party": "Sikkim Krantikari Morcha",
+    "partyShort": "SKM"
+   },
+   "sourceId": "neva-sikkim-11"
+  }
+ ],
+ "lastVerified": "2026-12-23"
+}

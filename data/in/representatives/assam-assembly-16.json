@@ -1,0 +1,1785 @@
+{
+ "id": "assam-assembly-16",
+ "house": "Assam Legislative Assembly",
+ "state": "assam",
+ "term": 16,
+ "asOf": "2026-12-23",
+ "sources": [
+  {
+   "id": "neva-asla-16",
+   "title": "Assam Legislative Assembly: members",
+   "publisher": "Assam Legislative Assembly, on the National e-Vidhan Application (neva.gov.in)",
+   "type": "government_portal",
+   "url": "https://asla.neva.gov.in/ContactDirectory/MenuContactDirec",
+   "retrievedAt": "2026-12-23",
+   "note": "A seat that the list leaves out, or marks vacant, is shown as vacant."
+  }
+ ],
+ "seats": [
+  {
+   "id": "assam:1",
+   "state": "assam",
+   "name": "Gossaigaon",
+   "number": 1,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sabharam Basumatary",
+    "party": "Bodoland People's Front",
+    "partyShort": "BPF"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:2",
+   "state": "assam",
+   "name": "Dotma",
+   "number": 2,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rabiram Narzary",
+    "party": "Bodoland People's Front",
+    "partyShort": "BPF"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:3",
+   "state": "assam",
+   "name": "Kokrajhar",
+   "number": 3,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sewli Mohilary",
+    "party": "Bodoland People's Front",
+    "partyShort": "BPF"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:4",
+   "state": "assam",
+   "name": "Baokhungri",
+   "number": 4,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rupam Chandra Roy",
+    "party": "Bodoland People's Front",
+    "partyShort": "BPF"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:5",
+   "state": "assam",
+   "name": "Parbatjhora",
+   "number": 5,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Md. Ashraful Islam Sheikh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:6",
+   "state": "assam",
+   "name": "Golakganj",
+   "number": 6,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Ashwini Ray Sarkar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:7",
+   "state": "assam",
+   "name": "Gauripur",
+   "number": 7,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Abdus Sobahan Ali Sarkar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:8",
+   "state": "assam",
+   "name": "Dhubri",
+   "number": 8,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Baby Begum",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:9",
+   "state": "assam",
+   "name": "Birsing-Jarua",
+   "number": 9,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Md. Wazed Ali Choudhury",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:10",
+   "state": "assam",
+   "name": "Bilasipara",
+   "number": 10,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Jibesh Roy",
+    "party": "Asom Gana Parishad",
+    "partyShort": "AGP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:11",
+   "state": "assam",
+   "name": "Mankachar",
+   "number": 11,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Md. Mohibur Rohman (Bappy)",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:12",
+   "state": "assam",
+   "name": "Jaleshwar",
+   "number": 12,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Aftab Uddin Mollah",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:13",
+   "state": "assam",
+   "name": "Goalpara West",
+   "number": 13,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Pabitra Rabha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:14",
+   "state": "assam",
+   "name": "Goalpara East",
+   "number": 14,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Abul Kalam Rasheed Alam",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:15",
+   "state": "assam",
+   "name": "Dudhnai",
+   "number": 15,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Tankeswar Rabha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:16",
+   "state": "assam",
+   "name": "Abhayapuri",
+   "number": 16,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Bhupen Roy",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:17",
+   "state": "assam",
+   "name": "Srijangram",
+   "number": 17,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Md. Nurul Islam",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:18",
+   "state": "assam",
+   "name": "Bongaigaon",
+   "number": 18,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Diptimayee Choudhury",
+    "party": "Asom Gana Parishad",
+    "partyShort": "AGP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:19",
+   "state": "assam",
+   "name": "Sidli Chirang",
+   "number": 19,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Paniram Brahma",
+    "party": "Bodoland People's Front",
+    "partyShort": "BPF"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:20",
+   "state": "assam",
+   "name": "Bijni",
+   "number": 20,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Arup Kumar Dey",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:21",
+   "state": "assam",
+   "name": "Bhowanipur-Sorbhog",
+   "number": 21,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Ranjeet Kumar Dass",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:22",
+   "state": "assam",
+   "name": "Mandia",
+   "number": 22,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sherman Ali Ahmed",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:23",
+   "state": "assam",
+   "name": "Chenga",
+   "number": 23,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Abdur Rahim Ahmed",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:24",
+   "state": "assam",
+   "name": "Barpeta",
+   "number": 24,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dipak Kumar Das",
+    "party": "Asom Gana Parishad",
+    "partyShort": "AGP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:25",
+   "state": "assam",
+   "name": "Pakabetbari",
+   "number": 25,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Md. Jakir Hussain Sikdar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:26",
+   "state": "assam",
+   "name": "Bajali",
+   "number": 26,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dharmeswar Roy",
+    "party": "Asom Gana Parishad",
+    "partyShort": "AGP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:27",
+   "state": "assam",
+   "name": "Chamaria",
+   "number": 27,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rekibuddin Ahmed",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:28",
+   "state": "assam",
+   "name": "Boko-Chaygaon",
+   "number": 28,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Raju Mesh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:29",
+   "state": "assam",
+   "name": "Palasbari",
+   "number": 29,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Himangshu Shekhar Baishya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:30",
+   "state": "assam",
+   "name": "Hajo-Sualkuchi",
+   "number": 30,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Prakash Chandra Das",
+    "party": "Asom Gana Parishad",
+    "partyShort": "AGP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:31",
+   "state": "assam",
+   "name": "Rangiya",
+   "number": 31,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Bhabesh Kalita",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:32",
+   "state": "assam",
+   "name": "Kamalpur",
+   "number": 32,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Diganta Kalita",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:33",
+   "state": "assam",
+   "name": "Dispur",
+   "number": 33,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Pradyut Bordoloi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:34",
+   "state": "assam",
+   "name": "Dimoria",
+   "number": 34,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Tapan Das",
+    "party": "Asom Gana Parishad",
+    "partyShort": "AGP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:35",
+   "state": "assam",
+   "name": "New Guwahati",
+   "number": 35,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Diplu Ranjan Sarmah",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:36",
+   "state": "assam",
+   "name": "Guwahati Central",
+   "number": 36,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Vijay Kumar Gupta",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:37",
+   "state": "assam",
+   "name": "Jalukbari",
+   "number": 37,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Himanta Biswa Sarma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:38",
+   "state": "assam",
+   "name": "Barkhetri",
+   "number": 38,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Narayan Deka",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:39",
+   "state": "assam",
+   "name": "Nalbari",
+   "number": 39,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Jayanta Malla Baruah",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:40",
+   "state": "assam",
+   "name": "Tihu",
+   "number": 40,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Chandra Mohan Patowary",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:41",
+   "state": "assam",
+   "name": "Manas",
+   "number": 41,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Thaneswar Basumatary",
+    "party": "Bodoland People's Front",
+    "partyShort": "BPF"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:42",
+   "state": "assam",
+   "name": "Baksa",
+   "number": 42,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Maneswar Brahma",
+    "party": "Bodoland People's Front",
+    "partyShort": "BPF"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:43",
+   "state": "assam",
+   "name": "Tamulpur",
+   "number": 43,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Biswajit Daimary",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:44",
+   "state": "assam",
+   "name": "Goreshwar",
+   "number": 44,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Victor Kumar Das",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:45",
+   "state": "assam",
+   "name": "Bhergaon",
+   "number": 45,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Maheswar Baro",
+    "party": "Bodoland People's Front",
+    "partyShort": "BPF"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:46",
+   "state": "assam",
+   "name": "Udalguri",
+   "number": 46,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rihon Daimari",
+    "party": "Bodoland People's Front",
+    "partyShort": "BPF"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:47",
+   "state": "assam",
+   "name": "Majbat",
+   "number": 47,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Charan Boro",
+    "party": "Bodoland People's Front",
+    "partyShort": "BPF"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:48",
+   "state": "assam",
+   "name": "Tangla",
+   "number": 48,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Bikan Chandra Deka",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:49",
+   "state": "assam",
+   "name": "Sipajhar",
+   "number": 49,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Paramananda Rajbongshi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:50",
+   "state": "assam",
+   "name": "Mangaldai",
+   "number": 50,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Nilima Devi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:51",
+   "state": "assam",
+   "name": "Dalgaon",
+   "number": 51,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Mazibur Rahman",
+    "party": "All India United Democratic Front",
+    "partyShort": "AIUDF"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:52",
+   "state": "assam",
+   "name": "Jagiroad",
+   "number": 52,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Pijush Hazarika",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:53",
+   "state": "assam",
+   "name": "Laharighat",
+   "number": 53,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Asif Mohammad Nazar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:54",
+   "state": "assam",
+   "name": "Morigaon",
+   "number": 54,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rama Kanta Dewri",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:55",
+   "state": "assam",
+   "name": "Dhing",
+   "number": 55,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Mehboob Muktar",
+    "party": "Raijor Dal",
+    "partyShort": "RD"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:56",
+   "state": "assam",
+   "name": "Rupohihat",
+   "number": 56,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Nurul Huda",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:57",
+   "state": "assam",
+   "name": "Kaliabor",
+   "number": 57,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Keshab Mahanta",
+    "party": "Asom Gana Parishad",
+    "partyShort": "AGP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:58",
+   "state": "assam",
+   "name": "Samaguri",
+   "number": 58,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Md. Tanzil Hussain",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:59",
+   "state": "assam",
+   "name": "Barhampur",
+   "number": 59,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Jitu Goswami",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:60",
+   "state": "assam",
+   "name": "Nagaon-Batadraba",
+   "number": 60,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rupak Sarmah",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:61",
+   "state": "assam",
+   "name": "Raha",
+   "number": 61,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sashi Kanta Das",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:62",
+   "state": "assam",
+   "name": "Binnakandi",
+   "number": 62,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Md. Badruddin Ajmal",
+    "party": "All India United Democratic Front",
+    "partyShort": "AIUDF"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:63",
+   "state": "assam",
+   "name": "Hojai",
+   "number": 63,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Shiladitya Dev",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:64",
+   "state": "assam",
+   "name": "Lumding",
+   "number": 64,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sibu Misra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:65",
+   "state": "assam",
+   "name": "Dhekiajuli",
+   "number": 65,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Ashok Anand Singhal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:66",
+   "state": "assam",
+   "name": "Barchalla",
+   "number": 66,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Ritu Baran Sarmah",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:67",
+   "state": "assam",
+   "name": "Tezpur",
+   "number": 67,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Prithiraj Rava",
+    "party": "Asom Gana Parishad",
+    "partyShort": "AGP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:68",
+   "state": "assam",
+   "name": "Rangapara",
+   "number": 68,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Krishna Kamal Tanti",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:69",
+   "state": "assam",
+   "name": "Naduar",
+   "number": 69,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Padma Hazarika",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:70",
+   "state": "assam",
+   "name": "Biswanath",
+   "number": 70,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Pallab Lochan Das",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:71",
+   "state": "assam",
+   "name": "Behali",
+   "number": 71,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Munindra Das (Bapti)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:72",
+   "state": "assam",
+   "name": "Gohpur",
+   "number": 72,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Utpal Borah",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:73",
+   "state": "assam",
+   "name": "Bihpuria",
+   "number": 73,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Bhupen Kumar Borah",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:74",
+   "state": "assam",
+   "name": "Rongonadi",
+   "number": 74,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rishiraj Hazarika",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:75",
+   "state": "assam",
+   "name": "Naoboicha",
+   "number": 75,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Joy Prakash Das",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:76",
+   "state": "assam",
+   "name": "Lakhimpur",
+   "number": 76,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Manab Deka",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:77",
+   "state": "assam",
+   "name": "Dhakuakhana",
+   "number": 77,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Naba Kumar Doley",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:78",
+   "state": "assam",
+   "name": "Dhemaji",
+   "number": 78,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Ranoj Pegu",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:79",
+   "state": "assam",
+   "name": "Sissiborgaon",
+   "number": 79,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Jiban Gogoi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:80",
+   "state": "assam",
+   "name": "Jonai",
+   "number": 80,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Bhubon Pegu",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:81",
+   "state": "assam",
+   "name": "Sadiya",
+   "number": 81,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Bolin Chetia",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:82",
+   "state": "assam",
+   "name": "Doom-Dooma",
+   "number": 82,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rupesh Gowala",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:83",
+   "state": "assam",
+   "name": "Margherita",
+   "number": 83,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Bhaskar Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:84",
+   "state": "assam",
+   "name": "Digboi",
+   "number": 84,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Suren Phukan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:85",
+   "state": "assam",
+   "name": "Makum",
+   "number": 85,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjoy Kishan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:86",
+   "state": "assam",
+   "name": "Tinsukia",
+   "number": 86,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Pulok Gohain",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:87",
+   "state": "assam",
+   "name": "Chabua-Lahowal",
+   "number": 87,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Binod Hazarika",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:88",
+   "state": "assam",
+   "name": "Dibrugarh",
+   "number": 88,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Prasanta Phukan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:89",
+   "state": "assam",
+   "name": "Khowang",
+   "number": 89,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Chakradhar Gogoi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:90",
+   "state": "assam",
+   "name": "Duliajan",
+   "number": 90,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rameswar Teli",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:91",
+   "state": "assam",
+   "name": "Tingkhong",
+   "number": 91,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Bimal Borah",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:92",
+   "state": "assam",
+   "name": "Naharkatia",
+   "number": 92,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Taranga Gogoi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:93",
+   "state": "assam",
+   "name": "Sonari",
+   "number": 93,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dharmeswar Konwar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:94",
+   "state": "assam",
+   "name": "Mahmora",
+   "number": 94,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Suruj Dehingia",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:95",
+   "state": "assam",
+   "name": "Demow",
+   "number": 95,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Susanta Borgohain",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:96",
+   "state": "assam",
+   "name": "Sibsagar",
+   "number": 96,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Akhil Gogoi",
+    "party": "Raijor Dal",
+    "partyShort": "RD"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:97",
+   "state": "assam",
+   "name": "Nazira",
+   "number": 97,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Mayur Borgohain",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:98",
+   "state": "assam",
+   "name": "Majuli",
+   "number": 98,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Bhuban Gam",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:99",
+   "state": "assam",
+   "name": "Teok",
+   "number": 99,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Bikash Saikia",
+    "party": "Asom Gana Parishad",
+    "partyShort": "AGP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:100",
+   "state": "assam",
+   "name": "Jorhat",
+   "number": 100,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Hitendra Nath Goswami",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:101",
+   "state": "assam",
+   "name": "Mariani",
+   "number": 101,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rupjyoti Kurmi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:102",
+   "state": "assam",
+   "name": "Titabor",
+   "number": 102,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dhiraj Gowala",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:103",
+   "state": "assam",
+   "name": "Golaghat",
+   "number": 103,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Ajanta Neog",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:104",
+   "state": "assam",
+   "name": "Dergaon",
+   "number": 104,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Mridul Kumar Dutta",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:105",
+   "state": "assam",
+   "name": "Bokakhat",
+   "number": 105,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Atul Bora",
+    "party": "Asom Gana Parishad",
+    "partyShort": "AGP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:106",
+   "state": "assam",
+   "name": "Khumtai",
+   "number": 106,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Mrinal Saikia",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:107",
+   "state": "assam",
+   "name": "Sarupathar",
+   "number": 107,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Biswajit Phukan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:108",
+   "state": "assam",
+   "name": "Bokajan",
+   "number": 108,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Surjya Rongphar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:109",
+   "state": "assam",
+   "name": "Howraghat",
+   "number": 109,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Lunsing Teron",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:110",
+   "state": "assam",
+   "name": "Diphu",
+   "number": 110,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Niso Terangpi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:111",
+   "state": "assam",
+   "name": "Rongkhang",
+   "number": 111,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Tuliram Ronghang",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:112",
+   "state": "assam",
+   "name": "Amri",
+   "number": 112,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Habbey Teron",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:113",
+   "state": "assam",
+   "name": "Haflong",
+   "number": 113,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rupali Langthasa",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:114",
+   "state": "assam",
+   "name": "Lakhipur",
+   "number": 114,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kaushik Rai",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:115",
+   "state": "assam",
+   "name": "Udharbond",
+   "number": 115,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Rajdeep Goala",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:116",
+   "state": "assam",
+   "name": "Katigorah",
+   "number": 116,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kamalakhya Dey Purkayastha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:117",
+   "state": "assam",
+   "name": "Borkhola",
+   "number": 117,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Kishor Nath",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:118",
+   "state": "assam",
+   "name": "Silchar",
+   "number": 118,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Rajdeep Roy",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:119",
+   "state": "assam",
+   "name": "Sonai",
+   "number": 119,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Aminul Haque Laskar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:120",
+   "state": "assam",
+   "name": "Dholai",
+   "number": 120,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Amiya Kanti Das",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:121",
+   "state": "assam",
+   "name": "Hailakandi",
+   "number": 121,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Milon Das",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:122",
+   "state": "assam",
+   "name": "Algapur-Katlicherra",
+   "number": 122,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Md. Zubair Anam Mazumder",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:123",
+   "state": "assam",
+   "name": "Karimganj North",
+   "number": 123,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Jakaria Ahmed",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:124",
+   "state": "assam",
+   "name": "Karimganj South",
+   "number": 124,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Aminur Rashid Choudhury",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:125",
+   "state": "assam",
+   "name": "Patharkandi",
+   "number": 125,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Krishnendu Paul",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  },
+  {
+   "id": "assam:126",
+   "state": "assam",
+   "name": "Ram Krishna Nagar",
+   "number": 126,
+   "drawn": false,
+   "status": "sitting",
+   "member": {
+    "name": "Bijoy Malakar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "sourceId": "neva-asla-16"
+  }
+ ],
+ "lastVerified": "2026-12-23"
+}

@@ -83,11 +83,11 @@ function labelPoint(g: GeoJSON.Polygon | GeoJSON.MultiPolygon): [number, number]
 /**
  * Adds (or extends) a seat layer set, hidden, under `before`, and returns each seat's bounds and
  * districts. For assembly seats, call once per state: each state's file is added as its own source.
- * `names` gives each seat's name as the member list spells it, so the map and the panel agree.
+ * `seatNames` gives each seat's name as the member list spells it, so the map and the panel agree.
  */
-export async function loadSeats(map: maplibregl.Map, prefix: SeatPrefix, files: { polys: string; lines: string }, p: SeatPalette, before: string, sourceId: string = prefix, names?: Map<string, string>): Promise<Map<string, SeatGeo>> {
-    const [polys, lines] = await Promise.all([files.polys, files.lines].map(u =>
-        fetch(u).then(r => { if (!r.ok) throw new Error(`${u}: ${r.status}`); return r.json(); })));
+export async function loadSeats(map: maplibregl.Map, prefix: SeatPrefix, files: { polys: string; lines: string }, p: SeatPalette, before: string, sourceId: string = prefix, seatNames?: Map<string, string> | Promise<Map<string, string>>): Promise<Map<string, SeatGeo>> {
+    const [polys, lines, names] = await Promise.all([...[files.polys, files.lines].map(u =>
+        fetch(u).then(r => { if (!r.ok) throw new Error(`${u}: ${r.status}`); return r.json(); })), seatNames]);
     const geo = new Map<string, SeatGeo>();
     const labels: GeoJSON.Feature<GeoJSON.Point>[] = [];
     for (const f of (polys as GeoJSON.FeatureCollection<GeoJSON.Polygon | GeoJSON.MultiPolygon>).features) {
@@ -142,8 +142,7 @@ export function seatAt(geo: Map<string, SeatGeo>, at: [number, number], accept: 
 
 /** Every seat layer on the map, of one kind or all. */
 export function seatLayers(map: maplibregl.Map, prefix?: SeatPrefix): string[] {
-    const ids = (map.getStyle()?.layers ?? []).map(l => l.id);
-    return ids.filter(i => (prefix ? [prefix] : (['pc', 'ac'] as const)).some(x => layers(x).some(base => i === base || i.startsWith(`${base}--`))));
+    return map.getLayersOrder().filter(i => (prefix ? [prefix] : (['pc', 'ac'] as const)).some(x => layers(x).some(base => i === base || i.startsWith(`${base}--`))));
 }
 
 export function paintSeats(map: maplibregl.Map, p: SeatPalette) {

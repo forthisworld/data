@@ -16,7 +16,8 @@ export default defineConfig({
     assets: {
       htmlHandling: "none",
       notFoundHandling: "none",
-      runWorkerFirst: ["/*", "!/_next/static/*", "!/*/_next/static/*"],
+      // Files are served without running the Worker, which makes them free however many are read.
+      runWorkerFirst: ["/*", "!/_next/static/*", "!/*/_next/static/*", "!/geo/*", "!/record/*", "!/data/*", "!/icons/*"],
     },
     env: {
       ASSETS: bindings.assets(),

@@ -1,0 +1,3666 @@
+{
+ "id": "bihar-assembly-18",
+ "house": "Bihar Legislative Assembly",
+ "state": "bihar",
+ "term": 18,
+ "asOf": "2026-12-23",
+ "sources": [
+  {
+   "id": "neva-bla-18",
+   "title": "Bihar Legislative Assembly: members",
+   "publisher": "Bihar Legislative Assembly, on the National e-Vidhan Application (neva.gov.in)",
+   "type": "government_portal",
+   "url": "https://bla.neva.gov.in/ContactDirectory/MenuContactDirec",
+   "retrievedAt": "2026-12-23",
+   "note": "A seat that the list leaves out, or marks vacant, is shown as vacant."
+  }
+ ],
+ "seats": [
+  {
+   "id": "bihar:1",
+   "state": "bihar",
+   "name": "Valmiki Nagar",
+   "number": 1,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Surendra Prasad",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "bihar:10-1",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:2",
+   "state": "bihar",
+   "name": "Ramnagar",
+   "number": 2,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nand Kishor Ram",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-1",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:3",
+   "state": "bihar",
+   "name": "Narkatiaganj",
+   "number": 3,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjay Kumar Pandey",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-1",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:4",
+   "state": "bihar",
+   "name": "Bagaha",
+   "number": 4,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ram Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-1",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:5",
+   "state": "bihar",
+   "name": "Lauriya",
+   "number": 5,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vinay Bihari",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-1",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:6",
+   "state": "bihar",
+   "name": "Nautan",
+   "number": 6,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Narayan Prasad",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-2",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:7",
+   "state": "bihar",
+   "name": "Chanpatia",
+   "number": 7,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Abhishek Ranjan",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "bihar:10-2",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:8",
+   "state": "bihar",
+   "name": "Bettiah",
+   "number": 8,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Renu Devi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-2",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:9",
+   "state": "bihar",
+   "name": "Sikta",
+   "number": 9,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sammridh Varma",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-1",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:10",
+   "state": "bihar",
+   "name": "Raxaul",
+   "number": 10,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pramod Kumar Sinha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-2",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:11",
+   "state": "bihar",
+   "name": "Sugauli",
+   "number": 11,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajesh Kumar alias Bablu Gupta",
+    "party": "Lok Jan Shakti Party (Ram Vilas)",
+    "partyShort": "LJSP(RV)"
+   },
+   "lokSabhaSeat": "bihar:10-2",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:12",
+   "state": "bihar",
+   "name": "Narkatia",
+   "number": 12,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vishal Kumar",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-2",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:13",
+   "state": "bihar",
+   "name": "Harsidhi",
+   "number": 13,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Krishnanandan Paswan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-3",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:14",
+   "state": "bihar",
+   "name": "Govindganj",
+   "number": 14,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Raju Tiwari",
+    "party": "Lok Jan Shakti Party (Ram Vilas)",
+    "partyShort": "LJSP(RV)"
+   },
+   "lokSabhaSeat": "bihar:10-3",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:15",
+   "state": "bihar",
+   "name": "Kesaria",
+   "number": 15,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shalini Mishra",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-3",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:16",
+   "state": "bihar",
+   "name": "Kalyanpur",
+   "number": 16,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sachindra Prasad Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-3",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:17",
+   "state": "bihar",
+   "name": "Pipra",
+   "number": 17,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shyam Babu Prasad Yadav",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-3",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:18",
+   "state": "bihar",
+   "name": "Madhuban",
+   "number": 18,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rana Randhir",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-4",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:19",
+   "state": "bihar",
+   "name": "Motihari",
+   "number": 19,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pramod Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-3",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:20",
+   "state": "bihar",
+   "name": "Chiraia",
+   "number": 20,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lal Babu Prasad Gupta",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-4",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:21",
+   "state": "bihar",
+   "name": "Dhaka",
+   "number": 21,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Faisal Rahman",
+    "party": "Rashtriya Janata Dal",
+    "partyShort": "RJD"
+   },
+   "lokSabhaSeat": "bihar:10-4",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:22",
+   "state": "bihar",
+   "name": "Sheohar",
+   "number": 22,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shweta Gupta",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-4",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:23",
+   "state": "bihar",
+   "name": "Riga",
+   "number": 23,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Baidyanath Prasad",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-4",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:24",
+   "state": "bihar",
+   "name": "Bathnaha",
+   "number": 24,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anil Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-5",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:25",
+   "state": "bihar",
+   "name": "Parihar",
+   "number": 25,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gayetri Devi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-5",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:26",
+   "state": "bihar",
+   "name": "Sursand",
+   "number": 26,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prof. Nagendra Raut",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-5",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:27",
+   "state": "bihar",
+   "name": "Bajpatti",
+   "number": 27,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rameshwar Kumar Mehto",
+    "party": "Rashtriya Lok Morcha",
+    "partyShort": "RLM"
+   },
+   "lokSabhaSeat": "bihar:10-5",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:28",
+   "state": "bihar",
+   "name": "Sitamarhi",
+   "number": 28,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sunil Kumar Pintu",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-5",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:29",
+   "state": "bihar",
+   "name": "Runnisaidpur",
+   "number": 29,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pankaj Kumar Mishra",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-5",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:30",
+   "state": "bihar",
+   "name": "Belsand",
+   "number": 30,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Amit Kumar",
+    "party": "Lok Jan Shakti Party (Ram Vilas)",
+    "partyShort": "LJSP(RV)"
+   },
+   "lokSabhaSeat": "bihar:10-4",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:31",
+   "state": "bihar",
+   "name": "Harlakhi",
+   "number": 31,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sudhanshu Shekhar",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-6",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:32",
+   "state": "bihar",
+   "name": "Benipatti",
+   "number": 32,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vinod Narayan Jha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-6",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:33",
+   "state": "bihar",
+   "name": "Khajauli",
+   "number": 33,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Arun Shankar Prasad",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-7",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:34",
+   "state": "bihar",
+   "name": "Babubarhi",
+   "number": 34,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mina Kumari",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-7",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:35",
+   "state": "bihar",
+   "name": "Bisfi",
+   "number": 35,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Asif Ahmad",
+    "party": "Rashtriya Janata Dal",
+    "partyShort": "RJD"
+   },
+   "lokSabhaSeat": "bihar:10-6",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:36",
+   "state": "bihar",
+   "name": "Madhubani",
+   "number": 36,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Madhaw Anand",
+    "party": "Rashtriya Lok Morcha",
+    "partyShort": "RLM"
+   },
+   "lokSabhaSeat": "bihar:10-6",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:37",
+   "state": "bihar",
+   "name": "Rajnagar",
+   "number": 37,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sujeet Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-7",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:38",
+   "state": "bihar",
+   "name": "Jhanjharpur",
+   "number": 38,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nitish Mishra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-7",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:39",
+   "state": "bihar",
+   "name": "Phulparas",
+   "number": 39,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sheela Kumari",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-7",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:40",
+   "state": "bihar",
+   "name": "Laukaha",
+   "number": 40,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Satish Kumar Sah",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-7",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:41",
+   "state": "bihar",
+   "name": "Nirmali",
+   "number": 41,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Aniruddha Prasad Yadav",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-8",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:42",
+   "state": "bihar",
+   "name": "Pipra",
+   "number": 42,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rambilash Kamat",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-8",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:43",
+   "state": "bihar",
+   "name": "Supaul",
+   "number": 43,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bijendra Prasad Yadav",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-8",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:44",
+   "state": "bihar",
+   "name": "Triveniganj",
+   "number": 44,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sonam Rani",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-8",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:45",
+   "state": "bihar",
+   "name": "Chhatapur",
+   "number": 45,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Niraj Kumar Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-8",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:46",
+   "state": "bihar",
+   "name": "Narpatganj",
+   "number": 46,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Devanti Yadav",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-9",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:47",
+   "state": "bihar",
+   "name": "Raniganj",
+   "number": 47,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Avinash Manglam",
+    "party": "Rashtriya Janata Dal",
+    "partyShort": "RJD"
+   },
+   "lokSabhaSeat": "bihar:10-9",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:48",
+   "state": "bihar",
+   "name": "Forbesganj",
+   "number": 48,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manoj Bishwas",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "bihar:10-9",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:49",
+   "state": "bihar",
+   "name": "Araria",
+   "number": 49,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Md. Abidur Rahman",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "bihar:10-9",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:50",
+   "state": "bihar",
+   "name": "Jokihat",
+   "number": 50,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mohammad Murshid Alam",
+    "party": "All India Majlis-e-Ittehadul Muslimeen",
+    "partyShort": "AIMIM"
+   },
+   "lokSabhaSeat": "bihar:10-9",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:51",
+   "state": "bihar",
+   "name": "Sikti",
+   "number": 51,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vijay Kumar Mandal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-9",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:52",
+   "state": "bihar",
+   "name": "Bahadurganj",
+   "number": 52,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Md. Tauseef Alam",
+    "party": "All India Majlis-e-Ittehadul Muslimeen",
+    "partyShort": "AIMIM"
+   },
+   "lokSabhaSeat": "bihar:10-10",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:53",
+   "state": "bihar",
+   "name": "Thakurganj",
+   "number": 53,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gopal Kumar Agarwal",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-10",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:54",
+   "state": "bihar",
+   "name": "Kishanganj",
+   "number": 54,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Md. Qamrul Hoda",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "bihar:10-10",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:55",
+   "state": "bihar",
+   "name": "Kochadhaman",
+   "number": 55,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Md. Sarwar Alam",
+    "party": "All India Majlis-e-Ittehadul Muslimeen",
+    "partyShort": "AIMIM"
+   },
+   "lokSabhaSeat": "bihar:10-10",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:56",
+   "state": "bihar",
+   "name": "Amour",
+   "number": 56,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Akhtarul Iman",
+    "party": "All India Majlis-e-Ittehadul Muslimeen",
+    "partyShort": "AIMIM"
+   },
+   "lokSabhaSeat": "bihar:10-10",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:57",
+   "state": "bihar",
+   "name": "Baisi",
+   "number": 57,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Md. Ghulam Sarwar",
+    "party": "All India Majlis-e-Ittehadul Muslimeen",
+    "partyShort": "AIMIM"
+   },
+   "lokSabhaSeat": "bihar:10-10",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:58",
+   "state": "bihar",
+   "name": "Kasba",
+   "number": 58,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nitesh Kumar Singh",
+    "party": "Lok Jan Shakti Party (Ram Vilas)",
+    "partyShort": "LJSP(RV)"
+   },
+   "lokSabhaSeat": "bihar:10-12",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:59",
+   "state": "bihar",
+   "name": "Banmankhi",
+   "number": 59,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Krishna Kumar Rishi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-12",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:60",
+   "state": "bihar",
+   "name": "Rupauli",
+   "number": 60,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kaladhar Prasad Mandal",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-12",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:61",
+   "state": "bihar",
+   "name": "Dhamdaha",
+   "number": 61,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Leshi Singh",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-12",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:62",
+   "state": "bihar",
+   "name": "Purnia",
+   "number": 62,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vijay Kumar Khemka",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-12",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:63",
+   "state": "bihar",
+   "name": "Katihar",
+   "number": 63,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tarkishore Prasad",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-11",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:64",
+   "state": "bihar",
+   "name": "Kadwa",
+   "number": 64,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dulal Chandra Goswami",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-11",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:65",
+   "state": "bihar",
+   "name": "Balrampur",
+   "number": 65,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sangita Devi",
+    "party": "Lok Jan Shakti Party (Ram Vilas)",
+    "partyShort": "LJSP(RV)"
+   },
+   "lokSabhaSeat": "bihar:10-11",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:66",
+   "state": "bihar",
+   "name": "Pranpur",
+   "number": 66,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nisha Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-11",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:67",
+   "state": "bihar",
+   "name": "Manihari",
+   "number": 67,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manohar Prasad Singh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "bihar:10-11",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:68",
+   "state": "bihar",
+   "name": "Barari",
+   "number": 68,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bijay Singh",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-11",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:69",
+   "state": "bihar",
+   "name": "Korha",
+   "number": 69,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kavita Devi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-12",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:70",
+   "state": "bihar",
+   "name": "Alamnagar",
+   "number": 70,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Narendra Narayan Yadav",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-13",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:71",
+   "state": "bihar",
+   "name": "Bihariganj",
+   "number": 71,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Niranjan Kumar Mehta",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-13",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:72",
+   "state": "bihar",
+   "name": "Singheshwar",
+   "number": 72,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramesh Rishi",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-8",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:73",
+   "state": "bihar",
+   "name": "Madhepura",
+   "number": 73,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chandra Shekhar",
+    "party": "Rashtriya Janata Dal",
+    "partyShort": "RJD"
+   },
+   "lokSabhaSeat": "bihar:10-13",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:74",
+   "state": "bihar",
+   "name": "Sonbarsha",
+   "number": 74,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ratnesh Sada",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-13",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:75",
+   "state": "bihar",
+   "name": "Saharsa",
+   "number": 75,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Indrajeet Prasad Gupta",
+    "party": "Indian Inclusive Party",
+    "partyShort": "IIP"
+   },
+   "lokSabhaSeat": "bihar:10-13",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:76",
+   "state": "bihar",
+   "name": "Simri Bakhtiarpur",
+   "number": 76,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjay Kumar Singh",
+    "party": "Lok Jan Shakti Party (Ram Vilas)",
+    "partyShort": "LJSP(RV)"
+   },
+   "lokSabhaSeat": "bihar:10-25",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:77",
+   "state": "bihar",
+   "name": "Mahishi",
+   "number": 77,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gautam Krishna",
+    "party": "Rashtriya Janata Dal",
+    "partyShort": "RJD"
+   },
+   "lokSabhaSeat": "bihar:10-13",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:78",
+   "state": "bihar",
+   "name": "Kusheshwar Asthan",
+   "number": 78,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Atirek Kumar",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-23",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:79",
+   "state": "bihar",
+   "name": "Gaura Bauram",
+   "number": 79,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sujit Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-14",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:80",
+   "state": "bihar",
+   "name": "Benipur",
+   "number": 80,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Binay Kumar Choudhary",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-14",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:81",
+   "state": "bihar",
+   "name": "Alinagar",
+   "number": 81,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shu Shree Maithili Thakur",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-14",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:82",
+   "state": "bihar",
+   "name": "Darbhanga Rural",
+   "number": 82,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajesh Kumar Mandal",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-14",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:83",
+   "state": "bihar",
+   "name": "Darbhanga",
+   "number": 83,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjay Saraogi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-14",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:84",
+   "state": "bihar",
+   "name": "Hayaghat",
+   "number": 84,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Ram Chandra Prasad",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-23",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:85",
+   "state": "bihar",
+   "name": "Bahadurpur",
+   "number": 85,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Madan Sahni",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-14",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:86",
+   "state": "bihar",
+   "name": "Keoti",
+   "number": 86,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Murari Mohan Jha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-6",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:87",
+   "state": "bihar",
+   "name": "Jale",
+   "number": 87,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jibesh Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-6",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:88",
+   "state": "bihar",
+   "name": "Gaighat",
+   "number": 88,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Komal Singh",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-15",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:89",
+   "state": "bihar",
+   "name": "Aurai",
+   "number": 89,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rama Nishad",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-15",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:90",
+   "state": "bihar",
+   "name": "Minapur",
+   "number": 90,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ajay Kumar",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-16",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:91",
+   "state": "bihar",
+   "name": "Bochahan",
+   "number": 91,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Baby Kumari",
+    "party": "Lok Jan Shakti Party (Ram Vilas)",
+    "partyShort": "LJSP(RV)"
+   },
+   "lokSabhaSeat": "bihar:10-15",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:92",
+   "state": "bihar",
+   "name": "Sakra",
+   "number": 92,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Aditya Kumar",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-15",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:93",
+   "state": "bihar",
+   "name": "Kurhani",
+   "number": 93,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kedar Prasad Gupta",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-15",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:94",
+   "state": "bihar",
+   "name": "Muzaffarpur",
+   "number": 94,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ranjan Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-15",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:95",
+   "state": "bihar",
+   "name": "Kanti",
+   "number": 95,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ajit Kumar",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-16",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:96",
+   "state": "bihar",
+   "name": "Baruraj",
+   "number": 96,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Arun Kumar Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-16",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:97",
+   "state": "bihar",
+   "name": "Paroo",
+   "number": 97,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shankar Prasad",
+    "party": "Rashtriya Janata Dal",
+    "partyShort": "RJD"
+   },
+   "lokSabhaSeat": "bihar:10-16",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:98",
+   "state": "bihar",
+   "name": "Sahebganj",
+   "number": 98,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Raju Kumar Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-16",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:99",
+   "state": "bihar",
+   "name": "Baikunthpur",
+   "number": 99,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mithilesh Tiwari",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-17",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:100",
+   "state": "bihar",
+   "name": "Barauli",
+   "number": 100,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manjeet Kumar Singh",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-17",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:101",
+   "state": "bihar",
+   "name": "Gopalganj",
+   "number": 101,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Subhash Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-17",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:102",
+   "state": "bihar",
+   "name": "Kuchaikote",
+   "number": 102,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Amrendra Kumar Pandey",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-17",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:103",
+   "state": "bihar",
+   "name": "Bhore",
+   "number": 103,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sunil Kumar",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-17",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:104",
+   "state": "bihar",
+   "name": "Hathua",
+   "number": 104,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramsewak Singh",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-17",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:105",
+   "state": "bihar",
+   "name": "Siwan",
+   "number": 105,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mangal Pandey",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-18",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:106",
+   "state": "bihar",
+   "name": "Ziradei",
+   "number": 106,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bhism Pratap Singh",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-18",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:107",
+   "state": "bihar",
+   "name": "Darauli",
+   "number": 107,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vishnu Deo Paswan",
+    "party": "Lok Jan Shakti Party (Ram Vilas)",
+    "partyShort": "LJSP(RV)"
+   },
+   "lokSabhaSeat": "bihar:10-18",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:108",
+   "state": "bihar",
+   "name": "Raghunathpur",
+   "number": 108,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Osama Shahab",
+    "party": "Rashtriya Janata Dal",
+    "partyShort": "RJD"
+   },
+   "lokSabhaSeat": "bihar:10-18",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:109",
+   "state": "bihar",
+   "name": "Daraunda",
+   "number": 109,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Karnjeet Singh alias Vyas Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-18",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:110",
+   "state": "bihar",
+   "name": "Barharia",
+   "number": 110,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Indradev Singh",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-18",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:111",
+   "state": "bihar",
+   "name": "Goriakothi",
+   "number": 111,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Devesh Kant Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-19",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:112",
+   "state": "bihar",
+   "name": "Maharajganj",
+   "number": 112,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Hem Narayan Sah",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-19",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:113",
+   "state": "bihar",
+   "name": "Ekma",
+   "number": 113,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manoranjan Singh",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-19",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:114",
+   "state": "bihar",
+   "name": "Manjhi",
+   "number": 114,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Randhir Kumar Singh",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-19",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:115",
+   "state": "bihar",
+   "name": "Baniapur",
+   "number": 115,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kedar Nath Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-19",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:116",
+   "state": "bihar",
+   "name": "Taraiya",
+   "number": 116,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Janak Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-19",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:117",
+   "state": "bihar",
+   "name": "Marhaura",
+   "number": 117,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jitendra Kumar Rai",
+    "party": "Rashtriya Janata Dal",
+    "partyShort": "RJD"
+   },
+   "lokSabhaSeat": "bihar:10-20",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:118",
+   "state": "bihar",
+   "name": "Chapra",
+   "number": 118,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chhoti Kumari",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-20",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:119",
+   "state": "bihar",
+   "name": "Garkha",
+   "number": 119,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Surendra Ram",
+    "party": "Rashtriya Janata Dal",
+    "partyShort": "RJD"
+   },
+   "lokSabhaSeat": "bihar:10-20",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:120",
+   "state": "bihar",
+   "name": "Amnour",
+   "number": 120,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Krishan Kumar Mantoo",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-20",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:121",
+   "state": "bihar",
+   "name": "Parsa",
+   "number": 121,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Karishma",
+    "party": "Rashtriya Janata Dal",
+    "partyShort": "RJD"
+   },
+   "lokSabhaSeat": "bihar:10-20",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:122",
+   "state": "bihar",
+   "name": "Sonepur",
+   "number": 122,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vinay Kumar Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-20",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:123",
+   "state": "bihar",
+   "name": "Hajipur",
+   "number": 123,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Awadhesh Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-21",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:124",
+   "state": "bihar",
+   "name": "Lalganj",
+   "number": 124,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjay Kumar Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-21",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:125",
+   "state": "bihar",
+   "name": "Vaishali",
+   "number": 125,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Siddharth Patel",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-16",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:126",
+   "state": "bihar",
+   "name": "Mahua",
+   "number": 126,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjay Kumar Singh",
+    "party": "Lok Jan Shakti Party (Ram Vilas)",
+    "partyShort": "LJSP(RV)"
+   },
+   "lokSabhaSeat": "bihar:10-21",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:127",
+   "state": "bihar",
+   "name": "RajaPakar",
+   "number": 127,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mahendra Ram",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-21",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:128",
+   "state": "bihar",
+   "name": "Raghopur",
+   "number": 128,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tejashwi Prasad Yadav",
+    "party": "Rashtriya Janata Dal",
+    "partyShort": "RJD"
+   },
+   "lokSabhaSeat": "bihar:10-21",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:129",
+   "state": "bihar",
+   "name": "Mahnar",
+   "number": 129,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Umesh Singh Kushwaha",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-21",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:130",
+   "state": "bihar",
+   "name": "Patepur",
+   "number": 130,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lakhendra Kumar Raushan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-22",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:131",
+   "state": "bihar",
+   "name": "Kalyanpur",
+   "number": 131,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Maheshwar Hazari",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-23",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:132",
+   "state": "bihar",
+   "name": "Warisnagar",
+   "number": 132,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manjarik Mrinal",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-23",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:133",
+   "state": "bihar",
+   "name": "Samastipur",
+   "number": 133,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ashwamedh Devi",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-23",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:134",
+   "state": "bihar",
+   "name": "Ujiarpur",
+   "number": 134,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Alok Kumar Mehta",
+    "party": "Rashtriya Janata Dal",
+    "partyShort": "RJD"
+   },
+   "lokSabhaSeat": "bihar:10-22",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:135",
+   "state": "bihar",
+   "name": "Morwa",
+   "number": 135,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ranvijay Sahu",
+    "party": "Rashtriya Janata Dal",
+    "partyShort": "RJD"
+   },
+   "lokSabhaSeat": "bihar:10-22",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:136",
+   "state": "bihar",
+   "name": "Sarairanjan",
+   "number": 136,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vijay Kumar Choudhary",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-22",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:137",
+   "state": "bihar",
+   "name": "Mohiuddinnagar",
+   "number": 137,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajesh Kumar Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-22",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:138",
+   "state": "bihar",
+   "name": "Bibhutipur",
+   "number": 138,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ajay Kumar",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "bihar:10-22",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:139",
+   "state": "bihar",
+   "name": "Rosera",
+   "number": 139,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Birendra Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-23",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:140",
+   "state": "bihar",
+   "name": "Hasanpur",
+   "number": 140,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Raj Kumar Ray",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-25",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:141",
+   "state": "bihar",
+   "name": "Cheria Bariarpur",
+   "number": 141,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Abhishek Anand",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-24",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:142",
+   "state": "bihar",
+   "name": "Bachhwara",
+   "number": 142,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Surendra Mehta",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-24",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:143",
+   "state": "bihar",
+   "name": "Teghra",
+   "number": 143,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajnish Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-24",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:144",
+   "state": "bihar",
+   "name": "Matihani",
+   "number": 144,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Narendra Kumar Singh alias Bogo Singh",
+    "party": "Rashtriya Janata Dal",
+    "partyShort": "RJD"
+   },
+   "lokSabhaSeat": "bihar:10-24",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:145",
+   "state": "bihar",
+   "name": "Sahebpur Kamal",
+   "number": 145,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sattanand Sambuddha alias Lalan Jee",
+    "party": "Rashtriya Janata Dal",
+    "partyShort": "RJD"
+   },
+   "lokSabhaSeat": "bihar:10-24",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:146",
+   "state": "bihar",
+   "name": "Begusarai",
+   "number": 146,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kundan Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-24",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:147",
+   "state": "bihar",
+   "name": "Bakhri",
+   "number": 147,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjay Kumar",
+    "party": "Lok Jan Shakti Party (Ram Vilas)",
+    "partyShort": "LJSP(RV)"
+   },
+   "lokSabhaSeat": "bihar:10-24",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:148",
+   "state": "bihar",
+   "name": "Alauli",
+   "number": 148,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ram Chandra Sada",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-25",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:149",
+   "state": "bihar",
+   "name": "Khagaria",
+   "number": 149,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bablu Kumar",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-25",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:150",
+   "state": "bihar",
+   "name": "Beldaur",
+   "number": 150,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Panna Lal Singh Patel",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-25",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:151",
+   "state": "bihar",
+   "name": "Parbatta",
+   "number": 151,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Babulal Shorya",
+    "party": "Lok Jan Shakti Party (Ram Vilas)",
+    "partyShort": "LJSP(RV)"
+   },
+   "lokSabhaSeat": "bihar:10-25",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:152",
+   "state": "bihar",
+   "name": "Bihpur",
+   "number": 152,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kumar Shailendra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-26",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:153",
+   "state": "bihar",
+   "name": "Gopalpur",
+   "number": 153,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shailesh Kumar alias Bulo Mandal",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-26",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:154",
+   "state": "bihar",
+   "name": "Pirpainti",
+   "number": 154,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Murari Pasavan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-26",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:155",
+   "state": "bihar",
+   "name": "Kahalgaon",
+   "number": 155,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shubhanand Mukesh",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-26",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:156",
+   "state": "bihar",
+   "name": "Bhagalpur",
+   "number": 156,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rohit Pandey",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-26",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:157",
+   "state": "bihar",
+   "name": "Sultanganj",
+   "number": 157,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lalit Narayan Mandal",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-27",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:158",
+   "state": "bihar",
+   "name": "Nathnagar",
+   "number": 158,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mithun Kumar",
+    "party": "Lok Jan Shakti Party (Ram Vilas)",
+    "partyShort": "LJSP(RV)"
+   },
+   "lokSabhaSeat": "bihar:10-26",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:159",
+   "state": "bihar",
+   "name": "Amarpur",
+   "number": 159,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jayant Raj",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-27",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:160",
+   "state": "bihar",
+   "name": "Dhoraiya",
+   "number": 160,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manish Kumar",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-27",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:161",
+   "state": "bihar",
+   "name": "Banka",
+   "number": 161,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ram Narayan Mandal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-27",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:162",
+   "state": "bihar",
+   "name": "Katoria",
+   "number": 162,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Puran Lal Tudu",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-27",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:163",
+   "state": "bihar",
+   "name": "Belhar",
+   "number": 163,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manoj Yadav",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-27",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:164",
+   "state": "bihar",
+   "name": "Tarapur",
+   "number": 164,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Samrat Choudhary",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-40",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:165",
+   "state": "bihar",
+   "name": "Munger",
+   "number": 165,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kumar Pranay",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-28",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:166",
+   "state": "bihar",
+   "name": "Jamalpur",
+   "number": 166,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nachiketa",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-28",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:167",
+   "state": "bihar",
+   "name": "Suryagarha",
+   "number": 167,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramanand Mandal",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-28",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:168",
+   "state": "bihar",
+   "name": "Lakhisarai",
+   "number": 168,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vijay Kumar Sinha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-28",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:169",
+   "state": "bihar",
+   "name": "Sheikhpura",
+   "number": 169,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Randhir Kumar Soni",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-40",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:170",
+   "state": "bihar",
+   "name": "Barbigha",
+   "number": 170,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Kumar Puspanjay",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-39",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:171",
+   "state": "bihar",
+   "name": "Asthawan",
+   "number": 171,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jitendra Kumar",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-29",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:172",
+   "state": "bihar",
+   "name": "Biharsharif",
+   "number": 172,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Sunil Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-29",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:173",
+   "state": "bihar",
+   "name": "Rajgir",
+   "number": 173,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kaushal Kishor",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-29",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:174",
+   "state": "bihar",
+   "name": "Islampur",
+   "number": 174,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ruhail Ranjan",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-29",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:175",
+   "state": "bihar",
+   "name": "Hilsa",
+   "number": 175,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Krishna Murari Sharan Allias Prem Mukhiya",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-29",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:176",
+   "state": "bihar",
+   "name": "Nalanda",
+   "number": 176,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shrawon Kumar",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-29",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:177",
+   "state": "bihar",
+   "name": "Harnaut",
+   "number": 177,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Hari Narayan Singh",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-29",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:178",
+   "state": "bihar",
+   "name": "Mokama",
+   "number": 178,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anant Kumar Singh",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-28",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:179",
+   "state": "bihar",
+   "name": "Barh",
+   "number": 179,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Siyaram Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-28",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:180",
+   "state": "bihar",
+   "name": "Bakhtiarpur",
+   "number": 180,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Arun Kumar",
+    "party": "Lok Jan Shakti Party (Ram Vilas)",
+    "partyShort": "LJSP(RV)"
+   },
+   "lokSabhaSeat": "bihar:10-30",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:181",
+   "state": "bihar",
+   "name": "Digha",
+   "number": 181,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjiv Chaurasia",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-30",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:182",
+   "state": "bihar",
+   "name": "Bankipur",
+   "number": 182,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prashant Kishor",
+    "party": "Jan Suraaj Party",
+    "partyShort": "JSRJ"
+   },
+   "lokSabhaSeat": "bihar:10-30",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:183",
+   "state": "bihar",
+   "name": "Kumhrar",
+   "number": 183,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjay Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-30",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:184",
+   "state": "bihar",
+   "name": "Patna Sahib",
+   "number": 184,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ratnesh Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-30",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:185",
+   "state": "bihar",
+   "name": "Fatuha",
+   "number": 185,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Ramanand Yadav",
+    "party": "Rashtriya Janata Dal",
+    "partyShort": "RJD"
+   },
+   "lokSabhaSeat": "bihar:10-30",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:186",
+   "state": "bihar",
+   "name": "Danapur",
+   "number": 186,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ram Kripal Yadav",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-31",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:187",
+   "state": "bihar",
+   "name": "Maner",
+   "number": 187,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bhai Virendra",
+    "party": "Rashtriya Janata Dal",
+    "partyShort": "RJD"
+   },
+   "lokSabhaSeat": "bihar:10-31",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:188",
+   "state": "bihar",
+   "name": "Phulwari",
+   "number": 188,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shyam Rajak",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-31",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:189",
+   "state": "bihar",
+   "name": "Masaurhi",
+   "number": 189,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Arun Manjhi",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-31",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:190",
+   "state": "bihar",
+   "name": "Paliganj",
+   "number": 190,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sandeep Saurav",
+    "party": "Communist Party of India (Marxist-Leninist) Liberation",
+    "partyShort": "CPI(ML)(L)"
+   },
+   "lokSabhaSeat": "bihar:10-31",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:191",
+   "state": "bihar",
+   "name": "Bikram",
+   "number": 191,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Siddharth Saurav",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-31",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:192",
+   "state": "bihar",
+   "name": "Sandesh",
+   "number": 192,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Radha Charan Sah",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-32",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:193",
+   "state": "bihar",
+   "name": "Barhara",
+   "number": 193,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Raghvendra Pratap Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-32",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:194",
+   "state": "bihar",
+   "name": "Arrah",
+   "number": 194,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjay Singh (Tiger)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-32",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:195",
+   "state": "bihar",
+   "name": "Agiaon",
+   "number": 195,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mahesh Paswan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-32",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:196",
+   "state": "bihar",
+   "name": "Tarari",
+   "number": 196,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vishal Prashant",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-32",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:197",
+   "state": "bihar",
+   "name": "Jagdishpur",
+   "number": 197,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shribhagwan Singh Kushwaha",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-32",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:198",
+   "state": "bihar",
+   "name": "Shahpur",
+   "number": 198,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rakesh Ranjan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-32",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:199",
+   "state": "bihar",
+   "name": "Brahampur",
+   "number": 199,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shambhu Nath Yadav",
+    "party": "Rashtriya Janata Dal",
+    "partyShort": "RJD"
+   },
+   "lokSabhaSeat": "bihar:10-33",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:200",
+   "state": "bihar",
+   "name": "Buxar",
+   "number": 200,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anand Mishra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-33",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:201",
+   "state": "bihar",
+   "name": "Dumraon",
+   "number": 201,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rahul Kumar Singh",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-33",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:202",
+   "state": "bihar",
+   "name": "Rajpur",
+   "number": 202,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Santosh Kumar Nirala",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-33",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:203",
+   "state": "bihar",
+   "name": "Ramgarh",
+   "number": 203,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Satish Kumar Singh Yadav",
+    "party": "Bahujan Samaj Party",
+    "partyShort": "BSP"
+   },
+   "lokSabhaSeat": "bihar:10-33",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:204",
+   "state": "bihar",
+   "name": "Mohania",
+   "number": 204,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sangita Kumari",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-34",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:205",
+   "state": "bihar",
+   "name": "Bhabua",
+   "number": 205,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bharat Bind",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-34",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:206",
+   "state": "bihar",
+   "name": "Chainpur",
+   "number": 206,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Md. Zama Khan",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-34",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:207",
+   "state": "bihar",
+   "name": "Chenari",
+   "number": 207,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Murari Prasad Gautam",
+    "party": "Lok Jan Shakti Party (Ram Vilas)",
+    "partyShort": "LJSP(RV)"
+   },
+   "lokSabhaSeat": "bihar:10-34",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:208",
+   "state": "bihar",
+   "name": "Sasaram",
+   "number": 208,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Snehlata",
+    "party": "Rashtriya Lok Morcha",
+    "partyShort": "RLM"
+   },
+   "lokSabhaSeat": "bihar:10-34",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:209",
+   "state": "bihar",
+   "name": "Kargahar",
+   "number": 209,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bashisth Singh",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-34",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:210",
+   "state": "bihar",
+   "name": "Dinara",
+   "number": 210,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Alok Kumar Singh",
+    "party": "Rashtriya Lok Morcha",
+    "partyShort": "RLM"
+   },
+   "lokSabhaSeat": "bihar:10-33",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:211",
+   "state": "bihar",
+   "name": "Nokha",
+   "number": 211,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nagendra Chandravanshi",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-35",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:212",
+   "state": "bihar",
+   "name": "Dehri",
+   "number": 212,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajeev Ranjan Singh Allias Sonu Singh",
+    "party": "Lok Jan Shakti Party (Ram Vilas)",
+    "partyShort": "LJSP(RV)"
+   },
+   "lokSabhaSeat": "bihar:10-35",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:213",
+   "state": "bihar",
+   "name": "Karakat",
+   "number": 213,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Arun Singh",
+    "party": "Communist Party of India (Marxist-Leninist) Liberation",
+    "partyShort": "CPI(ML)(L)"
+   },
+   "lokSabhaSeat": "bihar:10-35",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:214",
+   "state": "bihar",
+   "name": "Arwal",
+   "number": 214,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manoj Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-36",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:215",
+   "state": "bihar",
+   "name": "Kurtha",
+   "number": 215,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pappu Kumar Verma",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-36",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:216",
+   "state": "bihar",
+   "name": "Jehanabad",
+   "number": 216,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rahul Kumar",
+    "party": "Rashtriya Janata Dal",
+    "partyShort": "RJD"
+   },
+   "lokSabhaSeat": "bihar:10-36",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:217",
+   "state": "bihar",
+   "name": "Ghosi",
+   "number": 217,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rituraj Kumar",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-36",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:218",
+   "state": "bihar",
+   "name": "Makhdumpur",
+   "number": 218,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Subedar Das",
+    "party": "Rashtriya Janata Dal",
+    "partyShort": "RJD"
+   },
+   "lokSabhaSeat": "bihar:10-36",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:219",
+   "state": "bihar",
+   "name": "Goh",
+   "number": 219,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Amrendra Kumar",
+    "party": "Rashtriya Janata Dal",
+    "partyShort": "RJD"
+   },
+   "lokSabhaSeat": "bihar:10-35",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:220",
+   "state": "bihar",
+   "name": "Obra",
+   "number": 220,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Prakash Chandra",
+    "party": "Lok Jan Shakti Party (Ram Vilas)",
+    "partyShort": "LJSP(RV)"
+   },
+   "lokSabhaSeat": "bihar:10-35",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:221",
+   "state": "bihar",
+   "name": "Nabinagar",
+   "number": 221,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chetan Anand",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-35",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:222",
+   "state": "bihar",
+   "name": "Kutumba",
+   "number": 222,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lalan Ram",
+    "party": "Hindustani Awam Morcha (Secular)",
+    "partyShort": "HAM (S)"
+   },
+   "lokSabhaSeat": "bihar:10-37",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:223",
+   "state": "bihar",
+   "name": "Aurangabad",
+   "number": 223,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Trivikram Narayan Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-37",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:224",
+   "state": "bihar",
+   "name": "Rafiganj",
+   "number": 224,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pramod Kumar Singh",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-37",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:225",
+   "state": "bihar",
+   "name": "Gurua",
+   "number": 225,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Upendra Prasad",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-37",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:226",
+   "state": "bihar",
+   "name": "Sherghati",
+   "number": 226,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Uday Kumar Singh",
+    "party": "Lok Jan Shakti Party (Ram Vilas)",
+    "partyShort": "LJSP(RV)"
+   },
+   "lokSabhaSeat": "bihar:10-38",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:227",
+   "state": "bihar",
+   "name": "Imamganj",
+   "number": 227,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Deepa Kumari",
+    "party": "Hindustani Awam Morcha (Secular)",
+    "partyShort": "HAM (S)"
+   },
+   "lokSabhaSeat": "bihar:10-37",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:228",
+   "state": "bihar",
+   "name": "Barachatti",
+   "number": 228,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jyoti Devi",
+    "party": "Hindustani Awam Morcha (Secular)",
+    "partyShort": "HAM (S)"
+   },
+   "lokSabhaSeat": "bihar:10-38",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:229",
+   "state": "bihar",
+   "name": "Bodh Gaya",
+   "number": 229,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kumar Sarbjit",
+    "party": "Rashtriya Janata Dal",
+    "partyShort": "RJD"
+   },
+   "lokSabhaSeat": "bihar:10-38",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:230",
+   "state": "bihar",
+   "name": "Gaya Town",
+   "number": 230,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Prem Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-38",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:231",
+   "state": "bihar",
+   "name": "Tikari",
+   "number": 231,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ajay Kumar",
+    "party": "Rashtriya Janata Dal",
+    "partyShort": "RJD"
+   },
+   "lokSabhaSeat": "bihar:10-37",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:232",
+   "state": "bihar",
+   "name": "Belaganj",
+   "number": 232,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manorama Devi",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-38",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:233",
+   "state": "bihar",
+   "name": "Atri",
+   "number": 233,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Romit Kumar",
+    "party": "Hindustani Awam Morcha (Secular)",
+    "partyShort": "HAM (S)"
+   },
+   "lokSabhaSeat": "bihar:10-36",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:234",
+   "state": "bihar",
+   "name": "Wazirganj",
+   "number": 234,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Birendra Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-38",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:235",
+   "state": "bihar",
+   "name": "Rajauli",
+   "number": 235,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vimal Rajbanshi",
+    "party": "Lok Jan Shakti Party (Ram Vilas)",
+    "partyShort": "LJSP(RV)"
+   },
+   "lokSabhaSeat": "bihar:10-39",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:236",
+   "state": "bihar",
+   "name": "Hisua",
+   "number": 236,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anil Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-39",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:237",
+   "state": "bihar",
+   "name": "Nawada",
+   "number": 237,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vibha Devi",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-39",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:238",
+   "state": "bihar",
+   "name": "Gobindpur",
+   "number": 238,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Binita Mehta",
+    "party": "Lok Jan Shakti Party (Ram Vilas)",
+    "partyShort": "LJSP(RV)"
+   },
+   "lokSabhaSeat": "bihar:10-39",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:239",
+   "state": "bihar",
+   "name": "Warsaliganj",
+   "number": 239,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anita",
+    "party": "Rashtriya Janata Dal",
+    "partyShort": "RJD"
+   },
+   "lokSabhaSeat": "bihar:10-39",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:240",
+   "state": "bihar",
+   "name": "Sikandra",
+   "number": 240,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Praphull Kumar Manjhi",
+    "party": "Hindustani Awam Morcha (Secular)",
+    "partyShort": "HAM (S)"
+   },
+   "lokSabhaSeat": "bihar:10-40",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:241",
+   "state": "bihar",
+   "name": "Jamui",
+   "number": 241,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shu Shree Shreyasi Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "bihar:10-40",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:242",
+   "state": "bihar",
+   "name": "Jhajha",
+   "number": 242,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Damodar Rawat",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "bihar:10-40",
+   "sourceId": "neva-bla-18"
+  },
+  {
+   "id": "bihar:243",
+   "state": "bihar",
+   "name": "Chakai",
+   "number": 243,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Savitri Devi",
+    "party": "Rashtriya Janata Dal",
+    "partyShort": "RJD"
+   },
+   "lokSabhaSeat": "bihar:10-40",
+   "sourceId": "neva-bla-18"
+  }
+ ],
+ "lastVerified": "2026-12-23"
+}

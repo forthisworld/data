@@ -1,0 +1,922 @@
+{
+ "id": "nagaland-assembly-14",
+ "house": "Nagaland Legislative Assembly",
+ "state": "nagaland",
+ "term": 14,
+ "asOf": "2026-12-23",
+ "sources": [
+  {
+   "id": "neva-nagaland-14",
+   "title": "Nagaland Legislative Assembly: members",
+   "publisher": "Nagaland Legislative Assembly, on the National e-Vidhan Application (neva.gov.in)",
+   "type": "government_portal",
+   "url": "https://nagaland.neva.gov.in/ContactDirectory/MenuContactDirec",
+   "retrievedAt": "2026-12-23",
+   "note": "A seat that the list leaves out, or marks vacant, is shown as vacant."
+  }
+ ],
+ "seats": [
+  {
+   "id": "nagaland:1",
+   "state": "nagaland",
+   "name": "Dimapur-I",
+   "number": 1,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "H. Tovihoto Ayemi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:2",
+   "state": "nagaland",
+   "name": "Dimapur-II",
+   "number": 2,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Moatoshi Longkumer",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:3",
+   "state": "nagaland",
+   "name": "Dimapur-III",
+   "number": 3,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Smti Hekani Jakhalu",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:4",
+   "state": "nagaland",
+   "name": "Ghaspani-I",
+   "number": 4,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "N. Jacob Zhimomi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:5",
+   "state": "nagaland",
+   "name": "Ghaspani-II",
+   "number": 5,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Zhaleo Rio",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:6",
+   "state": "nagaland",
+   "name": "Tenning",
+   "number": 6,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Namri Nchang",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:7",
+   "state": "nagaland",
+   "name": "Peren",
+   "number": 7,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "T. R. Zeliang",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:8",
+   "state": "nagaland",
+   "name": "Western Angami",
+   "number": 8,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Smti Salhoutuonuo Kruse",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:9",
+   "state": "nagaland",
+   "name": "Kohima Town",
+   "number": 9,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Tseilhoutuo Rhutso",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:10",
+   "state": "nagaland",
+   "name": "Northern Angami-I",
+   "number": 10,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Kekhrielhoulie Yhome",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:11",
+   "state": "nagaland",
+   "name": "Northern Angami-II",
+   "number": 11,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Neiphiu Rio",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:12",
+   "state": "nagaland",
+   "name": "Tseminyu",
+   "number": 12,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ar. Jwenga Seb",
+    "party": "Janata Dal (United)",
+    "partyShort": "JD(U)"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:13",
+   "state": "nagaland",
+   "name": "Pughoboto",
+   "number": 13,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Sukhato A. Sema",
+    "party": "Lok Jan Shakti Party",
+    "partyShort": "LJP"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:14",
+   "state": "nagaland",
+   "name": "Southern Angami-I",
+   "number": 14,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kevipodi Sophie",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:15",
+   "state": "nagaland",
+   "name": "Southern Angami-II",
+   "number": 15,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kropol Vitsu",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:16",
+   "state": "nagaland",
+   "name": "Pfutsero",
+   "number": 16,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Neisatuo Mero",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:17",
+   "state": "nagaland",
+   "name": "Chizami",
+   "number": 17,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. G. Kenye",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:18",
+   "state": "nagaland",
+   "name": "Chozuba",
+   "number": 18,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kudecho Khamo",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:19",
+   "state": "nagaland",
+   "name": "Phek",
+   "number": 19,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kuzholuzo Nienu",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:20",
+   "state": "nagaland",
+   "name": "Meluri",
+   "number": 20,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Z. Nyusietho Nyuthe",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:21",
+   "state": "nagaland",
+   "name": "Tuli",
+   "number": 21,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "A. Pangjung Jamir",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:22",
+   "state": "nagaland",
+   "name": "Arkakong",
+   "number": 22,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nuklutoshi",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:23",
+   "state": "nagaland",
+   "name": "Impur",
+   "number": 23,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "T. N. Mannen",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:24",
+   "state": "nagaland",
+   "name": "Angetyongpang",
+   "number": 24,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tongpang Ozukum",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:25",
+   "state": "nagaland",
+   "name": "Mongoya",
+   "number": 25,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Imkongmar",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:26",
+   "state": "nagaland",
+   "name": "Aonglenden",
+   "number": 26,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sharingain Longkumer",
+    "party": "Party not given",
+    "partyShort": "?",
+    "note": "The house's list gives no party"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:27",
+   "state": "nagaland",
+   "name": "Mokokchung Town",
+   "number": 27,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Metsubo Jamir",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:28",
+   "state": "nagaland",
+   "name": "Koridang",
+   "number": 28,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Daochier I Imchen",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:29",
+   "state": "nagaland",
+   "name": "Jangpetkong",
+   "number": 29,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Temjenmenba",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:30",
+   "state": "nagaland",
+   "name": "Alongtaki",
+   "number": 30,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Temjen Imna Along",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:31",
+   "state": "nagaland",
+   "name": "Akuluto",
+   "number": 31,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kazheto Kinimi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:32",
+   "state": "nagaland",
+   "name": "Atoizu",
+   "number": 32,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Picto Shohe",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:33",
+   "state": "nagaland",
+   "name": "Suruhuto",
+   "number": 33,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S. Toiho Yeptho",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:34",
+   "state": "nagaland",
+   "name": "Aghunato",
+   "number": 34,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "G. Ikuto Zhimomi",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:35",
+   "state": "nagaland",
+   "name": "Zunheboto",
+   "number": 35,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Tokugha Sukhalu",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:36",
+   "state": "nagaland",
+   "name": "Satakha",
+   "number": 36,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "G. Kaito Aye",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:37",
+   "state": "nagaland",
+   "name": "Tyui",
+   "number": 37,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Yanthungo Patton",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:38",
+   "state": "nagaland",
+   "name": "Wokha",
+   "number": 38,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Y. Mhonbemo Humtsoe",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:39",
+   "state": "nagaland",
+   "name": "Sanis",
+   "number": 39,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mhathung Yanthan",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:40",
+   "state": "nagaland",
+   "name": "Bhandari",
+   "number": 40,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Achumbemo Kikon",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:41",
+   "state": "nagaland",
+   "name": "Tizit",
+   "number": 41,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P. Paiwang Konyak",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:42",
+   "state": "nagaland",
+   "name": "Wakching",
+   "number": 42,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "W. Chingang Konyak",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:43",
+   "state": "nagaland",
+   "name": "Tapi",
+   "number": 43,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Wangpang Konyak",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:44",
+   "state": "nagaland",
+   "name": "Phomching",
+   "number": 44,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Konngam Konyak",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:45",
+   "state": "nagaland",
+   "name": "Tehok",
+   "number": 45,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "C.L. John",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:46",
+   "state": "nagaland",
+   "name": "Mon Town",
+   "number": 46,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Y. Mankhao Konyak",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:47",
+   "state": "nagaland",
+   "name": "Aboi",
+   "number": 47,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "C. Manpon Konyak",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:48",
+   "state": "nagaland",
+   "name": "Moka",
+   "number": 48,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "A. Nyamnyei Konyak",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:49",
+   "state": "nagaland",
+   "name": "Tamlu",
+   "number": 49,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "B. Bangtick Phom",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:50",
+   "state": "nagaland",
+   "name": "Longleng",
+   "number": 50,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "A. Pongshi Phom",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:51",
+   "state": "nagaland",
+   "name": "Noksen",
+   "number": 51,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Y. Lima Onen Chang",
+    "party": "Republican Party of India (Athawale)",
+    "partyShort": "RPI(A)"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:52",
+   "state": "nagaland",
+   "name": "Longkhim Chare",
+   "number": 52,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sethrongkyu",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:53",
+   "state": "nagaland",
+   "name": "Tuensang Sadar-I",
+   "number": 53,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P. Bashangmongba Chang",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:54",
+   "state": "nagaland",
+   "name": "Tuensang Sadar-II",
+   "number": 54,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Imtichoba",
+    "party": "Republican Party of India (Athawale)",
+    "partyShort": "RPI(A)"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:55",
+   "state": "nagaland",
+   "name": "Tobu",
+   "number": 55,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Naiba Konyak",
+    "party": "Lok Jan Shakti Party",
+    "partyShort": "LJP"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:56",
+   "state": "nagaland",
+   "name": "Noklak",
+   "number": 56,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P. Longon Thai",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:57",
+   "state": "nagaland",
+   "name": "Thonoknyu",
+   "number": 57,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Benei M. Lamthiu",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:58",
+   "state": "nagaland",
+   "name": "Shamator Chessore",
+   "number": 58,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S. Keoshu Yimchunger",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:59",
+   "state": "nagaland",
+   "name": "Seyochung Sitimi",
+   "number": 59,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "C. Kipili Sangtam",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  },
+  {
+   "id": "nagaland:60",
+   "state": "nagaland",
+   "name": "Pungro Kiphire",
+   "number": 60,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S. Kiusumew Yimchunger",
+    "party": "Naga People's Front",
+    "partyShort": "NPF"
+   },
+   "lokSabhaSeat": "nagaland:13-1",
+   "sourceId": "neva-nagaland-14"
+  }
+ ],
+ "lastVerified": "2026-12-23"
+}

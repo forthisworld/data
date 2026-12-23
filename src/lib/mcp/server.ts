@@ -19,7 +19,7 @@ import { contributionLimited, type Limiter } from '@/lib/contrib/limit';
 const text = (t: string) => ({ content: [{ type: 'text' as const, text: t }] });
 const json = (v: unknown) => text(JSON.stringify(v, null, 2));
 
-export const MCP_INSTRUCTIONS = `data.ftw is an open, cited record of Indian governance data: who represents each place (every Lok Sabha seat; the assemblies of ${assembliesOnRecord('in')}), what MPs did with their local fund (MPLADS), their attendance and questions, each state's audited accounts, Bengaluru's city government, and toll roads (who built them, what they cost, who sanctioned them, what they earned, why they are still tolled).
+export const MCP_INSTRUCTIONS = `data.ftw is an open, cited record of Indian governance data: who represents each place (every Lok Sabha seat, and ${assembliesOnRecord('in')}), what MPs did with their local fund (MPLADS), their attendance and questions, each state's audited accounts, Bengaluru's city government, and toll roads (who built them, what they cost, who sanctioned them, what they earned, why they are still tolled).
 Start with search: it finds people, seats, places and roads, and gives each one's path. Then use get_representative for a seat and its MP or MLA, list_representatives to compare the members of a state, get_state_finances for a state's accounts, and get_entity for a road, person, state or city.
 Always cite the source given with a figure and the date it was read, and repeat its caveats where they matter. In records with a basis, court_finding, audit_finding, official_record and company_filing are established; reported and claim are not. Never present a claim as a fact.
 What is not on record is unknown, not zero and not evidence of wrongdoing. Say it is missing, and offer get_data_gaps or draft_rti (a Right to Information request). submit_contribution proposes a sourced change, which becomes a pull request for human review.`;
@@ -34,7 +34,7 @@ export function createMcpServer(address = 'local', limiter?: Limiter): McpServer
         { query: z.string().min(2), country: z.string().default('in') },
         async ({ query, country }) => {
             const results = await searchAll(country, query);
-            return results.length ? json(results) : text(`Nothing on record matches '${query}'. Try fewer words or another spelling. MLAs are on record only for ${assembliesOnRecord(country)} so far.`);
+            return results.length ? json(results) : text(`Nothing on record matches '${query}'. Try fewer words or another spelling. MLAs are on record for ${assembliesOnRecord(country)}.`);
         }
     );
 
@@ -50,7 +50,7 @@ export function createMcpServer(address = 'local', limiter?: Limiter): McpServer
 
     server.tool(
         'list_representatives',
-        `All the seats of one state in one house, a short row each, to compare members: for MPs the share of the local fund proposed and paid, days signed and questions; for MLAs the winning margin. Assemblies are on record only for ${assembliesOnRecord('in')} so far.`,
+        `All the seats of one state in one house, a short row each, to compare members: for MPs the share of the local fund proposed and paid, days signed and questions; for MLAs the winning margin. On record: ${assembliesOnRecord('in')}.`,
         {
             state: z.string().describe('State slug, e.g. "karnataka", "tamil-nadu"'),
             house: z.enum(['lok_sabha', 'assembly']).default('lok_sabha'),

@@ -1,0 +1,921 @@
+{
+ "id": "meghalaya-assembly-11",
+ "house": "Meghalaya Legislative Assembly",
+ "state": "meghalaya",
+ "term": 11,
+ "asOf": "2026-12-23",
+ "sources": [
+  {
+   "id": "neva-mgla-11",
+   "title": "Meghalaya Legislative Assembly: members",
+   "publisher": "Meghalaya Legislative Assembly, on the National e-Vidhan Application (neva.gov.in)",
+   "type": "government_portal",
+   "url": "https://mgla.neva.gov.in/ContactDirectory/MenuContactDirec",
+   "retrievedAt": "2026-12-23",
+   "note": "A seat that the list leaves out, or marks vacant, is shown as vacant."
+  }
+ ],
+ "seats": [
+  {
+   "id": "meghalaya:1",
+   "state": "meghalaya",
+   "name": "Nartiang",
+   "number": 1,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sniawbhalang Dhar",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:2",
+   "state": "meghalaya",
+   "name": "Jowai",
+   "number": 2,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Wailadmiki Shylla",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:3",
+   "state": "meghalaya",
+   "name": "Raliang",
+   "number": 3,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Comingone Ymbon",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:4",
+   "state": "meghalaya",
+   "name": "Mowkaiaw",
+   "number": 4,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nujorki Sungoh",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:5",
+   "state": "meghalaya",
+   "name": "Sutnga-Saipung",
+   "number": 5,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Santa Mary Shylla",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:6",
+   "state": "meghalaya",
+   "name": "Khliehriat",
+   "number": 6,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kyrmen Shylla",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:7",
+   "state": "meghalaya",
+   "name": "Amlarem",
+   "number": 7,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lahkmen Rymbui",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:8",
+   "state": "meghalaya",
+   "name": "Mawhati",
+   "number": 8,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Charles Marngar",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:9",
+   "state": "meghalaya",
+   "name": "Nongpoh",
+   "number": 9,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mayralborn Syiem",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:10",
+   "state": "meghalaya",
+   "name": "Jirang",
+   "number": 10,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sosthenes Sohtun",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:11",
+   "state": "meghalaya",
+   "name": "Umsning",
+   "number": 11,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Celestine Lyngdoh",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:12",
+   "state": "meghalaya",
+   "name": "Umroi",
+   "number": 12,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Damanbait Lamare",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:13",
+   "state": "meghalaya",
+   "name": "Mawryngkneng",
+   "number": 13,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Heaving Stone Kharpran",
+    "party": "Voice of the People Party",
+    "partyShort": "VPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:14",
+   "state": "meghalaya",
+   "name": "Pynthorumkhrah",
+   "number": 14,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Alexander Laloo Hek",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:15",
+   "state": "meghalaya",
+   "name": "Mawlai",
+   "number": 15,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Brightstarwell Marbaniang",
+    "party": "Voice of the People Party",
+    "partyShort": "VPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:16",
+   "state": "meghalaya",
+   "name": "East Shillong",
+   "number": 16,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Mazel Ampareen Lyngdoh",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:17",
+   "state": "meghalaya",
+   "name": "North Shillong",
+   "number": 17,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Adelbert Nongrum",
+    "party": "Voice of the People Party",
+    "partyShort": "VPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:18",
+   "state": "meghalaya",
+   "name": "West Shillong",
+   "number": 18,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Paul Lyngdoh",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:19",
+   "state": "meghalaya",
+   "name": "South Shillong",
+   "number": 19,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanbor Shullai",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:20",
+   "state": "meghalaya",
+   "name": "Mylliem",
+   "number": 20,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ronnie V. Lyngdoh",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:21",
+   "state": "meghalaya",
+   "name": "Nongthymmai",
+   "number": 21,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Charles Pyngrope",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:22",
+   "state": "meghalaya",
+   "name": "Nongkrem",
+   "number": 22,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ardent Miller Basaiawmoit",
+    "party": "Voice of the People Party",
+    "partyShort": "VPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:23",
+   "state": "meghalaya",
+   "name": "Sohiong",
+   "number": 23,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Synshar Kupar Roy Lyngdoh Thabah",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:24",
+   "state": "meghalaya",
+   "name": "Mawphlang",
+   "number": 24,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Matthew Beyondstar Kurbah",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:25",
+   "state": "meghalaya",
+   "name": "Mawsynram",
+   "number": 25,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ollan Singh Suin",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:26",
+   "state": "meghalaya",
+   "name": "Shella",
+   "number": 26,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Balajied Kupar Synrem",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:27",
+   "state": "meghalaya",
+   "name": "Pynursla",
+   "number": 27,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prestone Tynsong",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:28",
+   "state": "meghalaya",
+   "name": "Sohra",
+   "number": 28,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gavin Miguel Mylliem",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:29",
+   "state": "meghalaya",
+   "name": "Mawkynrew",
+   "number": 29,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Banteidor Lyngdoh",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:30",
+   "state": "meghalaya",
+   "name": "Mairang",
+   "number": 30,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Metbah Lyngdoh",
+    "party": "United Democratic Party",
+    "partyShort": "UDP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:31",
+   "state": "meghalaya",
+   "name": "Mawthadraishan",
+   "number": 31,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shakliar Warjri",
+    "party": "Hill State People's Democratic Party",
+    "partyShort": "HSPDP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:32",
+   "state": "meghalaya",
+   "name": "Nongstoin",
+   "number": 32,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gabriel Wahlang",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:33",
+   "state": "meghalaya",
+   "name": "Rambrai Jyrngam",
+   "number": 33,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Remington Gabil Momin",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:34",
+   "state": "meghalaya",
+   "name": "Mawshynrut",
+   "number": 34,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Methodius Dkhar",
+    "party": "Hill State People's Democratic Party",
+    "partyShort": "HSPDP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:35",
+   "state": "meghalaya",
+   "name": "Ranikor",
+   "number": 35,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pius Marwein",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:36",
+   "state": "meghalaya",
+   "name": "Mawkyrwat",
+   "number": 36,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Renikton Lyngdoh Tongkhar",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-1",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:37",
+   "state": "meghalaya",
+   "name": "Kharkutta",
+   "number": 37,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rupert Momin",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-2",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:38",
+   "state": "meghalaya",
+   "name": "Mendipathar",
+   "number": 38,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Marthon Sangma",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-2",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:39",
+   "state": "meghalaya",
+   "name": "Resubelpara",
+   "number": 39,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Timothy D. Shira",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-2",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:40",
+   "state": "meghalaya",
+   "name": "Bajengdoba",
+   "number": 40,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pongseng Marak",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-2",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:41",
+   "state": "meghalaya",
+   "name": "Songsak",
+   "number": 41,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Mukul Sangma",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "meghalaya:17-2",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:42",
+   "state": "meghalaya",
+   "name": "Rongjeng",
+   "number": 42,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jim M Sangma",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-2",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:43",
+   "state": "meghalaya",
+   "name": "Williamnagar",
+   "number": 43,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Marcuise N. Marak",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-2",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:44",
+   "state": "meghalaya",
+   "name": "Raksamgre",
+   "number": 44,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Limison D. Sangma",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-2",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:45",
+   "state": "meghalaya",
+   "name": "Tikrikilla",
+   "number": 45,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jimmy D Sangma",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-2",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:46",
+   "state": "meghalaya",
+   "name": "Phulbari",
+   "number": 46,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Abu Taher Mondal",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-2",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:47",
+   "state": "meghalaya",
+   "name": "Rajabala",
+   "number": 47,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Mizanur Rahman Kazi",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "meghalaya:17-2",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:48",
+   "state": "meghalaya",
+   "name": "Selsella",
+   "number": 48,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Arbinstone B. Marak",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-2",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:49",
+   "state": "meghalaya",
+   "name": "Dadenggre",
+   "number": 49,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rupa M. Marak",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "meghalaya:17-2",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:50",
+   "state": "meghalaya",
+   "name": "North Tura",
+   "number": 50,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Thomas A Sangma",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-2",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:51",
+   "state": "meghalaya",
+   "name": "South Tura",
+   "number": 51,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Conrad K. Sangma",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-2",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:52",
+   "state": "meghalaya",
+   "name": "Rangsakona",
+   "number": 52,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Subir Marak",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-2",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:53",
+   "state": "meghalaya",
+   "name": "Ampati",
+   "number": 53,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Miani D. Shira",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "meghalaya:17-2",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:54",
+   "state": "meghalaya",
+   "name": "Mahendraganj",
+   "number": 54,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjay A. Sangma",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-2",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:55",
+   "state": "meghalaya",
+   "name": "Salmanpara",
+   "number": 55,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ian Botham K. Sangma",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-2",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:56",
+   "state": "meghalaya",
+   "name": "Gambegre",
+   "number": 56,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mehtab Chandee A Sangma",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-2",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:57",
+   "state": "meghalaya",
+   "name": "Dalu",
+   "number": 57,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Brening A. Sangma",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-2",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:58",
+   "state": "meghalaya",
+   "name": "Rongara Siju",
+   "number": 58,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rakkam A. Sangma",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-2",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:59",
+   "state": "meghalaya",
+   "name": "Chokpot",
+   "number": 59,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sengchim N. Sangma",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "meghalaya:17-2",
+   "sourceId": "neva-mgla-11"
+  },
+  {
+   "id": "meghalaya:60",
+   "state": "meghalaya",
+   "name": "Baghmara",
+   "number": 60,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kartush R. Marak",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "meghalaya:17-2",
+   "sourceId": "neva-mgla-11"
+  }
+ ],
+ "lastVerified": "2026-12-23"
+}

@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { getCountryConfig, getAtlasData } from '@/services/country.service';
+import { getCountryConfig } from '@/services/country.service';
 import AtlasLoader from '@/components/atlas/AtlasLoader';
+import { recordUrls } from '@/lib/data/record.generated';
 
 interface CountryPageProps {
     params: Promise<{ country: string }>;
@@ -21,8 +22,13 @@ export default async function CountryPage({ params }: CountryPageProps) {
     } catch {
         notFound();
     }
-    const data = await getAtlasData(country);
-    return <AtlasLoader countryCode={country} countryName={config.name} data={data} />;
+    const dataUrl = recordUrls[country].atlas;
+    return (
+        <>
+            <link rel="preload" as="fetch" crossOrigin="anonymous" href={dataUrl} />
+            <AtlasLoader countryCode={country} countryName={config.name} dataUrl={dataUrl} />
+        </>
+    );
 }
 
 export async function generateStaticParams() {
