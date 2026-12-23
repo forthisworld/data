@@ -3,16 +3,15 @@
  *
  *   atlas.json              what every view needs: places, roads, people, the Lok Sabha and its figures,
  *                           and one line for each assembly on record
- *   assembly/<state>.json   one state's assembly seats, members and their election records
+ *   lok-sabha-elections.json   how each MP was elected, read when a Lok Sabha seat is opened
+ *   assembly/<state>.json   one state's assembly seats, members and how each was elected
  *   assembly-search.json    every assembly seat and member, as short rows, for the search box
  *
  * scripts/gen-record-files.ts writes them to public/record/<country>/ before every build. A page
- * carries only the address of atlas.json; the browser reads the other two when it needs them, and
+ * carries only the address of atlas.json; the browser reads the others when it needs them, and
  * keeps them. The server reads the record itself and does not use these files.
  */
-import type { AtlasData, HouseData } from '@/services/country.service';
-
-type Elections = NonNullable<AtlasData['elections']>;
+import type { AtlasData, HouseData, HouseElections } from '@/services/country.service';
 
 /** One assembly, as atlas.json names it. */
 export interface AssemblyRef {
@@ -25,15 +24,16 @@ export interface AssemblyRef {
     file: string;
 }
 
-export interface AtlasCore extends Omit<AtlasData, 'assemblies'> {
+export interface AtlasCore extends Omit<AtlasData, 'assemblies' | 'elections'> {
     assemblies: Record<string, AssemblyRef>;
+    /** The address of lok-sabha-elections.json, if there is one. */
+    lokSabhaElections?: string;
     /** The address of assembly-search.json. */
     assemblySearch: string;
 }
 
 export interface AssemblyFile extends HouseData {
-    /** Members' election records, by seat id. */
-    elections: Elections['bySeat'];
+    elections?: HouseElections;
 }
 
 /** Seat number, seat name, member ("" when vacant), party (an index into `parties`, -1 when vacant). */
@@ -48,10 +48,8 @@ export interface AssemblySearch {
 export const isAssemblySeat = (id: string) => /:\d+$/.test(id);
 export const stateOfSeat = (id: string) => id.slice(0, id.indexOf(':'));
 
-const pick = <T>(all: Record<string, T>, keep: (id: string) => boolean) => Object.fromEntries(Object.entries(all).filter(([id]) => keep(id)));
-
 export function assemblyFile(data: AtlasData, state: string): AssemblyFile {
-    return { ...data.assemblies[state], elections: pick(data.elections?.bySeat ?? {}, id => isAssemblySeat(id) && stateOfSeat(id) === state) };
+    return { ...data.assemblies[state], elections: data.elections[state] };
 }
 
 export function assemblySearch(data: AtlasData): AssemblySearch {
@@ -69,10 +67,12 @@ export function assemblySearch(data: AtlasData): AssemblySearch {
     };
 }
 
-export function atlasCore(data: AtlasData, urls: { assembly: (state: string) => string; search: string }): AtlasCore {
+export function atlasCore(data: AtlasData, urls: { assembly: (state: string) => string; search: string; lokSabhaElections?: string }): AtlasCore {
+    const { elections, ...rest } = data;
+    void elections; // in files of their own
     return {
-        ...data,
-        elections: data.elections && { ...data.elections, bySeat: pick(data.elections.bySeat, id => !isAssemblySeat(id)) },
+        ...rest,
+        lokSabhaElections: urls.lokSabhaElections,
         assemblies: Object.fromEntries(Object.entries(data.assemblies).map(([state, h]) => [state, {
             house: h.house, term: h.term, asOf: h.asOf, drawn: h.seats.some(s => s.drawn), file: urls.assembly(state),
         }])),

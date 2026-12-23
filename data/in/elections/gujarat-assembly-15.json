@@ -1,0 +1,5585 @@
+{
+ "id": "elections-gujarat-assembly-15",
+ "house": "Gujarat Legislative Assembly",
+ "state": "gujarat",
+ "asOf": "2026-12-23",
+ "generalElections": [
+  2022,
+  2017
+ ],
+ "byElectionsSince": "2022-01",
+ "note": "The Commission compiles these reports from the index cards filled in for each seat, and says the returning officers' statutory forms are final.",
+ "sources": [
+  {
+   "id": "eci-by-gujarat-108-2024-06",
+   "title": "Khambhat (assembly), by-election of May 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/30",
+   "retrievedAt": "2026-12-23",
+   "sha256": "c31cd16f6c900ba4120fb03dd6238c8c94bf7d906a70ee1da85b93af8c987908"
+  },
+  {
+   "id": "eci-by-gujarat-111-2026-05",
+   "title": "Umreth (assembly), by-election of April 2026: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2026/17",
+   "retrievedAt": "2026-12-23",
+   "sha256": "dcbbba885a8e3a4d2c36e26b0cfd3f32b8b6139356bedaa9f8f53bae6edb0afe"
+  },
+  {
+   "id": "eci-by-gujarat-136-2024-06",
+   "title": "Vaghodia (assembly), by-election of May 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/30",
+   "retrievedAt": "2026-12-23",
+   "sha256": "36b6812931eec107998286304b61eeb3e781165fe0288690bd7356547571b658"
+  },
+  {
+   "id": "eci-by-gujarat-145-2026-08",
+   "title": "Manjalpur (assembly), by-election of July 2026: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2026/37",
+   "retrievedAt": "2026-12-23",
+   "sha256": "16b94015d2db8c3ffe4cda1b6dc06b3d8f1aef62abe7e2cdfb7ac22b3513f4c6"
+  },
+  {
+   "id": "eci-by-gujarat-24-2025-06",
+   "title": "Kadi(Sc) (assembly), by-election of June 2025: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2025/13",
+   "retrievedAt": "2026-12-23",
+   "sha256": "cc4607393f83d700d366e76fb05db0c92d178034734e41711b856806087234db"
+  },
+  {
+   "id": "eci-by-gujarat-26-2024-06",
+   "title": "Vijapur (assembly), by-election of May 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/30",
+   "retrievedAt": "2026-12-23",
+   "sha256": "a3cf14c9d77c3e8d3b8d6570a9536156cca144ea7617e09147fe54cef7ef18f0"
+  },
+  {
+   "id": "eci-by-gujarat-7-2024-11",
+   "title": "Vav (assembly), by-election of November 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/31",
+   "retrievedAt": "2026-12-23",
+   "sha256": "e4b235458f9d6988ccfa8b29d400fb843f26d8d45d281a825e8c578e4b0e32bf"
+  },
+  {
+   "id": "eci-by-gujarat-83-2024-06",
+   "title": "Porbandar (assembly), by-election of May 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/30",
+   "retrievedAt": "2026-12-23",
+   "sha256": "23343c3aa58a886e4b946aef897716b54c4d6c51e2130b2e0b079cce336ac38e"
+  },
+  {
+   "id": "eci-by-gujarat-85-2024-06",
+   "title": "Manavadar (assembly), by-election of May 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/30",
+   "retrievedAt": "2026-12-23",
+   "sha256": "b1d862c8abdf0d82535aa9bcb79d55d6370a1b8182385acaf32996c43807eae3"
+  },
+  {
+   "id": "eci-by-gujarat-87-2025-06",
+   "title": "Visavadar (assembly), by-election of June 2025: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2025/13",
+   "retrievedAt": "2026-12-23",
+   "sha256": "50b3b57839049fd8503274b2b30a386530a705956e49d2a179aa95886c3059dc"
+  },
+  {
+   "id": "eci-gujarat-2017",
+   "title": "Gujarat Legislative Assembly, general election 2017: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2017/doc/3841",
+   "retrievedAt": "2026-12-23",
+   "sha256": "f922afd1ff4b1b20f75b98945576fd205b40ababb1ceee8b50597e6c7c642e57"
+  },
+  {
+   "id": "eci-gujarat-2022",
+   "title": "Gujarat Legislative Assembly, general election 2022: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2022/doc/14750",
+   "retrievedAt": "2026-12-23",
+   "sha256": "a08b420799c9a4803a3c5dcbea677a458894a73c8e8198b09cb98e89ebe0559f"
+  }
+ ],
+ "seats": [
+  {
+   "seat": "gujarat:1",
+   "member": "Pradhyumansinh Mahipatsinh Jadeja",
+   "listedAs": "Jadeja Pradhyumansinh Mahipatsinh",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 80195,
+    "voteShare": 49.15,
+    "margin": 9431,
+    "marginPct": 5.78,
+    "runnerUp": {
+     "name": "Jat Mamad Jung",
+     "party": "INC"
+    },
+    "turnout": 64.4
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 73312,
+     "voteShare": 48.79,
+     "margin": 9746,
+     "marginPct": 6.49,
+     "runnerUp": {
+      "name": "Chhabilbhai Naranbhai Patel",
+      "party": "BJP"
+     },
+     "turnout": 67.14
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:2",
+   "member": "Aniruddh Bhailal Dave",
+   "listedAs": "Aniruddha Bhailal Dave",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 90303,
+    "voteShare": 53.3,
+    "margin": 48297,
+    "marginPct": 28.51,
+    "runnerUp": {
+     "name": "Rajendrasinh A. Jadeja",
+     "party": "INC"
+    },
+    "turnout": 65.77
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:3",
+   "member": "Keshubhai Shivdas Patel",
+   "listedAs": "Keshubhai Shivdas Patel",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 96582,
+    "voteShare": 53.59,
+    "margin": 59814,
+    "marginPct": 33.19,
+    "runnerUp": {
+     "name": "Arjan Bhudia",
+     "party": "INC"
+    },
+    "turnout": 61.86
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:4",
+   "member": "Trikam Bijal Chhanga",
+   "listedAs": "Chhanga Trikam Bijal",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 99076,
+    "voteShare": 56.52,
+    "margin": 37709,
+    "marginPct": 21.51,
+    "runnerUp": {
+     "name": "Dangar Rameshbhai Shamjibhai",
+     "party": "INC"
+    },
+    "turnout": 64.67
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:5",
+   "member": "Malti Kishor Maheshwari",
+   "listedAs": "Malti Kishor Maheshwari",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 83760,
+    "voteShare": 55.23,
+    "margin": 37831,
+    "marginPct": 24.94,
+    "runnerUp": {
+     "name": "Bharatbhai Veljibhai Solanki",
+     "party": "INC"
+    },
+    "turnout": 48.1
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 79713,
+     "voteShare": 52.63,
+     "margin": 20270,
+     "marginPct": 13.38,
+     "runnerUp": {
+      "name": "Kishor Gangjibhai Pingol",
+      "party": "INC"
+     },
+     "turnout": 54.53
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:6",
+   "member": "Virendrasinh Bahadursinh Jadeja",
+   "listedAs": "Virendrasinh Bahadursinh Jadeja",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 66961,
+    "voteShare": 46.17,
+    "margin": 577,
+    "marginPct": 0.4,
+    "runnerUp": {
+     "name": "Bhachubhai Dharamshi Aarethiya",
+     "party": "INC"
+    },
+    "turnout": 58.56
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:7",
+   "member": "Swaroopji Sardarji Thakor",
+   "listedAs": "Thakor Swarupji Sardarji",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-11-23",
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-by-gujarat-7-2024-11",
+    "votes": 92176,
+    "voteShare": 42.02,
+    "margin": 2442,
+    "marginPct": 1.11,
+    "runnerUp": {
+     "name": "Gulabsinh Pirabhai Rajput",
+     "party": "INC"
+    },
+    "turnout": 70.55
+   },
+   "earlier": [
+    {
+     "year": 2022,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 6,
+     "sourceId": "eci-gujarat-2022",
+     "votes": 86912,
+     "voteShare": 38.37,
+     "turnout": 74.95
+    }
+   ],
+   "sourceId": "eci-by-gujarat-7-2024-11"
+  },
+  {
+   "seat": "gujarat:8",
+   "member": "Shankarbhai Chaudhary",
+   "listedAs": "Shankarbhai Lagdhirbhai Chaudhary",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 117891,
+    "voteShare": 54.27,
+    "margin": 26506,
+    "marginPct": 12.2,
+    "runnerUp": {
+     "name": "Gulabsinh Pirabhai Rajput",
+     "party": "INC"
+    },
+    "turnout": 87.44
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:9",
+   "member": "Mavjibhai Maganbhai Desai",
+   "listedAs": "Mavjibhai Maganbhai Desai",
+   "last": {
+    "year": 2022,
+    "party": "IND",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 96053,
+    "voteShare": 46.96,
+    "margin": 35696,
+    "marginPct": 17.45,
+    "runnerUp": {
+     "name": "Patel Bhagvanbhai Hajabhai",
+     "party": "BJP"
+    },
+    "turnout": 76.08
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 5,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 80816,
+     "voteShare": 46.58,
+     "turnout": 75.76
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:10",
+   "member": "Kantibhai Kalabhai Kharadi",
+   "listedAs": "Kantibhai Kalabhai Kharadi",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 85134,
+    "voteShare": 46.42,
+    "margin": 6327,
+    "marginPct": 3.45,
+    "runnerUp": {
+     "name": "Parghi Latubhai Chandabhai",
+     "party": "BJP"
+    },
+    "turnout": 71.1
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 86129,
+     "voteShare": 52.88,
+     "margin": 24652,
+     "marginPct": 15.14,
+     "runnerUp": {
+      "name": "Kodarvi Maljibhai Narayanbhai",
+      "party": "BJP"
+     },
+     "turnout": 74.36
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:11",
+   "member": "Jignesh Mevani",
+   "listedAs": "Jignesh Mevani",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 94765,
+    "voteShare": 48,
+    "margin": 4928,
+    "marginPct": 2.5,
+    "runnerUp": {
+     "name": "Manibhai Jethabhai Vaghela",
+     "party": "BJP"
+    },
+    "turnout": 66.71
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:12",
+   "member": "Aniket Girishbhai Thaker",
+   "listedAs": "Aniket Girishbhai Thaker",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 95588,
+    "voteShare": 52.93,
+    "margin": 26980,
+    "marginPct": 14.94,
+    "runnerUp": {
+     "name": "Maheshkumar Amrutlal Patel",
+     "party": "INC"
+    },
+    "turnout": 63.38
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:13",
+   "member": "Pravinkumar Gordhanji Mali",
+   "listedAs": "Pravinkumar Gordhanji Mali",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 98006,
+    "voteShare": 45.51,
+    "margin": 42647,
+    "marginPct": 19.8,
+    "runnerUp": {
+     "name": "Sanjaykumar Govabhai Rabari",
+     "party": "INC"
+    },
+    "turnout": 74.34
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:14",
+   "member": "Keshaji Shivaji Chauhan",
+   "listedAs": "Keshaji Shivaji Chauhan",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 109123,
+    "voteShare": 56.66,
+    "margin": 38414,
+    "marginPct": 19.94,
+    "runnerUp": {
+     "name": "Shivabhai Amarabhai Bhuriya",
+     "party": "INC"
+    },
+    "turnout": 76
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 4,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 79460,
+     "voteShare": 47.69,
+     "turnout": 77.32
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:15",
+   "member": "Amrutji Motiji Thakor",
+   "listedAs": "Amrutji Motiji Thakor",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 96624,
+    "voteShare": 47.81,
+    "margin": 5295,
+    "marginPct": 2.62,
+    "runnerUp": {
+     "name": "Vaghela Kirtisinh Prabhatsinh",
+     "party": "BJP"
+    },
+    "turnout": 69.31
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:16",
+   "member": "Lavingji Muljiji Solanki",
+   "listedAs": "Lavingji Muljiji Solanki",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 104512,
+    "voteShare": 52.7,
+    "margin": 22467,
+    "marginPct": 11.33,
+    "runnerUp": {
+     "name": "Raghubhai Merajbhai Desai",
+     "party": "INC"
+    },
+    "turnout": 65.47
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 17,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 70920,
+     "voteShare": 39.96,
+     "turnout": 68.51
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:17",
+   "member": "Dineshbhai Ataji Thakor",
+   "listedAs": "Thakor Dineshbhai Ataji",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 86406,
+    "voteShare": 46.43,
+    "margin": 1404,
+    "marginPct": 0.75,
+    "runnerUp": {
+     "name": "Dilipkumar Virajibhai Thakor",
+     "party": "BJP"
+    },
+    "turnout": 63.61
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "IND",
+     "position": 3,
+     "candidates": 14,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 27633,
+     "voteShare": 15.48,
+     "turnout": 68.79
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:18",
+   "member": "Dr. Kiritkumar Chimanlal Patel",
+   "listedAs": "Kiritkumar Chimanlal Patel",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 16,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 103505,
+    "voteShare": 50.16,
+    "margin": 17177,
+    "marginPct": 8.32,
+    "runnerUp": {
+     "name": "Dr. Rajulben Desai",
+     "party": "BJP"
+    },
+    "turnout": 67.36
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 103273,
+     "voteShare": 54.1,
+     "margin": 25279,
+     "marginPct": 13.24,
+     "runnerUp": {
+      "name": "Desai Ranchhodbhai Mahijibhai",
+      "party": "BJP"
+     },
+     "turnout": 70.16
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:19",
+   "member": "Balvantsinh Chandansinh Rajput",
+   "listedAs": "Balvantsinh Chandansinh Rajput",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 91187,
+    "voteShare": 48.19,
+    "margin": 2814,
+    "marginPct": 1.49,
+    "runnerUp": {
+     "name": "Chandanji Talaji Thakor",
+     "party": "INC"
+    },
+    "turnout": 69.74
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:20",
+   "member": "Sardarbhai Shamalbhai Chaudhary",
+   "listedAs": "Sardarbhai Shamalbhai Chaudhary",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 55460,
+    "voteShare": 36.3,
+    "margin": 3964,
+    "marginPct": 2.59,
+    "runnerUp": {
+     "name": "Desai Mukeshkumar Monghjibhai",
+     "party": "INC"
+    },
+    "turnout": 67.99
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:21",
+   "member": "Kiritkumar Keshavlal Patel (K.K. Patel)",
+   "listedAs": "Patel Kiritkumar Keshavlal (K K Patel)",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 88561,
+    "voteShare": 59.75,
+    "margin": 51468,
+    "marginPct": 34.72,
+    "runnerUp": {
+     "name": "Patel Arvind Amrutlal (Bhuro)",
+     "party": "INC"
+    },
+    "turnout": 63.61
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:22",
+   "member": "Rushikesh Ganeshbhai Patel",
+   "listedAs": "Rushikesh Ganeshbhai Patel",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 88356,
+    "voteShare": 55.11,
+    "margin": 34405,
+    "marginPct": 21.46,
+    "runnerUp": {
+     "name": "Kiritbhai Ishvarbhai Patel",
+     "party": "INC"
+    },
+    "turnout": 69.78
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 77496,
+     "voteShare": 48.94,
+     "margin": 2869,
+     "marginPct": 1.81,
+     "runnerUp": {
+      "name": "Patel Mahendrakumar S. (Mahesh Patel)",
+      "party": "INC"
+     },
+     "turnout": 74.75
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:23",
+   "member": "Sukhaji Somaji Thakor",
+   "listedAs": "Thakor Sukhaji Somaji",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 69872,
+    "voteShare": 42.96,
+    "margin": 11286,
+    "marginPct": 6.94,
+    "runnerUp": {
+     "name": "Thakor Amrutji(Bhopaji) Babuji",
+     "party": "INC"
+    },
+    "turnout": 63.02
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:24",
+   "member": "Rajendrakumar Daneshwar Chavda",
+   "listedAs": "Rajendrakumar (Rajubhai) Daneshwar Chavda",
+   "last": {
+    "year": 2025,
+    "byElection": true,
+    "date": "2025-06-23",
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-by-gujarat-24-2025-06",
+    "votes": 99742,
+    "voteShare": 59.39,
+    "margin": 39452,
+    "marginPct": 23.49,
+    "runnerUp": {
+     "name": "Rameshbhai Chavda",
+     "party": "INC"
+    },
+    "turnout": 57.9
+   },
+   "sourceId": "eci-by-gujarat-24-2025-06"
+  },
+  {
+   "seat": "gujarat:25",
+   "member": "Mukeshkumar Dwarkadas Patel",
+   "listedAs": "Patel Mukeshkumar D.",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 98816,
+    "voteShare": 56.07,
+    "margin": 45794,
+    "marginPct": 25.99,
+    "runnerUp": {
+     "name": "P.K. Patel",
+     "party": "INC"
+    },
+    "turnout": 62.77
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:26",
+   "member": "Dr. C.J. Chavda",
+   "listedAs": "Dr. C. J. Chavda",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-06-04",
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-by-gujarat-26-2024-06",
+    "votes": 100641,
+    "voteShare": 67.49,
+    "margin": 56228,
+    "marginPct": 37.71,
+    "runnerUp": {
+     "name": "Dineshbhai Tulsibhai Patel",
+     "party": "INC"
+    },
+    "turnout": 66.16
+   },
+   "earlier": [
+    {
+     "year": 2022,
+     "party": "INC",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-gujarat-2022",
+     "votes": 78749,
+     "voteShare": 49.52,
+     "margin": 7053,
+     "marginPct": 4.43,
+     "runnerUp": {
+      "name": "Ramanbhai D. Patel(Starline)",
+      "party": "BJP"
+     },
+     "turnout": 70.81
+    }
+   ],
+   "sourceId": "eci-by-gujarat-26-2024-06"
+  },
+  {
+   "seat": "gujarat:27",
+   "member": "Vinendrasinh Dilipsinh Zala",
+   "listedAs": "Vinendrasinh Dilipsinh Zala",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 98792,
+    "voteShare": 48.35,
+    "margin": 8860,
+    "marginPct": 4.34,
+    "runnerUp": {
+     "name": "Kamleshkumar Jayantibhai Patel",
+     "party": "INC"
+    },
+    "turnout": 72.56
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:28",
+   "member": "Ramanlal Vora",
+   "listedAs": "Ramanlal Ishwarlal Vora",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 113921,
+    "voteShare": 55.16,
+    "margin": 39440,
+    "marginPct": 19.1,
+    "runnerUp": {
+     "name": "Ramabhai Virchandbhai Solanki",
+     "party": "INC"
+    },
+    "turnout": 71.88
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:29",
+   "member": "Dr. Tushar Amarsinh Chaudhary",
+   "listedAs": "Dr.Tushar Amarsinh Chaudhary",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 67349,
+    "voteShare": 32.67,
+    "margin": 1664,
+    "marginPct": 0.81,
+    "runnerUp": {
+     "name": "Ashvin Kotval",
+     "party": "BJP"
+    },
+    "turnout": 72.56
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:30",
+   "member": "P. C. Baranda",
+   "listedAs": "P.C.Baranda",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 90396,
+    "voteShare": 43.62,
+    "margin": 28768,
+    "marginPct": 13.88,
+    "runnerUp": {
+     "name": "Rupsibhai Babubhai Bhagora",
+     "party": "AAP"
+    },
+    "turnout": 65.52
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 9,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 83302,
+     "voteShare": 42.87,
+     "turnout": 69.26
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:31",
+   "member": "Bhikhusinhji Chatursinhji Parmar",
+   "listedAs": "Bhikhusinhji Chatursinhji Parmar",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 98475,
+    "voteShare": 53.02,
+    "margin": 34788,
+    "marginPct": 18.73,
+    "runnerUp": {
+     "name": "Thakor Rajendrasinh Shivsinh",
+     "party": "INC"
+    },
+    "turnout": 68.68
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 8,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 81771,
+     "voteShare": 46.83,
+     "turnout": 71.01
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:32",
+   "member": "Dhavalsinh Narendrasinh Zala",
+   "listedAs": "Dhavalsinh Narendrasinh Zala",
+   "last": {
+    "year": 2022,
+    "party": "IND",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 67078,
+    "voteShare": 38.87,
+    "margin": 5818,
+    "marginPct": 3.37,
+    "runnerUp": {
+     "name": "Bhikhiben Girvatsinh Parmar",
+     "party": "BJP"
+    },
+    "turnout": 70.15
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 79556,
+     "voteShare": 50.39,
+     "margin": 7901,
+     "marginPct": 5,
+     "runnerUp": {
+      "name": "Chauhan Adesinh Mansinh",
+      "party": "BJP"
+     },
+     "turnout": 70.71
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:33",
+   "member": "Gajendrasinh Udesinh Parmar",
+   "listedAs": "Gajendrasinh Udesinh Parmar",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 105324,
+    "voteShare": 57.23,
+    "margin": 64622,
+    "marginPct": 35.12,
+    "runnerUp": {
+     "name": "Bahecharsinh Harisinh Rathod",
+     "party": "INC"
+    },
+    "turnout": 70.97
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 83482,
+     "voteShare": 47.15,
+     "margin": 2551,
+     "marginPct": 1.44,
+     "runnerUp": {
+      "name": "Baraiya Mahendrasinh Kacharsinh (Advocate)",
+      "party": "INC"
+     },
+     "turnout": 74.61
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:34",
+   "member": "Balarajsinh Kalyansinh Chauhan",
+   "listedAs": "Chauhan Balrajsinh Kalyansinh",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 75133,
+    "voteShare": 49.26,
+    "margin": 16173,
+    "marginPct": 10.6,
+    "runnerUp": {
+     "name": "Chauhan Vakhatsinh Amarasinh",
+     "party": "INC"
+    },
+    "turnout": 69.04
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 74445,
+     "voteShare": 50.88,
+     "margin": 10860,
+     "marginPct": 7.42,
+     "runnerUp": {
+      "name": "Rathod Kaminiba Bhupendrasinh",
+      "party": "INC"
+     },
+     "turnout": 72.63
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:35",
+   "member": "Alpesh Khodaji Thakor",
+   "listedAs": "Alpesh Khodaji Thakor",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 134051,
+    "voteShare": 54.59,
+    "margin": 43064,
+    "marginPct": 17.54,
+    "runnerUp": {
+     "name": "Dr. Himanshu Patel (Adalaj)",
+     "party": "INC"
+    },
+    "turnout": 65.75
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:36",
+   "member": "Ritaben Ketankumar Patel",
+   "listedAs": "Ritaben Ketankumar Patel",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 80623,
+    "voteShare": 51.25,
+    "margin": 26111,
+    "marginPct": 16.6,
+    "runnerUp": {
+     "name": "Virendrasinh Mafaji Vaghela (Ajitsinh-Vasan)",
+     "party": "INC"
+    },
+    "turnout": 61.91
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:37",
+   "member": "Jayantibhai Somabhai Patel",
+   "listedAs": "Jayantibhai Somabhai Patel (J.S. Patel)",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 98144,
+    "voteShare": 59.29,
+    "margin": 39266,
+    "marginPct": 23.72,
+    "runnerUp": {
+     "name": "Babusinhji Mohansinhji Thakor",
+     "party": "INC"
+    },
+    "turnout": 71.6
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:38",
+   "member": "Laxmanji Punjaji Thakor",
+   "listedAs": "Thakor Laxmanji Punjaji (Bakaji)",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 86102,
+    "voteShare": 49.41,
+    "margin": 5733,
+    "marginPct": 3.29,
+    "runnerUp": {
+     "name": "Baldevji Chanduji Thakor",
+     "party": "INC"
+    },
+    "turnout": 70.22
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:39",
+   "member": "Hardik Bharatbhai Patel",
+   "listedAs": "Patel Hardik Bharatbhai",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 99157,
+    "voteShare": 49.64,
+    "margin": 51708,
+    "marginPct": 25.89,
+    "runnerUp": {
+     "name": "Amarsinh Anadaji Thakor",
+     "party": "AAP"
+    },
+    "turnout": 65.97
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:40",
+   "member": "Kanubhai Karamshibhai Patel",
+   "listedAs": "Kanubhai Karamshibhai Patel",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 100083,
+    "voteShare": 51.4,
+    "margin": 35369,
+    "marginPct": 18.16,
+    "runnerUp": {
+     "name": "Patel Rameshbhai Balabhai",
+     "party": "INC"
+    },
+    "turnout": 69.2
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 67692,
+     "voteShare": 36.76,
+     "margin": 7721,
+     "marginPct": 4.19,
+     "runnerUp": {
+      "name": "Dabhi Pushpaben Jorubhai",
+      "party": "INC"
+     },
+     "turnout": 75.63
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:41",
+   "member": "Bhupendrabhai Rajnikant Patel",
+   "listedAs": "Patel Bhupendrabhai Rajnikant",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 213530,
+    "voteShare": 82.95,
+    "margin": 192263,
+    "marginPct": 74.69,
+    "runnerUp": {
+     "name": "Dr.Amee Yajnik",
+     "party": "INC"
+    },
+    "turnout": 60.06
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 175652,
+     "voteShare": 72.65,
+     "margin": 117750,
+     "marginPct": 48.7,
+     "runnerUp": {
+      "name": "Patel Shashikant (Bhurabhai)",
+      "party": "INC"
+     },
+     "turnout": 68.62
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:42",
+   "member": "Amit Thaker",
+   "listedAs": "Amit Thaker",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 128049,
+    "voteShare": 56.18,
+    "margin": 59651,
+    "marginPct": 26.17,
+    "runnerUp": {
+     "name": "Rajendra Patel (Rajubhai Makaraba)",
+     "party": "INC"
+    },
+    "turnout": 58.61
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:43",
+   "member": "Babusinh Sarabhai Jadav",
+   "listedAs": "Babusinh Sarabhai Jadav",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 151710,
+    "voteShare": 64.09,
+    "margin": 100046,
+    "marginPct": 42.26,
+    "runnerUp": {
+     "name": "Balvantsinh Hemantsang Gadhavi",
+     "party": "INC"
+    },
+    "turnout": 59.32
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:44",
+   "member": "Amitbhai Popatlal Shah",
+   "listedAs": "Amit Shah",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 119323,
+    "voteShare": 80.39,
+    "margin": 104796,
+    "marginPct": 70.6,
+    "runnerUp": {
+     "name": "Bhikhubhai Hargovindbhai Dave (Bhikhu Dave -108)",
+     "party": "INC"
+    },
+    "turnout": 55.69
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:45",
+   "member": "Jitendrakumar Ramanlal Patel",
+   "listedAs": "Jitendrakumar Ramanlal Patel (Jitu Bhagat)",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 108160,
+    "voteShare": 77.48,
+    "margin": 92800,
+    "marginPct": 66.48,
+    "runnerUp": {
+     "name": "Sonal Ramanbhai Patel",
+     "party": "INC"
+    },
+    "turnout": 55.78
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:46",
+   "member": "Jagdish Vishwakarma",
+   "listedAs": "Jagdish Vishwakarma",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 93714,
+    "voteShare": 61.73,
+    "margin": 55198,
+    "marginPct": 36.36,
+    "runnerUp": {
+     "name": "Ranjitsinh Barad",
+     "party": "INC"
+    },
+    "turnout": 59.06
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:47",
+   "member": "Dr. Payal Manojkumar Kukrani",
+   "listedAs": "Kukrani Payal Manojkumar",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 112767,
+    "voteShare": 71.49,
+    "margin": 83513,
+    "marginPct": 52.94,
+    "runnerUp": {
+     "name": "Omprakash Darogaprasad Tiwari",
+     "party": "AAP"
+    },
+    "turnout": 53.15
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:48",
+   "member": "Kanchanben Vinubhai Radadiya",
+   "listedAs": "Kanchanben Vinubhai Radadiya",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 89409,
+    "voteShare": 65.66,
+    "margin": 63799,
+    "marginPct": 46.85,
+    "runnerUp": {
+     "name": "Vijaykumar C. Brahmabhatt (Vijay Barot)",
+     "party": "INC"
+    },
+    "turnout": 55.89
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:49",
+   "member": "Dineshsinh Rajendrasinh Kushwaha",
+   "listedAs": "Dineshsinh Rajendrasinh Kushwaha",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 29,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 59465,
+    "voteShare": 48.85,
+    "margin": 12070,
+    "marginPct": 9.92,
+    "runnerUp": {
+     "name": "Himmatsinh Patel",
+     "party": "INC"
+    },
+    "turnout": 58.63
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:50",
+   "member": "Dr. Hasmukh Patel",
+   "listedAs": "Dr. Hasmukh Patel",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 93994,
+    "voteShare": 58.98,
+    "margin": 43272,
+    "marginPct": 27.15,
+    "runnerUp": {
+     "name": "Dharmendrabhai Shantilal Patel (Dhambhai)",
+     "party": "INC"
+    },
+    "turnout": 53.69
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:51",
+   "member": "Kaushikbhai Sukhlal Jain",
+   "listedAs": "Kaushikbhai Sukhlal Jain (Kaushik Jain)",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 61490,
+    "voteShare": 49.05,
+    "margin": 5485,
+    "marginPct": 4.38,
+    "runnerUp": {
+     "name": "Gyasuddin Habibuddeen Shaikh",
+     "party": "INC"
+    },
+    "turnout": 59.72
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:52",
+   "member": "Imran Yusufbhai Khedawala",
+   "listedAs": "Imran Khedawala",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 58487,
+    "voteShare": 45.88,
+    "margin": 13658,
+    "marginPct": 10.71,
+    "runnerUp": {
+     "name": "Bhushan Ashok Bhatt",
+     "party": "BJP"
+    },
+    "turnout": 58.49
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 75346,
+     "voteShare": 58.24,
+     "margin": 29339,
+     "marginPct": 22.68,
+     "runnerUp": {
+      "name": "Bhushan Ashok Bhatt",
+      "party": "BJP"
+     },
+     "turnout": 65.28
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:53",
+   "member": "Amul Bhatt",
+   "listedAs": "Amul Bhatt",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 113083,
+    "voteShare": 73.28,
+    "margin": 90728,
+    "marginPct": 58.8,
+    "runnerUp": {
+     "name": "C.M. Rajput",
+     "party": "INC"
+    },
+    "turnout": 55.67
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:54",
+   "member": "Shailesh Manubhai Parmar",
+   "listedAs": "Shailesh Manubhai Parmar",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 69130,
+    "voteShare": 44.13,
+    "margin": 13487,
+    "marginPct": 8.61,
+    "runnerUp": {
+     "name": "Nareshbhai Shankarbhai Vyas( Satish Vyas)",
+     "party": "BJP"
+    },
+    "turnout": 58.75
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:55",
+   "member": "Harshadbhai Ranchhodbhai Patel",
+   "listedAs": "Patel Harshadbhai Ranchhodbhai (Harshad Patel)",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 120202,
+    "voteShare": 76.75,
+    "margin": 98684,
+    "marginPct": 63.01,
+    "runnerUp": {
+     "name": "Dineshsinh Ganpatsinh Mahida",
+     "party": "INC"
+    },
+    "turnout": 56.09
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:56",
+   "member": "Darshna M. Vaghela",
+   "listedAs": "Darshna M. Vaghela",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 80155,
+    "voteShare": 64.13,
+    "margin": 54173,
+    "marginPct": 43.34,
+    "runnerUp": {
+     "name": "Vipul Parmar",
+     "party": "INC"
+    },
+    "turnout": 57.28
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:57",
+   "member": "Babubhai Jamnadas Patel",
+   "listedAs": "Babubhai Jamnadas Patel (B.J.P.)",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 159107,
+    "voteShare": 62.93,
+    "margin": 91637,
+    "marginPct": 36.25,
+    "runnerUp": {
+     "name": "Umedji Budhaji Zala",
+     "party": "INC"
+    },
+    "turnout": 64.56
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 127432,
+     "voteShare": 56.93,
+     "margin": 45065,
+     "marginPct": 20.13,
+     "runnerUp": {
+      "name": "Patel Pankajbhai Chimanbhai",
+      "party": "INC"
+     },
+     "turnout": 71.83
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:58",
+   "member": "Kiritsinh Sardarsang Dabhi",
+   "listedAs": "Kiritsinh Sardarsang Dabhi",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 84773,
+    "voteShare": 49.77,
+    "margin": 13405,
+    "marginPct": 7.87,
+    "runnerUp": {
+     "name": "Ashvinbhai Kamshubhai Rathod",
+     "party": "INC"
+    },
+    "turnout": 67.11
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:59",
+   "member": "Kalubhai Rupabhai Dabhi",
+   "listedAs": "Kalubhai Rupabhai Dabhi",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 91528,
+    "voteShare": 55.1,
+    "margin": 34326,
+    "marginPct": 20.67,
+    "runnerUp": {
+     "name": "Harpalsinh Jagdevsinh Chudasama",
+     "party": "INC"
+    },
+    "turnout": 60.58
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 16,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 61557,
+     "voteShare": 43.65,
+     "turnout": 57.45
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:60",
+   "member": "Parsottambhai Khengarbhai Parmar",
+   "listedAs": "P.K.Parmar",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 76344,
+    "voteShare": 45.56,
+    "margin": 2179,
+    "marginPct": 1.3,
+    "runnerUp": {
+     "name": "Naushad Solanki",
+     "party": "INC"
+    },
+    "turnout": 63.31
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:61",
+   "member": "Kiritsinh Jitubha Rana",
+   "listedAs": "Kiritsinh Jitubha Rana",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 81765,
+    "voteShare": 44.5,
+    "margin": 23146,
+    "marginPct": 12.6,
+    "runnerUp": {
+     "name": "Mayurbhai Merabhai Sakariya",
+     "party": "AAP"
+    },
+    "turnout": 63.79
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 15,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 69258,
+     "voteShare": 41.82,
+     "turnout": 63.71
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:62",
+   "member": "Jagdishbhai Prabhubhai Makwana",
+   "listedAs": "Jagdishbhai Prabhubhai Makwana",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 105903,
+    "voteShare": 60.11,
+    "margin": 65489,
+    "marginPct": 37.17,
+    "runnerUp": {
+     "name": "\"bajrang\" Hitendrakumar Bhagvanajibhai Patel",
+     "party": "AAP"
+    },
+    "turnout": 58.62
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:63",
+   "member": "Shamjibhai Bhimajibhai Chauhan",
+   "listedAs": "Chauhan Shamajibhai Bhimajibhai",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 71039,
+    "voteShare": 42.52,
+    "margin": 25642,
+    "marginPct": 15.35,
+    "runnerUp": {
+     "name": "Karpada Rajubhai Merambhai",
+     "party": "AAP"
+    },
+    "turnout": 63.79
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:64",
+   "member": "Prakashbhai Parsotambhai Varmora",
+   "listedAs": "Prakashbhai Parsotambhai Varmora",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 102844,
+    "voteShare": 48.88,
+    "margin": 32973,
+    "marginPct": 15.67,
+    "runnerUp": {
+     "name": "Gunjariya Chhatrasinh Shankarbhai",
+     "party": "INC"
+    },
+    "turnout": 68.03
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:65",
+   "member": "Kantilal Shivlal Amrutiya",
+   "listedAs": "Amrutiya Kantilal Shivlal",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 114538,
+    "voteShare": 59.21,
+    "margin": 62079,
+    "marginPct": 32.09,
+    "runnerUp": {
+     "name": "Patel Jayantilal Jerajbhai",
+     "party": "INC"
+    },
+    "turnout": 67.43
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 8,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 85977,
+     "voteShare": 46.86,
+     "turnout": 71.67
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:66",
+   "member": "Durlabhjibhai Harakhjibhai Dethariya",
+   "listedAs": "Durlabhjibhai Harakhjibhai Dethariya",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 83274,
+    "voteShare": 46.6,
+    "margin": 10256,
+    "marginPct": 5.74,
+    "runnerUp": {
+     "name": "Kagathara Lalitbhai",
+     "party": "INC"
+    },
+    "turnout": 71.6
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:67",
+   "member": "Jitendra Kantilal Somani (Jitu Somani)",
+   "listedAs": "Jitendra Kantilal Somani (Jitu Somani)",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 80680,
+    "voteShare": 39.75,
+    "margin": 19956,
+    "marginPct": 9.83,
+    "runnerUp": {
+     "name": "Mahmadjavid Abdulmutlib Pirzada",
+     "party": "INC"
+    },
+    "turnout": 72.11
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 13,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 71227,
+     "voteShare": 38.87,
+     "turnout": 74.89
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:68",
+   "member": "Uday Kangad",
+   "listedAs": "Uday Kangad",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 86194,
+    "voteShare": 46.38,
+    "margin": 28635,
+    "marginPct": 15.41,
+    "runnerUp": {
+     "name": "Indranil Rajguru",
+     "party": "INC"
+    },
+    "turnout": 62.44
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:69",
+   "member": "Dr. Darshita Shah",
+   "listedAs": "Dr. Darshita Shah",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 138687,
+    "voteShare": 67.98,
+    "margin": 105975,
+    "marginPct": 51.95,
+    "runnerUp": {
+     "name": "Kalariya Mansukhbhai Jadavbhai",
+     "party": "INC"
+    },
+    "turnout": 57.57
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:70",
+   "member": "Rameshbhai Virjibhai Tilala",
+   "listedAs": "Rameshbhai Virjibhai Tilala",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 101734,
+    "voteShare": 66.37,
+    "margin": 78864,
+    "marginPct": 51.45,
+    "runnerUp": {
+     "name": "Shivlal Barasia",
+     "party": "AAP"
+    },
+    "turnout": 59.22
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:71",
+   "member": "Bhanuben Manoharbhai Babariya",
+   "listedAs": "Bhanuben Manoharbhai Babariya",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 119695,
+    "voteShare": 52.54,
+    "margin": 48494,
+    "marginPct": 21.29,
+    "runnerUp": {
+     "name": "Vashrambhai Sagathiya",
+     "party": "AAP"
+    },
+    "turnout": 62
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:72",
+   "member": "Kunvarjibhai Mohanbhai Bavaliya",
+   "listedAs": "Kunvarjibhai Mohanbhai Bavaliya",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 63808,
+    "voteShare": 39.54,
+    "margin": 16172,
+    "marginPct": 10.02,
+    "runnerUp": {
+     "name": "Tejasbhai Bhikhabhai Gajipara",
+     "party": "AAP"
+    },
+    "turnout": 62.91
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 84321,
+     "voteShare": 49.9,
+     "margin": 9277,
+     "marginPct": 5.49,
+     "runnerUp": {
+      "name": "Dr.Bharat Khodabhai Boghara",
+      "party": "BJP"
+     },
+     "turnout": 73.85
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:73",
+   "member": "Geetaba Jayrajsinh Jadeja",
+   "listedAs": "Geetaba Jayrajsinh Jadeja",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 86062,
+    "voteShare": 59.49,
+    "margin": 43313,
+    "marginPct": 29.94,
+    "runnerUp": {
+     "name": "Desai Yatish Govindlal",
+     "party": "INC"
+    },
+    "turnout": 63.28
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 70506,
+     "voteShare": 50.41,
+     "margin": 15397,
+     "marginPct": 11.01,
+     "runnerUp": {
+      "name": "Khatariya Arjunbhai Ghanshyambhai",
+      "party": "INC"
+     },
+     "turnout": 65.64
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:74",
+   "member": "Jayeshbhai Vitthalbhai Radadiya",
+   "listedAs": "Jayeshbhai Vitthalbhai Radadiya",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 106471,
+    "voteShare": 60.79,
+    "margin": 76926,
+    "marginPct": 43.92,
+    "runnerUp": {
+     "name": "Rohitbhai Vinubhai Bhuva",
+     "party": "AAP"
+    },
+    "turnout": 63.51
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 98948,
+     "voteShare": 55.05,
+     "margin": 25581,
+     "marginPct": 14.23,
+     "runnerUp": {
+      "name": "Ambaliya Ravibhai Jamanadas",
+      "party": "INC"
+     },
+     "turnout": 70.92
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:75",
+   "member": "Dr. Mahendrabhai Padalia",
+   "listedAs": "Dr. Mahendrabhai Padalia",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 66430,
+    "voteShare": 42.84,
+    "margin": 12248,
+    "marginPct": 7.9,
+    "runnerUp": {
+     "name": "Lalit Vasoya",
+     "party": "INC"
+    },
+    "turnout": 57.7
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:76",
+   "member": "Meghjibhai Amarabhai Chavda",
+   "listedAs": "Chavda Meghjibhai Amarabhai",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 59292,
+    "voteShare": 45.22,
+    "margin": 15850,
+    "marginPct": 12.09,
+    "runnerUp": {
+     "name": "Dr. Jignesh Solanki",
+     "party": "AAP"
+    },
+    "turnout": 56.16
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:77",
+   "member": "Raghavjibhai Hansrajbhai Patel",
+   "listedAs": "Patel Raghavjibhai Hansrajbhai",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 79439,
+    "voteShare": 48.8,
+    "margin": 47500,
+    "marginPct": 29.18,
+    "runnerUp": {
+     "name": "Prakash Dhirubhai Donga",
+     "party": "AAP"
+    },
+    "turnout": 64.17
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 27,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 64353,
+     "voteShare": 43.47,
+     "turnout": 66.24
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:78",
+   "member": "Rivabaa Ravindrasinh Jadeja",
+   "listedAs": "Rivasinh Hardevsinh Solanki (Rivaba Ravindrasinh Jadeja)",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 88835,
+    "voteShare": 57.79,
+    "margin": 53570,
+    "marginPct": 34.85,
+    "runnerUp": {
+     "name": "Karshanbhai Karmur (Ahir Karshanbhai Parbatbhai Karmur)",
+     "party": "AAP"
+    },
+    "turnout": 58.3
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:79",
+   "member": "Divyeshbhai Ranchhodbhai Akbari",
+   "listedAs": "Akbari Divyeshbhai Ranchhodbhai",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 86492,
+    "voteShare": 65.12,
+    "margin": 62697,
+    "marginPct": 47.21,
+    "runnerUp": {
+     "name": "Kathiriya Manojbhai Gordhanbhai",
+     "party": "INC"
+    },
+    "turnout": 57.54
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:80",
+   "member": "Hemantbhai Hardasbhai Ahir",
+   "listedAs": "Ahir Hemantbhai Hardasbhai",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 71397,
+    "voteShare": 47.45,
+    "margin": 10403,
+    "marginPct": 6.91,
+    "runnerUp": {
+     "name": "Chimanbhai Sapariya",
+     "party": "BJP"
+    },
+    "turnout": 66.07
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:81",
+   "member": "Mulubhai Hardasbhai Bera",
+   "listedAs": "Ayar Mulubhai Hardasbhai Bera",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 77834,
+    "voteShare": 40.96,
+    "margin": 18745,
+    "marginPct": 9.86,
+    "runnerUp": {
+     "name": "Isudan Gadhvi",
+     "party": "AAP"
+    },
+    "turnout": 62.76
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:82",
+   "member": "Pabubha Virambha Manek",
+   "listedAs": "Pabubha Virambha Manek",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 74018,
+    "voteShare": 41.08,
+    "margin": 5327,
+    "marginPct": 2.96,
+    "runnerUp": {
+     "name": "Ahir Mulubhai Ranmalbhai Kandoriya",
+     "party": "INC"
+    },
+    "turnout": 61.54
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 73431,
+     "voteShare": 47.25,
+     "margin": 5739,
+     "marginPct": 3.69,
+     "runnerUp": {
+      "name": "Ahir Meraman Markhi",
+      "party": "INC"
+     },
+     "turnout": 59.27
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:83",
+   "member": "Arjunbhai Devabhai Modhwadia",
+   "listedAs": "Arjun Devabhai Modhwadia",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-06-04",
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-by-gujarat-83-2024-06",
+    "votes": 133163,
+    "voteShare": 85.96,
+    "margin": 116808,
+    "marginPct": 75.4,
+    "runnerUp": {
+     "name": "Odedara Raju Bhima",
+     "party": "INC"
+    },
+    "turnout": 58.62
+   },
+   "earlier": [
+    {
+     "year": 2022,
+     "party": "INC",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-gujarat-2022",
+     "votes": 82056,
+     "voteShare": 49.36,
+     "margin": 8181,
+     "marginPct": 4.92,
+     "runnerUp": {
+      "name": "Babubhai Bhimabhai Bokhiriya",
+      "party": "BJP"
+     },
+     "turnout": 62.44
+    },
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 2,
+     "candidates": 11,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 70575,
+     "voteShare": 45.82,
+     "turnout": 64.74
+    }
+   ],
+   "sourceId": "eci-by-gujarat-83-2024-06"
+  },
+  {
+   "seat": "gujarat:84",
+   "member": "Kandhalbhai Sarmanbhai Jadeja",
+   "listedAs": "Kandhalbhai Sarmanbhai Jadeja",
+   "last": {
+    "year": 2022,
+    "party": "SP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 60744,
+    "voteShare": 46.94,
+    "margin": 26712,
+    "marginPct": 20.64,
+    "runnerUp": {
+     "name": "Dheliben Maldebhai Odedara",
+     "party": "BJP"
+    },
+    "turnout": 57.26
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "NCP",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 59406,
+     "voteShare": 50.39,
+     "margin": 23709,
+     "marginPct": 20.11,
+     "runnerUp": {
+      "name": "Odedra Lakhamanbhai Bhimabhai",
+      "party": "BJP"
+     },
+     "turnout": 59.16
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:85",
+   "member": "Arvindbhai Jinabhai Ladani",
+   "listedAs": "Arvindbhai Jinabhai Ladani",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-06-04",
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-by-gujarat-85-2024-06",
+    "votes": 82017,
+    "voteShare": 60.03,
+    "margin": 31016,
+    "marginPct": 22.7,
+    "runnerUp": {
+     "name": "Haribhai Govindbhai Kansagara",
+     "party": "INC"
+    },
+    "turnout": 54.81
+   },
+   "earlier": [
+    {
+     "year": 2022,
+     "party": "INC",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-gujarat-2022",
+     "votes": 64690,
+     "voteShare": 42.14,
+     "margin": 3453,
+     "marginPct": 2.25,
+     "runnerUp": {
+      "name": "Jawaharbhai Pethaljibhai Chavda",
+      "party": "BJP"
+     },
+     "turnout": 61.7
+    }
+   ],
+   "sourceId": "eci-by-gujarat-85-2024-06"
+  },
+  {
+   "seat": "gujarat:86",
+   "member": "Sanjay Sukhabhai Koradia",
+   "listedAs": "Sanjay Sukhabhai Koradia",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 84616,
+    "voteShare": 52.01,
+    "margin": 40256,
+    "marginPct": 24.74,
+    "runnerUp": {
+     "name": "Joshi Bhikhabhai Galabhai",
+     "party": "INC"
+    },
+    "turnout": 56.53
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:87",
+   "member": "Gopalbhai Gordhanbhai Italia",
+   "listedAs": "Italia Gopal",
+   "last": {
+    "year": 2025,
+    "byElection": true,
+    "date": "2025-06-23",
+    "party": "AAP",
+    "position": 1,
+    "candidates": 16,
+    "sourceId": "eci-by-gujarat-87-2025-06",
+    "votes": 75942,
+    "voteShare": 51.04,
+    "margin": 17554,
+    "marginPct": 11.8,
+    "runnerUp": {
+     "name": "Kirit Patel",
+     "party": "BJP"
+    },
+    "turnout": 56.98
+   },
+   "sourceId": "eci-by-gujarat-87-2025-06"
+  },
+  {
+   "seat": "gujarat:88",
+   "member": "Devabhai Punjabhai Malam",
+   "listedAs": "Devabhai Punjabhai Malam",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 55802,
+    "voteShare": 36.09,
+    "margin": 4208,
+    "marginPct": 2.72,
+    "runnerUp": {
+     "name": "Hirabhai Arjanbhai Jotva",
+     "party": "INC"
+    },
+    "turnout": 62.65
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 71425,
+     "voteShare": 51.47,
+     "margin": 10806,
+     "marginPct": 7.79,
+     "runnerUp": {
+      "name": "Jayeshkumar Valjibhai Ladani",
+      "party": "INC"
+     },
+     "turnout": 61.6
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:89",
+   "member": "Bhagvanjibhai Lakhabhai Kargatiya",
+   "listedAs": "Kargatiya Bhagvanjibhai Lakhabhai",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 60896,
+    "voteShare": 41.21,
+    "margin": 22501,
+    "marginPct": 15.23,
+    "runnerUp": {
+     "name": "Babubhai Kalabhai Vaja",
+     "party": "INC"
+    },
+    "turnout": 64
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 5,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 57740,
+     "voteShare": 42.76,
+     "turnout": 65.43
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:90",
+   "member": "Vimalbhai Kanabhai Chudasama",
+   "listedAs": "Chudasama Vimalbhai Kanabhai",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 73819,
+    "voteShare": 38.2,
+    "margin": 922,
+    "marginPct": 0.48,
+    "runnerUp": {
+     "name": "Mansinghbhai Meramanbhai Parmar",
+     "party": "BJP"
+    },
+    "turnout": 73.43
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 94914,
+     "voteShare": 53.21,
+     "margin": 20450,
+     "marginPct": 11.46,
+     "runnerUp": {
+      "name": "Jashabhai Bhanabhai Barad",
+      "party": "BJP"
+     },
+     "turnout": 75.88
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:91",
+   "member": "Bhagabhai Dhanabhai Barad",
+   "listedAs": "Bhagabhai Dhanabhai Barad",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 64788,
+    "voteShare": 43.17,
+    "margin": 20055,
+    "marginPct": 13.36,
+    "runnerUp": {
+     "name": "Solanki Devendrabhai Kanjibhai",
+     "party": "AAP"
+    },
+    "turnout": 63.85
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 85897,
+     "voteShare": 58.82,
+     "margin": 31730,
+     "marginPct": 21.73,
+     "runnerUp": {
+      "name": "Parmar Govindbhai Varjangbhai",
+      "party": "BJP"
+     },
+     "turnout": 70.15
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:92",
+   "member": "Dr. Pradyuman Ganubhai Vaja",
+   "listedAs": "Pradyuman Ganubhai Vaja",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 77794,
+    "voteShare": 51.38,
+    "margin": 19386,
+    "marginPct": 12.8,
+    "runnerUp": {
+     "name": "Makvana Maheshbhai Jethabhai",
+     "party": "INC"
+    },
+    "turnout": 64.48
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:93",
+   "member": "Kalubhai Chanabhai Rathod",
+   "listedAs": "Kalubhai Chanabhai Rathod",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 95860,
+    "voteShare": 56.46,
+    "margin": 43526,
+    "marginPct": 25.64,
+    "runnerUp": {
+     "name": "Vansh Punjabhai Bhimabhai",
+     "party": "INC"
+    },
+    "turnout": 63.49
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:94",
+   "member": "Jaysukhbhai Vallabhbhai Kakadiya",
+   "listedAs": "Kakadiya Jaysukhbhai Vallabhbhai (Kakadiya J.V.)",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 46466,
+    "voteShare": 39,
+    "margin": 8717,
+    "marginPct": 7.32,
+    "runnerUp": {
+     "name": "Satasiya Kantibhai Shambhubhai",
+     "party": "AAP"
+    },
+    "turnout": 53.4
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:95",
+   "member": "Kaushikbhai Kantibhai Vekariya",
+   "listedAs": "Kaushik Kantibhai Vekariya",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 89034,
+    "voteShare": 54.89,
+    "margin": 46657,
+    "marginPct": 28.76,
+    "runnerUp": {
+     "name": "Dhanani Pareshkumar Dhirajlal",
+     "party": "INC"
+    },
+    "turnout": 57.16
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:96",
+   "member": "Janakbhai Talaviya",
+   "listedAs": "Janakbhai Talaviya",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 64866,
+    "voteShare": 49.12,
+    "margin": 29274,
+    "marginPct": 22.17,
+    "runnerUp": {
+     "name": "Virjibhai Thummar",
+     "party": "INC"
+    },
+    "turnout": 59.03
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:97",
+   "member": "Maheshkumar Laljibhai Kaswala",
+   "listedAs": "Kaswala Mahesh",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 63757,
+    "voteShare": 46.01,
+    "margin": 3492,
+    "marginPct": 2.52,
+    "runnerUp": {
+     "name": "Pratap Dudhat",
+     "party": "INC"
+    },
+    "turnout": 54.49
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:98",
+   "member": "Hirabhai Odhavjibhai Solanki",
+   "listedAs": "Hirabhai Odhavjibhai Solanki",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 78482,
+    "voteShare": 43.69,
+    "margin": 10463,
+    "marginPct": 5.83,
+    "runnerUp": {
+     "name": "Ambarishkumar Jivabhai Der",
+     "party": "INC"
+    },
+    "turnout": 65.35
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 7,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 71099,
+     "voteShare": 43.14,
+     "turnout": 66.77
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:99",
+   "member": "Shivabhai Jerambhai Gohil",
+   "listedAs": "Gohil Shivabhai Jerambhai",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 86463,
+    "voteShare": 55.92,
+    "margin": 30472,
+    "marginPct": 19.71,
+    "runnerUp": {
+     "name": "Dr. Kanubhai V. Kalsaria",
+     "party": "INC"
+    },
+    "turnout": 63.53
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:100",
+   "member": "Gautambhai Gopabhai Chauhan",
+   "listedAs": "Gautambhai Gopabhai Chauhan",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 90255,
+    "voteShare": 57.62,
+    "margin": 43306,
+    "marginPct": 27.65,
+    "runnerUp": {
+     "name": "Kanubhai Mathurambhai Baraiya (Kanubhai Baraiya)",
+     "party": "INC"
+    },
+    "turnout": 61.68
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 12,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 65083,
+     "voteShare": 45.91,
+     "turnout": 63.82
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:101",
+   "member": "Sudhirbhai Vaghani",
+   "listedAs": "Sudhirbhai Vaghani (Sudhir Vaghani)",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 60944,
+    "voteShare": 43.46,
+    "margin": 4819,
+    "marginPct": 3.44,
+    "runnerUp": {
+     "name": "Nakrani Keshubhai Hirjibhai",
+     "party": "BJP"
+    },
+    "turnout": 61.24
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:102",
+   "member": "Bhikhabhai Ravajibhai Baraiya",
+   "listedAs": "Bhikhabhai Ravajibhai Baraiya",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 81568,
+    "voteShare": 48.77,
+    "margin": 27577,
+    "marginPct": 16.49,
+    "runnerUp": {
+     "name": "Rathod Pravinbhai Jinabhai",
+     "party": "INC"
+    },
+    "turnout": 59.55
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 69479,
+     "voteShare": 46.46,
+     "margin": 14189,
+     "marginPct": 9.49,
+     "runnerUp": {
+      "name": "Rathod Pravinbhai Jinabhai",
+      "party": "INC"
+     },
+     "turnout": 59.86
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:103",
+   "member": "Parshottambhai Odhavjibhai Solanki",
+   "listedAs": "Parshottambhai O. Solanki",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 116034,
+    "voteShare": 63.61,
+    "margin": 73484,
+    "marginPct": 40.29,
+    "runnerUp": {
+     "name": "Gohil Revatsinh Batukbha(Hoidad)",
+     "party": "INC"
+    },
+    "turnout": 61.56
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 89555,
+     "voteShare": 55.3,
+     "margin": 30993,
+     "marginPct": 19.14,
+     "runnerUp": {
+      "name": "Kantibhai Tapubhai Chauhan",
+      "party": "INC"
+     },
+     "turnout": 62.62
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:104",
+   "member": "Sejalben Rajivakumar Pandya",
+   "listedAs": "Sejalben Rajivkumar Pandya",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 98707,
+    "voteShare": 60.71,
+    "margin": 62554,
+    "marginPct": 38.47,
+    "runnerUp": {
+     "name": "Baldev Mavjibhai Solanki",
+     "party": "INC"
+    },
+    "turnout": 61.15
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:105",
+   "member": "Jitendrabhai Savjibhai Vaghani",
+   "listedAs": "Jitendrabhai Savajibhai Vaghani (Jitu Vaghani)",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 85188,
+    "voteShare": 52.7,
+    "margin": 41922,
+    "marginPct": 25.93,
+    "runnerUp": {
+     "name": "Kishorsinh Kumbhajibhai Gohil (K. K. Gohil)",
+     "party": "INC"
+    },
+    "turnout": 61.07
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 83701,
+     "voteShare": 55.28,
+     "margin": 27185,
+     "marginPct": 17.96,
+     "runnerUp": {
+      "name": "Gohil Dilipsinh Ajitsinh",
+      "party": "INC"
+     },
+     "turnout": 62.59
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:106",
+   "member": "Mahant Shri Shambhunathji Tundiya",
+   "listedAs": "Mahant Shambhunath Tundiya",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 64386,
+    "voteShare": 47.22,
+    "margin": 26694,
+    "marginPct": 19.58,
+    "runnerUp": {
+     "name": "Parmar Rameshbhai Parbhubhai",
+     "party": "AAP"
+    },
+    "turnout": 51.66
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:107",
+   "member": "Umeshbhai Naranbhai Makwana",
+   "listedAs": "Makwana Umeshbhai Naranbhai",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 80581,
+    "voteShare": 43.04,
+    "margin": 2779,
+    "marginPct": 1.48,
+    "runnerUp": {
+     "name": "Ghanshyambhai Pragjibhai Virani",
+     "party": "BJP"
+    },
+    "turnout": 64.26
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:108",
+   "member": "Chiragkumar Arvindbhai Patel",
+   "listedAs": "Chiragkumar Arvindbhai Patel",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-06-04",
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-by-gujarat-108-2024-06",
+    "votes": 88457,
+    "voteShare": 56.3,
+    "margin": 38328,
+    "marginPct": 24.39,
+    "runnerUp": {
+     "name": "Mahendrasinh Harisinh Parmar",
+     "party": "INC"
+    },
+    "turnout": 67.04
+   },
+   "earlier": [
+    {
+     "year": 2022,
+     "party": "INC",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-gujarat-2022",
+     "votes": 69069,
+     "voteShare": 43.53,
+     "margin": 3711,
+     "marginPct": 2.34,
+     "runnerUp": {
+      "name": "Maheshkumar Kanaiyalal Raval (Mayur Raval)",
+      "party": "BJP"
+     },
+     "turnout": 67.95
+    }
+   ],
+   "sourceId": "eci-by-gujarat-108-2024-06"
+  },
+  {
+   "seat": "gujarat:109",
+   "member": "Ramanbhai Bhikhabhai Solanki",
+   "listedAs": "Solanki Ramanbhai Bhikhabhai",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 91772,
+    "voteShare": 50.35,
+    "margin": 11165,
+    "marginPct": 6.13,
+    "runnerUp": {
+     "name": "Parmar Rajendrasinh Dhirsinh",
+     "party": "INC"
+    },
+    "turnout": 69.71
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 7,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 74786,
+     "voteShare": 44.05,
+     "turnout": 70.17
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:110",
+   "member": "Amit Chavda",
+   "listedAs": "Amit Chavda",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 81512,
+    "voteShare": 48.71,
+    "margin": 2729,
+    "marginPct": 1.63,
+    "runnerUp": {
+     "name": "Gulabsinh Ratansinh Padhiyar",
+     "party": "BJP"
+    },
+    "turnout": 74.31
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 90603,
+     "voteShare": 58.3,
+     "margin": 33629,
+     "marginPct": 21.64,
+     "runnerUp": {
+      "name": "Hansakuvarba Janaksinh Raj",
+      "party": "BJP"
+     },
+     "turnout": 76.02
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:111",
+   "member": "Harshadbhai Govindbhai Parmar",
+   "listedAs": "Harshadbhai Govindbhai Parmar",
+   "last": {
+    "year": 2026,
+    "byElection": true,
+    "date": "2026-05-04",
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-by-gujarat-111-2026-05",
+    "votes": 85500,
+    "voteShare": 58.88,
+    "margin": 30743,
+    "marginPct": 21.17,
+    "runnerUp": {
+     "name": "Bhrugurajsinh Chauhan",
+     "party": "INC"
+    },
+    "turnout": 59.1
+   },
+   "sourceId": "eci-by-gujarat-111-2026-05"
+  },
+  {
+   "seat": "gujarat:112",
+   "member": "Yogesh R. Patel",
+   "listedAs": "Yogesh R. Patel (Bapji)",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 111859,
+    "voteShare": 57.68,
+    "margin": 41623,
+    "marginPct": 21.46,
+    "runnerUp": {
+     "name": "Kantibhai Sodha Parmar (Bhagat)",
+     "party": "INC"
+    },
+    "turnout": 61.59
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 3,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 92882,
+     "voteShare": 47.7,
+     "turnout": 68.77
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:113",
+   "member": "Kamleshbhai Rameshbhai Patel",
+   "listedAs": "Kamleshbhai Rameshbhai Patel (Master)",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 89166,
+    "voteShare": 52.3,
+    "margin": 17954,
+    "marginPct": 10.53,
+    "runnerUp": {
+     "name": "Dr. Prakash Budhabhai Parmar (Doctor)",
+     "party": "INC"
+    },
+    "turnout": 71.17
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:114",
+   "member": "Vipulkumar Vinubhai Patel",
+   "listedAs": "Patel Vipulkumar Vinubhai",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 87300,
+    "voteShare": 56.47,
+    "margin": 29519,
+    "marginPct": 19.09,
+    "runnerUp": {
+     "name": "Poonambhai Madhabhai Parmar",
+     "party": "INC"
+    },
+    "turnout": 69.99
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 6,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 70035,
+     "voteShare": 46.7,
+     "turnout": 75.17
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:115",
+   "member": "Kalpeshbhai Ashabhai Parmar",
+   "listedAs": "Kalpeshbhai Ashabhai Parmar",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 84295,
+    "voteShare": 47.45,
+    "margin": 15851,
+    "marginPct": 8.92,
+    "runnerUp": {
+     "name": "Sanjaybhai Haribhai Patel",
+     "party": "INC"
+    },
+    "turnout": 70.39
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:116",
+   "member": "Pankajbhai Desai",
+   "listedAs": "Desai Pankajbhai Vinubhai (Gotiyo)",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 104369,
+    "voteShare": 63.04,
+    "margin": 53871,
+    "marginPct": 32.54,
+    "runnerUp": {
+     "name": "Dhruval Patel",
+     "party": "INC"
+    },
+    "turnout": 60.39
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 90221,
+     "voteShare": 53.89,
+     "margin": 20838,
+     "marginPct": 12.45,
+     "runnerUp": {
+      "name": "Jitendra Suryakantbhai Patel (Azad)",
+      "party": "INC"
+     },
+     "turnout": 67.36
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:117",
+   "member": "Arjunsinh Udesinh Chauhan",
+   "listedAs": "Arjunsinh Udesinh Chauhan",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 108541,
+    "voteShare": 59.54,
+    "margin": 45604,
+    "marginPct": 25.02,
+    "runnerUp": {
+     "name": "Juvansinh Gandabhai Chauhan",
+     "party": "INC"
+    },
+    "turnout": 72.72
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 88913,
+     "voteShare": 51.86,
+     "margin": 20918,
+     "marginPct": 12.2,
+     "runnerUp": {
+      "name": "Gautambhai Ravjibhai Chauhan",
+      "party": "INC"
+     },
+     "turnout": 75.7
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:118",
+   "member": "Sanjaysinh Vijaysinh Mahida",
+   "listedAs": "Sanjaysinh Vijaysinh Mahida",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 91900,
+    "voteShare": 52.39,
+    "margin": 25689,
+    "marginPct": 14.64,
+    "runnerUp": {
+     "name": "Indrajitsinh Natvarsinh Parmar",
+     "party": "INC"
+    },
+    "turnout": 69.52
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:119",
+   "member": "Yogendrasinh Parmar",
+   "listedAs": "Yogendrasinh Parmar (Bakabhai)",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 121348,
+    "voteShare": 61.76,
+    "margin": 61919,
+    "marginPct": 31.51,
+    "runnerUp": {
+     "name": "Parmar Kantibhai Shabhaibhai",
+     "party": "INC"
+    },
+    "turnout": 71.9
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:120",
+   "member": "Rajeshkumar Maganbhai Zala",
+   "listedAs": "Zala Rajeshkumar Maganbhai",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 112036,
+    "voteShare": 53.97,
+    "margin": 31878,
+    "marginPct": 15.36,
+    "runnerUp": {
+     "name": "Kalabhai Raijibhai Dabhi",
+     "party": "INC"
+    },
+    "turnout": 69.28
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:121",
+   "member": "Mansinh Kohyabhai Chauhan",
+   "listedAs": "Mansinh Kohyabhai Chauhan",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 92501,
+    "voteShare": 50.76,
+    "margin": 51422,
+    "marginPct": 28.22,
+    "runnerUp": {
+     "name": "Ajitsinh Parvatsinh Chauhan",
+     "party": "INC"
+    },
+    "turnout": 63.15
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 5,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 74018,
+     "voteShare": 43.25,
+     "turnout": 66.1
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:122",
+   "member": "Gulabsinh Somsinh Chauhan",
+   "listedAs": "Gulabsinh Somsinh Chauhan",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 72087,
+    "voteShare": 39.19,
+    "margin": 26620,
+    "marginPct": 14.47,
+    "runnerUp": {
+     "name": "Sevak Jigneshkumar Ambalal",
+     "party": "BJP"
+    },
+    "turnout": 63.8
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:123",
+   "member": "Dr. Kuberbhai Mansukhbhai Dindor",
+   "listedAs": "Dr. Kuberbhai Mansukhbhai Dindor",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 49964,
+    "voteShare": 34.99,
+    "margin": 15577,
+    "marginPct": 10.91,
+    "runnerUp": {
+     "name": "Gendalbhai Motibhai Damor",
+     "party": "INC"
+    },
+    "turnout": 59.83
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 68362,
+     "voteShare": 49.07,
+     "margin": 6424,
+     "marginPct": 4.61,
+     "runnerUp": {
+      "name": "Damor Gendalbhai Motibhai",
+      "party": "INC"
+     },
+     "turnout": 66.78
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:124",
+   "member": "Jethabhai Ghelabhai Ahir (Bharwad)",
+   "listedAs": "Ahir(Bharvad) Jethabhai Ghelabhai",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 107775,
+    "voteShare": 59.45,
+    "margin": 47281,
+    "marginPct": 26.08,
+    "runnerUp": {
+     "name": "Khatubhai Gulabbhai Pagi",
+     "party": "INC"
+    },
+    "turnout": 69.44
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 100383,
+     "voteShare": 59.55,
+     "margin": 41069,
+     "marginPct": 24.36,
+     "runnerUp": {
+      "name": "Chauhan Dushyantsinh Narvatsinh",
+      "party": "INC"
+     },
+     "turnout": 72.22
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:125",
+   "member": "Nimishaben Manharsinh Suthar",
+   "listedAs": "Suthar Nimishaben Manharsinh",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 81897,
+    "voteShare": 57.88,
+    "margin": 48877,
+    "marginPct": 34.55,
+    "runnerUp": {
+     "name": "Bhanabhai Mansukhbhai Damor",
+     "party": "AAP"
+    },
+    "turnout": 61.91
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:126",
+   "member": "C.K. Raulji",
+   "listedAs": "C.K.Raulji",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 96223,
+    "voteShare": 51.65,
+    "margin": 35198,
+    "marginPct": 18.89,
+    "runnerUp": {
+     "name": "Rashmitaben Dushyantsinh Chauhan",
+     "party": "INC"
+    },
+    "turnout": 66.59
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 75149,
+     "voteShare": 42,
+     "margin": 258,
+     "marginPct": 0.14,
+     "runnerUp": {
+      "name": "Parmar Rajendrasinh Balvantsinh (Lalabhai)",
+      "party": "INC"
+     },
+     "turnout": 70.85
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:127",
+   "member": "Fatesinh Vakhatsinh Chauhan",
+   "listedAs": "Fatesinh Vakhatsinh Chauhan",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 141686,
+    "voteShare": 75.03,
+    "margin": 115679,
+    "marginPct": 61.26,
+    "runnerUp": {
+     "name": "Prabhatsinh Pratapsinh Chauhan",
+     "party": "INC"
+    },
+    "turnout": 73.01
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:128",
+   "member": "Jaydrathsinhji Parmar",
+   "listedAs": "Jaydrathsinhji Parmar",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 100753,
+    "voteShare": 50.7,
+    "margin": 42705,
+    "marginPct": 21.49,
+    "runnerUp": {
+     "name": "Ramchandra Baria",
+     "party": "IND"
+    },
+    "turnout": 72.78
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 115457,
+     "voteShare": 62.47,
+     "margin": 57034,
+     "marginPct": 30.86,
+     "runnerUp": {
+      "name": "Udesinh Baria",
+      "party": "INC"
+     },
+     "turnout": 74.16
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:129",
+   "member": "Rameshbhai Bhurabhai Katara",
+   "listedAs": "Katara Rameshbhai Bhurabhai",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 59581,
+    "voteShare": 42.78,
+    "margin": 19531,
+    "marginPct": 14.02,
+    "runnerUp": {
+     "name": "Govindbhai Dalabhai Parmar",
+     "party": "AAP"
+    },
+    "turnout": 54.6
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 60250,
+     "voteShare": 46.41,
+     "margin": 2711,
+     "marginPct": 2.09,
+     "runnerUp": {
+      "name": "Machhar Raghubhai Ditabhai",
+      "party": "INC"
+     },
+     "turnout": 61.63
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:130",
+   "member": "Maheshbhai Bhuriya",
+   "listedAs": "Maheshbhai Somjibhai Bhuriya",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 82745,
+    "voteShare": 51.41,
+    "margin": 35222,
+    "marginPct": 21.88,
+    "runnerUp": {
+     "name": "Anilbhai Somabhai Garasiya",
+     "party": "AAP"
+    },
+    "turnout": 59.19
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 2,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 60667,
+     "voteShare": 39.91,
+     "turnout": 67.74
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:131",
+   "member": "Shaileshbhai Sumanbhai Bhabhor",
+   "listedAs": "Bhabhor Shaileshbhai Sumanbhai",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 69417,
+    "voteShare": 46.13,
+    "margin": 3663,
+    "marginPct": 2.43,
+    "runnerUp": {
+     "name": "Baria Nareshbhai Punabhai",
+     "party": "AAP"
+    },
+    "turnout": 67.46
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 74078,
+     "voteShare": 53.01,
+     "margin": 19314,
+     "marginPct": 13.82,
+     "runnerUp": {
+      "name": "Tadvi Maheshbhai Ratansing",
+      "party": "INC"
+     },
+     "turnout": 74.6
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:132",
+   "member": "Kanaiyalal Bachubhai Kishori",
+   "listedAs": "Kanaiyalal Bachubhai Kishori",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 72660,
+    "voteShare": 43.54,
+    "margin": 29350,
+    "marginPct": 17.59,
+    "runnerUp": {
+     "name": "Harshadbhai Valchandbhai Ninama",
+     "party": "INC"
+    },
+    "turnout": 59.85
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 7,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 64347,
+     "voteShare": 42.03,
+     "turnout": 64.99
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:133",
+   "member": "Mahendrabhai Rameshbhai Bhabhor",
+   "listedAs": "Bhabhor Mahendrabhai Rameshbhai",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 62427,
+    "voteShare": 42.55,
+    "margin": 27825,
+    "marginPct": 18.97,
+    "runnerUp": {
+     "name": "Chandrikaben Chhaganbhai Bariya",
+     "party": "INC"
+    },
+    "turnout": 50.46
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 6,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 48152,
+     "voteShare": 38.02,
+     "turnout": 54.16
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:134",
+   "member": "Bachubhai Maganbhai Khabad",
+   "listedAs": "Khabad Bachubhai Maganbhai",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 113527,
+    "voteShare": 58.27,
+    "margin": 44201,
+    "marginPct": 22.69,
+    "runnerUp": {
+     "name": "Vakhala Bharatsinh Pratapbhai",
+     "party": "AAP"
+    },
+    "turnout": 73.18
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:135",
+   "member": "Ketanbhai Mahendrabhai Inamdar",
+   "listedAs": "Inamdar Ketanbhai Mahendrabhai",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 102004,
+    "voteShare": 58.4,
+    "margin": 36926,
+    "marginPct": 21.14,
+    "runnerUp": {
+     "name": "Kuldipsinh Udesinh Raulji(Vakil)",
+     "party": "INC"
+    },
+    "turnout": 75.7
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 97646,
+     "voteShare": 59.52,
+     "margin": 41633,
+     "marginPct": 25.38,
+     "runnerUp": {
+      "name": "Brahmbhatt Sagar Prakash Koko",
+      "party": "INC"
+     },
+     "turnout": 77.43
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:136",
+   "member": "Dharmendrasinh Ranubha Vaghela",
+   "listedAs": "Dharmendrasinh Vaghela (Bapu)",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-06-04",
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-by-gujarat-136-2024-06",
+    "votes": 127446,
+    "voteShare": 72.1,
+    "margin": 82108,
+    "marginPct": 46.45,
+    "runnerUp": {
+     "name": "Kanubhai Punjabhai Gohil",
+     "party": "INC"
+    },
+    "turnout": 70.63
+   },
+   "earlier": [
+    {
+     "year": 2022,
+     "party": "IND",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-gujarat-2022",
+     "votes": 77905,
+     "voteShare": 42.65,
+     "margin": 14006,
+     "marginPct": 7.67,
+     "runnerUp": {
+      "name": "Ashvinbhai Natvarbhai Patel (Kaka)",
+      "party": "BJP"
+     },
+     "turnout": 74.06
+    },
+    {
+     "year": 2017,
+     "party": "IND",
+     "position": 2,
+     "candidates": 8,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 52642,
+     "voteShare": 30.82,
+     "turnout": 76.92
+    }
+   ],
+   "sourceId": "eci-by-gujarat-136-2024-06"
+  },
+  {
+   "seat": "gujarat:137",
+   "member": "Rajendrasinh Mohansinh Rathava",
+   "listedAs": "Rajendrasinh Mohansinh Rathva",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 75129,
+    "voteShare": 43.23,
+    "margin": 29450,
+    "marginPct": 16.94,
+    "runnerUp": {
+     "name": "Rathwa Sangramsinh Naranbhai",
+     "party": "INC"
+    },
+    "turnout": 63.95
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:138",
+   "member": "Jayantibhai Savjibhai Rathwa",
+   "listedAs": "Rathwa Jayantibhai Savjibhai",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 86041,
+    "voteShare": 47.53,
+    "margin": 37779,
+    "marginPct": 20.87,
+    "runnerUp": {
+     "name": "Rathwa Radhikaben Amarsinghbhai",
+     "party": "AAP"
+    },
+    "turnout": 66.73
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 7,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 74649,
+     "voteShare": 44.05,
+     "turnout": 69.19
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:139",
+   "member": "Abhesinh Motibhai Tadvi",
+   "listedAs": "Abhesinh Motibhai Tadvi",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 99387,
+    "voteShare": 51.03,
+    "margin": 30674,
+    "marginPct": 15.75,
+    "runnerUp": {
+     "name": "Dhirubhai Chunilal Bhil",
+     "party": "INC"
+    },
+    "turnout": 70.47
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 90669,
+     "voteShare": 49.35,
+     "margin": 13088,
+     "marginPct": 7.12,
+     "runnerUp": {
+      "name": "Bhil Dhirubhai Chunilal",
+      "party": "INC"
+     },
+     "turnout": 72.43
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:140",
+   "member": "Shaileshbhai Kanaiyalal Mehta",
+   "listedAs": "Shaileshbhai Kanaiyalal Mehta (Shailesh Sotta)",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 88846,
+    "voteShare": 52.01,
+    "margin": 20476,
+    "marginPct": 11.99,
+    "runnerUp": {
+     "name": "Balkrishnabhai Naranbhai Patel (Dholar)",
+     "party": "INC"
+    },
+    "turnout": 73.42
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 77945,
+     "voteShare": 48.46,
+     "margin": 2839,
+     "marginPct": 1.76,
+     "runnerUp": {
+      "name": "Patel Siddharth Chimanbhai",
+      "party": "INC"
+     },
+     "turnout": 79.68
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:141",
+   "member": "Dr. Manisha Rajeevbhai Vakil",
+   "listedAs": "Manisha Vakil",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 130705,
+    "voteShare": 70.57,
+    "margin": 98597,
+    "marginPct": 53.23,
+    "runnerUp": {
+     "name": "Gunvantray Parmar",
+     "party": "INC"
+    },
+    "turnout": 60.37
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 116367,
+     "voteShare": 62.14,
+     "margin": 52383,
+     "marginPct": 27.97,
+     "runnerUp": {
+      "name": "Anil Parmar",
+      "party": "INC"
+     },
+     "turnout": 68.24
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:142",
+   "member": "Keyur Narayandas Rokadia",
+   "listedAs": "Keyur Narayandas Rokadia",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 122066,
+    "voteShare": 68.45,
+    "margin": 84013,
+    "marginPct": 47.11,
+    "runnerUp": {
+     "name": "Ami Ravat",
+     "party": "INC"
+    },
+    "turnout": 59.23
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:143",
+   "member": "Chaitanya Makarandhbhai Desai",
+   "listedAs": "Chaitanya Makarandbhai Desai",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 113312,
+    "voteShare": 68.76,
+    "margin": 77753,
+    "marginPct": 47.18,
+    "runnerUp": {
+     "name": "Rutvij Dilipbhai Joshi",
+     "party": "INC"
+    },
+    "turnout": 59.7
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:144",
+   "member": "Balkrushna Khanderao Shukla",
+   "listedAs": "Balkrushna Khanderao Shukla (Balu Shukla)",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 119301,
+    "voteShare": 68.96,
+    "margin": 81035,
+    "marginPct": 46.84,
+    "runnerUp": {
+     "name": "Patel Sanjaybhai Ishwarbhai Sp(Sanjay Patel)",
+     "party": "INC"
+    },
+    "turnout": 58.06
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:145",
+   "member": "Satendrabhai Govindbhai Patel (Satish Patel)",
+   "listedAs": "Satendrabhai Patel (Satish Patel)",
+   "last": {
+    "year": 2026,
+    "byElection": true,
+    "date": "2026-08-03",
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-by-gujarat-145-2026-08",
+    "votes": 55481,
+    "voteShare": 67.19,
+    "margin": 30630,
+    "marginPct": 37.09,
+    "runnerUp": {
+     "name": "Bhikhabhai Rabari (B.E. Mechanical)",
+     "party": "INC"
+    },
+    "turnout": 37.61
+   },
+   "sourceId": "eci-by-gujarat-145-2026-08"
+  },
+  {
+   "seat": "gujarat:146",
+   "member": "Chaitanyasinh Pratapsinh Zala",
+   "listedAs": "Chaitanyasinh Pratapsinh Zala",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 66226,
+    "voteShare": 36.09,
+    "margin": 6178,
+    "marginPct": 3.37,
+    "runnerUp": {
+     "name": "Jashpalsinh Mahendrasinh Padhiyar",
+     "party": "INC"
+    },
+    "turnout": 77.05
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:147",
+   "member": "Akshaykumar Ishvarbhai Patel",
+   "listedAs": "Akshaykumar Ishvarbhai Patel",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 83748,
+    "voteShare": 54.68,
+    "margin": 26306,
+    "marginPct": 17.18,
+    "runnerUp": {
+     "name": "Priteshkumar Janakbhai Patel (Pintu Patel Vemardi)",
+     "party": "INC"
+    },
+    "turnout": 71.79
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:148",
+   "member": "Dr. Darshna Chandubhai Deshmukh",
+   "listedAs": "Dr. Darshna Chandubhai Deshmukh(Vasava)",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 70543,
+    "voteShare": 39.74,
+    "margin": 28202,
+    "marginPct": 15.89,
+    "runnerUp": {
+     "name": "Hareshbhai Jayantibhai Vasava",
+     "party": "INC"
+    },
+    "turnout": 75.46
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:149",
+   "member": "Chaitarbhai Damjibhai Vasava",
+   "listedAs": "Chaitarbhai Damjibhai Vasava",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 103433,
+    "voteShare": 55.87,
+    "margin": 40282,
+    "marginPct": 21.76,
+    "runnerUp": {
+     "name": "Hiteshkumar Devjibhai Vasava",
+     "party": "BJP"
+    },
+    "turnout": 83.09
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:150",
+   "member": "D.K. Swami",
+   "listedAs": "D.K.Swami",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 91533,
+    "voteShare": 55.74,
+    "margin": 27380,
+    "marginPct": 16.67,
+    "runnerUp": {
+     "name": "Sanjaybhai Jesangbhai Solanki",
+     "party": "INC"
+    },
+    "turnout": 67.89
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:151",
+   "member": "Arunsinh Ajitsinh Rana",
+   "listedAs": "Arunsinh Ajitsinh Rana",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 83036,
+    "voteShare": 51.84,
+    "margin": 13452,
+    "marginPct": 8.4,
+    "runnerUp": {
+     "name": "Suleman Patel",
+     "party": "INC"
+    },
+    "turnout": 71.94
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 72331,
+     "voteShare": 47.36,
+     "margin": 2628,
+     "marginPct": 1.72,
+     "runnerUp": {
+      "name": "Patel Sulemanbhai Musabhai",
+      "party": "INC"
+     },
+     "turnout": 76.94
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:152",
+   "member": "Riteshkumar Ramanbhai Vasava",
+   "listedAs": "Riteshkumar Ramanbhai Vasava (Kalabhai)",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 89933,
+    "voteShare": 45.55,
+    "margin": 23500,
+    "marginPct": 11.9,
+    "runnerUp": {
+     "name": "Chhotubhai Amarsinh Vasava",
+     "party": "IND"
+    },
+    "turnout": 76.25
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:153",
+   "member": "Rameshbhai Narandas Mistry",
+   "listedAs": "Rameshbhai Narandas Mistry",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 108655,
+    "voteShare": 63.24,
+    "margin": 64473,
+    "marginPct": 37.52,
+    "runnerUp": {
+     "name": "Jaykantbhai Bahecharbhai Patel",
+     "party": "INC"
+    },
+    "turnout": 58.54
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:154",
+   "member": "Ishwarsinh Thakorbhai Patel",
+   "listedAs": "Ishwarsinh Thakorbhai Patel",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 96405,
+    "voteShare": 60,
+    "margin": 40441,
+    "marginPct": 25.17,
+    "runnerUp": {
+     "name": "Vijaysinh Thakorbhai Patel (Vallabhdas)",
+     "party": "INC"
+    },
+    "turnout": 64.07
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 99050,
+     "voteShare": 62.92,
+     "margin": 46912,
+     "marginPct": 29.8,
+     "runnerUp": {
+      "name": "Anilkumar Chhitubhai Bhagat",
+      "party": "INC"
+     },
+     "turnout": 71.22
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:155",
+   "member": "Mukeshbhai Zinabhai Patel",
+   "listedAs": "Mukeshbhai Zinabhai Patel",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 172424,
+    "voteShare": 58.39,
+    "margin": 115136,
+    "marginPct": 38.99,
+    "runnerUp": {
+     "name": "Darshankumar Amrutlal Nayak",
+     "party": "INC"
+    },
+    "turnout": 64.82
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 147828,
+     "voteShare": 60.46,
+     "margin": 61578,
+     "marginPct": 25.18,
+     "runnerUp": {
+      "name": "Bakrola Yogendrasinh Chandrasinh",
+      "party": "INC"
+     },
+     "turnout": 67.97
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:156",
+   "member": "Ganpatsinh Vasava",
+   "listedAs": "Ganpatsinh Vestabhai Vasava",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 93669,
+    "voteShare": 55.69,
+    "margin": 51423,
+    "marginPct": 30.57,
+    "runnerUp": {
+     "name": "Snehalkumar Ramsing Vasava",
+     "party": "AAP"
+    },
+    "turnout": 74.51
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 91114,
+     "voteShare": 58.38,
+     "margin": 40799,
+     "marginPct": 26.14,
+     "runnerUp": {
+      "name": "Vasava Nansingbhai Nandariabhai",
+      "party": "INC"
+     },
+     "turnout": 77.74
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:157",
+   "member": "Kunvarjibhai Narsinhbhai Halpati",
+   "listedAs": "Kunvarjibhai Narsinhbhai Halpati",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 74502,
+    "voteShare": 39.29,
+    "margin": 18109,
+    "marginPct": 9.55,
+    "runnerUp": {
+     "name": "Anandbhai Mohanbhai Chaudhari",
+     "party": "INC"
+    },
+    "turnout": 76.77
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "IND",
+     "position": 3,
+     "candidates": 6,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 29552,
+     "voteShare": 16.26,
+     "turnout": 80.39
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:158",
+   "member": "Praful Pansheriya",
+   "listedAs": "Praful Pansheriya",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 185585,
+    "voteShare": 56.07,
+    "margin": 74697,
+    "marginPct": 22.57,
+    "runnerUp": {
+     "name": "Ram Dhaduk",
+     "party": "AAP"
+    },
+    "turnout": 60.44
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:159",
+   "member": "Arvind Shantilal Rana",
+   "listedAs": "Arvind Shantilal Rana",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 73142,
+    "voteShare": 52.45,
+    "margin": 14017,
+    "marginPct": 10.05,
+    "runnerUp": {
+     "name": "Aslam Firozbhai Cyclewala",
+     "party": "INC"
+    },
+    "turnout": 64.86
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 72638,
+     "voteShare": 53.65,
+     "margin": 13347,
+     "marginPct": 9.86,
+     "runnerUp": {
+      "name": "Bharucha Nitinkumar Thakordas",
+      "party": "INC"
+     },
+     "turnout": 67.25
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:160",
+   "member": "Kantibhai Himmatbhai Balar",
+   "listedAs": "Kantibhai Himmatbhai Balar",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 57117,
+    "voteShare": 59.1,
+    "margin": 34293,
+    "marginPct": 35.48,
+    "runnerUp": {
+     "name": "Mahendra Navadiya",
+     "party": "AAP"
+    },
+    "turnout": 59.22
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:161",
+   "member": "Kishor Kanani (Kumar)",
+   "listedAs": "Kishor Kanani (Kumar)",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 67206,
+    "voteShare": 55.13,
+    "margin": 16834,
+    "marginPct": 13.81,
+    "runnerUp": {
+     "name": "Alpesh Kathiriya",
+     "party": "AAP"
+    },
+    "turnout": 56.46
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 68472,
+     "voteShare": 54.69,
+     "margin": 13998,
+     "marginPct": 11.18,
+     "runnerUp": {
+      "name": "Gajera Dhirubhai Haribhai",
+      "party": "INC"
+     },
+     "turnout": 63.03
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:162",
+   "member": "Pravinbhai Manjibhai Ghoghari",
+   "listedAs": "Pravinbhai Manjibhai Ghoghari",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 60493,
+    "voteShare": 67.67,
+    "margin": 35974,
+    "marginPct": 40.24,
+    "runnerUp": {
+     "name": "Manoj Sorathiya",
+     "party": "AAP"
+    },
+    "turnout": 50.62
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 58673,
+     "voteShare": 64.98,
+     "margin": 35598,
+     "marginPct": 39.42,
+     "runnerUp": {
+      "name": "Bhumbhaliya Bhaveshbhai Govindbhai (Advocate)",
+      "party": "INC"
+     },
+     "turnout": 55.99
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:163",
+   "member": "Sangitaben Rajendrabhai Patil",
+   "listedAs": "Sangitaben Rajendra Patil",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 44,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 95696,
+    "voteShare": 53.44,
+    "margin": 58009,
+    "marginPct": 32.4,
+    "runnerUp": {
+     "name": "Pankajbhai Tayade",
+     "party": "AAP"
+    },
+    "turnout": 58.64
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 16,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 93585,
+     "voteShare": 54.85,
+     "margin": 31951,
+     "marginPct": 18.73,
+     "runnerUp": {
+      "name": "Dr. Ravindra Suklal Patil",
+      "party": "INC"
+     },
+     "turnout": 65.65
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:164",
+   "member": "Manubhai M. Patel",
+   "listedAs": "Manubhai M. Patel (Fogwa)",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 93999,
+    "voteShare": 63.16,
+    "margin": 69896,
+    "marginPct": 46.96,
+    "runnerUp": {
+     "name": "Dhansukhbhai Bhagvatiprasad Rajput",
+     "party": "INC"
+    },
+    "turnout": 54.97
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:165",
+   "member": "Harsh Sanghavi",
+   "listedAs": "Harsh Ramesh Sanghvi",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 133335,
+    "voteShare": 81.97,
+    "margin": 116675,
+    "marginPct": 71.73,
+    "runnerUp": {
+     "name": "P V S Sarma",
+     "party": "AAP"
+    },
+    "turnout": 58.3
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 116741,
+     "voteShare": 76.65,
+     "margin": 85827,
+     "marginPct": 56.35,
+     "runnerUp": {
+      "name": "Kothari Ashok Mohanlal",
+      "party": "INC"
+     },
+     "turnout": 62.15
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:166",
+   "member": "Vinodbhai Amarshibhai Moradiya",
+   "listedAs": "Vinodbhai Amarshibhai Moradiya",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 120505,
+    "voteShare": 58.25,
+    "margin": 64627,
+    "marginPct": 31.24,
+    "runnerUp": {
+     "name": "Gopal Italia",
+     "party": "AAP"
+    },
+    "turnout": 64.2
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 125387,
+     "voteShare": 69.5,
+     "margin": 79230,
+     "marginPct": 43.91,
+     "runnerUp": {
+      "name": "Jignesh Jivani (Mevasa)",
+      "party": "INC"
+     },
+     "turnout": 65.01
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:167",
+   "member": "Purnesh Modi",
+   "listedAs": "Purnesh Modi",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 122981,
+    "voteShare": 75.73,
+    "margin": 104312,
+    "marginPct": 64.23,
+    "runnerUp": {
+     "name": "Sanjay R. Shah (Patva)",
+     "party": "INC"
+    },
+    "turnout": 63.22
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 111615,
+     "voteShare": 74.27,
+     "margin": 77882,
+     "marginPct": 51.83,
+     "runnerUp": {
+      "name": "Patel Iqbal Daud",
+      "party": "INC"
+     },
+     "turnout": 67.68
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:168",
+   "member": "Sandip Desai",
+   "listedAs": "Sandip Desai",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 236033,
+    "voteShare": 73.12,
+    "margin": 186418,
+    "marginPct": 57.75,
+    "runnerUp": {
+     "name": "Prakashbhai Vinodbhai Contractor",
+     "party": "AAP"
+    },
+    "turnout": 56.97
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:169",
+   "member": "Ishvarbhai Ramanbhai Parmar",
+   "listedAs": "Ishvarbhai Alias Anilbhai Ramanbhai Parmar",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 118527,
+    "voteShare": 66.14,
+    "margin": 89948,
+    "marginPct": 50.2,
+    "runnerUp": {
+     "name": "Pannaben Anilbhai Patel",
+     "party": "INC"
+    },
+    "turnout": 66.35
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 94774,
+     "voteShare": 58.55,
+     "margin": 34854,
+     "marginPct": 21.53,
+     "runnerUp": {
+      "name": "Tarunkumar Jagubhai Vaghela",
+      "party": "INC"
+     },
+     "turnout": 71.8
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:170",
+   "member": "Mohanbhai Dhanjibhai Dhodiya",
+   "listedAs": "Mohanbhai Dhanjibhai Dhodiya",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 81383,
+    "voteShare": 47.88,
+    "margin": 31508,
+    "marginPct": 18.54,
+    "runnerUp": {
+     "name": "Garasiya Hemangini Dipakkumar",
+     "party": "INC"
+    },
+    "turnout": 74.24
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 82607,
+     "voteShare": 50.07,
+     "margin": 6433,
+     "marginPct": 3.9,
+     "runnerUp": {
+      "name": "Chaudhari Dr. Tusharbhai Amarsinhbhai",
+      "party": "INC"
+     },
+     "turnout": 76.87
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:171",
+   "member": "Mohanbhai Dhedabhai Kokani",
+   "listedAs": "Kokani Mohanbhai Dhedabhai",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 69633,
+    "voteShare": 40.67,
+    "margin": 22120,
+    "marginPct": 12.92,
+    "runnerUp": {
+     "name": "Bipinchandra Khushalbhai Chaudhari",
+     "party": "AAP"
+    },
+    "turnout": 76.73
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:172",
+   "member": "Dr. Jayrambhai Chemabhai Gamit",
+   "listedAs": "Dr.Jayrambhai Chemabhai Gamit",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 97461,
+    "voteShare": 43.79,
+    "margin": 23160,
+    "marginPct": 10.41,
+    "runnerUp": {
+     "name": "Sunilbhai Ratanjibhai Gamit",
+     "party": "INC"
+    },
+    "turnout": 78.73
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:173",
+   "member": "Vijaybhai Rameshbhai Patel",
+   "listedAs": "Vijaybhai Rameshbhai Patel",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 62533,
+    "voteShare": 47.54,
+    "margin": 19674,
+    "marginPct": 14.96,
+    "runnerUp": {
+     "name": "Patel Mukeshbhai Chandarbhai",
+     "party": "INC"
+    },
+    "turnout": 68.03
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 5,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 57052,
+     "voteShare": 46.51,
+     "turnout": 73.7
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:174",
+   "member": "R.C. Patel",
+   "listedAs": "R.C.Patel",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 106244,
+    "voteShare": 66.83,
+    "margin": 68699,
+    "marginPct": 43.21,
+    "runnerUp": {
+     "name": "Ranjit (Munnabhai) Panchal",
+     "party": "INC"
+    },
+    "turnout": 67.29
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 86411,
+     "voteShare": 55.54,
+     "margin": 25664,
+     "marginPct": 16.5,
+     "runnerUp": {
+      "name": "Parimal Nanubhai Patel",
+      "party": "INC"
+     },
+     "turnout": 71.93
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:175",
+   "member": "Rakesh Gunvantbhai Desai",
+   "listedAs": "Desai Rakesh Gunvantbhai",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 106875,
+    "voteShare": 64.65,
+    "margin": 72313,
+    "marginPct": 43.75,
+    "runnerUp": {
+     "name": "Dipak Barot",
+     "party": "INC"
+    },
+    "turnout": 66.1
+   },
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:176",
+   "member": "Nareshbhai Maganbhai Patel",
+   "listedAs": "Nareshbhai Maganbhai Patel",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 131116,
+    "voteShare": 62.24,
+    "margin": 93166,
+    "marginPct": 44.23,
+    "runnerUp": {
+     "name": "Ashokbhai Lallubhai Patel (Karate)",
+     "party": "INC"
+    },
+    "turnout": 71.97
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 124010,
+     "voteShare": 61.88,
+     "margin": 57261,
+     "marginPct": 28.57,
+     "runnerUp": {
+      "name": "Sureshbhai Maganbhai Halpati",
+      "party": "INC"
+     },
+     "turnout": 74.01
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:177",
+   "member": "Anantkumar Hasmukhbhai Patel",
+   "listedAs": "Anantkumar Hasmukhbhai Patel",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 124477,
+    "voteShare": 52.57,
+    "margin": 35033,
+    "marginPct": 14.8,
+    "runnerUp": {
+     "name": "Piyushkumar Kantilal Patel",
+     "party": "BJP"
+    },
+    "turnout": 79
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 110756,
+     "voteShare": 52.04,
+     "margin": 18393,
+     "marginPct": 8.64,
+     "runnerUp": {
+      "name": "Mahla Ganpatbhai Ulukbhai",
+      "party": "BJP"
+     },
+     "turnout": 77.53
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:178",
+   "member": "Arvind Chhotubhai Patel",
+   "listedAs": "Arvind Chhotubhai Patel",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 83544,
+    "voteShare": 42.24,
+    "margin": 33327,
+    "marginPct": 16.85,
+    "runnerUp": {
+     "name": "Kamleshbhai Ghelabhai Patel",
+     "party": "AAP"
+    },
+    "turnout": 78.76
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 94944,
+     "voteShare": 53.53,
+     "margin": 22246,
+     "marginPct": 12.54,
+     "runnerUp": {
+      "name": "Ishvarbhai Dhedabhai Patel",
+      "party": "INC"
+     },
+     "turnout": 78.39
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:179",
+   "member": "Bharatbhai Kikubhai Patel",
+   "listedAs": "Bharatbhai Kikubhai Patel",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 126323,
+    "voteShare": 71.75,
+    "margin": 103776,
+    "marginPct": 58.95,
+    "runnerUp": {
+     "name": "Rajeshbhai Mangubhai Patel",
+     "party": "AAP"
+    },
+    "turnout": 66.57
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 101736,
+     "voteShare": 60.49,
+     "margin": 43092,
+     "marginPct": 25.62,
+     "runnerUp": {
+      "name": "Tandel Narendrakumar Jagubhai",
+      "party": "INC"
+     },
+     "turnout": 68.96
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:180",
+   "member": "Kanubhai Mohanlal Desai",
+   "listedAs": "Kanubhai Mohanlal Desai",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 121968,
+    "voteShare": 73.43,
+    "margin": 97164,
+    "marginPct": 58.5,
+    "runnerUp": {
+     "name": "Jayshreeben Patel",
+     "party": "INC"
+    },
+    "turnout": 63.72
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 98379,
+     "voteShare": 64.23,
+     "margin": 52086,
+     "marginPct": 34,
+     "runnerUp": {
+      "name": "Bharatbhai Mohanbhai Patel",
+      "party": "INC"
+     },
+     "turnout": 69.36
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:181",
+   "member": "Jitubhai Harjibhai Chaudhari",
+   "listedAs": "Jitubhai Harjibhai Chaudhari",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 90999,
+    "voteShare": 42.64,
+    "margin": 32968,
+    "marginPct": 15.45,
+    "runnerUp": {
+     "name": "Vasantbhai Barjulbhai Patel",
+     "party": "INC"
+    },
+    "turnout": 79.97
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 93000,
+     "voteShare": 47.59,
+     "margin": 170,
+     "marginPct": 0.09,
+     "runnerUp": {
+      "name": "Raut Madhubhai Bapubhai",
+      "party": "BJP"
+     },
+     "turnout": 84.15
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  },
+  {
+   "seat": "gujarat:182",
+   "member": "Ramanlal Nanubhai Patkar",
+   "listedAs": "Patkar Ramanlal Nanubhai",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-gujarat-2022",
+    "votes": 110088,
+    "voteShare": 63.55,
+    "margin": 64786,
+    "marginPct": 37.4,
+    "runnerUp": {
+     "name": "Nareshbhai Vajirbhai Vadvi",
+     "party": "INC"
+    },
+    "turnout": 60.57
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-gujarat-2017",
+     "votes": 96004,
+     "voteShare": 60.87,
+     "margin": 41690,
+     "marginPct": 26.43,
+     "runnerUp": {
+      "name": "Patel Ashokbhai Mohnabhai",
+      "party": "INC"
+     },
+     "turnout": 64.52
+    }
+   ],
+   "sourceId": "eci-gujarat-2022"
+  }
+ ],
+ "unmatched": []
+}

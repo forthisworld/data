@@ -26,6 +26,7 @@
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { ASSEMBLIES } from './lib/assemblies.mjs';
+import { undrawnSeats } from './lib/assembly-seats.mjs';
 import { getText } from './lib/get-text.mjs';
 import { peopleAlike, placesAlike } from './lib/alike.mjs';
 import { fetchMembers, listedKey, memberName, readCards } from './lib/neva.mjs';
@@ -116,12 +117,16 @@ async function read(state) {
 
     const geoFile = resolve(ROOT, `public/geo/in/ac/${state}.geojson`);
     const geo = new Map(existsSync(geoFile) ? JSON.parse(readFileSync(geoFile, 'utf8')).features.map(f => [f.properties.acNo, f.properties]) : []);
+    const undrawn = new Map(undrawnSeats(state).map(s => [s.acNo, s]));
     const sources = [source, ...more];
     const cite = s => { if (!sources.some(x => x.id === s.id)) sources.push(s); return s.id; };
     const seats = seatList.map(({ number, name }) => {
         const card = cards.get(number);
         // What happened since the list was made, or what it does not say.
-        const change = card && !card.vacant ? cfg.changes?.[number] : undefined;
+        const listed = card && !card.vacant ? cfg.changes?.[number] : undefined;
+        // One about a person (`for`) goes when the list has somebody else.
+        const change = listed?.for && peopleAlike(memberName(card.name, name), listed.for) < 0.8 ? undefined : listed;
+        if (listed && !change) console.warn(`  ${state} ${number} ${name}: the list no longer has ${listed.for}, so the change in lib/assemblies.mjs can go`);
         const holder = card && !card.vacant ? {
             name: change?.name ?? memberName(card.name, name), ...partyOf(change?.party ?? card.party),
             ...(change?.since ? { since: change.since, sinceSourceId: cite(change.source) } : {}),
@@ -139,7 +144,9 @@ async function read(state) {
             ...(member ? { member } : {}),
             ...(left ? { vacatedBy: left } : {}),
             ...(applies ? { vacatedBy: { name: holder.name, reason: fix.reason, date: fix.date, sourceId: fix.source.id } } : {}),
-            ...(geo.has(number) ? { lokSabhaSeat: geo.get(number).pcKey } : {}),
+            ...(geo.has(number) || undrawn.has(number) ? { lokSabhaSeat: (geo.get(number) ?? undrawn.get(number)).pcKey } : {}),
+            ...(undrawn.has(number) && !geo.has(number) ? { undrawnIn: { area: undrawn.get(number).area, district: undrawn.get(number).district } } : {}),
+            ...(cfg.noArea?.[number] ? { noArea: { text: cfg.noArea[number].text, sourceId: cite(cfg.noArea[number].source) } } : {}),
             sourceId: sources[0].id,
         };
     });

@@ -21,6 +21,11 @@ The owner's plan is `PLAN.md`; it is personal, kept on their machines only, and 
 - Refresh with the scripts, never by hand, in this order: `data:lok-sabha`, `data:karnataka-assembly`,
   `data:tamil-nadu-assembly`, `data:assemblies` (29 states; `-- --check <state>` compares with a second list), `data:mplads`,
   `data:activity` (about 1,300 requests; run it after a session of Parliament ends). Read the diff before committing.
+- `data:elections` ties each member to the Election Commission's result. Run it by hand after an election or a by-election, once
+  the Commission has published it: add its page to `scripts/lib/elections.mjs`, run, and read `temp/eci/doubtful.txt`, the
+  names that matched loosely. Until then a new member is shown without a result. Only www.eci.gov.in may be read by a script:
+  old.eci.gov.in forbids it (robots.txt). Do not use the Trivedi Centre's Lok Dhaba archive: its terms are non-commercial.
+- One party has one name and one short name everywhere, from `scripts/lib/party-names.mjs`; `data:validate` checks it.
 - `.github/workflows/refresh.yml` does this on a schedule (`scripts/refresh.mjs`): member lists every Monday, the rest on the
   2nd of each month. It opens an issue with what changed; a person opens and merges the pull request into `data`.
 - Office-holders must have been read in the last six months, or `data:validate` fails for everyone.
@@ -29,6 +34,8 @@ The owner's plan is `PLAN.md`; it is personal, kept on their machines only, and 
   stop when a seat has a new name: look the person up, then correct `scripts/elected/<state>.json`.
 - After a state election the assembly has a new number and `data:assemblies` stops for that state: check the new list, run it
   with `--new-assembly`, and delete the old file. If seats were redrawn, take the state out of `scripts/lib/assembly-seats.mjs`.
+- Maps need a licence that allows any use. Assam's assembly seats, and 27 city seats in Ahmedabad, Surat and Indore, are not drawn:
+  the complete maps found are non-commercial or carry no licence.
 - A renamed state goes in `scripts/lib/state-names.mjs` and, with its gazette source, in `data/in/regions/states.json`.
   Its slug stays the same, so links keep working.
 - Folders starting with `_` are drafts and are not published. `data/in/affidavits/_pilot/` is waiting for a decision and a

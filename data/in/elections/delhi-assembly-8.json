@@ -1,0 +1,2109 @@
+{
+ "id": "elections-delhi-assembly-8",
+ "house": "Delhi Legislative Assembly",
+ "state": "delhi",
+ "asOf": "2026-12-23",
+ "generalElections": [
+  2025,
+  2020
+ ],
+ "byElectionsSince": "2022-01",
+ "note": "The Commission compiles these reports from the index cards filled in for each seat, and says the returning officers' statutory forms are final.",
+ "sources": [
+  {
+   "id": "eci-delhi-2020",
+   "title": "Delhi Legislative Assembly, general election 2020: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2020/doc/12027",
+   "retrievedAt": "2026-12-23",
+   "sha256": "622efda3faa1291c5f86de76b12d107ec1e4b98056ae12c4007b1c84a388eecd"
+  },
+  {
+   "id": "eci-delhi-2025",
+   "title": "Delhi Legislative Assembly, general election 2025: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2025/10",
+   "retrievedAt": "2026-12-23",
+   "sha256": "4a296a2d1079ea4d221b99c07f7a78f7556a914b39065e65847913d30386a547"
+  }
+ ],
+ "seats": [
+  {
+   "seat": "delhi:1",
+   "member": "Raj Karan Khatri",
+   "listedAs": "Raj Karan Khatri",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-delhi-2025",
+    "votes": 87215,
+    "voteShare": 49.91,
+    "margin": 8596,
+    "marginPct": 4.92,
+    "runnerUp": {
+     "name": "Sharad Kumar",
+     "party": "AAP"
+    },
+    "turnout": 62.14
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:2",
+   "member": "Sanjeev Jha",
+   "listedAs": "Sanjeev Jha",
+   "last": {
+    "year": 2025,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-delhi-2025",
+    "votes": 121181,
+    "voteShare": 47.57,
+    "margin": 20601,
+    "marginPct": 8.09,
+    "runnerUp": {
+     "name": "Shailendra Kumar",
+     "party": "JD(U)"
+    },
+    "turnout": 59.73
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "AAP",
+     "position": 1,
+     "candidates": 22,
+     "sourceId": "eci-delhi-2020",
+     "votes": 139598,
+     "voteShare": 62.81,
+     "margin": 88158,
+     "marginPct": 39.67,
+     "runnerUp": {
+      "name": "Shailendra Kumar",
+      "party": "JD(U)"
+     },
+     "turnout": 61.45
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:3",
+   "member": "Surya Prakash Khatri",
+   "listedAs": "Surya Prakash Khatri",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-delhi-2025",
+    "votes": 55941,
+    "voteShare": 46.03,
+    "margin": 1168,
+    "marginPct": 0.96,
+    "runnerUp": {
+     "name": "Surinder Pal Singh (Bittoo)",
+     "party": "AAP"
+    },
+    "turnout": 56.22
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:4",
+   "member": "Raj Kumar Bhatia",
+   "listedAs": "Raj Kumar Bhatia",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-delhi-2025",
+    "votes": 52510,
+    "voteShare": 52.27,
+    "margin": 11482,
+    "marginPct": 11.43,
+    "runnerUp": {
+     "name": "Mukesh Kumar Goel",
+     "party": "AAP"
+    },
+    "turnout": 56.61
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 7,
+     "sourceId": "eci-delhi-2020",
+     "votes": 45303,
+     "voteShare": 43.66,
+     "turnout": 59.83
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:5",
+   "member": "Aahir Deepak Chaudharyy",
+   "listedAs": "Aahir Deepak Chaudharyy",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-delhi-2025",
+    "votes": 61192,
+    "voteShare": 40.56,
+    "margin": 15163,
+    "marginPct": 10.05,
+    "runnerUp": {
+     "name": "Ajesh Yadav",
+     "party": "AAP"
+    },
+    "turnout": 63.16
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:6",
+   "member": "Kulwant Rana",
+   "listedAs": "Kulwant Rana",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-delhi-2025",
+    "votes": 104371,
+    "voteShare": 55.76,
+    "margin": 29616,
+    "marginPct": 15.82,
+    "runnerUp": {
+     "name": "Mohinder Goyal",
+     "party": "AAP"
+    },
+    "turnout": 58.07
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:7",
+   "member": "Ravinder Indraj Singh",
+   "listedAs": "Ravinder Indraj Singh",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-delhi-2025",
+    "votes": 119515,
+    "voteShare": 52,
+    "margin": 31475,
+    "marginPct": 13.69,
+    "runnerUp": {
+     "name": "Jai Bhagwan Upkar",
+     "party": "AAP"
+    },
+    "turnout": 59.68
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:8",
+   "member": "Gajender Drall",
+   "listedAs": "Gajender Drall",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-delhi-2025",
+    "votes": 89839,
+    "voteShare": 47.07,
+    "margin": 10550,
+    "marginPct": 5.53,
+    "runnerUp": {
+     "name": "Jasbir Karala",
+     "party": "AAP"
+    },
+    "turnout": 60.57
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:9",
+   "member": "Anil Jha",
+   "listedAs": "Anil Jha",
+   "last": {
+    "year": 2025,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-delhi-2025",
+    "votes": 105780,
+    "voteShare": 52.26,
+    "margin": 21871,
+    "marginPct": 10.81,
+    "runnerUp": {
+     "name": "Bajrang Shukla",
+     "party": "BJP"
+    },
+    "turnout": 62.45
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 11,
+     "sourceId": "eci-delhi-2020",
+     "votes": 80658,
+     "voteShare": 46.51,
+     "turnout": 63.33
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:10",
+   "member": "Mukesh Kumar Ahlawat",
+   "listedAs": "Mukesh Kumar Ahlawat",
+   "last": {
+    "year": 2025,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-delhi-2025",
+    "votes": 58767,
+    "voteShare": 52.09,
+    "margin": 17126,
+    "marginPct": 15.18,
+    "runnerUp": {
+     "name": "Karam Singh Karma",
+     "party": "BJP"
+    },
+    "turnout": 60.34
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "AAP",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-delhi-2020",
+     "votes": 74573,
+     "voteShare": 66.51,
+     "margin": 48052,
+     "marginPct": 42.86,
+     "runnerUp": {
+      "name": "Ram Chander Chawriya",
+      "party": "BJP"
+     },
+     "turnout": 63.84
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:11",
+   "member": "Manoj Kumar Shokeen",
+   "listedAs": "Manoj Kumar Shokeen",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-delhi-2025",
+    "votes": 75272,
+    "voteShare": 47.25,
+    "margin": 26251,
+    "marginPct": 16.48,
+    "runnerUp": {
+     "name": "Raghuvinder Shokeen",
+     "party": "AAP"
+    },
+    "turnout": 59.23
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:12",
+   "member": "Raj Kumar Chauhan",
+   "listedAs": "Raj Kumar Chauhan",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-delhi-2025",
+    "votes": 62007,
+    "voteShare": 50.23,
+    "margin": 6255,
+    "marginPct": 5.07,
+    "runnerUp": {
+     "name": "Dharam Rakshak Alias Rakesh Jatav",
+     "party": "AAP"
+    },
+    "turnout": 64.94
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:13",
+   "member": "Vijender Gupta",
+   "listedAs": "Vijender Gupta",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-delhi-2025",
+    "votes": 70365,
+    "voteShare": 65.01,
+    "margin": 37816,
+    "marginPct": 34.94,
+    "runnerUp": {
+     "name": "Pardeep Mittal",
+     "party": "AAP"
+    },
+    "turnout": 62.46
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-delhi-2020",
+     "votes": 62174,
+     "voteShare": 53.67,
+     "margin": 12648,
+     "marginPct": 10.92,
+     "runnerUp": {
+      "name": "Rajesh Nama Bansiwala",
+      "party": "AAP"
+     },
+     "turnout": 63.27
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:14",
+   "member": "Rekha Gupta",
+   "listedAs": "Rekha Gupta",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-delhi-2025",
+    "votes": 68200,
+    "voteShare": 59.95,
+    "margin": 29595,
+    "marginPct": 26.01,
+    "runnerUp": {
+     "name": "Bandana Kumari",
+     "party": "AAP"
+    },
+    "turnout": 58.52
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 12,
+     "sourceId": "eci-delhi-2020",
+     "votes": 54267,
+     "voteShare": 46.46,
+     "turnout": 61.68
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:15",
+   "member": "Karnail Singh",
+   "listedAs": "Karnail Singh",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-delhi-2025",
+    "votes": 56869,
+    "voteShare": 57.07,
+    "margin": 20998,
+    "marginPct": 21.07,
+    "runnerUp": {
+     "name": "Satyendar Jain",
+     "party": "AAP"
+    },
+    "turnout": 63.47
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:16",
+   "member": "Tilak Ram Gupta",
+   "listedAs": "Tilak Ram Gupta",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-delhi-2025",
+    "votes": 59073,
+    "voteShare": 53.36,
+    "margin": 15896,
+    "marginPct": 14.36,
+    "runnerUp": {
+     "name": "Preeti Jitender Tomar",
+     "party": "AAP"
+    },
+    "turnout": 62.39
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 8,
+     "sourceId": "eci-delhi-2020",
+     "votes": 47794,
+     "voteShare": 42.79,
+     "turnout": 66.5
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:17",
+   "member": "Poonam Sharma",
+   "listedAs": "Poonam Sharma",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-delhi-2025",
+    "votes": 54721,
+    "voteShare": 51.24,
+    "margin": 11425,
+    "marginPct": 10.7,
+    "runnerUp": {
+     "name": "Rajesh Gupta",
+     "party": "AAP"
+    },
+    "turnout": 55.87
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:18",
+   "member": "Ashok Goel",
+   "listedAs": "Ashok Goel",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-delhi-2025",
+    "votes": 52108,
+    "voteShare": 54.1,
+    "margin": 13415,
+    "marginPct": 13.93,
+    "runnerUp": {
+     "name": "Akhilesh Pati Tripathi",
+     "party": "AAP"
+    },
+    "turnout": 53.81
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:19",
+   "member": "Som Dutt",
+   "listedAs": "Som Dutt",
+   "last": {
+    "year": 2025,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-delhi-2025",
+    "votes": 56177,
+    "voteShare": 47.45,
+    "margin": 6307,
+    "marginPct": 5.33,
+    "runnerUp": {
+     "name": "Manoj Kumar Jindal",
+     "party": "BJP"
+    },
+    "turnout": 60.66
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:20",
+   "member": "Punardeep Singh Sawhney",
+   "listedAs": "Punardeep Singh Sawhney (Sabby)",
+   "last": {
+    "year": 2025,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-delhi-2025",
+    "votes": 38993,
+    "voteShare": 54.79,
+    "margin": 16572,
+    "marginPct": 23.28,
+    "runnerUp": {
+     "name": "Satish Jain",
+     "party": "BJP"
+    },
+    "turnout": 56.07
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:21",
+   "member": "Aaley Mohammed Iqbal",
+   "listedAs": "Aaley Mohammed Iqbal",
+   "last": {
+    "year": 2025,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-delhi-2025",
+    "votes": 58120,
+    "voteShare": 68.8,
+    "margin": 42724,
+    "marginPct": 50.58,
+    "runnerUp": {
+     "name": "Deepti Indora",
+     "party": "BJP"
+    },
+    "turnout": 65.21
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:22",
+   "member": "Imran Hussain",
+   "listedAs": "Imran Hussain",
+   "last": {
+    "year": 2025,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-delhi-2025",
+    "votes": 57004,
+    "voteShare": 58,
+    "margin": 29823,
+    "marginPct": 30.35,
+    "runnerUp": {
+     "name": "Kamal Bagri",
+     "party": "BJP"
+    },
+    "turnout": 63.99
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "AAP",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-delhi-2020",
+     "votes": 65644,
+     "voteShare": 64.65,
+     "margin": 36172,
+     "marginPct": 35.63,
+     "runnerUp": {
+      "name": "Lata",
+      "party": "BJP"
+     },
+     "turnout": 71.63
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:23",
+   "member": "Vishesh Ravi",
+   "listedAs": "Vishesh Ravi",
+   "last": {
+    "year": 2025,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-delhi-2025",
+    "votes": 52297,
+    "voteShare": 50.88,
+    "margin": 7430,
+    "marginPct": 7.23,
+    "runnerUp": {
+     "name": "Dushyant Gautam",
+     "party": "BJP"
+    },
+    "turnout": 54.68
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "AAP",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-delhi-2020",
+     "votes": 67494,
+     "voteShare": 62.23,
+     "margin": 31760,
+     "marginPct": 29.28,
+     "runnerUp": {
+      "name": "Yogender Chandoliya",
+      "party": "BJP"
+     },
+     "turnout": 61.13
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:24",
+   "member": "Pravesh Ratn",
+   "listedAs": "Pravesh Ratn",
+   "last": {
+    "year": 2025,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-delhi-2025",
+    "votes": 57512,
+    "voteShare": 49,
+    "margin": 4049,
+    "marginPct": 3.45,
+    "runnerUp": {
+     "name": "Raaj Kumar Anand",
+     "party": "BJP"
+    },
+    "turnout": 58.2
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 4,
+     "sourceId": "eci-delhi-2020",
+     "votes": 42528,
+     "voteShare": 35.2,
+     "turnout": 60.96
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:25",
+   "member": "Harish Khurana",
+   "listedAs": "Harish Khurana",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-delhi-2025",
+    "votes": 57565,
+    "voteShare": 52.64,
+    "margin": 11657,
+    "marginPct": 10.66,
+    "runnerUp": {
+     "name": "Shivcharan Goel",
+     "party": "AAP"
+    },
+    "turnout": 58.92
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:26",
+   "member": "Kailash Gangwal",
+   "listedAs": "Kailash Gangwal",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-delhi-2025",
+    "votes": 52019,
+    "voteShare": 46.08,
+    "margin": 10899,
+    "marginPct": 9.65,
+    "runnerUp": {
+     "name": "Rakhi Birla",
+     "party": "AAP"
+    },
+    "turnout": 63.45
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:27",
+   "member": "Manjinder Singh Sirsa",
+   "listedAs": "Manjinder Singh Sirsa",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-delhi-2025",
+    "votes": 64132,
+    "voteShare": 55.86,
+    "margin": 18190,
+    "marginPct": 15.84,
+    "runnerUp": {
+     "name": "A Dhanwati Chandela A",
+     "party": "AAP"
+    },
+    "turnout": 63.24
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:28",
+   "member": "Shyam Sharma",
+   "listedAs": "Shyam Sharma",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-delhi-2025",
+    "votes": 50179,
+    "voteShare": 48.7,
+    "margin": 6632,
+    "marginPct": 6.44,
+    "runnerUp": {
+     "name": "Surinder Kumar Setia",
+     "party": "AAP"
+    },
+    "turnout": 60.8
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:29",
+   "member": "Jarnail Singh",
+   "listedAs": "Jarnail Singh",
+   "last": {
+    "year": 2025,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-delhi-2025",
+    "votes": 52134,
+    "voteShare": 54.02,
+    "margin": 11656,
+    "marginPct": 12.08,
+    "runnerUp": {
+     "name": "Shveta Saini",
+     "party": "BJP"
+    },
+    "turnout": 60.3
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "AAP",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-delhi-2020",
+     "votes": 62436,
+     "voteShare": 62.2,
+     "margin": 28029,
+     "marginPct": 27.92,
+     "runnerUp": {
+      "name": "Rajiv Babbar",
+      "party": "BJP"
+     },
+     "turnout": 63.96
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:30",
+   "member": "Ashish Sood",
+   "listedAs": "Ashish Sood",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 16,
+    "sourceId": "eci-delhi-2025",
+    "votes": 68986,
+    "voteShare": 55.27,
+    "margin": 18766,
+    "marginPct": 15.03,
+    "runnerUp": {
+     "name": "Parveen Kumar",
+     "party": "AAP"
+    },
+    "turnout": 62.91
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 6,
+     "sourceId": "eci-delhi-2020",
+     "votes": 53051,
+     "voteShare": 42.48,
+     "turnout": 65.79
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:31",
+   "member": "Dr. Pankaj Kumar Singh",
+   "listedAs": "Pankaj Kumar Singh",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-delhi-2025",
+    "votes": 135564,
+    "voteShare": 49.54,
+    "margin": 12876,
+    "marginPct": 4.71,
+    "runnerUp": {
+     "name": "Mahinder Yadav",
+     "party": "AAP"
+    },
+    "turnout": 58.89
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:32",
+   "member": "Pawan Sharma",
+   "listedAs": "Pawan Sharma",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-delhi-2025",
+    "votes": 103613,
+    "voteShare": 52.84,
+    "margin": 29740,
+    "marginPct": 15.17,
+    "runnerUp": {
+     "name": "Posh Balyan",
+     "party": "AAP"
+    },
+    "turnout": 61.84
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:33",
+   "member": "Parduymn Singh Rajput",
+   "listedAs": "Parduymn Singh Rajput",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-delhi-2025",
+    "votes": 69137,
+    "voteShare": 49.56,
+    "margin": 7829,
+    "marginPct": 5.61,
+    "runnerUp": {
+     "name": "Vinay Mishra",
+     "party": "AAP"
+    },
+    "turnout": 62.13
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 10,
+     "sourceId": "eci-delhi-2020",
+     "votes": 56616,
+     "voteShare": 41.53,
+     "turnout": 61.97
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:34",
+   "member": "Sandeep Sehrawat",
+   "listedAs": "Sandeep Sehrawat",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-delhi-2025",
+    "votes": 146295,
+    "voteShare": 52.46,
+    "margin": 28723,
+    "marginPct": 10.3,
+    "runnerUp": {
+     "name": "Sumesh Shokeen",
+     "party": "AAP"
+    },
+    "turnout": 61.14
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:35",
+   "member": "Neelam Pahalwan",
+   "listedAs": "Neelam Pahalwan",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-delhi-2025",
+    "votes": 101708,
+    "voteShare": 56.4,
+    "margin": 29009,
+    "marginPct": 16.09,
+    "runnerUp": {
+     "name": "Tarun Kumar",
+     "party": "AAP"
+    },
+    "turnout": 64.64
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:36",
+   "member": "Kailash Gahlot",
+   "listedAs": "Kailash Gahlot",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-delhi-2025",
+    "votes": 64951,
+    "voteShare": 49.77,
+    "margin": 11276,
+    "marginPct": 8.64,
+    "runnerUp": {
+     "name": "Surender Bhardwaj",
+     "party": "AAP"
+    },
+    "turnout": 61.33
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:37",
+   "member": "Kuldeep Solanki",
+   "listedAs": "Kuldeep Solanki",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-delhi-2025",
+    "votes": 82046,
+    "voteShare": 50.45,
+    "margin": 8952,
+    "marginPct": 5.51,
+    "runnerUp": {
+     "name": "Joginder Solanki",
+     "party": "AAP"
+    },
+    "turnout": 62.59
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:38",
+   "member": "Virender Singh Kadian",
+   "listedAs": "Virender Singh Kadian",
+   "last": {
+    "year": 2025,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-delhi-2025",
+    "votes": 22191,
+    "voteShare": 46.76,
+    "margin": 2029,
+    "marginPct": 4.28,
+    "runnerUp": {
+     "name": "Bhuvan Tanwar",
+     "party": "BJP"
+    },
+    "turnout": 59.29
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "AAP",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-delhi-2020",
+     "votes": 28971,
+     "voteShare": 49.17,
+     "margin": 10590,
+     "marginPct": 17.97,
+     "runnerUp": {
+      "name": "Manish Singh",
+      "party": "BJP"
+     },
+     "turnout": 45.43
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:39",
+   "member": "Umang Bajaj",
+   "listedAs": "Umang Bajaj",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-delhi-2025",
+    "votes": 46671,
+    "voteShare": 48.01,
+    "margin": 1231,
+    "marginPct": 1.27,
+    "runnerUp": {
+     "name": "Durgesh Pathak",
+     "party": "AAP"
+    },
+    "turnout": 61.51
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:40",
+   "member": "Parvesh Sahib Singh",
+   "listedAs": "Parvesh Sahib Singh",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 23,
+    "sourceId": "eci-delhi-2025",
+    "votes": 30088,
+    "voteShare": 48.82,
+    "margin": 4089,
+    "marginPct": 6.63,
+    "runnerUp": {
+     "name": "Arvind Kejriwal",
+     "party": "AAP"
+    },
+    "turnout": 56.66
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:41",
+   "member": "Tarvinder Singh Marwah",
+   "listedAs": "Tarvinder Singh Marwah",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-delhi-2025",
+    "votes": 38859,
+    "voteShare": 45.44,
+    "margin": 675,
+    "marginPct": 0.79,
+    "runnerUp": {
+     "name": "Manish Sisodia",
+     "party": "AAP"
+    },
+    "turnout": 57.69
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "INC",
+     "position": 3,
+     "candidates": 6,
+     "sourceId": "eci-delhi-2020",
+     "votes": 13565,
+     "voteShare": 15.29,
+     "turnout": 60.6
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:42",
+   "member": "Neeraj Basoya",
+   "listedAs": "Neeraj Basoya",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-delhi-2025",
+    "votes": 38067,
+    "voteShare": 45.06,
+    "margin": 11048,
+    "marginPct": 13.08,
+    "runnerUp": {
+     "name": "Abhishek Dutt",
+     "party": "INC"
+    },
+    "turnout": 54.29
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:43",
+   "member": "Satish Upadhyay",
+   "listedAs": "Satish Upadhyay",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-delhi-2025",
+    "votes": 39564,
+    "voteShare": 46.53,
+    "margin": 2131,
+    "marginPct": 2.51,
+    "runnerUp": {
+     "name": "Somnath Bharti",
+     "party": "AAP"
+    },
+    "turnout": 54.38
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:44",
+   "member": "Anil Kumar Sharma",
+   "listedAs": "Anil Kumar Sharma",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-delhi-2025",
+    "votes": 43260,
+    "voteShare": 56.55,
+    "margin": 14453,
+    "marginPct": 18.89,
+    "runnerUp": {
+     "name": "Pramila Tokas",
+     "party": "AAP"
+    },
+    "turnout": 54.25
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 7,
+     "sourceId": "eci-delhi-2020",
+     "votes": 36839,
+     "voteShare": 40.93,
+     "turnout": 57.01
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:45",
+   "member": "Gajender Singh Yadav",
+   "listedAs": "Gajender Singh Yadav",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-delhi-2025",
+    "votes": 48349,
+    "voteShare": 41.67,
+    "margin": 1782,
+    "marginPct": 1.54,
+    "runnerUp": {
+     "name": "Mahender Chaudhary",
+     "party": "AAP"
+    },
+    "turnout": 53.26
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:46",
+   "member": "Kartar Singh Tanwar",
+   "listedAs": "Kartar Singh Tanwar",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-delhi-2025",
+    "votes": 80469,
+    "voteShare": 48.98,
+    "margin": 6239,
+    "marginPct": 3.8,
+    "runnerUp": {
+     "name": "Brahm Singh Tanwar",
+     "party": "AAP"
+    },
+    "turnout": 62.99
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "AAP",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-delhi-2020",
+     "votes": 69411,
+     "voteShare": 49.13,
+     "margin": 3720,
+     "marginPct": 2.63,
+     "runnerUp": {
+      "name": "Brahm Singh Tanwar",
+      "party": "BJP"
+     },
+     "turnout": 64.59
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:47",
+   "member": "Prem Chauhan",
+   "listedAs": "Prem Chauhan",
+   "last": {
+    "year": 2025,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-delhi-2025",
+    "votes": 86889,
+    "voteShare": 55.09,
+    "margin": 36680,
+    "marginPct": 23.25,
+    "runnerUp": {
+     "name": "Deepak Tanwar",
+     "party": "LJSP(RV)"
+    },
+    "turnout": 59.67
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:48",
+   "member": "Dr. Ajay Dutt",
+   "listedAs": "Dr. Ajay Dutt",
+   "last": {
+    "year": 2025,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-delhi-2025",
+    "votes": 46285,
+    "voteShare": 47.62,
+    "margin": 4230,
+    "marginPct": 4.35,
+    "runnerUp": {
+     "name": "Khushi Ram Chunar",
+     "party": "BJP"
+    },
+    "turnout": 59.64
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "AAP",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-delhi-2020",
+     "votes": 62871,
+     "voteShare": 62.25,
+     "margin": 28327,
+     "marginPct": 28.05,
+     "runnerUp": {
+      "name": "Khushiram Chunar",
+      "party": "BJP"
+     },
+     "turnout": 64.24
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:49",
+   "member": "Chandan Kumar Choudhary",
+   "listedAs": "Chandan Kumar Choudhary",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-delhi-2025",
+    "votes": 54049,
+    "voteShare": 42.99,
+    "margin": 344,
+    "marginPct": 0.27,
+    "runnerUp": {
+     "name": "Dinesh Mohaniya",
+     "party": "AAP"
+    },
+    "turnout": 61.13
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:50",
+   "member": "Shikha Roy",
+   "listedAs": "Shikha Roy",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-delhi-2025",
+    "votes": 49594,
+    "voteShare": 47.74,
+    "margin": 3188,
+    "marginPct": 3.07,
+    "runnerUp": {
+     "name": "Saurabh Bharadwaj",
+     "party": "AAP"
+    },
+    "turnout": 55.13
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 7,
+     "sourceId": "eci-delhi-2020",
+     "votes": 43563,
+     "voteShare": 40.13,
+     "turnout": 60.09
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:51",
+   "member": "Atishi",
+   "listedAs": "Atishi",
+   "last": {
+    "year": 2025,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-delhi-2025",
+    "votes": 52154,
+    "voteShare": 48.8,
+    "margin": 3521,
+    "marginPct": 3.29,
+    "runnerUp": {
+     "name": "Ramesh Bidhuri",
+     "party": "BJP"
+    },
+    "turnout": 54.71
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "AAP",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-delhi-2020",
+     "votes": 55897,
+     "voteShare": 52.28,
+     "margin": 11393,
+     "marginPct": 10.66,
+     "runnerUp": {
+      "name": "Dharambir Singh",
+      "party": "BJP"
+     },
+     "turnout": 57.51
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:52",
+   "member": "Sahi Ram",
+   "listedAs": "Sahi Ram",
+   "last": {
+    "year": 2025,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-delhi-2025",
+    "votes": 62155,
+    "voteShare": 54.08,
+    "margin": 14711,
+    "marginPct": 12.8,
+    "runnerUp": {
+     "name": "Rohtash Kumar",
+     "party": "BJP"
+    },
+    "turnout": 56.1
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "AAP",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-delhi-2020",
+     "votes": 58905,
+     "voteShare": 54.51,
+     "margin": 13758,
+     "marginPct": 12.73,
+     "runnerUp": {
+      "name": "Vikram Bidhuri",
+      "party": "BJP"
+     },
+     "turnout": 60.83
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:53",
+   "member": "Ram Singh Netaji",
+   "listedAs": "Ram Singh Netaji",
+   "last": {
+    "year": 2025,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-delhi-2025",
+    "votes": 112991,
+    "voteShare": 54.3,
+    "margin": 25888,
+    "marginPct": 12.44,
+    "runnerUp": {
+     "name": "Narayan Dutt Sharma",
+     "party": "BJP"
+    },
+    "turnout": 57.03
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "AAP",
+     "position": 2,
+     "candidates": 10,
+     "sourceId": "eci-delhi-2020",
+     "votes": 86363,
+     "voteShare": 45.11,
+     "turnout": 59.54
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:54",
+   "member": "Amanatullah Khan",
+   "listedAs": "Amanatullah Khan",
+   "last": {
+    "year": 2025,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-delhi-2025",
+    "votes": 88943,
+    "voteShare": 42.45,
+    "margin": 23639,
+    "marginPct": 11.28,
+    "runnerUp": {
+     "name": "Manish Chaudhary",
+     "party": "BJP"
+    },
+    "turnout": 55.09
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "AAP",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-delhi-2020",
+     "votes": 130367,
+     "voteShare": 66.03,
+     "margin": 71827,
+     "marginPct": 36.38,
+     "runnerUp": {
+      "name": "Braham Singh",
+      "party": "BJP"
+     },
+     "turnout": 58.91
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:55",
+   "member": "Ravi Kant",
+   "listedAs": "Ravi Kant",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-delhi-2025",
+    "votes": 58217,
+    "voteShare": 46.1,
+    "margin": 392,
+    "marginPct": 0.31,
+    "runnerUp": {
+     "name": "Anjana Parcha",
+     "party": "AAP"
+    },
+    "turnout": 65.45
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:56",
+   "member": "Kuldeep Kumar",
+   "listedAs": "Kuldeep Kumar (Monu)",
+   "last": {
+    "year": 2025,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-delhi-2025",
+    "votes": 61792,
+    "voteShare": 48,
+    "margin": 6293,
+    "marginPct": 4.89,
+    "runnerUp": {
+     "name": "Priyanka Gautam",
+     "party": "BJP"
+    },
+    "turnout": 63.19
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "AAP",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-delhi-2020",
+     "votes": 68348,
+     "voteShare": 53.11,
+     "margin": 17907,
+     "marginPct": 13.92,
+     "runnerUp": {
+      "name": "Raj Kumar",
+      "party": "BJP"
+     },
+     "turnout": 67.24
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:57",
+   "member": "Ravinder Singh Negi",
+   "listedAs": "Ravinder Singh Negi (Ravi Negi)",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-delhi-2025",
+    "votes": 74060,
+    "voteShare": 53.41,
+    "margin": 28072,
+    "marginPct": 20.25,
+    "runnerUp": {
+     "name": "Avadh Ojha",
+     "party": "AAP"
+    },
+    "turnout": 60.98
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 13,
+     "sourceId": "eci-delhi-2020",
+     "votes": 66956,
+     "voteShare": 47.07,
+     "turnout": 61.46
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:58",
+   "member": "Abhay Kumar Verma",
+   "listedAs": "Abhay Verma",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-delhi-2025",
+    "votes": 65858,
+    "voteShare": 52.11,
+    "margin": 11542,
+    "marginPct": 9.13,
+    "runnerUp": {
+     "name": "B B Tyagi",
+     "party": "AAP"
+    },
+    "turnout": 61.08
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-delhi-2020",
+     "votes": 65735,
+     "voteShare": 48.04,
+     "margin": 880,
+     "marginPct": 0.64,
+     "runnerUp": {
+      "name": "Nitin Tyagi",
+      "party": "AAP"
+     },
+     "turnout": 61.69
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:59",
+   "member": "Om Prakash Sharma",
+   "listedAs": "Om Prakash Sharma",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-delhi-2025",
+    "votes": 72141,
+    "voteShare": 57.7,
+    "margin": 25042,
+    "marginPct": 20.03,
+    "runnerUp": {
+     "name": "Deepak Singhal",
+     "party": "AAP"
+    },
+    "turnout": 61.01
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-delhi-2020",
+     "votes": 65830,
+     "voteShare": 52.57,
+     "margin": 16457,
+     "marginPct": 13.14,
+     "runnerUp": {
+      "name": "Deepak Singla",
+      "party": "AAP"
+     },
+     "turnout": 62.6
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:60",
+   "member": "Dr. Anil Goyal",
+   "listedAs": "Dr Anil Goyal",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-delhi-2025",
+    "votes": 75922,
+    "voteShare": 52.94,
+    "margin": 19498,
+    "marginPct": 13.6,
+    "runnerUp": {
+     "name": "Vikas Bagga Ca",
+     "party": "AAP"
+    },
+    "turnout": 64.23
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 7,
+     "sourceId": "eci-delhi-2020",
+     "votes": 68116,
+     "voteShare": 46.38,
+     "turnout": 67.54
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:61",
+   "member": "Arvinder Singh Lovely",
+   "listedAs": "Arvinder Singh Lovely",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-delhi-2025",
+    "votes": 56858,
+    "voteShare": 53.94,
+    "margin": 12748,
+    "marginPct": 12.09,
+    "runnerUp": {
+     "name": "Naveen Chaudhary (Deepu)",
+     "party": "AAP"
+    },
+    "turnout": 61.15
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "INC",
+     "position": 3,
+     "candidates": 7,
+     "sourceId": "eci-delhi-2020",
+     "votes": 21913,
+     "voteShare": 19.14,
+     "turnout": 62.63
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:62",
+   "member": "Sanjay Goyal",
+   "listedAs": "Sanjay Goyal",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-delhi-2025",
+    "votes": 62788,
+    "voteShare": 49.63,
+    "margin": 5178,
+    "marginPct": 4.09,
+    "runnerUp": {
+     "name": "Jitender Singh Shunty",
+     "party": "AAP"
+    },
+    "turnout": 62.81
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 8,
+     "sourceId": "eci-delhi-2020",
+     "votes": 56809,
+     "voteShare": 45.31,
+     "turnout": 66.2
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:63",
+   "member": "Veer Singh Dhingan",
+   "listedAs": "Veer Singh Dhingan",
+   "last": {
+    "year": 2025,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-delhi-2025",
+    "votes": 66353,
+    "voteShare": 48.45,
+    "margin": 10368,
+    "marginPct": 7.57,
+    "runnerUp": {
+     "name": "Ku. Rinku",
+     "party": "BJP"
+    },
+    "turnout": 65.43
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "INC",
+     "position": 3,
+     "candidates": 10,
+     "sourceId": "eci-delhi-2020",
+     "votes": 7661,
+     "voteShare": 5.7,
+     "turnout": 68.41
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:64",
+   "member": "Jitender Mahajan",
+   "listedAs": "Jitender Mahajan",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-delhi-2025",
+    "votes": 82896,
+    "voteShare": 57.44,
+    "margin": 27902,
+    "marginPct": 19.33,
+    "runnerUp": {
+     "name": "Sarita Singh",
+     "party": "AAP"
+    },
+    "turnout": 65.65
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-delhi-2020",
+     "votes": 73873,
+     "voteShare": 51.94,
+     "margin": 13241,
+     "marginPct": 9.31,
+     "runnerUp": {
+      "name": "Sarita Singh",
+      "party": "AAP"
+     },
+     "turnout": 67.42
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:65",
+   "member": "Chaudhary Zubair Ahmad",
+   "listedAs": "Chaudhary Zubair Ahmad",
+   "last": {
+    "year": 2025,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-delhi-2025",
+    "votes": 79009,
+    "voteShare": 59.21,
+    "margin": 42477,
+    "marginPct": 31.83,
+    "runnerUp": {
+     "name": "Anil Kumar Sharma (Gaur)",
+     "party": "BJP"
+    },
+    "turnout": 68.88
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:66",
+   "member": "Ajay Kumar Mahawar",
+   "listedAs": "Ajay Mahawar",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-delhi-2025",
+    "votes": 79987,
+    "voteShare": 56.96,
+    "margin": 26058,
+    "marginPct": 18.56,
+    "runnerUp": {
+     "name": "Gaurav Sharma",
+     "party": "AAP"
+    },
+    "turnout": 61.17
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-delhi-2020",
+     "votes": 81797,
+     "voteShare": 57.55,
+     "margin": 28370,
+     "marginPct": 19.96,
+     "runnerUp": {
+      "name": "Shridutt Sharma",
+      "party": "AAP"
+     },
+     "turnout": 63.91
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:67",
+   "member": "Gopal Rai",
+   "listedAs": "Gopal Rai",
+   "last": {
+    "year": 2025,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-delhi-2025",
+    "votes": 76192,
+    "voteShare": 53.19,
+    "margin": 18994,
+    "marginPct": 13.26,
+    "runnerUp": {
+     "name": "Anil Kumar Vashisht",
+     "party": "BJP"
+    },
+    "turnout": 66.13
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "AAP",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-delhi-2020",
+     "votes": 84776,
+     "voteShare": 59.39,
+     "margin": 33062,
+     "marginPct": 23.16,
+     "runnerUp": {
+      "name": "Naresh Gaur",
+      "party": "BJP"
+     },
+     "turnout": 65.7
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:68",
+   "member": "Surendra Kumar",
+   "listedAs": "Surendra Kumar",
+   "last": {
+    "year": 2025,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-delhi-2025",
+    "votes": 80504,
+    "voteShare": 48.48,
+    "margin": 8207,
+    "marginPct": 4.94,
+    "runnerUp": {
+     "name": "Praveen Nimesh",
+     "party": "BJP"
+    },
+    "turnout": 68.69
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "AAP",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-delhi-2020",
+     "votes": 88452,
+     "voteShare": 53.22,
+     "margin": 19488,
+     "marginPct": 11.73,
+     "runnerUp": {
+      "name": "Ranjeet Singh",
+      "party": "BJP"
+     },
+     "turnout": 70.79
+    }
+   ],
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:69",
+   "member": "Mohan Singh Bisht",
+   "listedAs": "Mohan Singh Bisht",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-delhi-2025",
+    "votes": 85215,
+    "voteShare": 42.36,
+    "margin": 17578,
+    "marginPct": 8.74,
+    "runnerUp": {
+     "name": "Adeel Ahmad Khan",
+     "party": "AAP"
+    },
+    "turnout": 69.16
+   },
+   "sourceId": "eci-delhi-2025"
+  },
+  {
+   "seat": "delhi:70",
+   "member": "Kapil Mishra",
+   "listedAs": "Kapil Mishra",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-delhi-2025",
+    "votes": 107367,
+    "voteShare": 53.39,
+    "margin": 23355,
+    "marginPct": 11.61,
+    "runnerUp": {
+     "name": "Manoj Kumar Tyagi",
+     "party": "AAP"
+    },
+    "turnout": 64.56
+   },
+   "sourceId": "eci-delhi-2025"
+  }
+ ],
+ "unmatched": []
+}

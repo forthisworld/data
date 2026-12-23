@@ -1,0 +1,1040 @@
+{
+ "id": "elections-puducherry-assembly-16",
+ "house": "Puducherry Legislative Assembly",
+ "state": "puducherry",
+ "asOf": "2026-12-23",
+ "generalElections": [
+  2026,
+  2021,
+  2016
+ ],
+ "byElectionsSince": "2022-01",
+ "note": "The Commission compiles these reports from the index cards filled in for each seat, and says the returning officers' statutory forms are final.",
+ "sources": [
+  {
+   "id": "eci-by-puducherry-9-2026-10",
+   "title": "Thattanchavady (assembly), by-election of October 2026: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2026/38",
+   "retrievedAt": "2026-12-23",
+   "sha256": "7906c2ba24fae4f5aae2bdb1e7cc402548c3c6e8802372f1dc1e4d41ecfd2ab9"
+  },
+  {
+   "id": "eci-puducherry-2016",
+   "title": "Puducherry Legislative Assembly, general election 2016: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2016/doc/3474",
+   "retrievedAt": "2026-12-23",
+   "sha256": "fd583a4be8a494f45f4532e6d14756ebbdc47cd0387d1e8a03ecc73cd9db2baf"
+  },
+  {
+   "id": "eci-puducherry-2021",
+   "title": "Puducherry Legislative Assembly, general election 2021: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2021/doc/13417",
+   "retrievedAt": "2026-12-23",
+   "sha256": "80e0cab79e79d441f8a5ebff267a6a89272d16d609fb4a6ff9c9e54d8bbfcc6b"
+  },
+  {
+   "id": "eci-puducherry-2026",
+   "title": "Puducherry Legislative Assembly, general election 2026: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2026/25",
+   "retrievedAt": "2026-12-23",
+   "sha256": "1ef87ea0e24277ac10e2f5b223ea3da368ecd6174d8709559e93ed77aae8b528"
+  }
+ ],
+ "seats": [
+  {
+   "seat": "puducherry:1",
+   "member": "A. Namassivayam",
+   "listedAs": "A. Namassivayam",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-puducherry-2026",
+    "votes": 15918,
+    "voteShare": 53.96,
+    "margin": 6110,
+    "marginPct": 20.71,
+    "runnerUp": {
+     "name": "T.P.R. Selvame",
+     "party": "INC"
+    },
+    "turnout": 94.76
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-puducherry-2021",
+     "votes": 14939,
+     "voteShare": 51.82,
+     "margin": 2750,
+     "marginPct": 9.54,
+     "runnerUp": {
+      "name": "A. Krishnan @ A.K. Kumar",
+      "party": "DMK"
+     },
+     "turnout": 89.1
+    }
+   ],
+   "sourceId": "eci-puducherry-2026"
+  },
+  {
+   "seat": "puducherry:2",
+   "member": "AK. Sai J Saravanan Kumar",
+   "listedAs": "Ak. Sai J Saravanan Kumar",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-puducherry-2026",
+    "votes": 9740,
+    "voteShare": 32.15,
+    "margin": 701,
+    "marginPct": 2.31,
+    "runnerUp": {
+     "name": "B. Kobiga",
+     "party": "AINRC"
+    },
+    "turnout": 94.93
+   },
+   "sourceId": "eci-puducherry-2026"
+  },
+  {
+   "seat": "puducherry:3",
+   "member": "P. Karthikeyan",
+   "listedAs": "P. Karthikeyan",
+   "last": {
+    "year": 2026,
+    "party": "INC",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-puducherry-2026",
+    "votes": 15400,
+    "voteShare": 49.2,
+    "margin": 4018,
+    "marginPct": 12.84,
+    "runnerUp": {
+     "name": "E. Theeppainthan",
+     "party": "BJP"
+    },
+    "turnout": 95.39
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "INC",
+     "position": 2,
+     "candidates": 11,
+     "sourceId": "eci-puducherry-2021",
+     "votes": 12241,
+     "voteShare": 42.29,
+     "turnout": 89.5
+    },
+    {
+     "year": 2016,
+     "party": "IND",
+     "position": 4,
+     "candidates": 11,
+     "sourceId": "eci-puducherry-2016",
+     "votes": 3397,
+     "voteShare": 12.93,
+     "turnout": 90.68
+    }
+   ],
+   "sourceId": "eci-puducherry-2026"
+  },
+  {
+   "seat": "puducherry:4",
+   "member": "N. Rangasamy",
+   "listedAs": "N. Rangasamy",
+   "last": {
+    "year": 2026,
+    "party": "AINRC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-puducherry-2026",
+    "votes": 17917,
+    "voteShare": 50.61,
+    "margin": 7050,
+    "marginPct": 19.91,
+    "runnerUp": {
+     "name": "S.S. Rangan",
+     "party": "DMK"
+    },
+    "turnout": 95.35
+   },
+   "sourceId": "eci-puducherry-2026"
+  },
+  {
+   "seat": "puducherry:5",
+   "member": "B. Ravicoumar",
+   "listedAs": "B.Ravicoumar",
+   "last": {
+    "year": 2026,
+    "party": "AINRC",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-puducherry-2026",
+    "votes": 16970,
+    "voteShare": 43.13,
+    "margin": 1970,
+    "marginPct": 5.01,
+    "runnerUp": {
+     "name": "R.Siva",
+     "party": "DMK"
+    },
+    "turnout": 91.75
+   },
+   "sourceId": "eci-puducherry-2026"
+  },
+  {
+   "seat": "puducherry:6",
+   "member": "K. Narayanasamy alias Nithyanandam",
+   "listedAs": "K.Narayanasamy Alias Nithyanandam",
+   "last": {
+    "year": 2026,
+    "party": "AINRC",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-puducherry-2026",
+    "votes": 12635,
+    "voteShare": 35.2,
+    "margin": 4234,
+    "marginPct": 11.8,
+    "runnerUp": {
+     "name": "Sasibalan",
+     "party": "TVK"
+    },
+    "turnout": 89.11
+   },
+   "sourceId": "eci-puducherry-2026"
+  },
+  {
+   "seat": "puducherry:7",
+   "member": "S.S. Azhagu alias Azhaganantham",
+   "listedAs": "Azhagu @ Azhaganantham",
+   "last": {
+    "year": 2026,
+    "party": "IND",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-puducherry-2026",
+    "votes": 14633,
+    "voteShare": 51.35,
+    "margin": 7004,
+    "marginPct": 24.58,
+    "runnerUp": {
+     "name": "K.S.P @ S. Ramesh",
+     "party": "AINRC"
+    },
+    "turnout": 90.07
+   },
+   "sourceId": "eci-puducherry-2026"
+  },
+  {
+   "seat": "puducherry:8",
+   "member": "P.V. Aroumougame alias AKD",
+   "listedAs": "P.V. Aroumougame @ Akd",
+   "last": {
+    "year": 2026,
+    "party": "AINRC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-puducherry-2026",
+    "votes": 12640,
+    "voteShare": 42.13,
+    "margin": 584,
+    "marginPct": 1.95,
+    "runnerUp": {
+     "name": "S. Mourougane",
+     "party": "TVK"
+    },
+    "turnout": 92.09
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "AINRC",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-puducherry-2021",
+     "votes": 21841,
+     "voteShare": 74.77,
+     "margin": 18531,
+     "marginPct": 63.44,
+     "runnerUp": {
+      "name": "M. Kannan",
+      "party": "INC"
+     },
+     "turnout": 82.04
+    }
+   ],
+   "sourceId": "eci-puducherry-2026"
+  },
+  {
+   "seat": "puducherry:9",
+   "member": "Ashok Anand",
+   "listedAs": "Ashok Anand",
+   "last": {
+    "year": 2026,
+    "byElection": true,
+    "date": "2026-10-09",
+    "party": "AINRC",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-by-puducherry-9-2026-10",
+    "votes": 13358,
+    "voteShare": 61.12,
+    "margin": 8482,
+    "marginPct": 38.81,
+    "runnerUp": {
+     "name": "E. Vinayagam",
+     "party": "INC"
+    },
+    "turnout": 81.19
+   },
+   "earlier": [
+    {
+     "year": 2016,
+     "party": "AINRC",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-puducherry-2016",
+     "votes": 12754,
+     "voteShare": 53.9,
+     "margin": 7458,
+     "marginPct": 31.52,
+     "runnerUp": {
+      "name": "K. Sethu @ Sethuselvam",
+      "party": "CPI"
+     },
+     "turnout": 77.45
+    }
+   ],
+   "sourceId": "eci-by-puducherry-9-2026-10"
+  },
+  {
+   "seat": "puducherry:10",
+   "member": "Jose Charles Martin",
+   "listedAs": "Jose Charles Martin",
+   "last": {
+    "year": 2026,
+    "party": "LJK",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-puducherry-2026",
+    "votes": 16592,
+    "voteShare": 53.14,
+    "margin": 10205,
+    "marginPct": 32.68,
+    "runnerUp": {
+     "name": "P.K. Devadoss",
+     "party": "INC"
+    },
+    "turnout": 88.42
+   },
+   "sourceId": "eci-puducherry-2026"
+  },
+  {
+   "seat": "puducherry:11",
+   "member": "V.P. Sivakolundhu",
+   "listedAs": "V.P. Sivakolundhu",
+   "last": {
+    "year": 2026,
+    "party": "AINRC",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-puducherry-2026",
+    "votes": 10578,
+    "voteShare": 39.52,
+    "margin": 1417,
+    "marginPct": 5.29,
+    "runnerUp": {
+     "name": "M. Vaithianathan",
+     "party": "INC"
+    },
+    "turnout": 89.26
+   },
+   "earlier": [
+    {
+     "year": 2016,
+     "party": "INC",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-puducherry-2016",
+     "votes": 12144,
+     "voteShare": 46.92,
+     "margin": 6449,
+     "marginPct": 24.92,
+     "runnerUp": {
+      "name": "M. Vaithianathan",
+      "party": "IND"
+     },
+     "turnout": 83.69
+    }
+   ],
+   "sourceId": "eci-puducherry-2026"
+  },
+  {
+   "seat": "puducherry:12",
+   "member": "Senthil alias Ramesh",
+   "listedAs": "Senthil @ Ramesh",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-puducherry-2026",
+    "votes": 12069,
+    "voteShare": 38.26,
+    "margin": 447,
+    "marginPct": 1.42,
+    "runnerUp": {
+     "name": "P.M.L. Kalyanasundaram",
+     "party": "BJP"
+    },
+    "turnout": 92.88
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "IND",
+     "position": 2,
+     "candidates": 12,
+     "sourceId": "eci-puducherry-2021",
+     "votes": 9769,
+     "voteShare": 32.84,
+     "turnout": 85.87
+    }
+   ],
+   "sourceId": "eci-puducherry-2026"
+  },
+  {
+   "seat": "puducherry:13",
+   "member": "Vaiyapuri Manikandan",
+   "listedAs": "Vaiyapuri Manikandan",
+   "last": {
+    "year": 2026,
+    "party": "AINRC",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-puducherry-2026",
+    "votes": 8382,
+    "voteShare": 35.58,
+    "margin": 952,
+    "marginPct": 4.04,
+    "runnerUp": {
+     "name": "Eeram G. Rajendran",
+     "party": "INC"
+    },
+    "turnout": 90.17
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "AIADMK",
+     "position": 2,
+     "candidates": 11,
+     "sourceId": "eci-puducherry-2021",
+     "votes": 7844,
+     "voteShare": 33.49,
+     "turnout": 78.64
+    },
+    {
+     "year": 2016,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-puducherry-2016",
+     "votes": 9257,
+     "voteShare": 39.21,
+     "margin": 2164,
+     "marginPct": 9.17,
+     "runnerUp": {
+      "name": "J. Pregash Kumar",
+      "party": "AINRC"
+     },
+     "turnout": 81.8
+    }
+   ],
+   "sourceId": "eci-puducherry-2026"
+  },
+  {
+   "seat": "puducherry:14",
+   "member": "Vignesh Kannan",
+   "listedAs": "Vignesh Kannan",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-puducherry-2026",
+    "votes": 7304,
+    "voteShare": 39.03,
+    "margin": 287,
+    "marginPct": 1.53,
+    "runnerUp": {
+     "name": "V. P. Ramalingame",
+     "party": "BJP"
+    },
+    "turnout": 88.9
+   },
+   "sourceId": "eci-puducherry-2026"
+  },
+  {
+   "seat": "puducherry:15",
+   "member": "A. Anbalagan",
+   "listedAs": "A Anbalagan",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-puducherry-2026",
+    "votes": 9099,
+    "voteShare": 39.51,
+    "margin": 1026,
+    "marginPct": 4.46,
+    "runnerUp": {
+     "name": "S Siva",
+     "party": "TVK"
+    },
+    "turnout": 90.26
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "AIADMK",
+     "position": 2,
+     "candidates": 11,
+     "sourceId": "eci-puducherry-2021",
+     "votes": 8653,
+     "voteShare": 36.48,
+     "turnout": 85.06
+    },
+    {
+     "year": 2016,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-puducherry-2016",
+     "votes": 9411,
+     "voteShare": 39.97,
+     "margin": 908,
+     "marginPct": 3.86,
+     "runnerUp": {
+      "name": "Annibal Kennedy",
+      "party": "DMK"
+     },
+     "turnout": 87.54
+    }
+   ],
+   "sourceId": "eci-puducherry-2026"
+  },
+  {
+   "seat": "puducherry:16",
+   "member": "G. Nehru alias Couppoussamy",
+   "listedAs": "G. Nehru Alias Couppoussamy",
+   "last": {
+    "year": 2026,
+    "party": "NMK",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-puducherry-2026",
+    "votes": 9960,
+    "voteShare": 50.83,
+    "margin": 1201,
+    "marginPct": 6.13,
+    "runnerUp": {
+     "name": "S. Gopal",
+     "party": "DMK"
+    },
+    "turnout": 90.17
+   },
+   "sourceId": "eci-puducherry-2026"
+  },
+  {
+   "seat": "puducherry:17",
+   "member": "V. Cartigueyane",
+   "listedAs": "V. Cartigueyane",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-puducherry-2026",
+    "votes": 8226,
+    "voteShare": 33.21,
+    "margin": 850,
+    "marginPct": 3.43,
+    "runnerUp": {
+     "name": "Omsakthisekar",
+     "party": "IND"
+    },
+    "turnout": 92.23
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 2,
+     "candidates": 16,
+     "sourceId": "eci-puducherry-2021",
+     "votes": 11261,
+     "voteShare": 40.47,
+     "turnout": 82.56
+    }
+   ],
+   "sourceId": "eci-puducherry-2026"
+  },
+  {
+   "seat": "puducherry:18",
+   "member": "A. Johnkumar",
+   "listedAs": "A. Johnkumar",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-puducherry-2026",
+    "votes": 12945,
+    "voteShare": 41.49,
+    "margin": 2371,
+    "marginPct": 7.6,
+    "runnerUp": {
+     "name": "L. Sambath",
+     "party": "DMK"
+    },
+    "turnout": 90.29
+   },
+   "sourceId": "eci-puducherry-2026"
+  },
+  {
+   "seat": "puducherry:19",
+   "member": "C. Aiyappan alias Mouttayappan",
+   "listedAs": "C. Aiyappan @ Mouttayappan",
+   "last": {
+    "year": 2026,
+    "party": "AINRC",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-puducherry-2026",
+    "votes": 14210,
+    "voteShare": 41.18,
+    "margin": 603,
+    "marginPct": 1.75,
+    "runnerUp": {
+     "name": "Vizayalakshmy Djeamourthy",
+     "party": "INC"
+    },
+    "turnout": 92.03
+   },
+   "sourceId": "eci-puducherry-2026"
+  },
+  {
+   "seat": "puducherry:20",
+   "member": "B. Ramu",
+   "listedAs": "B.Ramu",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-puducherry-2026",
+    "votes": 13822,
+    "voteShare": 42.68,
+    "margin": 3093,
+    "marginPct": 9.55,
+    "runnerUp": {
+     "name": "Embalam Selvam @ Selvam. R",
+     "party": "BJP"
+    },
+    "turnout": 93.95
+   },
+   "sourceId": "eci-puducherry-2026"
+  },
+  {
+   "seat": "puducherry:21",
+   "member": "E. Mohandoss",
+   "listedAs": "E. Mohandoss",
+   "last": {
+    "year": 2026,
+    "party": "AINRC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-puducherry-2026",
+    "votes": 16017,
+    "voteShare": 50.78,
+    "margin": 4061,
+    "marginPct": 12.87,
+    "runnerUp": {
+     "name": "M. Candassamy",
+     "party": "INC"
+    },
+    "turnout": 95.33
+   },
+   "sourceId": "eci-puducherry-2026"
+  },
+  {
+   "seat": "puducherry:22",
+   "member": "P. Rajavelu",
+   "listedAs": "P. Rajavelu",
+   "last": {
+    "year": 2026,
+    "party": "AINRC",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-puducherry-2026",
+    "votes": 13665,
+    "voteShare": 47.58,
+    "margin": 6689,
+    "marginPct": 23.29,
+    "runnerUp": {
+     "name": "G. Anbarasan",
+     "party": "INC"
+    },
+    "turnout": 94.91
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "AINRC",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-puducherry-2021",
+     "votes": 15978,
+     "voteShare": 56.82,
+     "margin": 6638,
+     "marginPct": 23.61,
+     "runnerUp": {
+      "name": "V Vizeaveny",
+      "party": "INC"
+     },
+     "turnout": 86.93
+    },
+    {
+     "year": 2016,
+     "party": "AINRC",
+     "position": 2,
+     "candidates": 11,
+     "sourceId": "eci-puducherry-2016",
+     "votes": 9109,
+     "voteShare": 33.56,
+     "turnout": 88.52
+    }
+   ],
+   "sourceId": "eci-puducherry-2026"
+  },
+  {
+   "seat": "puducherry:23",
+   "member": "R. Senthil Kumar",
+   "listedAs": "R. Senthil Kumar",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-puducherry-2026",
+    "votes": 10520,
+    "voteShare": 38.32,
+    "margin": 2397,
+    "marginPct": 8.73,
+    "runnerUp": {
+     "name": "T. Thiagarajan",
+     "party": "AINRC"
+    },
+    "turnout": 95.78
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-puducherry-2021",
+     "votes": 11789,
+     "voteShare": 44.56,
+     "margin": 211,
+     "marginPct": 0.8,
+     "runnerUp": {
+      "name": "N Dhanavelou",
+      "party": "AINRC"
+     },
+     "turnout": 89.6
+    }
+   ],
+   "sourceId": "eci-puducherry-2026"
+  },
+  {
+   "seat": "puducherry:24",
+   "member": "Dr. V. Vigneswaran",
+   "listedAs": "Dr. V. Vigneswaran",
+   "last": {
+    "year": 2026,
+    "party": "IND",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-puducherry-2026",
+    "votes": 14368,
+    "voteShare": 50.54,
+    "margin": 4499,
+    "marginPct": 15.82,
+    "runnerUp": {
+     "name": "C. Chandira Priyanga",
+     "party": "AINRC"
+    },
+    "turnout": 89.72
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "IND",
+     "position": 3,
+     "candidates": 9,
+     "sourceId": "eci-puducherry-2021",
+     "votes": 5606,
+     "voteShare": 20.92,
+     "turnout": 84.92
+    }
+   ],
+   "sourceId": "eci-puducherry-2026"
+  },
+  {
+   "seat": "puducherry:25",
+   "member": "G.N.S. Rajasekaran",
+   "listedAs": "G.N.S. Rajasekaran",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-puducherry-2026",
+    "votes": 16829,
+    "voteShare": 60.18,
+    "margin": 9526,
+    "marginPct": 34.06,
+    "runnerUp": {
+     "name": "R. Kamalakannan",
+     "party": "INC"
+    },
+    "turnout": 89.75
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 9,
+     "sourceId": "eci-puducherry-2021",
+     "votes": 8416,
+     "voteShare": 31.32,
+     "turnout": 85.93
+    }
+   ],
+   "sourceId": "eci-puducherry-2026"
+  },
+  {
+   "seat": "puducherry:26",
+   "member": "P.R.N. Thirumurugan",
+   "listedAs": "P.R.N. Thirumurugan",
+   "last": {
+    "year": 2026,
+    "party": "AINRC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-puducherry-2026",
+    "votes": 12731,
+    "voteShare": 43.59,
+    "margin": 2653,
+    "marginPct": 9.08,
+    "runnerUp": {
+     "name": "A.M. Ranjith",
+     "party": "INC"
+    },
+    "turnout": 87.26
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "AINRC",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-puducherry-2021",
+     "votes": 12704,
+     "voteShare": 44.85,
+     "margin": 135,
+     "marginPct": 0.48,
+     "runnerUp": {
+      "name": "A.V. Subramanian",
+      "party": "INC"
+     },
+     "turnout": 79.43
+    },
+    {
+     "year": 2016,
+     "party": "AINRC",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-puducherry-2016",
+     "votes": 13139,
+     "voteShare": 49.39,
+     "margin": 3298,
+     "marginPct": 12.4,
+     "runnerUp": {
+      "name": "M.V.Omalingam",
+      "party": "AIADMK"
+     },
+     "turnout": 81.44
+    }
+   ],
+   "sourceId": "eci-puducherry-2026"
+  },
+  {
+   "seat": "puducherry:27",
+   "member": "A.M.H. Nazeem",
+   "listedAs": "A.M.H. Nazeem",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-puducherry-2026",
+    "votes": 12543,
+    "voteShare": 49.15,
+    "margin": 5862,
+    "marginPct": 22.97,
+    "runnerUp": {
+     "name": "Avs Sakthivel Prabu",
+     "party": "INC"
+    },
+    "turnout": 84.74
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-puducherry-2021",
+     "votes": 17401,
+     "voteShare": 71.15,
+     "margin": 12034,
+     "marginPct": 49.21,
+     "runnerUp": {
+      "name": "K.A.U.Assana Marecar",
+      "party": "AIADMK"
+     },
+     "turnout": 76.54
+    },
+    {
+     "year": 2016,
+     "party": "DMK",
+     "position": 2,
+     "candidates": 10,
+     "sourceId": "eci-puducherry-2016",
+     "votes": 11084,
+     "voteShare": 46.57,
+     "turnout": 76.07
+    }
+   ],
+   "sourceId": "eci-puducherry-2026"
+  },
+  {
+   "seat": "puducherry:28",
+   "member": "Tksm Meenatchisundaram",
+   "listedAs": "Tksm Meenatchisundaram",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-puducherry-2026",
+    "votes": 10818,
+    "voteShare": 40.75,
+    "margin": 2018,
+    "marginPct": 7.6,
+    "runnerUp": {
+     "name": "M. Nagathiyagarajan (Ntr)",
+     "party": "DMK"
+    },
+    "turnout": 88.85
+   },
+   "sourceId": "eci-puducherry-2026"
+  },
+  {
+   "seat": "puducherry:29",
+   "member": "T. Ashok Kumar",
+   "listedAs": "Adv. T. Ashok Kumar",
+   "last": {
+    "year": 2026,
+    "party": "IND",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-puducherry-2026",
+    "votes": 8375,
+    "voteShare": 35.19,
+    "margin": 1115,
+    "marginPct": 4.68,
+    "runnerUp": {
+     "name": "Ramesh Parambath",
+     "party": "INC"
+    },
+    "turnout": 78.67
+   },
+   "sourceId": "eci-puducherry-2026"
+  },
+  {
+   "seat": "puducherry:30",
+   "member": "Malladi Krishna Rao",
+   "listedAs": "Malladi Krishna Rao",
+   "last": {
+    "year": 2026,
+    "party": "AINRC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-puducherry-2026",
+    "votes": 19863,
+    "voteShare": 55.44,
+    "margin": 4568,
+    "marginPct": 12.75,
+    "runnerUp": {
+     "name": "Gollapalli Srinivas Ashok",
+     "party": "INC"
+    },
+    "turnout": 94.28
+   },
+   "earlier": [
+    {
+     "year": 2016,
+     "party": "INC",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-puducherry-2016",
+     "votes": 20801,
+     "voteShare": 61.36,
+     "margin": 8754,
+     "marginPct": 25.82,
+     "runnerUp": {
+      "name": "Tirikoty Bairava Swamy",
+      "party": "AINRC"
+     },
+     "turnout": 92.73
+    }
+   ],
+   "sourceId": "eci-puducherry-2026"
+  }
+ ],
+ "unmatched": []
+}

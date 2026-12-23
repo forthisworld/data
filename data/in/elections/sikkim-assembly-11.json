@@ -1,0 +1,1015 @@
+{
+ "id": "elections-sikkim-assembly-11",
+ "house": "Sikkim Legislative Assembly",
+ "state": "sikkim",
+ "asOf": "2026-12-23",
+ "generalElections": [
+  2024,
+  2019
+ ],
+ "byElectionsSince": "2022-01",
+ "note": "The Commission compiles these reports from the index cards filled in for each seat, and says the returning officers' statutory forms are final.",
+ "sources": [
+  {
+   "id": "eci-by-sikkim-11-2024-10",
+   "title": "Namchi - Singhithang (assembly), by-election of November 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/31",
+   "retrievedAt": "2026-12-23",
+   "sha256": "5537bee9ed3aeca0bf39cb6bc5d874a00959cb6d046c48ce4c89ef2a7d9072eb"
+  },
+  {
+   "id": "eci-by-sikkim-7-2024-10",
+   "title": "Soreng - Chakung (assembly), by-election of November 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/31",
+   "retrievedAt": "2026-12-23",
+   "sha256": "4358842e8bf4ffb30adb0f817774e87133b151be91a70161492001a2b662a2f6"
+  },
+  {
+   "id": "eci-sikkim-2019",
+   "title": "Sikkim Legislative Assembly, general election 2019: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2019/doc/11677",
+   "retrievedAt": "2026-12-23",
+   "sha256": "b055bdabad875405b5c614d535a6b8f1c33299a1aea3302a7df59b794db23833"
+  },
+  {
+   "id": "eci-sikkim-2024",
+   "title": "Sikkim Legislative Assembly, general election 2024: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2024/5",
+   "retrievedAt": "2026-12-23",
+   "sha256": "f29850ae8f6045289cc764c53823797e6a435cdc7717610cc0f80671e61ac235"
+  }
+ ],
+ "seats": [
+  {
+   "seat": "sikkim:1",
+   "member": "Tshering Thendup Bhutia",
+   "listedAs": "Tshering Thendup Bhutia",
+   "last": {
+    "year": 2024,
+    "party": "SKM",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-sikkim-2024",
+    "votes": 8271,
+    "voteShare": 60.8,
+    "margin": 4812,
+    "marginPct": 35.37,
+    "runnerUp": {
+     "name": "Meewang Gyatso Bhutia",
+     "party": "SDF"
+    },
+    "turnout": 87.63
+   },
+   "sourceId": "eci-sikkim-2024"
+  },
+  {
+   "seat": "sikkim:2",
+   "member": "Bhim Hang Limboo",
+   "listedAs": "Bhim Hang Limboo",
+   "last": {
+    "year": 2024,
+    "party": "SKM",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-sikkim-2024",
+    "votes": 6621,
+    "voteShare": 54.61,
+    "margin": 2556,
+    "marginPct": 21.08,
+    "runnerUp": {
+     "name": "Kesham Limboo",
+     "party": "SDF"
+    },
+    "turnout": 85.86
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "SKM",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-sikkim-2019",
+     "votes": 5184,
+     "voteShare": 48.47,
+     "margin": 47,
+     "marginPct": 0.44,
+     "runnerUp": {
+      "name": "Dal Bdr. Subba",
+      "party": "SDF"
+     },
+     "turnout": 82.58
+    }
+   ],
+   "sourceId": "eci-sikkim-2024"
+  },
+  {
+   "seat": "sikkim:3",
+   "member": "Sudesh Kumar Subba",
+   "listedAs": "Sudesh Kumar Subba",
+   "last": {
+    "year": 2024,
+    "party": "SKM",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-sikkim-2024",
+    "votes": 8553,
+    "voteShare": 60.16,
+    "margin": 6039,
+    "marginPct": 42.48,
+    "runnerUp": {
+     "name": "Tika Ram Chettri",
+     "party": "SDF"
+    },
+    "turnout": 86.67
+   },
+   "sourceId": "eci-sikkim-2024"
+  },
+  {
+   "seat": "sikkim:4",
+   "member": "Lok Nath Sharma",
+   "listedAs": "Lok Nath Sharma",
+   "last": {
+    "year": 2024,
+    "party": "SKM",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-sikkim-2024",
+    "votes": 5612,
+    "voteShare": 48.1,
+    "margin": 963,
+    "marginPct": 8.25,
+    "runnerUp": {
+     "name": "Khusandra Prasad Sharma",
+     "party": "IND"
+    },
+    "turnout": 85.27
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "SKM",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-sikkim-2019",
+     "votes": 5862,
+     "voteShare": 57.06,
+     "margin": 1814,
+     "marginPct": 17.66,
+     "runnerUp": {
+      "name": "Laxuman Sharma",
+      "party": "SDF"
+     },
+     "turnout": 82.81
+    }
+   ],
+   "sourceId": "eci-sikkim-2024"
+  },
+  {
+   "seat": "sikkim:5",
+   "member": "Erung Tenzing Lepcha",
+   "listedAs": "Erung Tenzing Lepcha",
+   "last": {
+    "year": 2024,
+    "party": "SKM",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-sikkim-2024",
+    "votes": 9624,
+    "voteShare": 68.91,
+    "margin": 6400,
+    "marginPct": 45.82,
+    "runnerUp": {
+     "name": "Norden Bhutia",
+     "party": "SDF"
+    },
+    "turnout": 87.16
+   },
+   "sourceId": "eci-sikkim-2024"
+  },
+  {
+   "seat": "sikkim:6",
+   "member": "Mingma Norbu Sherpa",
+   "listedAs": "Mingma Norbu Sherpa",
+   "last": {
+    "year": 2024,
+    "party": "SKM",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-sikkim-2024",
+    "votes": 9404,
+    "voteShare": 67.75,
+    "margin": 5975,
+    "marginPct": 43.05,
+    "runnerUp": {
+     "name": "Pem Norbu Sherpa",
+     "party": "SDF"
+    },
+    "turnout": 84.61
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "SKM",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-sikkim-2019",
+     "votes": 6219,
+     "voteShare": 49.08,
+     "margin": 336,
+     "marginPct": 2.65,
+     "runnerUp": {
+      "name": "Pem Norbu Sherpa",
+      "party": "SDF"
+     },
+     "turnout": 82.99
+    }
+   ],
+   "sourceId": "eci-sikkim-2024"
+  },
+  {
+   "seat": "sikkim:7",
+   "member": "Aditya Golay",
+   "listedAs": "Aditya Golay (Tamang)",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-10-30",
+    "party": "SKM",
+    "position": 1,
+    "candidates": 1,
+    "sourceId": "eci-by-sikkim-7-2024-10",
+    "unopposed": true
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "SKM",
+     "position": 1,
+     "candidates": 2,
+     "sourceId": "eci-sikkim-2019",
+     "votes": 6580,
+     "voteShare": 50.08,
+     "margin": 208,
+     "marginPct": 1.58,
+     "runnerUp": {
+      "name": "Sancha Raj Subba",
+      "party": "SDF"
+     },
+     "turnout": 84.29
+    }
+   ],
+   "sourceId": "eci-by-sikkim-7-2024-10"
+  },
+  {
+   "seat": "sikkim:8",
+   "member": "Madan Cintury",
+   "listedAs": "Madan Cintury",
+   "last": {
+    "year": 2024,
+    "party": "SKM",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-sikkim-2024",
+    "votes": 5678,
+    "voteShare": 58.69,
+    "margin": 2712,
+    "marginPct": 28.03,
+    "runnerUp": {
+     "name": "Janga Bir Darnal",
+     "party": "SDF"
+    },
+    "turnout": 82.73
+   },
+   "sourceId": "eci-sikkim-2024"
+  },
+  {
+   "seat": "sikkim:9",
+   "member": "Riksal Dorjee Bhutia",
+   "listedAs": "Rikshal Dorjee Bhutia",
+   "last": {
+    "year": 2024,
+    "party": "SKM",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-sikkim-2024",
+    "votes": 8358,
+    "voteShare": 61.86,
+    "margin": 4346,
+    "marginPct": 32.16,
+    "runnerUp": {
+     "name": "Bhaichung Bhutia",
+     "party": "SDF"
+    },
+    "turnout": 84.56
+   },
+   "sourceId": "eci-sikkim-2024"
+  },
+  {
+   "seat": "sikkim:10",
+   "member": "Bhoj Raj Rai",
+   "listedAs": "Bhoj Raj Rai",
+   "last": {
+    "year": 2024,
+    "party": "SKM",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-sikkim-2024",
+    "votes": 8037,
+    "voteShare": 54.99,
+    "margin": 3063,
+    "marginPct": 20.96,
+    "runnerUp": {
+     "name": "Pawan Kumar Chamling",
+     "party": "SDF"
+    },
+    "turnout": 86.64
+   },
+   "sourceId": "eci-sikkim-2024"
+  },
+  {
+   "seat": "sikkim:11",
+   "member": "Satish Chandra Rai",
+   "listedAs": "Satish Chandra Rai",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-10-30",
+    "party": "SKM",
+    "position": 1,
+    "candidates": 1,
+    "sourceId": "eci-by-sikkim-11-2024-10",
+    "unopposed": true
+   },
+   "sourceId": "eci-by-sikkim-11-2024-10"
+  },
+  {
+   "seat": "sikkim:12",
+   "member": "Nar Bahadur Pradhan",
+   "listedAs": "Nar Bahadur Pradhan",
+   "last": {
+    "year": 2024,
+    "party": "SKM",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-sikkim-2024",
+    "votes": 7904,
+    "voteShare": 57.96,
+    "margin": 4283,
+    "marginPct": 31.41,
+    "runnerUp": {
+     "name": "Ganesh Kumar Rai",
+     "party": "Citizen Action Party-sikkim"
+    },
+    "turnout": 85.07
+   },
+   "sourceId": "eci-sikkim-2024"
+  },
+  {
+   "seat": "sikkim:13",
+   "member": "Sanjeet Kharel",
+   "listedAs": "Sanjeet Kharel",
+   "last": {
+    "year": 2024,
+    "party": "SKM",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-sikkim-2024",
+    "votes": 8949,
+    "voteShare": 63.46,
+    "margin": 5605,
+    "marginPct": 39.75,
+    "runnerUp": {
+     "name": "Suman Pradhan",
+     "party": "SDF"
+    },
+    "turnout": 85.69
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "SKM",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-sikkim-2019",
+     "votes": 6848,
+     "voteShare": 53.59,
+     "margin": 1305,
+     "marginPct": 10.21,
+     "runnerUp": {
+      "name": "Birjan Tamang",
+      "party": "SDF"
+     },
+     "turnout": 82.71
+    }
+   ],
+   "sourceId": "eci-sikkim-2024"
+  },
+  {
+   "seat": "sikkim:14",
+   "member": "Bedu Singh Panth",
+   "listedAs": "Bedu Singh Panth",
+   "last": {
+    "year": 2024,
+    "party": "SKM",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-sikkim-2024",
+    "votes": 6759,
+    "voteShare": 51.84,
+    "margin": 3558,
+    "marginPct": 27.29,
+    "runnerUp": {
+     "name": "Suman Kumar Tewari",
+     "party": "SDF"
+    },
+    "turnout": 84.31
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "SKM",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-sikkim-2019",
+     "votes": 6084,
+     "voteShare": 51.7,
+     "margin": 770,
+     "marginPct": 6.54,
+     "runnerUp": {
+      "name": "Garjaman Gurung",
+      "party": "SDF"
+     },
+     "turnout": 82.73
+    }
+   ],
+   "sourceId": "eci-sikkim-2024"
+  },
+  {
+   "seat": "sikkim:15",
+   "member": "Raj Kumari Thapa",
+   "listedAs": "Raj Kumari Thapa",
+   "last": {
+    "year": 2024,
+    "party": "SKM",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-sikkim-2024",
+    "votes": 6514,
+    "voteShare": 50.74,
+    "margin": 1201,
+    "marginPct": 9.35,
+    "runnerUp": {
+     "name": "Mani Kumar Subba",
+     "party": "SDF"
+    },
+    "turnout": 84.13
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "SDF",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-sikkim-2019",
+     "votes": 6146,
+     "voteShare": 53.47,
+     "margin": 1525,
+     "marginPct": 13.27,
+     "runnerUp": {
+      "name": "Raj Kumar Basnet",
+      "party": "SKM"
+     },
+     "turnout": 82.58
+    }
+   ],
+   "sourceId": "eci-sikkim-2024"
+  },
+  {
+   "seat": "sikkim:16",
+   "member": "Samdup Tshering Bhutia",
+   "listedAs": "Samdup Tshering Bhutia",
+   "last": {
+    "year": 2024,
+    "party": "SKM",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-sikkim-2024",
+    "votes": 8265,
+    "voteShare": 58.07,
+    "margin": 4088,
+    "marginPct": 28.72,
+    "runnerUp": {
+     "name": "Norzong Lepcha",
+     "party": "SDF"
+    },
+    "turnout": 84.88
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "SKM",
+     "position": 2,
+     "candidates": 3,
+     "sourceId": "eci-sikkim-2019",
+     "votes": 6295,
+     "voteShare": 47.47,
+     "turnout": 83.46
+    }
+   ],
+   "sourceId": "eci-sikkim-2024"
+  },
+  {
+   "seat": "sikkim:17",
+   "member": "Nar Bahadur Dahal",
+   "listedAs": "Nar Bahadur Dahal",
+   "last": {
+    "year": 2024,
+    "party": "SKM",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-sikkim-2024",
+    "votes": 5882,
+    "voteShare": 52.87,
+    "margin": 1739,
+    "marginPct": 15.63,
+    "runnerUp": {
+     "name": "Mani Kumar Sharma",
+     "party": "SDF"
+    },
+    "turnout": 77.11
+   },
+   "sourceId": "eci-sikkim-2024"
+  },
+  {
+   "seat": "sikkim:18",
+   "member": "Lall Bahadur Das",
+   "listedAs": "Lall Bahadur Das",
+   "last": {
+    "year": 2024,
+    "party": "SKM",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-sikkim-2024",
+    "votes": 6237,
+    "voteShare": 48.28,
+    "margin": 1952,
+    "marginPct": 15.11,
+    "runnerUp": {
+     "name": "Anup Thatal",
+     "party": "SDF"
+    },
+    "turnout": 81.35
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "SKM",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-sikkim-2019",
+     "votes": 5799,
+     "voteShare": 49.64,
+     "margin": 898,
+     "marginPct": 7.69,
+     "runnerUp": {
+      "name": "Gopal Baraily",
+      "party": "SDF"
+     },
+     "turnout": 77.97
+    }
+   ],
+   "sourceId": "eci-sikkim-2024"
+  },
+  {
+   "seat": "sikkim:19",
+   "member": "Prem Singh Tamang",
+   "listedAs": "P S Tamang",
+   "last": {
+    "year": 2024,
+    "party": "SKM",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-sikkim-2024",
+    "votes": 10094,
+    "voteShare": 64.54,
+    "margin": 7044,
+    "marginPct": 45.04,
+    "runnerUp": {
+     "name": "Som Nath Poudyal",
+     "party": "SDF"
+    },
+    "turnout": 85.2
+   },
+   "sourceId": "eci-sikkim-2024"
+  },
+  {
+   "seat": "sikkim:20",
+   "member": "Puran Kumar Gurung",
+   "listedAs": "Puran Kr. Gurung",
+   "last": {
+    "year": 2024,
+    "party": "SKM",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-sikkim-2024",
+    "votes": 8199,
+    "voteShare": 55.66,
+    "margin": 3334,
+    "marginPct": 22.63,
+    "runnerUp": {
+     "name": "Mani Kumar Gurung",
+     "party": "SDF"
+    },
+    "turnout": 78.57
+   },
+   "sourceId": "eci-sikkim-2024"
+  },
+  {
+   "seat": "sikkim:21",
+   "member": "Pamin Lepcha",
+   "listedAs": "Pamin Lepcha",
+   "last": {
+    "year": 2024,
+    "party": "SKM",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-sikkim-2024",
+    "votes": 6676,
+    "voteShare": 61.58,
+    "margin": 3807,
+    "marginPct": 35.12,
+    "runnerUp": {
+     "name": "Tshering Wangdi Lepcha",
+     "party": "SDF"
+    },
+    "turnout": 83.62
+   },
+   "sourceId": "eci-sikkim-2024"
+  },
+  {
+   "seat": "sikkim:22",
+   "member": "Raju Basnet",
+   "listedAs": "Raju Basnet",
+   "last": {
+    "year": 2024,
+    "party": "SKM",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-sikkim-2024",
+    "votes": 7195,
+    "voteShare": 53.42,
+    "margin": 2256,
+    "marginPct": 16.75,
+    "runnerUp": {
+     "name": "Pawan Kumar Chamling",
+     "party": "SDF"
+    },
+    "turnout": 82.14
+   },
+   "sourceId": "eci-sikkim-2024"
+  },
+  {
+   "seat": "sikkim:23",
+   "member": "Tenzing Norbu Lamtha",
+   "listedAs": "Tenzing Norbu Lamtha",
+   "last": {
+    "year": 2024,
+    "party": "SDF",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-sikkim-2024",
+    "votes": 6633,
+    "voteShare": 51.84,
+    "margin": 1314,
+    "marginPct": 10.27,
+    "runnerUp": {
+     "name": "Kunga Nima Lepcha",
+     "party": "SKM"
+    },
+    "turnout": 79.01
+   },
+   "sourceId": "eci-sikkim-2024"
+  },
+  {
+   "seat": "sikkim:24",
+   "member": "Sonam Tshering Venchungpa",
+   "listedAs": "Sonam Tsh. Venchungpa",
+   "last": {
+    "year": 2024,
+    "party": "SKM",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-sikkim-2024",
+    "votes": 8070,
+    "voteShare": 54.01,
+    "margin": 2762,
+    "marginPct": 18.49,
+    "runnerUp": {
+     "name": "Mechung Bhutia",
+     "party": "SDF"
+    },
+    "turnout": 83.73
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "SKM",
+     "position": 2,
+     "candidates": 6,
+     "sourceId": "eci-sikkim-2019",
+     "votes": 6171,
+     "voteShare": 44.87,
+     "turnout": 81.02
+    }
+   ],
+   "sourceId": "eci-sikkim-2024"
+  },
+  {
+   "seat": "sikkim:25",
+   "member": "Gay Tshering Dhungel",
+   "listedAs": "G.T. Dhungel",
+   "last": {
+    "year": 2024,
+    "party": "SKM",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-sikkim-2024",
+    "votes": 6209,
+    "voteShare": 68.46,
+    "margin": 4089,
+    "marginPct": 45.09,
+    "runnerUp": {
+     "name": "Dr. Chandra Bahadur Chettri",
+     "party": "SDF"
+    },
+    "turnout": 74.17
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "SDF",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-sikkim-2019",
+     "votes": 3844,
+     "voteShare": 51.01,
+     "margin": 416,
+     "marginPct": 5.52,
+     "runnerUp": {
+      "name": "Anand Lama",
+      "party": "SKM"
+     },
+     "turnout": 72.92
+    }
+   ],
+   "sourceId": "eci-sikkim-2024"
+  },
+  {
+   "seat": "sikkim:26",
+   "member": "Arun Kumar Upreti",
+   "listedAs": "Arun Kumar Upreti",
+   "last": {
+    "year": 2024,
+    "party": "SKM",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-sikkim-2024",
+    "votes": 5356,
+    "voteShare": 61.48,
+    "margin": 2729,
+    "marginPct": 31.32,
+    "runnerUp": {
+     "name": "Ashis Rai",
+     "party": "SDF"
+    },
+    "turnout": 69.13
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "SKM",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-sikkim-2019",
+     "votes": 3150,
+     "voteShare": 40.02,
+     "margin": 474,
+     "marginPct": 6.02,
+     "runnerUp": {
+      "name": "Ashis Rai",
+      "party": "IND"
+     },
+     "turnout": 69
+    }
+   ],
+   "sourceId": "eci-sikkim-2024"
+  },
+  {
+   "seat": "sikkim:27",
+   "member": "Delay Namgyal Barfungpa",
+   "listedAs": "Delay Namgyal Barfungpa",
+   "last": {
+    "year": 2024,
+    "party": "SKM",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-sikkim-2024",
+    "votes": 4440,
+    "voteShare": 57.44,
+    "margin": 2692,
+    "marginPct": 34.83,
+    "runnerUp": {
+     "name": "Pintso Chopel Lepcha",
+     "party": "SDF"
+    },
+    "turnout": 65.06
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "IND",
+     "position": 4,
+     "candidates": 6,
+     "sourceId": "eci-sikkim-2019",
+     "votes": 97,
+     "voteShare": 1.31,
+     "turnout": 63.76
+    }
+   ],
+   "sourceId": "eci-sikkim-2024"
+  },
+  {
+   "seat": "sikkim:28",
+   "member": "Kala Rai",
+   "listedAs": "Kala Rai",
+   "last": {
+    "year": 2024,
+    "party": "SKM",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-sikkim-2024",
+    "votes": 6323,
+    "voteShare": 50.54,
+    "margin": 2568,
+    "marginPct": 20.52,
+    "runnerUp": {
+     "name": "Dilli Ram Thapa",
+     "party": "BJP"
+    },
+    "turnout": 77.06
+   },
+   "sourceId": "eci-sikkim-2024"
+  },
+  {
+   "seat": "sikkim:29",
+   "member": "Thenlay Tshering Bhutia",
+   "listedAs": "Thenlay Tshering Bhutia",
+   "last": {
+    "year": 2024,
+    "party": "SKM",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-sikkim-2024",
+    "votes": 5882,
+    "voteShare": 54.18,
+    "margin": 1693,
+    "marginPct": 15.6,
+    "runnerUp": {
+     "name": "Gnawo Chopel Lepcha",
+     "party": "SDF"
+    },
+    "turnout": 82.19
+   },
+   "sourceId": "eci-sikkim-2024"
+  },
+  {
+   "seat": "sikkim:30",
+   "member": "Pintso Namgyal Lepcha",
+   "listedAs": "Pintso Namgyal Lepcha",
+   "last": {
+    "year": 2024,
+    "party": "SKM",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-sikkim-2024",
+    "votes": 6402,
+    "voteShare": 69.56,
+    "margin": 5007,
+    "marginPct": 54.41,
+    "runnerUp": {
+     "name": "Sonam Gyatso Lepcha",
+     "party": "SDF"
+    },
+    "turnout": 87.46
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "SDF",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-sikkim-2019",
+     "votes": 5613,
+     "voteShare": 66.17,
+     "margin": 3001,
+     "marginPct": 35.38,
+     "runnerUp": {
+      "name": "Chungkipu Lepcha",
+      "party": "SKM"
+     },
+     "turnout": 88.41
+    }
+   ],
+   "sourceId": "eci-sikkim-2024"
+  },
+  {
+   "seat": "sikkim:31",
+   "member": "Samdup Lepcha",
+   "listedAs": "Samdup Lepcha",
+   "last": {
+    "year": 2024,
+    "party": "SKM",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-sikkim-2024",
+    "votes": 3929,
+    "voteShare": 55.37,
+    "margin": 851,
+    "marginPct": 11.99,
+    "runnerUp": {
+     "name": "Hishey Lachungpa",
+     "party": "SDF"
+    },
+    "turnout": 84.44
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "SKM",
+     "position": 1,
+     "candidates": 2,
+     "sourceId": "eci-sikkim-2019",
+     "votes": 3615,
+     "voteShare": 53.8,
+     "margin": 584,
+     "marginPct": 8.69,
+     "runnerUp": {
+      "name": "Tshering Wangdi Lepcha",
+      "party": "SDF"
+     },
+     "turnout": 85.41
+    }
+   ],
+   "sourceId": "eci-sikkim-2024"
+  },
+  {
+   "seat": "sikkim:32",
+   "member": "Sonam Lama",
+   "listedAs": "Sonam Lama",
+   "last": {
+    "year": 2024,
+    "party": "SKM",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-sikkim-2024",
+    "votes": 1919,
+    "voteShare": 60.01,
+    "margin": 865,
+    "marginPct": 27.05,
+    "runnerUp": {
+     "name": "Tseten Tashi Bhutia",
+     "party": "BJP"
+    },
+    "turnout": 78.5
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "SKM",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-sikkim-2019",
+     "votes": 1488,
+     "voteShare": 62.63,
+     "margin": 630,
+     "marginPct": 26.52,
+     "runnerUp": {
+      "name": "Tshering Lama",
+      "party": "SDF"
+     },
+     "turnout": 72.15
+    }
+   ],
+   "sourceId": "eci-sikkim-2024"
+  }
+ ],
+ "unmatched": []
+}

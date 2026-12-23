@@ -1,0 +1,2686 @@
+{
+ "id": "elections-jharkhand-assembly-6",
+ "house": "Jharkhand Legislative Assembly",
+ "state": "jharkhand",
+ "asOf": "2026-12-23",
+ "generalElections": [
+  2024,
+  2019
+ ],
+ "byElectionsSince": "2022-01",
+ "note": "The Commission compiles these reports from the index cards filled in for each seat, and says the returning officers' statutory forms are final.",
+ "sources": [
+  {
+   "id": "eci-by-jharkhand-31-2024-06",
+   "title": "Gandey (assembly), by-election of May 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/30",
+   "retrievedAt": "2026-12-23",
+   "sha256": "2e09df0702ee67555de78fa8deeb67de06d9ba732d0c88af5050e182e419a7bb"
+  },
+  {
+   "id": "eci-by-jharkhand-45-2025-11",
+   "title": "Ghatsila (assembly), by-election of November 2025: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2025/14",
+   "retrievedAt": "2026-12-23",
+   "sha256": "3c86e55f54d0608ae1cfe44b31edb2fda4f75ed9911dea3c16827c4bef8127b2"
+  },
+  {
+   "id": "eci-by-jharkhand-66-2022-06",
+   "title": "Mandar (assembly), by-election of June 2022: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2022/doc/14395",
+   "retrievedAt": "2026-12-23",
+   "sha256": "b135fdf401f9d7bc6cb9646b53d9f12fa65edbfe81a4c6c3c138aaaa9f337ac4"
+  },
+  {
+   "id": "eci-jharkhand-2019",
+   "title": "Jharkhand Legislative Assembly, general election 2019: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2019/doc/11813",
+   "retrievedAt": "2026-12-23",
+   "sha256": "db98748c858bdc28059ad66d419d2803f47e559a9ef46f7f7446fd0e632c5ae4"
+  },
+  {
+   "id": "eci-jharkhand-2024",
+   "title": "Jharkhand Legislative Assembly, general election 2024: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2024/9",
+   "retrievedAt": "2026-12-23",
+   "sha256": "cd9beddb815d816a83dc9ee8ac630654ef2563a18104b6ef3980d3b1e891f7bc"
+  }
+ ],
+ "seats": [
+  {
+   "seat": "jharkhand:1",
+   "member": "Mohd. Tajuddin",
+   "listedAs": "Md. Tajuddin",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 140176,
+    "voteShare": 53.67,
+    "margin": 43432,
+    "marginPct": 16.63,
+    "runnerUp": {
+     "name": "Anant Kumar Ojha",
+     "party": "BJP"
+    },
+    "turnout": 73.29
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "AJSU",
+     "position": 2,
+     "candidates": 23,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 76532,
+     "voteShare": 36.38,
+     "turnout": 69.7
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:2",
+   "member": "Dhananjay Soren",
+   "listedAs": "Dhananjay Soren",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 97317,
+    "voteShare": 50.79,
+    "margin": 19273,
+    "marginPct": 10.06,
+    "runnerUp": {
+     "name": "Lobin Hembram",
+     "party": "BJP"
+    },
+    "turnout": 67.28
+   },
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:3",
+   "member": "Hemant Soren",
+   "listedAs": "Hemant Soren",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 95612,
+    "voteShare": 58.95,
+    "margin": 39791,
+    "marginPct": 24.53,
+    "runnerUp": {
+     "name": "Gamliyel Hembrom",
+     "party": "BJP"
+    },
+    "turnout": 71.78
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "JMM",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 73725,
+     "voteShare": 53.49,
+     "margin": 25740,
+     "marginPct": 18.68,
+     "runnerUp": {
+      "name": "Simon Malto",
+      "party": "BJP"
+     },
+     "turnout": 70.51
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:4",
+   "member": "Hemlal Murmu",
+   "listedAs": "Hemlal Murmu",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 88469,
+    "voteShare": 53.97,
+    "margin": 26749,
+    "marginPct": 16.32,
+    "runnerUp": {
+     "name": "Babudhan Murmu",
+     "party": "BJP"
+    },
+    "turnout": 75.23
+   },
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:5",
+   "member": "Nisat Alam",
+   "listedAs": "Nisat Alam",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 16,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 155827,
+    "voteShare": 52.27,
+    "margin": 86029,
+    "marginPct": 28.86,
+    "runnerUp": {
+     "name": "Azhar Islam",
+     "party": "AJSU"
+    },
+    "turnout": 76.38
+   },
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:6",
+   "member": "Prof. Stephen Marandi",
+   "listedAs": "Stephen Marandi",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 114924,
+    "voteShare": 59.63,
+    "margin": 61175,
+    "marginPct": 31.74,
+    "runnerUp": {
+     "name": "Navneet Anthony Hembrom",
+     "party": "BJP"
+    },
+    "turnout": 80.26
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "JMM",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 89197,
+     "voteShare": 53.94,
+     "margin": 34106,
+     "marginPct": 20.62,
+     "runnerUp": {
+      "name": "Mistry Soren",
+      "party": "BJP"
+     },
+     "turnout": 76.37
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:7",
+   "member": "Alok Kumar Soren",
+   "listedAs": "Alok Kumar Soren",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 102199,
+    "voteShare": 58.63,
+    "margin": 41174,
+    "marginPct": 23.62,
+    "runnerUp": {
+     "name": "Paritosh Soren",
+     "party": "BJP"
+    },
+    "turnout": 75.5
+   },
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:8",
+   "member": "Rabindra Nath Mahato",
+   "listedAs": "Rabindra Nath Mahato",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 92702,
+    "voteShare": 47.09,
+    "margin": 10483,
+    "marginPct": 5.32,
+    "runnerUp": {
+     "name": "Madhav Chandra Mahato",
+     "party": "BJP"
+    },
+    "turnout": 81.11
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "JMM",
+     "position": 1,
+     "candidates": 16,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 61356,
+     "voteShare": 34.97,
+     "margin": 3520,
+     "marginPct": 2.01,
+     "runnerUp": {
+      "name": "Satyanand Jha",
+      "party": "BJP"
+     },
+     "turnout": 78.62
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:9",
+   "member": "Dr. Irfan Ansari",
+   "listedAs": "Irfan Ansari",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 133266,
+    "voteShare": 54.62,
+    "margin": 43676,
+    "marginPct": 17.9,
+    "runnerUp": {
+     "name": "Sita Murmu",
+     "party": "BJP"
+    },
+    "turnout": 75.87
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 112829,
+     "voteShare": 53.11,
+     "margin": 38741,
+     "marginPct": 18.24,
+     "runnerUp": {
+      "name": "Birendra Mandal",
+      "party": "BJP"
+     },
+     "turnout": 76.64
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:10",
+   "member": "Basant Soren",
+   "listedAs": "Basant Soren",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 95685,
+    "voteShare": 51.33,
+    "margin": 14588,
+    "marginPct": 7.83,
+    "runnerUp": {
+     "name": "Sunil Soren",
+     "party": "BJP"
+    },
+    "turnout": 71.68
+   },
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:11",
+   "member": "Dr. Lois Marandi",
+   "listedAs": "Lois Marandi",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 76424,
+    "voteShare": 46.89,
+    "margin": 5738,
+    "marginPct": 3.52,
+    "runnerUp": {
+     "name": "Suresh Murmu",
+     "party": "BJP"
+    },
+    "turnout": 72.34
+   },
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:12",
+   "member": "Devendra Kunwar",
+   "listedAs": "Devendra Kunwar",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 94892,
+    "voteShare": 48.73,
+    "margin": 17546,
+    "marginPct": 9.01,
+    "runnerUp": {
+     "name": "Badal",
+     "party": "INC"
+    },
+    "turnout": 71.64
+   },
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:13",
+   "member": "Hafizul Hasan",
+   "listedAs": "Hafizul Hassan",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 143953,
+    "voteShare": 50.97,
+    "margin": 20027,
+    "marginPct": 7.09,
+    "runnerUp": {
+     "name": "Ganga Narayan Singh",
+     "party": "BJP"
+    },
+    "turnout": 76.59
+   },
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:14",
+   "member": "Uday Shankar Singh",
+   "listedAs": "Uday Shankar Singh",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 135219,
+    "voteShare": 54.32,
+    "margin": 37429,
+    "marginPct": 15.03,
+    "runnerUp": {
+     "name": "Randhir Kumar Singh",
+     "party": "BJP"
+    },
+    "turnout": 78.56
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "JVM(P)",
+     "position": 2,
+     "candidates": 21,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 62175,
+     "voteShare": 29.07,
+     "turnout": 78.01
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:15",
+   "member": "Suresh Paswan",
+   "listedAs": "Suresh Paswan",
+   "last": {
+    "year": 2024,
+    "party": "RJD",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 156079,
+    "voteShare": 53.53,
+    "margin": 39721,
+    "marginPct": 13.62,
+    "runnerUp": {
+     "name": "Narayan Das",
+     "party": "BJP"
+    },
+    "turnout": 66.51
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "RJD",
+     "position": 2,
+     "candidates": 12,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 92867,
+     "voteShare": 39.88,
+     "turnout": 63.86
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:16",
+   "member": "Pradeep Yadav",
+   "listedAs": "Pradeep Yadav",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 117842,
+    "voteShare": 52.9,
+    "margin": 34130,
+    "marginPct": 15.32,
+    "runnerUp": {
+     "name": "Devendranath Singh",
+     "party": "BJP"
+    },
+    "turnout": 70.19
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "JVM(P)",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 77358,
+     "voteShare": 41,
+     "margin": 13597,
+     "marginPct": 7.21,
+     "runnerUp": {
+      "name": "Gajadhar Singh",
+      "party": "BJP"
+     },
+     "turnout": 68.69
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:17",
+   "member": "Sanjay Prasad Yadav",
+   "listedAs": "Sanjay Prasad Yadav",
+   "last": {
+    "year": 2024,
+    "party": "RJD",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 109487,
+    "voteShare": 49.56,
+    "margin": 21471,
+    "marginPct": 9.72,
+    "runnerUp": {
+     "name": "Amit Kumar Mandal",
+     "party": "BJP"
+    },
+    "turnout": 70.14
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "RJD",
+     "position": 2,
+     "candidates": 14,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 83066,
+     "voteShare": 43.38,
+     "turnout": 66.36
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:18",
+   "member": "Deepika Pandey Singh",
+   "listedAs": "Deepika Pandey Singh",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 114069,
+    "voteShare": 51.03,
+    "margin": 18645,
+    "marginPct": 8.34,
+    "runnerUp": {
+     "name": "Ashok Kumar",
+     "party": "BJP"
+    },
+    "turnout": 66.83
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 1,
+     "candidates": 17,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 89224,
+     "voteShare": 45.49,
+     "margin": 12499,
+     "marginPct": 6.37,
+     "runnerUp": {
+      "name": "Ashok Kumar",
+      "party": "BJP"
+     },
+     "turnout": 65.9
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:19",
+   "member": "Dr. Neera Yadav",
+   "listedAs": "Dr. Neera Yadav",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 86734,
+    "voteShare": 33.69,
+    "margin": 5815,
+    "marginPct": 2.26,
+    "runnerUp": {
+     "name": "Subhash Prasad Yadav",
+     "party": "RJD"
+    },
+    "turnout": 63.45
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 17,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 63675,
+     "voteShare": 31.35,
+     "margin": 1797,
+     "marginPct": 0.88,
+     "runnerUp": {
+      "name": "Amitabh Kumar",
+      "party": "RJD"
+     },
+     "turnout": 59.71
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:20",
+   "member": "Amit Kumar Yadav",
+   "listedAs": "Amit Kumar Yadav",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 20,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 82221,
+    "voteShare": 32.77,
+    "margin": 3660,
+    "marginPct": 1.46,
+    "runnerUp": {
+     "name": "Janki Prasad Yadav",
+     "party": "JMM"
+    },
+    "turnout": 64.42
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "IND",
+     "position": 1,
+     "candidates": 20,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 72572,
+     "voteShare": 34.29,
+     "margin": 24812,
+     "marginPct": 11.72,
+     "runnerUp": {
+      "name": "Janki Prasad Yadav",
+      "party": "BJP"
+     },
+     "turnout": 62.48
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:21",
+   "member": "Manoj Kumar Yadav",
+   "listedAs": "Manoj Kumar Yadav",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 113274,
+    "voteShare": 51.09,
+    "margin": 49291,
+    "marginPct": 22.23,
+    "runnerUp": {
+     "name": "Arun Sahu",
+     "party": "INC"
+    },
+    "turnout": 66.05
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 14,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 72987,
+     "voteShare": 40.48,
+     "turnout": 62.63
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:22",
+   "member": "Roshan Lal Choudhary",
+   "listedAs": "Roshan Lal Choudhary",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 26,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 124468,
+    "voteShare": 46.85,
+    "margin": 31393,
+    "marginPct": 11.82,
+    "runnerUp": {
+     "name": "Amba Prasad",
+     "party": "INC"
+    },
+    "turnout": 68.71
+   },
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:23",
+   "member": "Mamta Devi",
+   "listedAs": "Mamta Devi",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 89818,
+    "voteShare": 34.51,
+    "margin": 6790,
+    "marginPct": 2.61,
+    "runnerUp": {
+     "name": "Sunita Choudhary",
+     "party": "AJSU"
+    },
+    "turnout": 72.85
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 1,
+     "candidates": 25,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 99944,
+     "voteShare": 44.7,
+     "margin": 28718,
+     "marginPct": 12.84,
+     "runnerUp": {
+      "name": "Sunita Choudhary",
+      "party": "AJSU"
+     },
+     "turnout": 71.36
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:24",
+   "member": "Nirmal Mahato",
+   "listedAs": "Nirmal Mahto",
+   "last": {
+    "year": 2024,
+    "party": "AJSU",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 90871,
+    "voteShare": 31.85,
+    "margin": 231,
+    "marginPct": 0.08,
+    "runnerUp": {
+     "name": "Jai Prakash Bhai Patel",
+     "party": "INC"
+    },
+    "turnout": 66.07
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "AJSU",
+     "position": 2,
+     "candidates": 22,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 47793,
+     "voteShare": 20.01,
+     "turnout": 61.79
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:25",
+   "member": "Pradip Prasad",
+   "listedAs": "Pradip Prasad",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 23,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 139458,
+    "voteShare": 51.91,
+    "margin": 43477,
+    "marginPct": 16.18,
+    "runnerUp": {
+     "name": "Munna Singh",
+     "party": "INC"
+    },
+    "turnout": 60.91
+   },
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:26",
+   "member": "Kumar Ujjwal",
+   "listedAs": "Kumar Ujjwal",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 111906,
+    "voteShare": 44.47,
+    "margin": 4001,
+    "marginPct": 1.59,
+    "runnerUp": {
+     "name": "Manoj Kumar Chandra",
+     "party": "JMM"
+    },
+    "turnout": 66.56
+   },
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:27",
+   "member": "Janardan Paswan",
+   "listedAs": "Janardhan Paswan",
+   "last": {
+    "year": 2024,
+    "party": "LJSP(RV)",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 109019,
+    "voteShare": 40.58,
+    "margin": 18401,
+    "marginPct": 6.85,
+    "runnerUp": {
+     "name": "Rashmi Prakash",
+     "party": "RJD"
+    },
+    "turnout": 62.72
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 9,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 77655,
+     "voteShare": 35.44,
+     "turnout": 58.75
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:28",
+   "member": "Babulal Marandi",
+   "listedAs": "Babu Lal Marandi",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 24,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 106296,
+    "voteShare": 45.35,
+    "margin": 35438,
+    "marginPct": 15.12,
+    "runnerUp": {
+     "name": "Nizam Uddin Ansari",
+     "party": "JMM"
+    },
+    "turnout": 63.13
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "JVM(P)",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 52352,
+     "voteShare": 27.58,
+     "margin": 17550,
+     "marginPct": 9.24,
+     "runnerUp": {
+      "name": "Lakshman Prasad Singh",
+      "party": "BJP"
+     },
+     "turnout": 61.69
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:29",
+   "member": "Nagendra Mahto",
+   "listedAs": "Nagendra Mahto",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 127501,
+    "voteShare": 50.22,
+    "margin": 32617,
+    "marginPct": 12.85,
+    "runnerUp": {
+     "name": "Vinod Kumar Singh",
+     "party": "CPI(ML)(L)"
+    },
+    "turnout": 65.49
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 12,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 83656,
+     "voteShare": 39.31,
+     "turnout": 66.44
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:30",
+   "member": "Manju Kumari",
+   "listedAs": "Manju Kumari",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 117532,
+    "voteShare": 53.4,
+    "margin": 32631,
+    "marginPct": 14.83,
+    "runnerUp": {
+     "name": "Kedar Hazra",
+     "party": "JMM"
+    },
+    "turnout": 61.18
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 2,
+     "candidates": 14,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 40293,
+     "voteShare": 23.21,
+     "turnout": 59.29
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:31",
+   "member": "Kalpana Murmu Soren",
+   "listedAs": "Kalpana Murmu Soren",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 119372,
+    "voteShare": 50.51,
+    "margin": 17142,
+    "marginPct": 7.25,
+    "runnerUp": {
+     "name": "Muniya Devi",
+     "party": "BJP"
+    },
+    "turnout": 73.81
+   },
+   "earlier": [
+    {
+     "year": 2024,
+     "byElection": true,
+     "date": "2024-06-04",
+     "party": "JMM",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-by-jharkhand-31-2024-06",
+     "votes": 109827,
+     "voteShare": 50.54,
+     "margin": 27149,
+     "marginPct": 12.49,
+     "runnerUp": {
+      "name": "Dilip Kumar Verma",
+      "party": "BJP"
+     },
+     "turnout": 69.31
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:33",
+   "member": "Jairam Kumar Mahato",
+   "listedAs": "Jairam Kumar Mahato",
+   "last": {
+    "year": 2024,
+    "party": "JLKM",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 94496,
+    "voteShare": 41.8,
+    "margin": 10945,
+    "marginPct": 4.84,
+    "runnerUp": {
+     "name": "Bebi Devi",
+     "party": "JMM"
+    },
+    "turnout": 71.43
+   },
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:34",
+   "member": "Yogendra Prasad",
+   "listedAs": "Yogendra Prasad",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 95170,
+    "voteShare": 42.19,
+    "margin": 36093,
+    "marginPct": 16,
+    "runnerUp": {
+     "name": "Puja Kumari",
+     "party": "JLKM"
+    },
+    "turnout": 71.84
+   },
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:35",
+   "member": "Kumar Jaymangal",
+   "listedAs": "Kumar Jaimangal (Anup Singh)",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 90246,
+    "voteShare": 40.34,
+    "margin": 29375,
+    "marginPct": 13.13,
+    "runnerUp": {
+     "name": "Jairam Kumar Mahato",
+     "party": "JLKM"
+    },
+    "turnout": 67.99
+   },
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:36",
+   "member": "Shwettaa Singh",
+   "listedAs": "Shwettaa Singh",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 133438,
+    "voteShare": 42.34,
+    "margin": 7207,
+    "marginPct": 2.29,
+    "runnerUp": {
+     "name": "Biranchi Narayan",
+     "party": "BJP"
+    },
+    "turnout": 53.79
+   },
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:37",
+   "member": "Umakant Rajak",
+   "listedAs": "Uma Kant Rajak",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 90027,
+    "voteShare": 42.56,
+    "margin": 33733,
+    "marginPct": 15.95,
+    "runnerUp": {
+     "name": "Arjun Rajwar",
+     "party": "JLKM"
+    },
+    "turnout": 75.17
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "AJSU",
+     "position": 2,
+     "candidates": 15,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 58528,
+     "voteShare": 32.86,
+     "turnout": 73.94
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:38",
+   "member": "Chandradev Mahto",
+   "listedAs": "Chandradeo Mahato",
+   "last": {
+    "year": 2024,
+    "party": "CPI(ML)(L)",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 105136,
+    "voteShare": 39.64,
+    "margin": 3448,
+    "marginPct": 1.3,
+    "runnerUp": {
+     "name": "Tara Devi",
+     "party": "BJP"
+    },
+    "turnout": 72.57
+   },
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:39",
+   "member": "Arup Chaterjee",
+   "listedAs": "Arup Chatterjee",
+   "last": {
+    "year": 2024,
+    "party": "CPI(ML)(L)",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 104855,
+    "voteShare": 43.74,
+    "margin": 1808,
+    "marginPct": 0.75,
+    "runnerUp": {
+     "name": "Aparna Sengupta",
+     "party": "BJP"
+    },
+    "turnout": 72.12
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "Marxist Co-Ordination",
+     "position": 2,
+     "candidates": 8,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 63624,
+     "voteShare": 30.14,
+     "turnout": 68.21
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:40",
+   "member": "Raj Sinha",
+   "listedAs": "Raj Sinha",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 136336,
+    "voteShare": 53.9,
+    "margin": 48741,
+    "marginPct": 19.27,
+    "runnerUp": {
+     "name": "Ajay Kumar Dubey",
+     "party": "INC"
+    },
+    "turnout": 53.98
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 22,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 120773,
+     "voteShare": 52.31,
+     "margin": 30629,
+     "marginPct": 13.27,
+     "runnerUp": {
+      "name": "Mannan Mallick",
+      "party": "INC"
+     },
+     "turnout": 53.3
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:41",
+   "member": "Ragini Singh",
+   "listedAs": "Ragini Singh",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 87892,
+    "voteShare": 51.47,
+    "margin": 14511,
+    "marginPct": 8.5,
+    "runnerUp": {
+     "name": "Purnima Niraj Singh",
+     "party": "INC"
+    },
+    "turnout": 56.26
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 17,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 67732,
+     "voteShare": 42.73,
+     "turnout": 52.32
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:42",
+   "member": "Mathura Prasad Mahto",
+   "listedAs": "Mathura Prasad Mahato",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 20,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 95527,
+    "voteShare": 41.29,
+    "margin": 25603,
+    "marginPct": 11.07,
+    "runnerUp": {
+     "name": "Vikash Kumar Mahato",
+     "party": "BJP"
+    },
+    "turnout": 72.34
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "JMM",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 72552,
+     "voteShare": 37.49,
+     "margin": 25659,
+     "marginPct": 13.26,
+     "runnerUp": {
+      "name": "Vikram Pandey",
+      "party": "BJP"
+     },
+     "turnout": 69
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:43",
+   "member": "Shatrudhan Mahto",
+   "listedAs": "Shatrughan Mahto",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 87529,
+    "voteShare": 43.85,
+    "margin": 18682,
+    "marginPct": 9.36,
+    "runnerUp": {
+     "name": "Jaleshwar Mahato",
+     "party": "INC"
+    },
+    "turnout": 67.45
+   },
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:44",
+   "member": "Samir Kumar Mohanty",
+   "listedAs": "Samir Kumar Mohanty",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 96870,
+    "voteShare": 50.65,
+    "margin": 18125,
+    "marginPct": 9.48,
+    "runnerUp": {
+     "name": "Dineshananda Goswami",
+     "party": "BJP"
+    },
+    "turnout": 79.64
+   },
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:45",
+   "member": "Somesh Chandra Soren",
+   "listedAs": "Somesh Chandra Soren",
+   "last": {
+    "year": 2025,
+    "byElection": true,
+    "date": "2025-11-14",
+    "party": "JMM",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-by-jharkhand-45-2025-11",
+    "votes": 104936,
+    "voteShare": 54.78,
+    "margin": 38601,
+    "marginPct": 20.15,
+    "runnerUp": {
+     "name": "Babu Lal Soren",
+     "party": "BJP"
+    },
+    "turnout": 74.63
+   },
+   "sourceId": "eci-by-jharkhand-45-2025-11"
+  },
+  {
+   "seat": "jharkhand:46",
+   "member": "Sanjiv Sardar",
+   "listedAs": "Sanjib Sardar",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 16,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 120322,
+    "voteShare": 51.97,
+    "margin": 27902,
+    "marginPct": 12.05,
+    "runnerUp": {
+     "name": "Meera Munda",
+     "party": "BJP"
+    },
+    "turnout": 74.2
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "JMM",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 110753,
+     "voteShare": 55.61,
+     "margin": 43110,
+     "marginPct": 21.65,
+     "runnerUp": {
+      "name": "Menka Sardar",
+      "party": "BJP"
+     },
+     "turnout": 69.12
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:47",
+   "member": "Mangal Kalindi",
+   "listedAs": "Mangal Kalindi",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 121290,
+    "voteShare": 48.26,
+    "margin": 43445,
+    "marginPct": 17.28,
+    "runnerUp": {
+     "name": "Ram Chandra Sahis",
+     "party": "AJSU"
+    },
+    "turnout": 71.04
+   },
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:48",
+   "member": "Purnima Sahu",
+   "listedAs": "Purnima Sahu",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 24,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 107191,
+    "voteShare": 54.39,
+    "margin": 42871,
+    "marginPct": 21.75,
+    "runnerUp": {
+     "name": "Ajoy Kumar",
+     "party": "INC"
+    },
+    "turnout": 58.51
+   },
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:49",
+   "member": "Saryu Roy",
+   "listedAs": "Saryu Roy",
+   "last": {
+    "year": 2024,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 28,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 103631,
+    "voteShare": 46.74,
+    "margin": 7863,
+    "marginPct": 3.55,
+    "runnerUp": {
+     "name": "Banna Gupta",
+     "party": "INC"
+    },
+    "turnout": 57.26
+   },
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:50",
+   "member": "Sabita Mahato",
+   "listedAs": "Sabita Mahato",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 23,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 77552,
+    "voteShare": 33.9,
+    "margin": 26523,
+    "marginPct": 11.59,
+    "runnerUp": {
+     "name": "Hare Lal Mahato",
+     "party": "AJSU"
+    },
+    "turnout": 79.02
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "JMM",
+     "position": 1,
+     "candidates": 31,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 57546,
+     "voteShare": 29.25,
+     "margin": 18710,
+     "marginPct": 9.51,
+     "runnerUp": {
+      "name": "Hare Lal Mahato",
+      "party": "AJSU"
+     },
+     "turnout": 75.63
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:51",
+   "member": "Champai Soren",
+   "listedAs": "Champai Soren",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 119379,
+    "voteShare": 44.27,
+    "margin": 20447,
+    "marginPct": 7.58,
+    "runnerUp": {
+     "name": "Ganesh Mahali",
+     "party": "JMM"
+    },
+    "turnout": 72.88
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "JMM",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 111554,
+     "voteShare": 48.58,
+     "margin": 15667,
+     "marginPct": 6.82,
+     "runnerUp": {
+      "name": "Ganesh Mahali",
+      "party": "BJP"
+     },
+     "turnout": 68.1
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:52",
+   "member": "Deepak Birua",
+   "listedAs": "Deepak Birua",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 107430,
+    "voteShare": 64.88,
+    "margin": 64871,
+    "marginPct": 39.18,
+    "runnerUp": {
+     "name": "Geeta Balmuchu",
+     "party": "BJP"
+    },
+    "turnout": 70.68
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "JMM",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 69485,
+     "voteShare": 50.37,
+     "margin": 26159,
+     "marginPct": 18.96,
+     "runnerUp": {
+      "name": "J. B. Tubid",
+      "party": "BJP"
+     },
+     "turnout": 66.49
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:53",
+   "member": "Niral Purty",
+   "listedAs": "Niral Purty",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 94163,
+    "voteShare": 60.96,
+    "margin": 59603,
+    "marginPct": 38.59,
+    "runnerUp": {
+     "name": "Barkuwar Gagrai",
+     "party": "BJP"
+    },
+    "turnout": 71.18
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "JMM",
+     "position": 1,
+     "candidates": 16,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 67750,
+     "voteShare": 51.58,
+     "margin": 47192,
+     "marginPct": 35.93,
+     "runnerUp": {
+      "name": "Bhupendra Pingua",
+      "party": "BJP"
+     },
+     "turnout": 68.08
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:54",
+   "member": "Sona Ram Sinku",
+   "listedAs": "Sona Ram Sinku",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 57065,
+    "voteShare": 40.89,
+    "margin": 7383,
+    "marginPct": 5.29,
+    "runnerUp": {
+     "name": "Geeta Kora",
+     "party": "BJP"
+    },
+    "turnout": 70.24
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 32499,
+     "voteShare": 28.62,
+     "margin": 11606,
+     "marginPct": 10.22,
+     "runnerUp": {
+      "name": "Mangal Singh Bobonga",
+      "party": "JVM(P)"
+     },
+     "turnout": 65.12
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:55",
+   "member": "Jagat Majhi",
+   "listedAs": "Jagat Majhi",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 73034,
+    "voteShare": 51.53,
+    "margin": 31956,
+    "marginPct": 22.55,
+    "runnerUp": {
+     "name": "Dinesh Chandra Boipai",
+     "party": "AJSU"
+    },
+    "turnout": 63.96
+   },
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:56",
+   "member": "Sukhram Oraon",
+   "listedAs": "Sukhram Oraon",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 58639,
+    "voteShare": 40.64,
+    "margin": 9310,
+    "marginPct": 6.45,
+    "runnerUp": {
+     "name": "Shashibhushan Samad",
+     "party": "BJP"
+    },
+    "turnout": 69.07
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "JMM",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 43832,
+     "voteShare": 36.77,
+     "margin": 12234,
+     "marginPct": 10.26,
+     "runnerUp": {
+      "name": "Laxman Giluwa",
+      "party": "BJP"
+     },
+     "turnout": 65.58
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:57",
+   "member": "Dashrath Gagrai",
+   "listedAs": "Dashrath Gagrai",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 85772,
+    "voteShare": 47.24,
+    "margin": 32615,
+    "marginPct": 17.96,
+    "runnerUp": {
+     "name": "Sonaram Bodra",
+     "party": "BJP"
+    },
+    "turnout": 79.73
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "JMM",
+     "position": 1,
+     "candidates": 16,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 73341,
+     "voteShare": 48.15,
+     "margin": 22795,
+     "marginPct": 14.97,
+     "runnerUp": {
+      "name": "Jawahar Lal Banra",
+      "party": "BJP"
+     },
+     "turnout": 72.87
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:58",
+   "member": "Vikas Kumar Munda",
+   "listedAs": "Vikas Kumar Munda",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 65655,
+    "voteShare": 40.28,
+    "margin": 24246,
+    "marginPct": 14.87,
+    "runnerUp": {
+     "name": "Gopal Krishna Patar",
+     "party": "JD(U)"
+    },
+    "turnout": 74.45
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "JMM",
+     "position": 1,
+     "candidates": 17,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 55491,
+     "voteShare": 39.22,
+     "margin": 30971,
+     "marginPct": 21.89,
+     "runnerUp": {
+      "name": "Ram Durlav Singh Munda",
+      "party": "AJSU"
+     },
+     "turnout": 68.48
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:59",
+   "member": "Sudeep Gudiya",
+   "listedAs": "Sudeep Gudhiya",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 80887,
+    "voteShare": 59.76,
+    "margin": 40647,
+    "marginPct": 30.03,
+    "runnerUp": {
+     "name": "Koche Munda",
+     "party": "BJP"
+    },
+    "turnout": 67.68
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "JMM",
+     "position": 2,
+     "candidates": 8,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 33852,
+     "voteShare": 28.94,
+     "turnout": 64.37
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:60",
+   "member": "Ram Surya Munda",
+   "listedAs": "Ram Surya Munda",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 91721,
+    "voteShare": 57.38,
+    "margin": 42053,
+    "marginPct": 26.31,
+    "runnerUp": {
+     "name": "Nilkanth Singh Munda",
+     "party": "BJP"
+    },
+    "turnout": 70.46
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "Jharkhand Party",
+     "position": 8,
+     "candidates": 11,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 1385,
+     "voteShare": 1.05,
+     "turnout": 62.72
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:61",
+   "member": "Amit Kumar",
+   "listedAs": "Amit Kumar",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 73169,
+    "voteShare": 41.91,
+    "margin": 23867,
+    "marginPct": 13.67,
+    "runnerUp": {
+     "name": "Sudesh Kumar Mahto",
+     "party": "AJSU"
+    },
+    "turnout": 77.55
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "IND",
+     "position": 4,
+     "candidates": 15,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 2018,
+     "voteShare": 1.27,
+     "turnout": 77.06
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:62",
+   "member": "Rajesh Kachhap",
+   "listedAs": "Rajesh Kachhap",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 20,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 124049,
+    "voteShare": 47.11,
+    "margin": 29065,
+    "marginPct": 11.04,
+    "runnerUp": {
+     "name": "Ram Kumar Pahan",
+     "party": "BJP"
+    },
+    "turnout": 69.94
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 83829,
+     "voteShare": 38.94,
+     "margin": 5469,
+     "marginPct": 2.54,
+     "runnerUp": {
+      "name": "Ram Kumar Pahan",
+      "party": "BJP"
+     },
+     "turnout": 64.03
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:63",
+   "member": "Chandrashwar Prasad Singh",
+   "listedAs": "Chandreshwar Prasad Singh",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 107290,
+    "voteShare": 53.91,
+    "margin": 21949,
+    "marginPct": 11.03,
+    "runnerUp": {
+     "name": "Mahua Maji",
+     "party": "JMM"
+    },
+    "turnout": 52.46
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 79646,
+     "voteShare": 46.77,
+     "margin": 5904,
+     "marginPct": 3.47,
+     "runnerUp": {
+      "name": "Mahua Maji",
+      "party": "JMM"
+     },
+     "turnout": 49.06
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:64",
+   "member": "Navin Jaiswal",
+   "listedAs": "Navin Jaiswal",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 27,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 152949,
+    "voteShare": 49.16,
+    "margin": 14623,
+    "marginPct": 4.7,
+    "runnerUp": {
+     "name": "Ajay Nath Shahdeo",
+     "party": "INC"
+    },
+    "turnout": 58.94
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 22,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 115431,
+     "voteShare": 45.84,
+     "margin": 16264,
+     "marginPct": 6.46,
+     "runnerUp": {
+      "name": "Ajay Nath Shahdeo",
+      "party": "INC"
+     },
+     "turnout": 56.19
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:65",
+   "member": "Suresh Kumar Baitha",
+   "listedAs": "Suresh Kumar Baitha",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 133499,
+    "voteShare": 43.47,
+    "margin": 968,
+    "marginPct": 0.32,
+    "runnerUp": {
+     "name": "Dr. Jitu Charan Ram",
+     "party": "BJP"
+    },
+    "turnout": 63.6
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 2,
+     "candidates": 12,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 89435,
+     "voteShare": 35.17,
+     "turnout": 61.26
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:66",
+   "member": "Shilpi Neha Tirkey",
+   "listedAs": "Shilpi Neha Tirkey",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 135936,
+    "voteShare": 49.01,
+    "margin": 22803,
+    "marginPct": 8.22,
+    "runnerUp": {
+     "name": "Sunny Toppo",
+     "party": "BJP"
+    },
+    "turnout": 72.62
+   },
+   "earlier": [
+    {
+     "year": 2022,
+     "byElection": true,
+     "date": "2022-06-26",
+     "party": "INC",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-by-jharkhand-66-2022-06",
+     "votes": 95486,
+     "voteShare": 43.89,
+     "margin": 23690,
+     "marginPct": 10.89,
+     "runnerUp": {
+      "name": "Gangotri Kujur",
+      "party": "BJP"
+     },
+     "turnout": 61.98
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:67",
+   "member": "Jiga Susaran Horo",
+   "listedAs": "Jiga Susaran Horo",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 106058,
+    "voteShare": 55.09,
+    "margin": 38989,
+    "marginPct": 20.25,
+    "runnerUp": {
+     "name": "Arun Kumar Oraon",
+     "party": "BJP"
+    },
+    "turnout": 72.6
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "JMM",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 93720,
+     "voteShare": 57.85,
+     "margin": 38418,
+     "marginPct": 23.72,
+     "runnerUp": {
+      "name": "Dinesh Oraon",
+      "party": "BJP"
+     },
+     "turnout": 68.87
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:68",
+   "member": "Bhushan Tirkey",
+   "listedAs": "Bhushan Tirkey",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 84974,
+    "voteShare": 51.54,
+    "margin": 26301,
+    "marginPct": 15.95,
+    "runnerUp": {
+     "name": "Sudarshan Bhagat",
+     "party": "BJP"
+    },
+    "turnout": 66.18
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "JMM",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 67416,
+     "voteShare": 47.95,
+     "margin": 7667,
+     "marginPct": 5.45,
+     "runnerUp": {
+      "name": "Mishir Kujur",
+      "party": "BJP"
+     },
+     "turnout": 63.6
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:69",
+   "member": "Chamara Linda",
+   "listedAs": "Chamra Linda",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 100336,
+    "voteShare": 49.64,
+    "margin": 32756,
+    "marginPct": 16.2,
+    "runnerUp": {
+     "name": "Samir Oraon",
+     "party": "BJP"
+    },
+    "turnout": 71.36
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "JMM",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 80864,
+     "voteShare": 49.19,
+     "margin": 17382,
+     "marginPct": 10.57,
+     "runnerUp": {
+      "name": "Ashok Oraon",
+      "party": "BJP"
+     },
+     "turnout": 69.81
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:70",
+   "member": "Bhushan Bara",
+   "listedAs": "Bhushan Bara",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 75392,
+    "voteShare": 44.13,
+    "margin": 9228,
+    "marginPct": 5.4,
+    "runnerUp": {
+     "name": "Shradhanand Besra",
+     "party": "BJP"
+    },
+    "turnout": 69.96
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 60651,
+     "voteShare": 41.47,
+     "margin": 285,
+     "marginPct": 0.19,
+     "runnerUp": {
+      "name": "Shradhanand Besra",
+      "party": "BJP"
+     },
+     "turnout": 64.68
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:71",
+   "member": "Naman Bixal Kongari",
+   "listedAs": "Naman Bixal Kongari",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 75376,
+    "voteShare": 51.86,
+    "margin": 37031,
+    "marginPct": 25.48,
+    "runnerUp": {
+     "name": "Sujan Jojo",
+     "party": "BJP"
+    },
+    "turnout": 69.09
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 48574,
+     "voteShare": 38.17,
+     "margin": 12338,
+     "marginPct": 9.69,
+     "runnerUp": {
+      "name": "Sujan Jojo",
+      "party": "BJP"
+     },
+     "turnout": 64.71
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:72",
+   "member": "Rameshwar Oraon",
+   "listedAs": "Rameshwar Oraon",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 113507,
+    "voteShare": 53.06,
+    "margin": 34670,
+    "marginPct": 16.21,
+    "runnerUp": {
+     "name": "Neru Shanti Bhagat",
+     "party": "AJSU"
+    },
+    "turnout": 74.06
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 74380,
+     "voteShare": 42.67,
+     "margin": 30150,
+     "marginPct": 17.3,
+     "runnerUp": {
+      "name": "Sukhdeo Bhagat",
+      "party": "BJP"
+     },
+     "turnout": 70.99
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:73",
+   "member": "Ramchandra Singh",
+   "listedAs": "Ramchandra Singh",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 74946,
+    "voteShare": 42.5,
+    "margin": 16854,
+    "marginPct": 9.56,
+    "runnerUp": {
+     "name": "Harikrishna Singh",
+     "party": "BJP"
+    },
+    "turnout": 67.48
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 74000,
+     "voteShare": 49.27,
+     "margin": 16240,
+     "marginPct": 10.81,
+     "runnerUp": {
+      "name": "Raghupal Singh",
+      "party": "BJP"
+     },
+     "turnout": 63.09
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:74",
+   "member": "Prakash Ram",
+   "listedAs": "Prakash Ram",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 98062,
+    "voteShare": 44.74,
+    "margin": 434,
+    "marginPct": 0.2,
+    "runnerUp": {
+     "name": "Baidyanath Ram",
+     "party": "JMM"
+    },
+    "turnout": 71.03
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 11,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 60179,
+     "voteShare": 33.07,
+     "turnout": 67.44
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:75",
+   "member": "Dr. Kushwaha Shashi Bhushan Mehta",
+   "listedAs": "Kushwaha Shashi Bhushan Mehta",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 75991,
+    "voteShare": 35.19,
+    "margin": 9796,
+    "marginPct": 4.54,
+    "runnerUp": {
+     "name": "Devendra Kumar Singh",
+     "party": "IND"
+    },
+    "turnout": 66.06
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 93184,
+     "voteShare": 52.38,
+     "margin": 37190,
+     "marginPct": 20.9,
+     "runnerUp": {
+      "name": "Devendra Kumar Singh",
+      "party": "INC"
+     },
+     "turnout": 66.64
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:76",
+   "member": "Alok Kumar Chourasiya",
+   "listedAs": "Alok Kumar Chaurasiya",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 23,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 102175,
+    "voteShare": 38.43,
+    "margin": 890,
+    "marginPct": 0.33,
+    "runnerUp": {
+     "name": "Krishna Nand Tripathi",
+     "party": "INC"
+    },
+    "turnout": 65.86
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 103698,
+     "voteShare": 47.57,
+     "margin": 21517,
+     "marginPct": 9.87,
+     "runnerUp": {
+      "name": "Krishna Nand Tripathi",
+      "party": "INC"
+     },
+     "turnout": 62.86
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:77",
+   "member": "Naresh Prasad Singh",
+   "listedAs": "Naresh Prasad Singh",
+   "last": {
+    "year": 2024,
+    "party": "RJD",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 74338,
+    "voteShare": 32.34,
+    "margin": 14587,
+    "marginPct": 6.35,
+    "runnerUp": {
+     "name": "Ramchandra Chandravanshi",
+     "party": "BJP"
+    },
+    "turnout": 63.71
+   },
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:78",
+   "member": "Radha Krishan Kishor",
+   "listedAs": "Radha Krishana Kishore",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 71857,
+    "voteShare": 36.52,
+    "margin": 736,
+    "marginPct": 0.37,
+    "runnerUp": {
+     "name": "Pushpa Devi",
+     "party": "BJP"
+    },
+    "turnout": 61.39
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "AJSU",
+     "position": 3,
+     "candidates": 12,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 16018,
+     "voteShare": 9.84,
+     "turnout": 61.69
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:79",
+   "member": "Sanjay Kumar Singh Yadav",
+   "listedAs": "Sanjay Kumar Singh Yadav",
+   "last": {
+    "year": 2024,
+    "party": "RJD",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 81476,
+    "voteShare": 41.98,
+    "margin": 34364,
+    "marginPct": 17.71,
+    "runnerUp": {
+     "name": "Kamlesh Kumar Singh",
+     "party": "BJP"
+    },
+    "turnout": 59.86
+   },
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:80",
+   "member": "Satyendra Nath Tiwari",
+   "listedAs": "Satyendra Nath Tiwari",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 20,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 133109,
+    "voteShare": 45.4,
+    "margin": 16753,
+    "marginPct": 5.71,
+    "runnerUp": {
+     "name": "Mithilesh Kumar Thakur",
+     "party": "JMM"
+    },
+    "turnout": 69.76
+   },
+   "sourceId": "eci-jharkhand-2024"
+  },
+  {
+   "seat": "jharkhand:81",
+   "member": "Anant Pratap Deo",
+   "listedAs": "Anant Pratap Deo",
+   "last": {
+    "year": 2024,
+    "party": "JMM",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-jharkhand-2024",
+    "votes": 146265,
+    "voteShare": 48.49,
+    "margin": 21462,
+    "marginPct": 7.12,
+    "runnerUp": {
+     "name": "Bhanu Pratap Shahi",
+     "party": "BJP"
+    },
+    "turnout": 68.44
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "IND",
+     "position": 3,
+     "candidates": 28,
+     "sourceId": "eci-jharkhand-2019",
+     "votes": 53050,
+     "voteShare": 20.76,
+     "turnout": 67.53
+    }
+   ],
+   "sourceId": "eci-jharkhand-2024"
+  }
+ ],
+ "unmatched": []
+}

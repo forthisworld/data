@@ -9,12 +9,13 @@
  * stored or committed.
  *
  * Each seat is joined to its boundary in public/geo/in/pc.geojson (npm run geo:pc) by state and
- * name; the join fails loudly on any seat it cannot place, except seats whose boundaries were
- * redrawn after 2019 (Assam, Jammu & Kashmir), which are listed without a boundary.
+ * name; the join fails loudly on any seat it cannot place.
  */
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { partyName, partyShort } from './lib/party-names.mjs';
 import { renamedSlug } from './lib/state-names.mjs';
+import { sharedCities } from './lib/assembly-seats.mjs';
 
 const ROOT = resolve(import.meta.dirname, '..');
 const TERM = 18;
@@ -24,7 +25,6 @@ const today = new Date().toISOString().slice(0, 10);
 
 const STATE = { 'NCT of Delhi': 'delhi', 'Andaman and Nicobar Islands': 'andaman-and-nicobar' };
 const stateSlug = name => STATE[name] ?? renamedSlug(name) ?? name.toLowerCase().replace(/ /g, '-');
-const UNDRAWN = new Set(['assam', 'jammu-and-kashmir']);
 
 /** The Secretariat's spelling → the boundary file's spelling. */
 const ALIAS = {
@@ -37,6 +37,13 @@ const ALIAS = {
 };
 const norm = s => s.toLowerCase().replace(/[^a-z]/g, '');
 const clean = s => (s ?? '').replace(/\s+/g, ' ').trim();
+
+/** The party under the same names as in the assemblies' files. The Secretariat has its own ("SS", "NCPSP"). */
+function partyOf(m) {
+    const short = partyShort(clean(m.partyFname));
+    if (!short) throw new Error(`${clean(m.constName)}: unknown party "${clean(m.partyFname)}" (${clean(m.partySname)}). Add it to scripts/lib/party-names.mjs`);
+    return { party: partyName(short), partyShort: short };
+}
 
 const res = await fetch(API, { headers: { 'user-agent': 'data-ftw-fetch-lok-sabha', accept: 'application/json' } });
 if (!res.ok) throw new Error(`${API}: ${res.status}`);
@@ -57,6 +64,7 @@ for (const m of members) {
     seats.set(id, seat);
 }
 
+const cities = sharedCities();
 const out = [];
 const unplaced = [];
 for (const { state, name, rows } of seats.values()) {
@@ -65,20 +73,21 @@ for (const { state, name, rows } of seats.values()) {
     const key = geoKey.get(`${state}|${norm(ALIAS[name] ?? name)}`) ??
         // Ladakh, and Dadra & Nagar Haveli / Daman & Diu, sit in a different state in the 2019 file.
         geo.find(p => norm(p.name) === norm(ALIAS[name] ?? name) && (state === 'ladakh' || state.startsWith('dadra')))?.key;
-    if (!key && !UNDRAWN.has(state)) unplaced.push(`${name} (${state})`);
+    if (!key) unplaced.push(`${name} (${state})`);
     const s = sitting[0];
+    const city = cities.find(c => c.seats.includes(key));
     const gone = rows.find(r => r.status !== 'Sitting');
     out.push({
         id: key ?? `${state}:${norm(name)}`,
         state,
         name,
         drawn: !!key,
+        ...(city ? { sharedCity: city } : {}),
         status: s ? 'sitting' : 'vacant',
         ...(s ? {
             member: {
                 name: clean(s.mpFirstLastName),
-                party: clean(s.partyFname),
-                partyShort: clean(s.partySname) || undefined,
+                ...partyOf(s),
                 lokSabhaTerms: clean(s.lsExpr).split(',').map(Number).filter(Boolean),
             },
         } : {}),

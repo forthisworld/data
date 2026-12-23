@@ -1,0 +1,2643 @@
+{
+ "id": "elections-telangana-assembly-3",
+ "house": "Telangana Legislative Assembly",
+ "state": "telangana",
+ "asOf": "2026-12-23",
+ "generalElections": [
+  2023
+ ],
+ "byElectionsSince": "2022-01",
+ "note": "The Commission compiles these reports from the index cards filled in for each seat, and says the returning officers' statutory forms are final.",
+ "sources": [
+  {
+   "id": "eci-by-telangana-61-2025-11",
+   "title": "Jubilee Hills (assembly), by-election of November 2025: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2025/14",
+   "retrievedAt": "2026-12-23",
+   "sha256": "8219defe2228e1252baab801f67da482c1c27337efb75d29289e193eacc778d3"
+  },
+  {
+   "id": "eci-by-telangana-71-2024-06",
+   "title": "Secunderabad Cantt (assembly), by-election of May 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/30",
+   "retrievedAt": "2026-12-23",
+   "sha256": "c7cc74f06b8138214ff111d8d4bc83fd96459f6812ecfbb27b82b63bda18973a"
+  },
+  {
+   "id": "eci-telangana-2023",
+   "title": "Telangana Legislative Assembly, general election 2023: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2023/35",
+   "retrievedAt": "2026-12-23",
+   "sha256": "1780d1afbbddaa0657de619fc0babb88bb516f20f23f3f14ac5e0c8fb73557fe"
+  }
+ ],
+ "seats": [
+  {
+   "seat": "telangana:1",
+   "member": "Dr. Palvai Harish Babu",
+   "listedAs": "Dr.Palvai Harish Babu",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-telangana-2023",
+    "votes": 63702,
+    "voteShare": 34.09,
+    "margin": 3088,
+    "marginPct": 1.65,
+    "runnerUp": {
+     "name": "Koneru Konappa",
+     "party": "BRS"
+    },
+    "turnout": 82.27
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:2",
+   "member": "Vivek Venkat Swamy",
+   "listedAs": "Vivek Venkat Swamy",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-telangana-2023",
+    "votes": 87541,
+    "voteShare": 57.51,
+    "margin": 37515,
+    "marginPct": 24.64,
+    "runnerUp": {
+     "name": "Balka Suman",
+     "party": "BRS"
+    },
+    "turnout": 80.79
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:3",
+   "member": "Gaddam Vinod",
+   "listedAs": "Gaddam Vinod",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-telangana-2023",
+    "votes": 82217,
+    "voteShare": 57.96,
+    "margin": 36878,
+    "marginPct": 26,
+    "runnerUp": {
+     "name": "Durgam Chinnaiah",
+     "party": "BRS"
+    },
+    "turnout": 81.77
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:4",
+   "member": "Kokkirala Premsagar Rao",
+   "listedAs": "Kokkirala Premsagar Rao",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-telangana-2023",
+    "votes": 105945,
+    "voteShare": 55.03,
+    "margin": 66116,
+    "marginPct": 34.34,
+    "runnerUp": {
+     "name": "Raghunath Verabelli",
+     "party": "BJP"
+    },
+    "turnout": 69.97
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:5",
+   "member": "Kova Laxmi",
+   "listedAs": "Kova Laxmi",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-telangana-2023",
+    "votes": 83052,
+    "voteShare": 44.97,
+    "margin": 22810,
+    "marginPct": 12.35,
+    "runnerUp": {
+     "name": "Ajmera Shyam",
+     "party": "INC"
+    },
+    "turnout": 81.43
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:6",
+   "member": "Vedma Bhojju",
+   "listedAs": "Vedma. Bhojju",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-telangana-2023",
+    "votes": 58870,
+    "voteShare": 33.79,
+    "margin": 4702,
+    "marginPct": 2.7,
+    "runnerUp": {
+     "name": "Johnson Naik Bhukya",
+     "party": "BRS"
+    },
+    "turnout": 78.86
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:7",
+   "member": "Payal Shanker",
+   "listedAs": "Payal Shanker",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 25,
+    "sourceId": "eci-telangana-2023",
+    "votes": 67608,
+    "voteShare": 35.84,
+    "margin": 6692,
+    "marginPct": 3.55,
+    "runnerUp": {
+     "name": "Jogu Ramanna",
+     "party": "BRS"
+    },
+    "turnout": 78.42
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:8",
+   "member": "Anil Jadhav",
+   "listedAs": "Anil Jadhav",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-telangana-2023",
+    "votes": 76792,
+    "voteShare": 44.13,
+    "margin": 22800,
+    "marginPct": 13.1,
+    "runnerUp": {
+     "name": "Soyam Bapurao",
+     "party": "BJP"
+    },
+    "turnout": 83.42
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:9",
+   "member": "Alleti Maheshwar Reddy",
+   "listedAs": "Alleti Maheshwar Reddy",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-telangana-2023",
+    "votes": 106400,
+    "voteShare": 54.03,
+    "margin": 50703,
+    "marginPct": 25.75,
+    "runnerUp": {
+     "name": "Allola Indrakaran Reddy",
+     "party": "BRS"
+    },
+    "turnout": 77.67
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:10",
+   "member": "Ram Rao Pawar",
+   "listedAs": "Ram Rao Pawar",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-telangana-2023",
+    "votes": 98252,
+    "voteShare": 48.59,
+    "margin": 23999,
+    "marginPct": 11.87,
+    "runnerUp": {
+     "name": "Gaddigari Vittal Reddy",
+     "party": "BRS"
+    },
+    "turnout": 80.94
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:11",
+   "member": "Paidi Rakesh Reddy",
+   "listedAs": "Paidi Rakesh Reddy",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-telangana-2023",
+    "votes": 72658,
+    "voteShare": 44.9,
+    "margin": 29669,
+    "marginPct": 18.33,
+    "runnerUp": {
+     "name": "Prodduturi Vinay Kumar Reddy",
+     "party": "INC"
+    },
+    "turnout": 76.94
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:12",
+   "member": "P. Sudarshan Reddy",
+   "listedAs": "P. Sudarshan Reddy",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-telangana-2023",
+    "votes": 66963,
+    "voteShare": 38.95,
+    "margin": 3062,
+    "marginPct": 1.78,
+    "runnerUp": {
+     "name": "Mohammed Shakil Aamir",
+     "party": "BRS"
+    },
+    "turnout": 78.07
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:13",
+   "member": "Laxmi Kantha Rao Thota",
+   "listedAs": "Laxmi Kantha Rao Thota",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-telangana-2023",
+    "votes": 64489,
+    "voteShare": 39.19,
+    "margin": 1152,
+    "marginPct": 0.7,
+    "runnerUp": {
+     "name": "Hanmant Shinde",
+     "party": "BRS"
+    },
+    "turnout": 82.23
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:14",
+   "member": "Pocharam Srinivas Reddy",
+   "listedAs": "Srinivas Reddy Parige (Pocharam)",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-telangana-2023",
+    "votes": 76278,
+    "voteShare": 47.65,
+    "margin": 23464,
+    "marginPct": 14.66,
+    "runnerUp": {
+     "name": "Eanugu Ravinder Reddy",
+     "party": "INC"
+    },
+    "turnout": 81.93
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:15",
+   "member": "K. Madan Mohan Rao",
+   "listedAs": "Madan Mohan Rao. K",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-telangana-2023",
+    "votes": 86989,
+    "voteShare": 47.07,
+    "margin": 24001,
+    "marginPct": 12.99,
+    "runnerUp": {
+     "name": "Surendar Jajala",
+     "party": "BRS"
+    },
+    "turnout": 83.7
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:16",
+   "member": "Katipally Venkata Ramana Reddy",
+   "listedAs": "Katipally Venkata Ramana Reddy",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 39,
+    "sourceId": "eci-telangana-2023",
+    "votes": 66652,
+    "voteShare": 34.55,
+    "margin": 6741,
+    "marginPct": 3.49,
+    "runnerUp": {
+     "name": "Kalvakuntla Chandrashekar Rao",
+     "party": "BRS"
+    },
+    "turnout": 76.36
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:17",
+   "member": "Dhanpal Suryanarayana",
+   "listedAs": "Dhanpal Suryanarayana",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 21,
+    "sourceId": "eci-telangana-2023",
+    "votes": 75240,
+    "voteShare": 40.82,
+    "margin": 15387,
+    "marginPct": 8.35,
+    "runnerUp": {
+     "name": "Mohammed Ali Shabbir",
+     "party": "INC"
+    },
+    "turnout": 62.51
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:18",
+   "member": "Bhoopathi Reddy Rekulapally",
+   "listedAs": "Bhoopathi Reddy Rekulapally",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-telangana-2023",
+    "votes": 78378,
+    "voteShare": 40.19,
+    "margin": 21963,
+    "marginPct": 11.26,
+    "runnerUp": {
+     "name": "Goverdhan Bajireddy",
+     "party": "BRS"
+    },
+    "turnout": 76.96
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:19",
+   "member": "Prashanth Reddy Vemula",
+   "listedAs": "Prashanth Reddy Vemula",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-telangana-2023",
+    "votes": 70417,
+    "voteShare": 40.28,
+    "margin": 4533,
+    "marginPct": 2.59,
+    "runnerUp": {
+     "name": "Sunil Kumar Muthyala",
+     "party": "INC"
+    },
+    "turnout": 78.93
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:20",
+   "member": "Kalvakuntla Sanjay",
+   "listedAs": "Kalvakuntla Sanjay",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-telangana-2023",
+    "votes": 72115,
+    "voteShare": 39.28,
+    "margin": 10305,
+    "marginPct": 5.61,
+    "runnerUp": {
+     "name": "Arvind Dharmapuri",
+     "party": "BJP"
+    },
+    "turnout": 76.21
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:21",
+   "member": "Dr. M. Sanjay Kumar",
+   "listedAs": "Dr. Sanjay",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-telangana-2023",
+    "votes": 70243,
+    "voteShare": 39.83,
+    "margin": 15822,
+    "marginPct": 8.97,
+    "runnerUp": {
+     "name": "Jeevan Reddy. T",
+     "party": "INC"
+    },
+    "turnout": 76.18
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:22",
+   "member": "Adluri Laxman Kumar",
+   "listedAs": "Adluri Laxman Kumar",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-telangana-2023",
+    "votes": 91393,
+    "voteShare": 50.3,
+    "margin": 22039,
+    "marginPct": 12.13,
+    "runnerUp": {
+     "name": "Koppula Eshwar",
+     "party": "BRS"
+    },
+    "turnout": 80.04
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:23",
+   "member": "Makkan Singh Raj Thakur",
+   "listedAs": "Makkan Singh Raj Thakur",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 23,
+    "sourceId": "eci-telangana-2023",
+    "votes": 92227,
+    "voteShare": 60.28,
+    "margin": 56794,
+    "marginPct": 37.12,
+    "runnerUp": {
+     "name": "Korukanti Chander",
+     "party": "BRS"
+    },
+    "turnout": 69.15
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:24",
+   "member": "Duddilla Sridhar Babu",
+   "listedAs": "Duddilla Sridhar Babu",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 21,
+    "sourceId": "eci-telangana-2023",
+    "votes": 103822,
+    "voteShare": 52.82,
+    "margin": 31380,
+    "marginPct": 15.97,
+    "runnerUp": {
+     "name": "Putta Madhukar",
+     "party": "BRS"
+    },
+    "turnout": 83.07
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:25",
+   "member": "Chinthakunta Vijaya Ramana Rao",
+   "listedAs": "Chinthakunta Vijaya Ramana Rao",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-telangana-2023",
+    "votes": 118888,
+    "voteShare": 57.17,
+    "margin": 55108,
+    "marginPct": 26.5,
+    "runnerUp": {
+     "name": "Dasari Manohar Reddy",
+     "party": "BRS"
+    },
+    "turnout": 81.7
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:26",
+   "member": "Gangula Kamalakar",
+   "listedAs": "Gangula Kamalakar",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 27,
+    "sourceId": "eci-telangana-2023",
+    "votes": 92179,
+    "voteShare": 40.12,
+    "margin": 3163,
+    "marginPct": 1.38,
+    "runnerUp": {
+     "name": "Bandi Sanjay Kumar",
+     "party": "BJP"
+    },
+    "turnout": 64.7
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:27",
+   "member": "Medipally Sathyam",
+   "listedAs": "Medipally Sathyam",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-telangana-2023",
+    "votes": 90395,
+    "voteShare": 49.62,
+    "margin": 37439,
+    "marginPct": 20.55,
+    "runnerUp": {
+     "name": "Ravi Shankar Sunke",
+     "party": "BRS"
+    },
+    "turnout": 78.13
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:28",
+   "member": "Aadi Srinivas",
+   "listedAs": "Aadi Srinivas",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 16,
+    "sourceId": "eci-telangana-2023",
+    "votes": 71451,
+    "voteShare": 41.03,
+    "margin": 14581,
+    "marginPct": 8.37,
+    "runnerUp": {
+     "name": "Chalimeda Lakshmi Narasimha Rao",
+     "party": "BRS"
+    },
+    "turnout": 78.34
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:29",
+   "member": "Kalvakuntla Taraka Rama Rao",
+   "listedAs": "Kalvakuntla Taraka Rama Rao (K.T.R)",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 21,
+    "sourceId": "eci-telangana-2023",
+    "votes": 89244,
+    "voteShare": 47.28,
+    "margin": 29687,
+    "marginPct": 15.73,
+    "runnerUp": {
+     "name": "K.K. Mahender Reddy",
+     "party": "INC"
+    },
+    "turnout": 77.18
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:30",
+   "member": "Dr. Kavvampally Satyanarayana",
+   "listedAs": "Dr. Kavvampally Satyanarayana",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-telangana-2023",
+    "votes": 96773,
+    "voteShare": 52.08,
+    "margin": 32365,
+    "marginPct": 17.42,
+    "runnerUp": {
+     "name": "Erupula Balakishan Rasamayi",
+     "party": "BRS"
+    },
+    "turnout": 83.8
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:31",
+   "member": "Kaushik Reddy Padi",
+   "listedAs": "Kaushik Reddy Padi",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 22,
+    "sourceId": "eci-telangana-2023",
+    "votes": 80333,
+    "voteShare": 38.38,
+    "margin": 16873,
+    "marginPct": 8.06,
+    "runnerUp": {
+     "name": "Eatala Rajendar",
+     "party": "BJP"
+    },
+    "turnout": 83.81
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:32",
+   "member": "Ponnam Prabhakar",
+   "listedAs": "Ponnam Prabhakar",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 19,
+    "sourceId": "eci-telangana-2023",
+    "votes": 100955,
+    "voteShare": 48.84,
+    "margin": 19344,
+    "marginPct": 9.36,
+    "runnerUp": {
+     "name": "Satish Kumar Voditela",
+     "party": "BRS"
+    },
+    "turnout": 85.27
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:33",
+   "member": "Thanneeru Harish Rao",
+   "listedAs": "Thanneeru Harish Rao",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 21,
+    "sourceId": "eci-telangana-2023",
+    "votes": 105514,
+    "voteShare": 58.17,
+    "margin": 82308,
+    "marginPct": 45.37,
+    "runnerUp": {
+     "name": "Pujala Hari Krishna",
+     "party": "INC"
+    },
+    "turnout": 77.58
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:34",
+   "member": "Mynampally Rohith",
+   "listedAs": "Mynampally Rohith",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-telangana-2023",
+    "votes": 87126,
+    "voteShare": 46.63,
+    "margin": 10157,
+    "marginPct": 5.44,
+    "runnerUp": {
+     "name": "Padma Devender Reddy.M",
+     "party": "BRS"
+    },
+    "turnout": 86.18
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:35",
+   "member": "Patlolla Sanjeeva Reddy",
+   "listedAs": "Patlolla Sanjeeva Reddy",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-telangana-2023",
+    "votes": 91373,
+    "voteShare": 47.09,
+    "margin": 6547,
+    "marginPct": 3.37,
+    "runnerUp": {
+     "name": "Mahareddy Bhupal Reddy",
+     "party": "BRS"
+    },
+    "turnout": 83.91
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:36",
+   "member": "C. Damodar Rajanarsimha",
+   "listedAs": "C. Damodar Rajanarsimha",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-telangana-2023",
+    "votes": 114147,
+    "voteShare": 53.65,
+    "margin": 28193,
+    "marginPct": 13.25,
+    "runnerUp": {
+     "name": "Chanti Kranthi Kiran",
+     "party": "BRS"
+    },
+    "turnout": 85.34
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:37",
+   "member": "Vakiti Sunitha Laxma Reddy",
+   "listedAs": "Vakiti Sunitha Laxma Reddy",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-telangana-2023",
+    "votes": 88410,
+    "voteShare": 44.64,
+    "margin": 8855,
+    "marginPct": 4.47,
+    "runnerUp": {
+     "name": "Aavula Raji Reddy",
+     "party": "INC"
+    },
+    "turnout": 88.57
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:38",
+   "member": "Koninty Manik Rao",
+   "listedAs": "Koninty Manik Rao",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 22,
+    "sourceId": "eci-telangana-2023",
+    "votes": 97205,
+    "voteShare": 46.49,
+    "margin": 12790,
+    "marginPct": 6.12,
+    "runnerUp": {
+     "name": "A.Chandrasekhar",
+     "party": "INC"
+    },
+    "turnout": 77.19
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:39",
+   "member": "Chinta Prabhakar",
+   "listedAs": "Chinta Prabhakar",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 28,
+    "sourceId": "eci-telangana-2023",
+    "votes": 83112,
+    "voteShare": 44.32,
+    "margin": 8217,
+    "marginPct": 4.38,
+    "runnerUp": {
+     "name": "T. Jayaprakash Reddy",
+     "party": "INC"
+    },
+    "turnout": 76.43
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:40",
+   "member": "Gudem Mahipal Reddy",
+   "listedAs": "Gudem Mahipal Reddy",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 16,
+    "sourceId": "eci-telangana-2023",
+    "votes": 105387,
+    "voteShare": 38.06,
+    "margin": 7091,
+    "marginPct": 2.56,
+    "runnerUp": {
+     "name": "Kata Srinivas Goud",
+     "party": "INC"
+    },
+    "turnout": 69.69
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:41",
+   "member": "Kotta Prabhakar Reddy",
+   "listedAs": "Kotta Prabhakar Reddy",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-telangana-2023",
+    "votes": 97879,
+    "voteShare": 56.01,
+    "margin": 53513,
+    "marginPct": 30.62,
+    "runnerUp": {
+     "name": "Madhavaneni Raghunandan Rao",
+     "party": "BJP"
+    },
+    "turnout": 88.19
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:42",
+   "member": "Kalvakuntla Chandrashekar Rao",
+   "listedAs": "Kalvakuntla Chandrashekar Rao",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 44,
+    "sourceId": "eci-telangana-2023",
+    "votes": 111684,
+    "voteShare": 48.05,
+    "margin": 45031,
+    "marginPct": 19.38,
+    "runnerUp": {
+     "name": "Eatala Rajender",
+     "party": "BJP"
+    },
+    "turnout": 84.6
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:43",
+   "member": "Chamakura Malla Reddy",
+   "listedAs": "Chamakura Malla Reddy",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 22,
+    "sourceId": "eci-telangana-2023",
+    "votes": 186017,
+    "voteShare": 46.44,
+    "margin": 33419,
+    "marginPct": 8.34,
+    "runnerUp": {
+     "name": "Thotakura Vajresh Yadav (Jangaiah Yadav)",
+     "party": "INC"
+    },
+    "turnout": 62.78
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:44",
+   "member": "Marri Rajashekar Reddy",
+   "listedAs": "Marri Rajashekar Reddy",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 33,
+    "sourceId": "eci-telangana-2023",
+    "votes": 125049,
+    "voteShare": 47.12,
+    "margin": 49530,
+    "marginPct": 18.66,
+    "runnerUp": {
+     "name": "Mynampally Hanumanth Rao",
+     "party": "INC"
+    },
+    "turnout": 54.24
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:45",
+   "member": "K. P. Vivekanand",
+   "listedAs": "K.P. Vivekanand",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-telangana-2023",
+    "votes": 187999,
+    "voteShare": 46.8,
+    "margin": 85576,
+    "marginPct": 21.31,
+    "runnerUp": {
+     "name": "Kuna Srisailam Goud",
+     "party": "BJP"
+    },
+    "turnout": 57.44
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:46",
+   "member": "Madhavaram Krishna Rao",
+   "listedAs": "Madhavaram Krishna Rao",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 24,
+    "sourceId": "eci-telangana-2023",
+    "votes": 135635,
+    "voteShare": 54.08,
+    "margin": 70387,
+    "marginPct": 28.07,
+    "runnerUp": {
+     "name": "Bandi Ramesh",
+     "party": "INC"
+    },
+    "turnout": 54.06
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:47",
+   "member": "Bandari Lakshma Reddy",
+   "listedAs": "Bandari Lakshma Reddy",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 32,
+    "sourceId": "eci-telangana-2023",
+    "votes": 132929,
+    "voteShare": 48.33,
+    "margin": 49029,
+    "marginPct": 17.83,
+    "runnerUp": {
+     "name": "Parameshwar Reddy Mandumula",
+     "party": "INC"
+    },
+    "turnout": 51.94
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:48",
+   "member": "Malreddy Ranga Reddy",
+   "listedAs": "Malreddy Ranga Reddy",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 28,
+    "sourceId": "eci-telangana-2023",
+    "votes": 126506,
+    "voteShare": 50.92,
+    "margin": 36700,
+    "marginPct": 14.77,
+    "runnerUp": {
+     "name": "Manchireddy Kishan Reddy",
+     "party": "BRS"
+    },
+    "turnout": 75.83
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:49",
+   "member": "Devireddy Sudhir Reddy",
+   "listedAs": "Devireddy Sudhir Reddy",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 48,
+    "sourceId": "eci-telangana-2023",
+    "votes": 111380,
+    "voteShare": 37.74,
+    "margin": 22305,
+    "marginPct": 7.56,
+    "runnerUp": {
+     "name": "Sama Ranga Reddy",
+     "party": "BJP"
+    },
+    "turnout": 49.71
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:50",
+   "member": "Patlolla Sabitha Indra Reddy",
+   "listedAs": "Patlolla Sabitha Indra Reddy",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 27,
+    "sourceId": "eci-telangana-2023",
+    "votes": 125578,
+    "voteShare": 40.99,
+    "margin": 26187,
+    "marginPct": 8.55,
+    "runnerUp": {
+     "name": "Andela Sriramulu Yadav",
+     "party": "BJP"
+    },
+    "turnout": 56.04
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:51",
+   "member": "T. Prakash Goud",
+   "listedAs": "T. Prakash Goud",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 25,
+    "sourceId": "eci-telangana-2023",
+    "votes": 121734,
+    "voteShare": 37.09,
+    "margin": 32096,
+    "marginPct": 9.78,
+    "runnerUp": {
+     "name": "Thokala Srinivas Reddy",
+     "party": "BJP"
+    },
+    "turnout": 56.39
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:52",
+   "member": "Arekapudi Gandhi",
+   "listedAs": "Arekapudi Gandhi",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 31,
+    "sourceId": "eci-telangana-2023",
+    "votes": 157332,
+    "voteShare": 43.97,
+    "margin": 46552,
+    "marginPct": 13.01,
+    "runnerUp": {
+     "name": "Jagadeeswar Goud",
+     "party": "INC"
+    },
+    "turnout": 48.85
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:53",
+   "member": "Kale Yadaiah",
+   "listedAs": "Kale Yadaiah",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-telangana-2023",
+    "votes": 76218,
+    "voteShare": 38.73,
+    "margin": 268,
+    "marginPct": 0.14,
+    "runnerUp": {
+     "name": "Beem Bharath Pamena",
+     "party": "INC"
+    },
+    "turnout": 75.09
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:54",
+   "member": "Dr. T. Ram Mohan Reddy",
+   "listedAs": "Dr. T. Ram Mohan Reddy",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-telangana-2023",
+    "votes": 98570,
+    "voteShare": 48.93,
+    "margin": 24033,
+    "marginPct": 11.93,
+    "runnerUp": {
+     "name": "K. Mahesh Reddy",
+     "party": "BRS"
+    },
+    "turnout": 77.57
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:55",
+   "member": "Gaddam Prasad Kumar",
+   "listedAs": "Gaddam Prasad Kumar",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-telangana-2023",
+    "votes": 86885,
+    "voteShare": 49.85,
+    "margin": 12893,
+    "marginPct": 7.4,
+    "runnerUp": {
+     "name": "Dr. Anand Methuku",
+     "party": "BRS"
+    },
+    "turnout": 76.33
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:56",
+   "member": "B. Manohar Reddy",
+   "listedAs": "B. Manohar Reddy",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 21,
+    "sourceId": "eci-telangana-2023",
+    "votes": 84662,
+    "voteShare": 48.32,
+    "margin": 6583,
+    "marginPct": 3.76,
+    "runnerUp": {
+     "name": "Pilot Rohith Reddy",
+     "party": "BRS"
+    },
+    "turnout": 74.21
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:57",
+   "member": "Muta Gopal",
+   "listedAs": "Muta Gopal",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 31,
+    "sourceId": "eci-telangana-2023",
+    "votes": 75207,
+    "voteShare": 49.07,
+    "margin": 37797,
+    "marginPct": 24.66,
+    "runnerUp": {
+     "name": "Anjan Kumar Yadav",
+     "party": "INC"
+    },
+    "turnout": 50.78
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:58",
+   "member": "Ahmed Bin Abdullah Balala",
+   "listedAs": "Ahmed Bin Abdullah Balala",
+   "last": {
+    "year": 2023,
+    "party": "AIMIM",
+    "position": 1,
+    "candidates": 27,
+    "sourceId": "eci-telangana-2023",
+    "votes": 55805,
+    "voteShare": 42.27,
+    "margin": 26106,
+    "marginPct": 19.77,
+    "runnerUp": {
+     "name": "Shaik Akbar",
+     "party": "INC"
+    },
+    "turnout": 41.53
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:59",
+   "member": "Kaleru Venkatesh",
+   "listedAs": "Kaleru Venkatesh",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 20,
+    "sourceId": "eci-telangana-2023",
+    "votes": 74416,
+    "voteShare": 50.8,
+    "margin": 24537,
+    "marginPct": 16.75,
+    "runnerUp": {
+     "name": "Chenaboyanna Krishna Yadav",
+     "party": "BJP"
+    },
+    "turnout": 52.86
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:61",
+   "member": "Naveen Yadav",
+   "listedAs": "Naveen Yadav. V",
+   "last": {
+    "year": 2025,
+    "byElection": true,
+    "date": "2025-11-14",
+    "party": "INC",
+    "position": 1,
+    "candidates": 58,
+    "sourceId": "eci-by-telangana-61-2025-11",
+    "votes": 98988,
+    "voteShare": 50.83,
+    "margin": 24729,
+    "marginPct": 12.7,
+    "runnerUp": {
+     "name": "Maganti Sunitha Gopinath",
+     "party": "BRS"
+    },
+    "turnout": 48.52
+   },
+   "sourceId": "eci-by-telangana-61-2025-11"
+  },
+  {
+   "seat": "telangana:62",
+   "member": "Talasani Srinivas Yadav",
+   "listedAs": "Talasani Srinivas Yadav",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 16,
+    "sourceId": "eci-telangana-2023",
+    "votes": 72557,
+    "voteShare": 56.57,
+    "margin": 41827,
+    "marginPct": 32.61,
+    "runnerUp": {
+     "name": "Marri Shashidhar Reddy",
+     "party": "BJP"
+    },
+    "turnout": 51.5
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:63",
+   "member": "Mohammed Majid Hussain",
+   "listedAs": "Mohammed Majid Hussain",
+   "last": {
+    "year": 2023,
+    "party": "AIMIM",
+    "position": 1,
+    "candidates": 34,
+    "sourceId": "eci-telangana-2023",
+    "votes": 62185,
+    "voteShare": 40.83,
+    "margin": 2037,
+    "marginPct": 1.34,
+    "runnerUp": {
+     "name": "Feroz Khan",
+     "party": "INC"
+    },
+    "turnout": 45.76
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:64",
+   "member": "Kausar Mohiuddin",
+   "listedAs": "Kausar Mohiuddin",
+   "last": {
+    "year": 2023,
+    "party": "AIMIM",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-telangana-2023",
+    "votes": 83388,
+    "voteShare": 47.42,
+    "margin": 41986,
+    "marginPct": 23.88,
+    "runnerUp": {
+     "name": "Amar Singh",
+     "party": "BJP"
+    },
+    "turnout": 48.91
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:65",
+   "member": "T. Raja Singh",
+   "listedAs": "T. Raja Singh",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 21,
+    "sourceId": "eci-telangana-2023",
+    "votes": 80182,
+    "voteShare": 54.08,
+    "margin": 21457,
+    "marginPct": 14.47,
+    "runnerUp": {
+     "name": "Nandu Bilal",
+     "party": "BRS"
+    },
+    "turnout": 54.78
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:66",
+   "member": "Mir Zulfeqar Ali",
+   "listedAs": "Mir Zulfeqar Ali",
+   "last": {
+    "year": 2023,
+    "party": "AIMIM",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-telangana-2023",
+    "votes": 49103,
+    "voteShare": 50.05,
+    "margin": 22853,
+    "marginPct": 23.29,
+    "runnerUp": {
+     "name": "Megha Rani Agarwal",
+     "party": "BJP"
+    },
+    "turnout": 43.38
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:67",
+   "member": "Akbar Uddin Owaisi",
+   "listedAs": "Akbar Uddin Owaisi",
+   "last": {
+    "year": 2023,
+    "party": "AIMIM",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-telangana-2023",
+    "votes": 99776,
+    "voteShare": 64.89,
+    "margin": 81660,
+    "marginPct": 53.1,
+    "runnerUp": {
+     "name": "Sitharam Reddy Muppi",
+     "party": "BRS"
+    },
+    "turnout": 45.51
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:68",
+   "member": "Jaffar Hussain",
+   "listedAs": "Jaffar Hussain",
+   "last": {
+    "year": 2023,
+    "party": "AIMIM",
+    "position": 1,
+    "candidates": 27,
+    "sourceId": "eci-telangana-2023",
+    "votes": 46153,
+    "voteShare": 32.86,
+    "margin": 878,
+    "marginPct": 0.63,
+    "runnerUp": {
+     "name": "Amjed Ullah Khan",
+     "party": "Majlis Bachao Tahreek"
+    },
+    "turnout": 39.77
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:69",
+   "member": "Mohammed Mubeen",
+   "listedAs": "Mohammed Mubeen",
+   "last": {
+    "year": 2023,
+    "party": "AIMIM",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-telangana-2023",
+    "votes": 89451,
+    "voteShare": 62.24,
+    "margin": 67025,
+    "marginPct": 46.63,
+    "runnerUp": {
+     "name": "Mir Inayath Ali Baqri",
+     "party": "BRS"
+    },
+    "turnout": 45.39
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:70",
+   "member": "T. Padma Rao",
+   "listedAs": "Padma Rao.T",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 24,
+    "sourceId": "eci-telangana-2023",
+    "votes": 78223,
+    "voteShare": 55.42,
+    "margin": 45240,
+    "marginPct": 32.05,
+    "runnerUp": {
+     "name": "Adam Santhosh Kumar",
+     "party": "INC"
+    },
+    "turnout": 53.76
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:71",
+   "member": "Sri Ganesh",
+   "listedAs": "Sriganesh",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-06-04",
+    "party": "INC",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-by-telangana-71-2024-06",
+    "votes": 53651,
+    "voteShare": 40.86,
+    "margin": 13206,
+    "marginPct": 10.06,
+    "runnerUp": {
+     "name": "Dr. Vamsha Tilak T. N.",
+     "party": "BJP"
+    },
+    "turnout": 51.93
+   },
+   "sourceId": "eci-by-telangana-71-2024-06"
+  },
+  {
+   "seat": "telangana:72",
+   "member": "Anumula Revanth Reddy",
+   "listedAs": "Anumula Revanth Reddy",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-telangana-2023",
+    "votes": 107429,
+    "voteShare": 55.05,
+    "margin": 32532,
+    "marginPct": 16.67,
+    "runnerUp": {
+     "name": "Patnam Narender Reddy",
+     "party": "BRS"
+    },
+    "turnout": 82.42
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:73",
+   "member": "Chittem Parnika Reddy",
+   "listedAs": "Chittem Parnika Reddy",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-telangana-2023",
+    "votes": 84708,
+    "voteShare": 46.31,
+    "margin": 7951,
+    "marginPct": 4.35,
+    "runnerUp": {
+     "name": "S.Rajender Reddy",
+     "party": "BRS"
+    },
+    "turnout": 78.81
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:74",
+   "member": "Yennam Srinivas Reddy",
+   "listedAs": "Yennam Srinivas Reddy",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-telangana-2023",
+    "votes": 87227,
+    "voteShare": 48.04,
+    "margin": 18738,
+    "marginPct": 10.32,
+    "runnerUp": {
+     "name": "V. Srinivas Goud",
+     "party": "BRS"
+    },
+    "turnout": 71.86
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:75",
+   "member": "Anirudh Reddy Janampalli",
+   "listedAs": "Anirudh Reddy Janampalli",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-telangana-2023",
+    "votes": 90865,
+    "voteShare": 50.3,
+    "margin": 15171,
+    "marginPct": 8.4,
+    "runnerUp": {
+     "name": "Charlakola Laxma Rreddy",
+     "party": "BRS"
+    },
+    "turnout": 81.92
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:76",
+   "member": "Gavinolla Madhusudan Reddy",
+   "listedAs": "Gavinolla Madhusudan Reddy (Gmr)",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-telangana-2023",
+    "votes": 88551,
+    "voteShare": 45.31,
+    "margin": 1392,
+    "marginPct": 0.71,
+    "runnerUp": {
+     "name": "Alla Venkateswar Reddy",
+     "party": "BRS"
+    },
+    "turnout": 83.03
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:77",
+   "member": "Vakiti Srihari",
+   "listedAs": "Vakiti Srihari",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-telangana-2023",
+    "votes": 74917,
+    "voteShare": 39.88,
+    "margin": 17525,
+    "marginPct": 9.33,
+    "runnerUp": {
+     "name": "Chittem Ram Mohan Reddy",
+     "party": "BRS"
+    },
+    "turnout": 77.52
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:78",
+   "member": "Megha Reddy Tudi",
+   "listedAs": "Megha Reddy Tudi",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-telangana-2023",
+    "votes": 107115,
+    "voteShare": 50.25,
+    "margin": 25320,
+    "marginPct": 11.88,
+    "runnerUp": {
+     "name": "Singireddy Niranjan Reddy",
+     "party": "BRS"
+    },
+    "turnout": 78.55
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:79",
+   "member": "Bandla Krishna Mohan Reddy",
+   "listedAs": "Bandla Krishna Mohan Reddy",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 20,
+    "sourceId": "eci-telangana-2023",
+    "votes": 94097,
+    "voteShare": 43.79,
+    "margin": 7036,
+    "marginPct": 3.27,
+    "runnerUp": {
+     "name": "Saritha",
+     "party": "INC"
+    },
+    "turnout": 83.72
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:80",
+   "member": "Vijayudu",
+   "listedAs": "Vijayudu",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-telangana-2023",
+    "votes": 104060,
+    "voteShare": 52.88,
+    "margin": 30573,
+    "marginPct": 15.54,
+    "runnerUp": {
+     "name": "S.A.Sampath Kumar",
+     "party": "INC"
+    },
+    "turnout": 82.69
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:81",
+   "member": "Dr. Kuchkulla Rajesh Reddy",
+   "listedAs": "Dr. Kuchkulla Rajesh Reddy",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-telangana-2023",
+    "votes": 87161,
+    "voteShare": 47.21,
+    "margin": 5248,
+    "marginPct": 2.84,
+    "runnerUp": {
+     "name": "Marri Janardhan Reddy",
+     "party": "BRS"
+    },
+    "turnout": 79.23
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:82",
+   "member": "Chikkudu Vamshi Krishna",
+   "listedAs": "Chikkudu Vamshi Krishna",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-telangana-2023",
+    "votes": 115337,
+    "voteShare": 58.96,
+    "margin": 49326,
+    "marginPct": 25.22,
+    "runnerUp": {
+     "name": "Guvvala Balaraju",
+     "party": "BRS"
+    },
+    "turnout": 80.73
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:83",
+   "member": "Kasireddy Narayan Reddy",
+   "listedAs": "Kasireddy Narayan Reddy",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 24,
+    "sourceId": "eci-telangana-2023",
+    "votes": 75858,
+    "voteShare": 37.41,
+    "margin": 5410,
+    "marginPct": 2.67,
+    "runnerUp": {
+     "name": "Achari Thalloju",
+     "party": "BJP"
+    },
+    "turnout": 83.82
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:84",
+   "member": "K. Shankaraiah",
+   "listedAs": "K Shankaraiah",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-telangana-2023",
+    "votes": 77817,
+    "voteShare": 39.79,
+    "margin": 7128,
+    "marginPct": 3.65,
+    "runnerUp": {
+     "name": "Anjaiah Yelganamoni",
+     "party": "BRS"
+    },
+    "turnout": 82.72
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:85",
+   "member": "Jupally Krishna Rao",
+   "listedAs": "Jupally Krishna Rao",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-telangana-2023",
+    "votes": 93609,
+    "voteShare": 48.7,
+    "margin": 29931,
+    "marginPct": 15.57,
+    "runnerUp": {
+     "name": "Beeram Harshavardhan Reddy",
+     "party": "BRS"
+    },
+    "turnout": 82.03
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:86",
+   "member": "Balu Naik Nenavath",
+   "listedAs": "Balu Naik Nenavath",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-telangana-2023",
+    "votes": 111344,
+    "voteShare": 52.06,
+    "margin": 30021,
+    "marginPct": 14.04,
+    "runnerUp": {
+     "name": "Ravindra Kumar Ramavath",
+     "party": "BRS"
+    },
+    "turnout": 84.97
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:87",
+   "member": "Kunduru Jayaveer",
+   "listedAs": "Kunduru Jayaveer",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-telangana-2023",
+    "votes": 119831,
+    "voteShare": 59.3,
+    "margin": 55849,
+    "marginPct": 27.64,
+    "runnerUp": {
+     "name": "Nomula Bhagath Kumar",
+     "party": "BRS"
+    },
+    "turnout": 86.54
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:88",
+   "member": "Bathula Laxma Reddy",
+   "listedAs": "Bathula Laxma Reddy",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 23,
+    "sourceId": "eci-telangana-2023",
+    "votes": 114462,
+    "voteShare": 59.08,
+    "margin": 48782,
+    "marginPct": 25.18,
+    "runnerUp": {
+     "name": "Nallamothu Bhaskar Rao",
+     "party": "BRS"
+    },
+    "turnout": 83.69
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:89",
+   "member": "Uttam Kumar Reddy Nalamada",
+   "listedAs": "Uttam Kumar Reddy Nalamada",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 24,
+    "sourceId": "eci-telangana-2023",
+    "votes": 116707,
+    "voteShare": 54.21,
+    "margin": 44888,
+    "marginPct": 20.85,
+    "runnerUp": {
+     "name": "Saidi Reddy Shanampudi",
+     "party": "BRS"
+    },
+    "turnout": 86.92
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:90",
+   "member": "Nalamada Padmavathi Reddy",
+   "listedAs": "Nalamada Padmavathi Reddy",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 34,
+    "sourceId": "eci-telangana-2023",
+    "votes": 125783,
+    "voteShare": 60.19,
+    "margin": 58172,
+    "marginPct": 27.83,
+    "runnerUp": {
+     "name": "Bollam. Mallaiah Yadav",
+     "party": "BRS"
+    },
+    "turnout": 86.48
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:91",
+   "member": "Guntakandla Jagadish Reddy",
+   "listedAs": "Guntakandla Jagadish Reddy",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 20,
+    "sourceId": "eci-telangana-2023",
+    "votes": 75143,
+    "voteShare": 36.36,
+    "margin": 4606,
+    "marginPct": 2.23,
+    "runnerUp": {
+     "name": "Damodar Reddy Ramreddy",
+     "party": "INC"
+    },
+    "turnout": 85.44
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:92",
+   "member": "Komati Reddy Venkat Reddy",
+   "listedAs": "Komati Reddy Venkat Reddy",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 31,
+    "sourceId": "eci-telangana-2023",
+    "votes": 107405,
+    "voteShare": 52.64,
+    "margin": 54332,
+    "marginPct": 26.63,
+    "runnerUp": {
+     "name": "Kancharla. Bhupal Reddy",
+     "party": "BRS"
+    },
+    "turnout": 83.43
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:93",
+   "member": "Komatireddy Raj Gopal Reddy",
+   "listedAs": "Komatireddy Raj Gopal Reddy",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 39,
+    "sourceId": "eci-telangana-2023",
+    "votes": 119624,
+    "voteShare": 51.21,
+    "margin": 40590,
+    "marginPct": 17.38,
+    "runnerUp": {
+     "name": "Koosukuntla Prabhakar Reddy",
+     "party": "BRS"
+    },
+    "turnout": 92.45
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:94",
+   "member": "Kumbam Anil Kumar Reddy",
+   "listedAs": "Kumbam Anil Kumar Reddy",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 19,
+    "sourceId": "eci-telangana-2023",
+    "votes": 102742,
+    "voteShare": 52.4,
+    "margin": 26201,
+    "marginPct": 13.36,
+    "runnerUp": {
+     "name": "Pailla Shekar Reddy",
+     "party": "BRS"
+    },
+    "turnout": 90.36
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:95",
+   "member": "Vemula Veeresham",
+   "listedAs": "Vemula Veeresham",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 23,
+    "sourceId": "eci-telangana-2023",
+    "votes": 133540,
+    "voteShare": 60.97,
+    "margin": 68839,
+    "marginPct": 31.43,
+    "runnerUp": {
+     "name": "Chirumarthy Lingaiah",
+     "party": "BRS"
+    },
+    "turnout": 87.38
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:96",
+   "member": "Mandula Samel",
+   "listedAs": "Mandula Samel",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-telangana-2023",
+    "votes": 129535,
+    "voteShare": 57.53,
+    "margin": 51094,
+    "marginPct": 22.69,
+    "runnerUp": {
+     "name": "Gadari Kishore Kumar",
+     "party": "BRS"
+    },
+    "turnout": 88.25
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:97",
+   "member": "Ilaiah Beerla",
+   "listedAs": "Ilaiah Beerla",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 21,
+    "sourceId": "eci-telangana-2023",
+    "votes": 122140,
+    "voteShare": 57.41,
+    "margin": 49636,
+    "marginPct": 23.33,
+    "runnerUp": {
+     "name": "Gongidi Sunitha",
+     "party": "BRS"
+    },
+    "turnout": 91.17
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:98",
+   "member": "Palla Rajeshwar Reddy",
+   "listedAs": "Palla Rajeshwar Reddy",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 19,
+    "sourceId": "eci-telangana-2023",
+    "votes": 98975,
+    "voteShare": 48.61,
+    "margin": 15783,
+    "marginPct": 7.75,
+    "runnerUp": {
+     "name": "Kommuri Pratap Reddy",
+     "party": "INC"
+    },
+    "turnout": 85.82
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:99",
+   "member": "Kadiyam Srihari",
+   "listedAs": "Kadiyam Srihari",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 19,
+    "sourceId": "eci-telangana-2023",
+    "votes": 101696,
+    "voteShare": 47.13,
+    "margin": 7779,
+    "marginPct": 3.61,
+    "runnerUp": {
+     "name": "Indira Singapuram",
+     "party": "INC"
+    },
+    "turnout": 86.54
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:100",
+   "member": "Yashaswini Mamidala",
+   "listedAs": "Yashaswini Mamidala",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-telangana-2023",
+    "votes": 126848,
+    "voteShare": 57.62,
+    "margin": 47634,
+    "marginPct": 21.64,
+    "runnerUp": {
+     "name": "Dayakar Rao Errabelli",
+     "party": "BRS"
+    },
+    "turnout": 87.49
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:101",
+   "member": "Jatoth Ram Chander Naik",
+   "listedAs": "Jatoth Ram Chander Naik",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-telangana-2023",
+    "votes": 115587,
+    "voteShare": 60.01,
+    "margin": 53131,
+    "marginPct": 27.58,
+    "runnerUp": {
+     "name": "Dharamsoth Redya Naik",
+     "party": "BRS"
+    },
+    "turnout": 87.78
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:102",
+   "member": "Dr. Murali Naik Bhukya",
+   "listedAs": "Dr. Murali Naik Bhukya",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-telangana-2023",
+    "votes": 116644,
+    "voteShare": 55.46,
+    "margin": 50171,
+    "marginPct": 23.85,
+    "runnerUp": {
+     "name": "Banoth Shankar Naik",
+     "party": "BRS"
+    },
+    "turnout": 82.96
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:103",
+   "member": "Donthi Madhava Reddy",
+   "listedAs": "Donthi Madhava Reddy",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 16,
+    "sourceId": "eci-telangana-2023",
+    "votes": 104185,
+    "voteShare": 50.73,
+    "margin": 18889,
+    "marginPct": 9.2,
+    "runnerUp": {
+     "name": "Peddi Sudarshan Reddy",
+     "party": "BRS"
+    },
+    "turnout": 88.33
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:104",
+   "member": "Revuri Prakash Reddy",
+   "listedAs": "Revuri Prakash Reddy",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 28,
+    "sourceId": "eci-telangana-2023",
+    "votes": 72573,
+    "voteShare": 38.46,
+    "margin": 7941,
+    "marginPct": 4.21,
+    "runnerUp": {
+     "name": "Challa. Dharma Reddy.",
+     "party": "BRS"
+    },
+    "turnout": 85.15
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:105",
+   "member": "Naini Rajender Reddy",
+   "listedAs": "Naini Rajender Reddy",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-telangana-2023",
+    "votes": 72649,
+    "voteShare": 43.5,
+    "margin": 15331,
+    "marginPct": 9.18,
+    "runnerUp": {
+     "name": "Dasyam Vinay Bhasker",
+     "party": "BRS"
+    },
+    "turnout": 58.25
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:106",
+   "member": "Konda Surekha",
+   "listedAs": "Konda Surekha",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 29,
+    "sourceId": "eci-telangana-2023",
+    "votes": 67757,
+    "voteShare": 39.47,
+    "margin": 15652,
+    "marginPct": 9.12,
+    "runnerUp": {
+     "name": "Errabelli Pradeep Kumar Rao",
+     "party": "BJP"
+    },
+    "turnout": 67.4
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:107",
+   "member": "K. R. Nagaraj",
+   "listedAs": "K.R.Nagaraj.K",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-telangana-2023",
+    "votes": 106696,
+    "voteShare": 48.77,
+    "margin": 19458,
+    "marginPct": 8.89,
+    "runnerUp": {
+     "name": "Aroori Ramesh",
+     "party": "BRS"
+    },
+    "turnout": 81.22
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:108",
+   "member": "Gandra Satyanarayana Rao",
+   "listedAs": "Gandra Satyanarayana Rao",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 23,
+    "sourceId": "eci-telangana-2023",
+    "votes": 123116,
+    "voteShare": 54.55,
+    "margin": 52699,
+    "marginPct": 23.35,
+    "runnerUp": {
+     "name": "Gandra Venkata Ramana Reddy",
+     "party": "BRS"
+    },
+    "turnout": 82.43
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:109",
+   "member": "Anasuya Seethakka Danasari",
+   "listedAs": "Anasuya Seethakka Danasari",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-telangana-2023",
+    "votes": 102267,
+    "voteShare": 54.52,
+    "margin": 33700,
+    "marginPct": 17.97,
+    "runnerUp": {
+     "name": "Bade Nagajyothi",
+     "party": "BRS"
+    },
+    "turnout": 82.79
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:110",
+   "member": "Payam Venkateswarlu",
+   "listedAs": "Payam Venkateswarlu",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-telangana-2023",
+    "votes": 90510,
+    "voteShare": 56.61,
+    "margin": 34506,
+    "marginPct": 21.58,
+    "runnerUp": {
+     "name": "Kantha Rao Rega",
+     "party": "BRS"
+    },
+    "turnout": 80.5
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:111",
+   "member": "Koram Kanakaiah",
+   "listedAs": "Koram Kanakaiah",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 20,
+    "sourceId": "eci-telangana-2023",
+    "votes": 109171,
+    "voteShare": 61.22,
+    "margin": 57309,
+    "marginPct": 32.13,
+    "runnerUp": {
+     "name": "Banoth Hari Priya",
+     "party": "BRS"
+    },
+    "turnout": 81.12
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:112",
+   "member": "Tummala Nageswara Rao",
+   "listedAs": "Tummala Nageswara Rao",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 32,
+    "sourceId": "eci-telangana-2023",
+    "votes": 136016,
+    "voteShare": 57.58,
+    "margin": 49381,
+    "marginPct": 20.9,
+    "runnerUp": {
+     "name": "Ajay Kumar Puvvada",
+     "party": "BRS"
+    },
+    "turnout": 73.12
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:113",
+   "member": "Ponguleti Srinivasa Reddy",
+   "listedAs": "Ponguleti Srinivasa Reddy",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 37,
+    "sourceId": "eci-telangana-2023",
+    "votes": 127820,
+    "voteShare": 58.94,
+    "margin": 56650,
+    "marginPct": 26.12,
+    "runnerUp": {
+     "name": "Kandala Upender Reddy",
+     "party": "BRS"
+    },
+    "turnout": 91.71
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:114",
+   "member": "Bhatti Vikramarka Mallu",
+   "listedAs": "Bhatti Vikramarka Mallu",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-telangana-2023",
+    "votes": 108970,
+    "voteShare": 55.49,
+    "margin": 35452,
+    "marginPct": 18.05,
+    "runnerUp": {
+     "name": "Kamal Raju Lingala",
+     "party": "BRS"
+    },
+    "turnout": 88.66
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:115",
+   "member": "Ramdas Maloth",
+   "listedAs": "Ramdas Maloth",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-telangana-2023",
+    "votes": 93913,
+    "voteShare": 55.44,
+    "margin": 33045,
+    "marginPct": 19.51,
+    "runnerUp": {
+     "name": "Madanlal Banoth",
+     "party": "BRS"
+    },
+    "turnout": 87.66
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:116",
+   "member": "Matta Ragamayee",
+   "listedAs": "Matta Ragamayee",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 23,
+    "sourceId": "eci-telangana-2023",
+    "votes": 111245,
+    "voteShare": 51.66,
+    "margin": 19440,
+    "marginPct": 9.03,
+    "runnerUp": {
+     "name": "Sandra Venkata Veeraiah",
+     "party": "BRS"
+    },
+    "turnout": 88.54
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:117",
+   "member": "Kunamneni Sambasiva Rao",
+   "listedAs": "Kunamneni Sambasiva Rao",
+   "last": {
+    "year": 2023,
+    "party": "CPI",
+    "position": 1,
+    "candidates": 30,
+    "sourceId": "eci-telangana-2023",
+    "votes": 80336,
+    "voteShare": 42.75,
+    "margin": 26547,
+    "marginPct": 14.13,
+    "runnerUp": {
+     "name": "Jalagam Venkat Rao",
+     "party": "AIFB"
+    },
+    "turnout": 77.01
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:118",
+   "member": "Jare Adinarayana",
+   "listedAs": "Adinarayana. Jare",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-telangana-2023",
+    "votes": 74993,
+    "voteShare": 55.05,
+    "margin": 28905,
+    "marginPct": 21.22,
+    "runnerUp": {
+     "name": "Mecha Nageswara Rao",
+     "party": "BRS"
+    },
+    "turnout": 87.32
+   },
+   "sourceId": "eci-telangana-2023"
+  },
+  {
+   "seat": "telangana:119",
+   "member": "Dr. Tellam Venkata Rao",
+   "listedAs": "Dr. Tellam Venkata Rao",
+   "last": {
+    "year": 2023,
+    "party": "BRS",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-telangana-2023",
+    "votes": 53252,
+    "voteShare": 45.08,
+    "margin": 5719,
+    "marginPct": 4.84,
+    "runnerUp": {
+     "name": "Podem Veeraiah",
+     "party": "INC"
+    },
+    "turnout": 79.43
+   },
+   "sourceId": "eci-telangana-2023"
+  }
+ ],
+ "unmatched": []
+}

@@ -1,0 +1,2020 @@
+{
+ "id": "elections-meghalaya-assembly-11",
+ "house": "Meghalaya Legislative Assembly",
+ "state": "meghalaya",
+ "asOf": "2026-12-23",
+ "generalElections": [
+  2023,
+  2018
+ ],
+ "byElectionsSince": "2022-01",
+ "note": "The Commission compiles these reports from the index cards filled in for each seat, and says the returning officers' statutory forms are final.",
+ "sources": [
+  {
+   "id": "eci-by-meghalaya-56-2024-11",
+   "title": "Gambegre (assembly), by-election of November 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/31",
+   "retrievedAt": "2026-12-23",
+   "sha256": "57472f012b5c36499e832fe1fe8c318ce8d1e297fcf86221db119ad4c4da55be"
+  },
+  {
+   "id": "eci-meghalaya-2018",
+   "title": "Meghalaya Legislative Assembly, general election 2018: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2018/doc/3694",
+   "retrievedAt": "2026-12-23",
+   "sha256": "6814a98e16de40cc3e0c3dad7651db3d5160cb6155aaed04cbcf155baf854b78"
+  },
+  {
+   "id": "eci-meghalaya-2023",
+   "title": "Meghalaya Legislative Assembly, general election 2023: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2023/doc/15053",
+   "retrievedAt": "2026-12-23",
+   "sha256": "eaba46674e0b097f97864d5cda40c9301e60ef4d943781cd912426e54cb11e63"
+  }
+ ],
+ "seats": [
+  {
+   "seat": "meghalaya:1",
+   "member": "Sniawbhalang Dhar",
+   "listedAs": "Sniawbhalang Dhar",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 16969,
+    "voteShare": 42.01,
+    "margin": 2123,
+    "marginPct": 5.26,
+    "runnerUp": {
+     "name": "Emlang Laloo",
+     "party": "INC"
+    },
+    "turnout": 90.82
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NPP",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 16604,
+     "voteShare": 49.16,
+     "margin": 2098,
+     "marginPct": 6.21,
+     "runnerUp": {
+      "name": "Jopthiaw Lyngdoh",
+      "party": "INC"
+     },
+     "turnout": 92.03
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:2",
+   "member": "Wailadmiki Shylla",
+   "listedAs": "Wailadmiki Shylla",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 14079,
+    "voteShare": 38.79,
+    "margin": 2667,
+    "marginPct": 7.35,
+    "runnerUp": {
+     "name": "Awhai Andrew Shullai",
+     "party": "AITC"
+    },
+    "turnout": 89.43
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NPP",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 10657,
+     "voteShare": 34.59,
+     "margin": 1303,
+     "marginPct": 4.23,
+     "runnerUp": {
+      "name": "Moonlight Pariat",
+      "party": "UDP"
+     },
+     "turnout": 88.98
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:3",
+   "member": "Comingone Ymbon",
+   "listedAs": "Coming One Ymbon",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 13626,
+    "voteShare": 38.82,
+    "margin": 5337,
+    "marginPct": 15.2,
+    "runnerUp": {
+     "name": "Lakhon Biam",
+     "party": "BJP"
+    },
+    "turnout": 89.83
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NPP",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 12129,
+     "voteShare": 40.45,
+     "margin": 3250,
+     "marginPct": 10.84,
+     "runnerUp": {
+      "name": "Lakhon Biam",
+      "party": "BJP"
+     },
+     "turnout": 93.04
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:4",
+   "member": "Nujorki Sungoh",
+   "listedAs": "Nujorki Sungoh",
+   "last": {
+    "year": 2023,
+    "party": "UDP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 14508,
+    "voteShare": 39.87,
+    "margin": 3901,
+    "marginPct": 10.72,
+    "runnerUp": {
+     "name": "Habahun Dkhar",
+     "party": "NPP"
+    },
+    "turnout": 93.38
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "UDP",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 6691,
+     "voteShare": 22.89,
+     "margin": 260,
+     "marginPct": 0.89,
+     "runnerUp": {
+      "name": "Gilbert Sten",
+      "party": "NPP"
+     },
+     "turnout": 94.22
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:5",
+   "member": "Santa Mary Shylla",
+   "listedAs": "Santa Mary Shylla",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 16974,
+    "voteShare": 39.48,
+    "margin": 1828,
+    "marginPct": 4.25,
+    "runnerUp": {
+     "name": "Vincent .H. Pala",
+     "party": "INC"
+    },
+    "turnout": 91.54
+   },
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:6",
+   "member": "Kyrmen Shylla",
+   "listedAs": "Kyrmen Shylla",
+   "last": {
+    "year": 2023,
+    "party": "UDP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 23514,
+    "voteShare": 55.09,
+    "margin": 5606,
+    "marginPct": 13.13,
+    "runnerUp": {
+     "name": "Nehlang Lyngdoh",
+     "party": "NPP"
+    },
+    "turnout": 90.92
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "UDP",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 20285,
+     "voteShare": 58.82,
+     "margin": 8181,
+     "marginPct": 23.72,
+     "runnerUp": {
+      "name": "Justine Dkhar",
+      "party": "BJP"
+     },
+     "turnout": 90.51
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:7",
+   "member": "Lahkmen Rymbui",
+   "listedAs": "Lahkmen Rymbui",
+   "last": {
+    "year": 2023,
+    "party": "UDP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 17803,
+    "voteShare": 49.6,
+    "margin": 57,
+    "marginPct": 0.16,
+    "runnerUp": {
+     "name": "Stephanson Mukhim",
+     "party": "NPP"
+    },
+    "turnout": 91.69
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "UDP",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 14766,
+     "voteShare": 50.1,
+     "margin": 2631,
+     "marginPct": 8.93,
+     "runnerUp": {
+      "name": "Stephanson Mukhim",
+      "party": "NPP"
+     },
+     "turnout": 91.2
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:8",
+   "member": "Charles Marngar",
+   "listedAs": "Charles Marngar",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 13273,
+    "voteShare": 37.58,
+    "margin": 5244,
+    "marginPct": 14.85,
+    "runnerUp": {
+     "name": "Shemphang Lyngdoh",
+     "party": "NPP"
+    },
+    "turnout": 90.02
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "INC",
+     "position": 4,
+     "candidates": 9,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 3675,
+     "voteShare": 12.97,
+     "turnout": 88.49
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:9",
+   "member": "Mayralborn Syiem",
+   "listedAs": "Mayralborn Syiem",
+   "last": {
+    "year": 2023,
+    "party": "UDP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 14940,
+    "voteShare": 45.86,
+    "margin": 6686,
+    "marginPct": 20.52,
+    "runnerUp": {
+     "name": "Rona Khymdeit",
+     "party": "INC"
+    },
+    "turnout": 86.66
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "INC",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 11119,
+     "voteShare": 40.7,
+     "margin": 3324,
+     "marginPct": 12.17,
+     "runnerUp": {
+      "name": "Rona Khymdeit",
+      "party": "UDP"
+     },
+     "turnout": 88.61
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:10",
+   "member": "Sosthenes Sohtun",
+   "listedAs": "Sosthenes Sohtun",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 12690,
+    "voteShare": 36.74,
+    "margin": 1623,
+    "marginPct": 4.7,
+    "runnerUp": {
+     "name": "Adrian Lambert Mylliem",
+     "party": "INC"
+    },
+    "turnout": 81.83
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NPP",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 9437,
+     "voteShare": 31.26,
+     "margin": 220,
+     "marginPct": 0.73,
+     "runnerUp": {
+      "name": "Witness Day Sancley",
+      "party": "INC"
+     },
+     "turnout": 84.07
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:11",
+   "member": "Dr. Celestine Lyngdoh",
+   "listedAs": "Dr. Celestine Lyngdoh",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 9907,
+    "voteShare": 29.48,
+    "margin": 1164,
+    "marginPct": 3.46,
+    "runnerUp": {
+     "name": "Sunshine Makri",
+     "party": "UDP"
+    },
+    "turnout": 86.27
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "INC",
+     "position": 2,
+     "candidates": 6,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 9168,
+     "voteShare": 32.89,
+     "turnout": 86.69
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:12",
+   "member": "Damanbait Lamare",
+   "listedAs": "Damanbait Lamare",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 14213,
+    "voteShare": 50.15,
+    "margin": 1686,
+    "marginPct": 5.95,
+    "runnerUp": {
+     "name": "George B. Lyngdoh",
+     "party": "AITC"
+    },
+    "turnout": 86.94
+   },
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:13",
+   "member": "Heaving Stone Kharpran",
+   "listedAs": "Heaving Stone Kharpran",
+   "last": {
+    "year": 2023,
+    "party": "VPP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 11424,
+    "voteShare": 33.36,
+    "margin": 1242,
+    "marginPct": 3.63,
+    "runnerUp": {
+     "name": "Osaphi Smithson Jyrwa",
+     "party": "UDP"
+    },
+    "turnout": 86.03
+   },
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:14",
+   "member": "Alexander Laloo Hek",
+   "listedAs": "Alexander Laloo Hek",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 9321,
+    "voteShare": 36.17,
+    "margin": 2538,
+    "marginPct": 9.85,
+    "runnerUp": {
+     "name": "Pynshngainlang Syiem",
+     "party": "INC"
+    },
+    "turnout": 74.01
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 10166,
+     "voteShare": 42.06,
+     "margin": 1418,
+     "marginPct": 5.87,
+     "runnerUp": {
+      "name": "James Ban Basaiawmoit",
+      "party": "PDF"
+     },
+     "turnout": 77.93
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:15",
+   "member": "Brightstarwell Marbaniang",
+   "listedAs": "Brightstarwell Marbaniang",
+   "last": {
+    "year": 2023,
+    "party": "VPP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 24262,
+    "voteShare": 59.92,
+    "margin": 15648,
+    "marginPct": 38.64,
+    "runnerUp": {
+     "name": "Teiborlang Pathaw",
+     "party": "NPP"
+    },
+    "turnout": 80.82
+   },
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:16",
+   "member": "Dr. Mazel Ampareen Lyngdoh",
+   "listedAs": "Dr. Mazel Ampareen Lyngdoh",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 6637,
+    "voteShare": 39.56,
+    "margin": 1711,
+    "marginPct": 10.2,
+    "runnerUp": {
+     "name": "Manuel Badwar",
+     "party": "INC"
+    },
+    "turnout": 65.78
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "INC",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 10368,
+     "voteShare": 60.3,
+     "margin": 6074,
+     "marginPct": 35.33,
+     "runnerUp": {
+      "name": "Neil Antonio War",
+      "party": "BJP"
+     },
+     "turnout": 70.96
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:17",
+   "member": "Adelbert Nongrum",
+   "listedAs": "Adelbert Nongrum",
+   "last": {
+    "year": 2023,
+    "party": "VPP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 5583,
+    "voteShare": 29.75,
+    "margin": 1033,
+    "marginPct": 5.5,
+    "runnerUp": {
+     "name": "Mariahom Kharkrang",
+     "party": "BJP"
+    },
+    "turnout": 66.23
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "Khun Hynniewtrep National Awakening Movement",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 5572,
+     "voteShare": 30,
+     "margin": 406,
+     "marginPct": 2.19,
+     "runnerUp": {
+      "name": "J. Antonius Lyngdoh",
+      "party": "BJP"
+     },
+     "turnout": 69.51
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:18",
+   "member": "Paul Lyngdoh",
+   "listedAs": "Paul Lyngdoh",
+   "last": {
+    "year": 2023,
+    "party": "UDP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 7917,
+    "voteShare": 42.6,
+    "margin": 3485,
+    "marginPct": 18.75,
+    "runnerUp": {
+     "name": "Mohendro Rapsang",
+     "party": "NPP"
+    },
+    "turnout": 68
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "UDP",
+     "position": 2,
+     "candidates": 4,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 8304,
+     "voteShare": 43.33,
+     "turnout": 74.33
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:19",
+   "member": "Sanbor Shullai",
+   "listedAs": "Sanbor Shullai",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 14213,
+    "voteShare": 67.12,
+    "margin": 11609,
+    "marginPct": 54.82,
+    "runnerUp": {
+     "name": "Danny Langstieh",
+     "party": "VPP"
+    },
+    "turnout": 61.95
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 11204,
+     "voteShare": 49.71,
+     "margin": 5097,
+     "marginPct": 22.61,
+     "runnerUp": {
+      "name": "Manas Chaudhuri",
+      "party": "INC"
+     },
+     "turnout": 70.83
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:20",
+   "member": "Ronnie V. Lyngdoh",
+   "listedAs": "Ronnie V. Lyngdoh",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 8904,
+    "voteShare": 28.92,
+    "margin": 38,
+    "marginPct": 0.12,
+    "runnerUp": {
+     "name": "Aibandaplin F. Lyngdoh",
+     "party": "VPP"
+    },
+    "turnout": 82.4
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "INC",
+     "position": 2,
+     "candidates": 8,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 8028,
+     "voteShare": 30.87,
+     "turnout": 81.61
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:21",
+   "member": "Charles Pyngrope",
+   "listedAs": "Charles Pyngrope",
+   "last": {
+    "year": 2023,
+    "party": "AITC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 7452,
+    "voteShare": 30.22,
+    "margin": 1199,
+    "marginPct": 4.86,
+    "runnerUp": {
+     "name": "Jemino Mawthoh",
+     "party": "UDP"
+    },
+    "turnout": 67.37
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "INC",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 10225,
+     "voteShare": 42.35,
+     "margin": 957,
+     "marginPct": 3.96,
+     "runnerUp": {
+      "name": "Dr. Jemino Mawthoh",
+      "party": "UDP"
+     },
+     "turnout": 71.22
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:22",
+   "member": "Ardent Miller Basaiawmoit",
+   "listedAs": "Ardent Miller Basaiawmoit",
+   "last": {
+    "year": 2023,
+    "party": "VPP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 13286,
+    "voteShare": 41.02,
+    "margin": 4187,
+    "marginPct": 12.93,
+    "runnerUp": {
+     "name": "Lambor Malngiang",
+     "party": "UDP"
+    },
+    "turnout": 83.68
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "HSPDP",
+     "position": 2,
+     "candidates": 7,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 8198,
+     "voteShare": 30.14,
+     "turnout": 83.54
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:23",
+   "member": "Synshar Kupar Roy Lyngdoh Thabah",
+   "listedAs": "Synshar Kupar Roy Lyngdoh Thabah",
+   "last": {
+    "year": 2023,
+    "party": "UDP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 16679,
+    "voteShare": 51.86,
+    "margin": 3422,
+    "marginPct": 10.64,
+    "runnerUp": {
+     "name": "Samlin Malngiang",
+     "party": "NPP"
+    },
+    "turnout": 92.44
+   },
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:24",
+   "member": "Matthew Beyondstar Kurbah",
+   "listedAs": "Matthew Beyondstar Kurbah",
+   "last": {
+    "year": 2023,
+    "party": "UDP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 6690,
+    "voteShare": 21.5,
+    "margin": 104,
+    "marginPct": 0.33,
+    "runnerUp": {
+     "name": "Auspicious Lyngdoh Mawphlang",
+     "party": "PDF"
+    },
+    "turnout": 87.69
+   },
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:25",
+   "member": "Ollan Singh Suin",
+   "listedAs": "Ollan Singh Suin",
+   "last": {
+    "year": 2023,
+    "party": "UDP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 10987,
+    "voteShare": 33.42,
+    "margin": 955,
+    "marginPct": 2.91,
+    "runnerUp": {
+     "name": "Himalaya Muktan Shangpliang",
+     "party": "BJP"
+    },
+    "turnout": 88.39
+   },
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:26",
+   "member": "Balajied Kupar Synrem",
+   "listedAs": "Balajied Kupar Synrem",
+   "last": {
+    "year": 2023,
+    "party": "UDP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 13274,
+    "voteShare": 43.87,
+    "margin": 434,
+    "marginPct": 1.43,
+    "runnerUp": {
+     "name": "Grace Mary Kharpuri",
+     "party": "NPP"
+    },
+    "turnout": 87.24
+   },
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:27",
+   "member": "Prestone Tynsong",
+   "listedAs": "Prestone Tynsong",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 13745,
+    "voteShare": 39.7,
+    "margin": 8140,
+    "marginPct": 23.51,
+    "runnerUp": {
+     "name": "Nehru Suting",
+     "party": "INC"
+    },
+    "turnout": 88.98
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NPP",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 12807,
+     "voteShare": 42.35,
+     "margin": 2574,
+     "marginPct": 8.51,
+     "runnerUp": {
+      "name": "Nehru Suting",
+      "party": "UDP"
+     },
+     "turnout": 91.09
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:28",
+   "member": "Gavin Miguel Mylliem",
+   "listedAs": "Gavin Miguel Mylliem",
+   "last": {
+    "year": 2023,
+    "party": "PDF",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 11358,
+    "voteShare": 42.5,
+    "margin": 15,
+    "marginPct": 0.06,
+    "runnerUp": {
+     "name": "Titosstar Well Chyne",
+     "party": "UDP"
+    },
+    "turnout": 89.28
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "PDF",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 8625,
+     "voteShare": 37.98,
+     "margin": 2024,
+     "marginPct": 8.91,
+     "runnerUp": {
+      "name": "Titosstar Well Chyne",
+      "party": "UDP"
+     },
+     "turnout": 89.77
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:29",
+   "member": "Banteidor Lyngdoh",
+   "listedAs": "Banteidor Lyngdoh",
+   "last": {
+    "year": 2023,
+    "party": "PDF",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 11789,
+    "voteShare": 35.5,
+    "margin": 4137,
+    "marginPct": 12.46,
+    "runnerUp": {
+     "name": "Martle N. Mukhim",
+     "party": "HSPDP"
+    },
+    "turnout": 89.29
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "PDF",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 8519,
+     "voteShare": 31.91,
+     "margin": 509,
+     "marginPct": 1.91,
+     "runnerUp": {
+      "name": "Martle N Mukhim",
+      "party": "HSPDP"
+     },
+     "turnout": 85.66
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:30",
+   "member": "Metbah Lyngdoh",
+   "listedAs": "Metbah Lyngdoh",
+   "last": {
+    "year": 2023,
+    "party": "UDP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 19066,
+    "voteShare": 48.68,
+    "margin": 155,
+    "marginPct": 0.4,
+    "runnerUp": {
+     "name": "Batskhem Ryntathiang",
+     "party": "INC"
+    },
+    "turnout": 92.37
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "UDP",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 10710,
+     "voteShare": 33.56,
+     "margin": 2914,
+     "marginPct": 9.13,
+     "runnerUp": {
+      "name": "Councellor Singh Wahlang",
+      "party": "PDF"
+     },
+     "turnout": 91.29
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:31",
+   "member": "Shakliar Warjri",
+   "listedAs": "Shakliar Warjri",
+   "last": {
+    "year": 2023,
+    "party": "HSPDP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 17366,
+    "voteShare": 42.96,
+    "margin": 2353,
+    "marginPct": 5.82,
+    "runnerUp": {
+     "name": "Brolding Nongsiej",
+     "party": "UDP"
+    },
+    "turnout": 92.35
+   },
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:32",
+   "member": "Gabriel Wahlang",
+   "listedAs": "Gabriel Wahlang",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 13847,
+    "voteShare": 35.26,
+    "margin": 2624,
+    "marginPct": 6.68,
+    "runnerUp": {
+     "name": "Macmillan Byrsat",
+     "party": "NPP"
+    },
+    "turnout": 91.08
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "INC",
+     "position": 2,
+     "candidates": 5,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 9224,
+     "voteShare": 29.17,
+     "turnout": 89.76
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:33",
+   "member": "Remington Gabil Momin",
+   "listedAs": "Remington Gabil Momin",
+   "last": {
+    "year": 2023,
+    "party": "IND",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 9057,
+    "voteShare": 26.75,
+    "margin": 110,
+    "marginPct": 0.32,
+    "runnerUp": {
+     "name": "K. Phlastingwel Pangniang",
+     "party": "HSPDP"
+    },
+    "turnout": 85.9
+   },
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:34",
+   "member": "Methodius Dkhar",
+   "listedAs": "Methodius Dkhar",
+   "last": {
+    "year": 2023,
+    "party": "HSPDP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 19368,
+    "voteShare": 52.96,
+    "margin": 5187,
+    "marginPct": 14.18,
+    "runnerUp": {
+     "name": "Gigur Myrthong",
+     "party": "NPP"
+    },
+    "turnout": 89.06
+   },
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:35",
+   "member": "Pius Marwein",
+   "listedAs": "Pius Marwein",
+   "last": {
+    "year": 2023,
+    "party": "UDP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 16502,
+    "voteShare": 50.94,
+    "margin": 5649,
+    "marginPct": 17.44,
+    "runnerUp": {
+     "name": "Martin M. Danggo",
+     "party": "BJP"
+    },
+    "turnout": 90.58
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "UDP",
+     "position": 2,
+     "candidates": 7,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 8950,
+     "voteShare": 33.36,
+     "turnout": 90.35
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:36",
+   "member": "Renikton Lyngdoh Tongkhar",
+   "listedAs": "Renikton Lyngdoh Tongkhar",
+   "last": {
+    "year": 2023,
+    "party": "UDP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 10678,
+    "voteShare": 31.25,
+    "margin": 1272,
+    "marginPct": 3.72,
+    "runnerUp": {
+     "name": "Carnes Sohshang",
+     "party": "INC"
+    },
+    "turnout": 90.96
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "HSPDP",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 6777,
+     "voteShare": 26,
+     "margin": 458,
+     "marginPct": 1.76,
+     "runnerUp": {
+      "name": "Carnes Sohshang",
+      "party": "INC"
+     },
+     "turnout": 85.28
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:37",
+   "member": "Rupert Momin",
+   "listedAs": "Rupert Momin",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 17426,
+    "voteShare": 47.71,
+    "margin": 1530,
+    "marginPct": 4.19,
+    "runnerUp": {
+     "name": "Cherak Watre Momin",
+     "party": "AITC"
+    },
+    "turnout": 84.73
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NPP",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 14654,
+     "voteShare": 45.5,
+     "margin": 809,
+     "marginPct": 2.51,
+     "runnerUp": {
+      "name": "Cherak Watre Momin",
+      "party": "INC"
+     },
+     "turnout": 86.61
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:38",
+   "member": "Marthon Sangma",
+   "listedAs": "Marthon J Sangma",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 9363,
+    "voteShare": 37.85,
+    "margin": 3825,
+    "marginPct": 15.46,
+    "runnerUp": {
+     "name": "Timjim K. Momin",
+     "party": "INC"
+    },
+    "turnout": 84.62
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "INC",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 9347,
+     "voteShare": 41.68,
+     "margin": 2677,
+     "marginPct": 11.94,
+     "runnerUp": {
+      "name": "Frankenstein W. Momin",
+      "party": "NPP"
+     },
+     "turnout": 86.74
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:39",
+   "member": "Timothy D. Shira",
+   "listedAs": "Timothy D. Shira",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 10948,
+    "voteShare": 41.55,
+    "margin": 3465,
+    "marginPct": 13.15,
+    "runnerUp": {
+     "name": "Rinaldo K. Sangma",
+     "party": "AITC"
+    },
+    "turnout": 86.63
+   },
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:40",
+   "member": "Pongseng Marak",
+   "listedAs": "Pongseng Marak",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 9900,
+    "voteShare": 34.52,
+    "margin": 2316,
+    "marginPct": 8.07,
+    "runnerUp": {
+     "name": "Brigady Napak Marak",
+     "party": "INC"
+    },
+    "turnout": 86.65
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NPP",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 11648,
+     "voteShare": 45.97,
+     "margin": 1964,
+     "marginPct": 7.75,
+     "runnerUp": {
+      "name": "Brigady Napak Marak",
+      "party": "INC"
+     },
+     "turnout": 88.1
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:41",
+   "member": "Dr. Mukul Sangma",
+   "listedAs": "Dr. Mukul Sangma",
+   "last": {
+    "year": 2023,
+    "party": "AITC",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 12689,
+    "voteShare": 44.82,
+    "margin": 372,
+    "marginPct": 1.31,
+    "runnerUp": {
+     "name": "Nihim D Shira",
+     "party": "NPP"
+    },
+    "turnout": 88.96
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "INC",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 10274,
+     "voteShare": 42.89,
+     "margin": 1830,
+     "marginPct": 7.64,
+     "runnerUp": {
+      "name": "Nihim D Shira",
+      "party": "NPP"
+     },
+     "turnout": 89.76
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:42",
+   "member": "Jim M Sangma",
+   "listedAs": "Jim M Sangma",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 8836,
+    "voteShare": 29.77,
+    "margin": 128,
+    "marginPct": 0.43,
+    "runnerUp": {
+     "name": "Walseng M. Sangma",
+     "party": "IND"
+    },
+    "turnout": 83.99
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NPP",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 4846,
+     "voteShare": 19.16,
+     "margin": 550,
+     "marginPct": 2.18,
+     "runnerUp": {
+      "name": "Walseng M. Sangma",
+      "party": "IND"
+     },
+     "turnout": 85.66
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:43",
+   "member": "Marcuise N. Marak",
+   "listedAs": "Marcuise N Marak",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 10976,
+    "voteShare": 37.35,
+    "margin": 3843,
+    "marginPct": 13.08,
+    "runnerUp": {
+     "name": "Deborah C. Marak",
+     "party": "INC"
+    },
+    "turnout": 78.65
+   },
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:44",
+   "member": "Limison D. Sangma",
+   "listedAs": "Limison D. Sangma",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 12184,
+    "voteShare": 44.36,
+    "margin": 2818,
+    "marginPct": 10.26,
+    "runnerUp": {
+     "name": "Benedic R. Marak",
+     "party": "BJP"
+    },
+    "turnout": 88.11
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "INC",
+     "position": 2,
+     "candidates": 5,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 8480,
+     "voteShare": 35.33,
+     "turnout": 90.01
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:45",
+   "member": "Jimmy D Sangma",
+   "listedAs": "Jimmy D. Sangma",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 13218,
+    "voteShare": 41.81,
+    "margin": 5313,
+    "marginPct": 16.8,
+    "runnerUp": {
+     "name": "Dr. Mukul Sangma",
+     "party": "AITC"
+    },
+    "turnout": 87.63
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "INC",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 7167,
+     "voteShare": 26.06,
+     "margin": 1407,
+     "marginPct": 5.12,
+     "runnerUp": {
+      "name": "Rahinath Barchung",
+      "party": "IND"
+     },
+     "turnout": 88.92
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:46",
+   "member": "Abu Taher Mondal",
+   "listedAs": "Abu Taher Mondal",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 14969,
+    "voteShare": 51.02,
+    "margin": 3240,
+    "marginPct": 11.04,
+    "runnerUp": {
+     "name": "S G Esmatur Mominin",
+     "party": "AITC"
+    },
+    "turnout": 90.04
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "INC",
+     "position": 2,
+     "candidates": 4,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 6582,
+     "voteShare": 26.47,
+     "turnout": 92.32
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:47",
+   "member": "Dr. Mizanur Rahman Kazi",
+   "listedAs": "Dr. Mizanur Rahman Kazi",
+   "last": {
+    "year": 2023,
+    "party": "AITC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 12628,
+    "voteShare": 38.07,
+    "margin": 10,
+    "marginPct": 0.03,
+    "runnerUp": {
+     "name": "Md Abdus Saleh",
+     "party": "NPP"
+    },
+    "turnout": 92.43
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NPP",
+     "position": 4,
+     "candidates": 6,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 5178,
+     "voteShare": 18.92,
+     "turnout": 93.17
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:48",
+   "member": "Arbinstone B. Marak",
+   "listedAs": "Arbinstone B Marak",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 16595,
+    "voteShare": 50.13,
+    "margin": 8741,
+    "marginPct": 26.4,
+    "runnerUp": {
+     "name": "Agassi R. Marak",
+     "party": "AITC"
+    },
+    "turnout": 91.41
+   },
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:49",
+   "member": "Rupa M. Marak",
+   "listedAs": "Rupa M. Marak",
+   "last": {
+    "year": 2023,
+    "party": "AITC",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 15702,
+    "voteShare": 48.18,
+    "margin": 18,
+    "marginPct": 0.06,
+    "runnerUp": {
+     "name": "James Pangsang Kongkal Sangma",
+     "party": "NPP"
+    },
+    "turnout": 90.2
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "IND",
+     "position": 2,
+     "candidates": 8,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 4454,
+     "voteShare": 16.16,
+     "turnout": 91.39
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:50",
+   "member": "Thomas A Sangma",
+   "listedAs": "Thomas A. Sangma",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 11386,
+    "voteShare": 42.75,
+    "margin": 3885,
+    "marginPct": 14.59,
+    "runnerUp": {
+     "name": "Adam Kid M. Sangma",
+     "party": "BJP"
+    },
+    "turnout": 77.34
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NPP",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 6487,
+     "voteShare": 27.48,
+     "margin": 2096,
+     "marginPct": 8.88,
+     "runnerUp": {
+      "name": "Noverfield R. Marak",
+      "party": "INC"
+     },
+     "turnout": 77.24
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:51",
+   "member": "Conrad K. Sangma",
+   "listedAs": "Conrad Kongkal Sangma",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 13342,
+    "voteShare": 52.68,
+    "margin": 5016,
+    "marginPct": 19.8,
+    "runnerUp": {
+     "name": "Bernard N. Marak",
+     "party": "BJP"
+    },
+    "turnout": 75.37
+   },
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:52",
+   "member": "Subir Marak",
+   "listedAs": "Subir Marak",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 13605,
+    "voteShare": 41.96,
+    "margin": 788,
+    "marginPct": 2.43,
+    "runnerUp": {
+     "name": "Zenith .M. Sangma",
+     "party": "AITC"
+    },
+    "turnout": 86.36
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NPP",
+     "position": 2,
+     "candidates": 6,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 12019,
+     "voteShare": 43.22,
+     "turnout": 87.61
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:53",
+   "member": "Miani D. Shira",
+   "listedAs": "Miani D. Shira",
+   "last": {
+    "year": 2023,
+    "party": "AITC",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 13446,
+    "voteShare": 45.04,
+    "margin": 2277,
+    "marginPct": 7.63,
+    "runnerUp": {
+     "name": "Stevie M. Marak",
+     "party": "NPP"
+    },
+    "turnout": 90.19
+   },
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:54",
+   "member": "Sanjay A. Sangma",
+   "listedAs": "Sanjay A. Sangma",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 13560,
+    "voteShare": 41.47,
+    "margin": 1718,
+    "marginPct": 5.25,
+    "runnerUp": {
+     "name": "Dikkanchi D Shira",
+     "party": "AITC"
+    },
+    "turnout": 89.31
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NPP",
+     "position": 3,
+     "candidates": 7,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 4899,
+     "voteShare": 17.24,
+     "turnout": 91.21
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:55",
+   "member": "Ian Botham K. Sangma",
+   "listedAs": "Ian Botham K. Sangma",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 11352,
+    "voteShare": 42.26,
+    "margin": 5238,
+    "marginPct": 19.5,
+    "runnerUp": {
+     "name": "Winnerson D. Sangma",
+     "party": "AITC"
+    },
+    "turnout": 86.46
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NPP",
+     "position": 2,
+     "candidates": 8,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 4698,
+     "voteShare": 19.42,
+     "turnout": 92.1
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:56",
+   "member": "Mehtab Chandee A Sangma",
+   "listedAs": "Mehtab Chandee Agitok Sangma",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-11-23",
+    "party": "NPP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-by-meghalaya-56-2024-11",
+    "votes": 12678,
+    "voteShare": 42.1,
+    "margin": 4594,
+    "marginPct": 15.25,
+    "runnerUp": {
+     "name": "Sadhiarani M. Sangma",
+     "party": "AITC"
+    },
+    "turnout": 91.02
+   },
+   "sourceId": "eci-by-meghalaya-56-2024-11"
+  },
+  {
+   "seat": "meghalaya:57",
+   "member": "Brening A. Sangma",
+   "listedAs": "Brening A. Sangma",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 5834,
+    "voteShare": 31.07,
+    "margin": 527,
+    "marginPct": 2.81,
+    "runnerUp": {
+     "name": "Akki A Sangma",
+     "party": "BJP"
+    },
+    "turnout": 84.75
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NPP",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 4092,
+     "voteShare": 25.11,
+     "margin": 784,
+     "marginPct": 4.81,
+     "runnerUp": {
+      "name": "Kenethson Sangma",
+      "party": "INC"
+     },
+     "turnout": 87.41
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:58",
+   "member": "Rakkam A. Sangma",
+   "listedAs": "Rakkam A. Sangma",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 11569,
+    "voteShare": 39.49,
+    "margin": 3258,
+    "marginPct": 11.12,
+    "runnerUp": {
+     "name": "Rophul S Marak",
+     "party": "INC"
+    },
+    "turnout": 84.99
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NPP",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-meghalaya-2018",
+     "votes": 8108,
+     "voteShare": 31.89,
+     "margin": 1108,
+     "marginPct": 4.36,
+     "runnerUp": {
+      "name": "Rophul S. Marak",
+      "party": "IND"
+     },
+     "turnout": 86.2
+    }
+   ],
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:59",
+   "member": "Sengchim N. Sangma",
+   "listedAs": "Sengchim N. Sangma",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 9503,
+    "voteShare": 33.72,
+    "margin": 353,
+    "marginPct": 1.25,
+    "runnerUp": {
+     "name": "Nikman Ch. Marak",
+     "party": "Garo National Council"
+    },
+    "turnout": 87.57
+   },
+   "sourceId": "eci-meghalaya-2023"
+  },
+  {
+   "seat": "meghalaya:60",
+   "member": "Kartush R. Marak",
+   "listedAs": "Kartush R. Marak",
+   "last": {
+    "year": 2023,
+    "party": "IND",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-meghalaya-2023",
+    "votes": 9013,
+    "voteShare": 31.11,
+    "margin": 2225,
+    "marginPct": 7.68,
+    "runnerUp": {
+     "name": "Samuel M Sangma",
+     "party": "BJP"
+    },
+    "turnout": 87.13
+   },
+   "sourceId": "eci-meghalaya-2023"
+  }
+ ],
+ "unmatched": []
+}

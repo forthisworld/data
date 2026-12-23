@@ -1,0 +1,2017 @@
+{
+ "id": "elections-jammu-and-kashmir-assembly-1",
+ "house": "Jammu and Kashmir Legislative Assembly",
+ "state": "jammu-and-kashmir",
+ "asOf": "2026-12-23",
+ "generalElections": [
+  2024
+ ],
+ "byElectionsSince": "2022-01",
+ "note": "The Commission compiles these reports from the index cards filled in for each seat, and says the returning officers' statutory forms are final.",
+ "sources": [
+  {
+   "id": "eci-by-jammu-and-kashmir-27-2025-11",
+   "title": "Budgam (assembly), by-election of November 2025: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2025/14",
+   "retrievedAt": "2026-12-23",
+   "sha256": "4f2781b169d4f7603d111790c260823a70bb6315975371f5d80026bd81890812"
+  },
+  {
+   "id": "eci-by-jammu-and-kashmir-77-2025-11",
+   "title": "Nagrota (assembly), by-election of November 2025: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2025/14",
+   "retrievedAt": "2026-12-23",
+   "sha256": "a9ead73fcc3de7307b115209056db8c209b7051be5d4de2d0defecd51516bf4d"
+  },
+  {
+   "id": "eci-jammu-and-kashmir-2024",
+   "title": "Jammu and Kashmir Legislative Assembly, general election 2024: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2024/7",
+   "retrievedAt": "2026-12-23",
+   "sha256": "61c29ff942c6ee27ba7f675c026cbf9aaf5f80864888a43673c5fdc7bb8d3263"
+  }
+ ],
+ "seats": [
+  {
+   "seat": "jammu-and-kashmir:1",
+   "member": "Javaid Ahmad Mirchal",
+   "listedAs": "Javaid Ahmad Mirchal",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 14294,
+    "voteShare": 34.59,
+    "margin": 6262,
+    "marginPct": 15.15,
+    "runnerUp": {
+     "name": "Naseer Ahmad Awan",
+     "party": "JKPC"
+    },
+    "turnout": 69.77
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:2",
+   "member": "Mir Saifullah",
+   "listedAs": "Saifullah Mir",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 18002,
+    "voteShare": 33.74,
+    "margin": 3626,
+    "marginPct": 6.8,
+    "runnerUp": {
+     "name": "Bashir Ahmad Dar",
+     "party": "JKPC"
+    },
+    "turnout": 67.34
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:3",
+   "member": "Mir Mohammad Fayaz",
+   "listedAs": "Mir Mohammad Fayaz",
+   "last": {
+    "year": 2024,
+    "party": "JKPDP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 27773,
+    "voteShare": 44.76,
+    "margin": 9797,
+    "marginPct": 15.79,
+    "runnerUp": {
+     "name": "Nasir Aslam Wani",
+     "party": "J&KNC"
+    },
+    "turnout": 64.74
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:4",
+   "member": "Qaysar Jamshaid Lone",
+   "listedAs": "Qaysar Jamshaid Lone",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 19603,
+    "voteShare": 33.03,
+    "margin": 7871,
+    "marginPct": 13.26,
+    "runnerUp": {
+     "name": "Dawood Bashir Bhat",
+     "party": "IND"
+    },
+    "turnout": 64.74
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:5",
+   "member": "Sajad Gani Lone",
+   "listedAs": "Sajad Gani Lone",
+   "last": {
+    "year": 2024,
+    "party": "JKPC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 29812,
+    "voteShare": 40.78,
+    "margin": 662,
+    "marginPct": 0.91,
+    "runnerUp": {
+     "name": "Chowdry Mohammad Ramzan",
+     "party": "J&KNC"
+    },
+    "turnout": 73.64
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:6",
+   "member": "Khurshed Ahmad Shiekh",
+   "listedAs": "Khursheed Ahmad Shiekh",
+   "last": {
+    "year": 2024,
+    "party": "IND",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 25984,
+    "voteShare": 33.29,
+    "margin": 1602,
+    "marginPct": 2.05,
+    "runnerUp": {
+     "name": "Irfan Sultan Pandithpuri",
+     "party": "JKPC"
+    },
+    "turnout": 64.74
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:7",
+   "member": "Irshad Rasool Kar",
+   "listedAs": "Irshad Rasool Kar",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 20,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 26975,
+    "voteShare": 52.32,
+    "margin": 20356,
+    "marginPct": 39.49,
+    "runnerUp": {
+     "name": "Mursaleen Aajir",
+     "party": "IND"
+    },
+    "turnout": 45.62
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:8",
+   "member": "Javid Ahmad Dar",
+   "listedAs": "Javid Ahmad Dar",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 28783,
+    "voteShare": 40.42,
+    "margin": 9202,
+    "marginPct": 12.92,
+    "runnerUp": {
+     "name": "Yawar Ahmad Mir",
+     "party": "JKAP"
+    },
+    "turnout": 62.76
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:9",
+   "member": "Dr. Sajjad Shafi",
+   "listedAs": "Sajjad Shafi",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 39713,
+    "voteShare": 53.73,
+    "margin": 14469,
+    "marginPct": 19.58,
+    "runnerUp": {
+     "name": "Taj Mohi Ud Din",
+     "party": "IND"
+    },
+    "turnout": 69.98
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:10",
+   "member": "Javid Hassan Baig",
+   "listedAs": "Javid Hassan Baig",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 25,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 22523,
+    "voteShare": 32.75,
+    "margin": 11773,
+    "marginPct": 17.12,
+    "runnerUp": {
+     "name": "Shoaib Nabi Lone",
+     "party": "IND"
+    },
+    "turnout": 54.23
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:11",
+   "member": "Pirzada Farooq Ahmad Shah",
+   "listedAs": "Pirzada Farooq Ahmed Shah",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 26984,
+    "voteShare": 41.27,
+    "margin": 4191,
+    "marginPct": 6.41,
+    "runnerUp": {
+     "name": "Ghulam Hassan Mir",
+     "party": "JKAP"
+    },
+    "turnout": 72.17
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:12",
+   "member": "Irfan Hafiz Lone",
+   "listedAs": "Irfan Hafiz Lone",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 17002,
+    "voteShare": 38.17,
+    "margin": 7751,
+    "marginPct": 17.4,
+    "runnerUp": {
+     "name": "Syed Basharat Ahmed Bukhari",
+     "party": "JKPDP"
+    },
+    "turnout": 61.26
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:13",
+   "member": "Javaid Riyaz",
+   "listedAs": "Javaid Riyaz",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 29893,
+    "voteShare": 42.54,
+    "margin": 603,
+    "marginPct": 0.86,
+    "runnerUp": {
+     "name": "Imran Raza Ansari",
+     "party": "JKPC"
+    },
+    "turnout": 67.85
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:14",
+   "member": "Hilal Akbar Lone",
+   "listedAs": "Hilal Akbar Lone",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 31535,
+    "voteShare": 37.07,
+    "margin": 13744,
+    "marginPct": 16.15,
+    "runnerUp": {
+     "name": "Yasir Reshi",
+     "party": "IND"
+    },
+    "turnout": 70.12
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:15",
+   "member": "Nizam-Ud-Din Bhat",
+   "listedAs": "Nizam Uddin Bhat",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 19,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 20391,
+    "voteShare": 27.45,
+    "margin": 811,
+    "marginPct": 1.09,
+    "runnerUp": {
+     "name": "Usman Abdul Majid",
+     "party": "IND"
+    },
+    "turnout": 63.38
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:16",
+   "member": "Nazir Ahmed Khan",
+   "listedAs": "Nazir Ahmad Khan",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 8378,
+    "voteShare": 46.64,
+    "margin": 1132,
+    "marginPct": 6.3,
+    "runnerUp": {
+     "name": "Faqeer Mohammad Khan",
+     "party": "BJP"
+    },
+    "turnout": 78.98
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:17",
+   "member": "Mian Mehar Ali",
+   "listedAs": "Mian Mehar Ali",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 28907,
+    "voteShare": 49.97,
+    "margin": 3819,
+    "marginPct": 6.6,
+    "runnerUp": {
+     "name": "Syed Jamat Ali Shah",
+     "party": "JKPDP"
+    },
+    "turnout": 73.26
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:18",
+   "member": "Omar Abdullah",
+   "listedAs": "Omar Abdullah",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 32727,
+    "voteShare": 43.8,
+    "margin": 10574,
+    "marginPct": 14.15,
+    "runnerUp": {
+     "name": "Bashir Ahmad Mir",
+     "party": "JKPDP"
+    },
+    "turnout": 57.84
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:19",
+   "member": "Salman Ali Sagar",
+   "listedAs": "Salman Sagar",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 18890,
+    "voteShare": 51.52,
+    "margin": 10295,
+    "marginPct": 28.08,
+    "runnerUp": {
+     "name": "Asiea Naqash",
+     "party": "JKPDP"
+    },
+    "turnout": 32.44
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:20",
+   "member": "Ali Mohammad Sagar",
+   "listedAs": "Ali Mohammad Sagar",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 14906,
+    "voteShare": 62.46,
+    "margin": 9912,
+    "marginPct": 41.53,
+    "runnerUp": {
+     "name": "Sheikh Imran",
+     "party": "IND"
+    },
+    "turnout": 26.14
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:21",
+   "member": "Shamim Firdous",
+   "listedAs": "Shamim Firdous",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 16,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 12437,
+    "voteShare": 64.68,
+    "margin": 9538,
+    "marginPct": 49.6,
+    "runnerUp": {
+     "name": "Ashok Kumar Bhat",
+     "party": "BJP"
+    },
+    "turnout": 20.08
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:22",
+   "member": "Sheikh Ahsan Ahmed Pardesi",
+   "listedAs": "Sheikh Ahsan Ahmed",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 16731,
+    "voteShare": 45.45,
+    "margin": 11343,
+    "marginPct": 30.81,
+    "runnerUp": {
+     "name": "Mohammad Ashraf Mir",
+     "party": "JKAP"
+    },
+    "turnout": 34.22
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:23",
+   "member": "Mushtaq Guroo",
+   "listedAs": "Mushtaq Guroo",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 13717,
+    "voteShare": 53.94,
+    "margin": 5688,
+    "marginPct": 22.37,
+    "runnerUp": {
+     "name": "Syed Mohammad Altaf Bukhari",
+     "party": "JKAP"
+    },
+    "turnout": 29.64
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:24",
+   "member": "Tanvir Sadiq",
+   "listedAs": "Tanvir Sadiq",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 22189,
+    "voteShare": 63.59,
+    "margin": 16173,
+    "marginPct": 46.35,
+    "runnerUp": {
+     "name": "Abid Hussain Ansari",
+     "party": "JKPC"
+    },
+    "turnout": 30.87
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:25",
+   "member": "Mubarik Gul",
+   "listedAs": "Mubarik Gul",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 7700,
+    "voteShare": 33.5,
+    "margin": 1680,
+    "marginPct": 7.31,
+    "runnerUp": {
+     "name": "Ghulam Nabi Bhat",
+     "party": "IND"
+    },
+    "turnout": 37.02
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:26",
+   "member": "Tariq Hamed Karra",
+   "listedAs": "Tariq Hameed Karra",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 18933,
+    "voteShare": 55.86,
+    "margin": 14395,
+    "marginPct": 42.47,
+    "runnerUp": {
+     "name": "Muhammad Irfan Shah",
+     "party": "IND"
+    },
+    "turnout": 31.34
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:27",
+   "member": "Aga Syed Muntazir Mehdi",
+   "listedAs": "Aga Syed Muntazir Mehdi",
+   "last": {
+    "year": 2025,
+    "byElection": true,
+    "date": "2025-11-14",
+    "party": "JKPDP",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-by-jammu-and-kashmir-27-2025-11",
+    "votes": 21576,
+    "voteShare": 34.19,
+    "margin": 4478,
+    "marginPct": 7.1,
+    "runnerUp": {
+     "name": "Aga Syed Mahmood Al-Mosavi",
+     "party": "J&KNC"
+    },
+    "turnout": 49.99
+   },
+   "earlier": [
+    {
+     "year": 2024,
+     "party": "JKPDP",
+     "position": 2,
+     "candidates": 8,
+     "sourceId": "eci-jammu-and-kashmir-2024",
+     "votes": 17525,
+     "voteShare": 26.53,
+     "turnout": 52.48
+    }
+   ],
+   "sourceId": "eci-by-jammu-and-kashmir-27-2025-11"
+  },
+  {
+   "seat": "jammu-and-kashmir:28",
+   "member": "Dr. Shafi Ahmad Wani",
+   "listedAs": "Shafi Ahmad Wani",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 20118,
+    "voteShare": 30.37,
+    "margin": 4161,
+    "marginPct": 6.28,
+    "runnerUp": {
+     "name": "Nazir Ahmad Khan",
+     "party": "IND"
+    },
+    "turnout": 67.15
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:29",
+   "member": "Saif-Ud-Din Bhat",
+   "listedAs": "Saif Ud Din Bhat",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 33225,
+    "voteShare": 48.62,
+    "margin": 11614,
+    "marginPct": 17,
+    "runnerUp": {
+     "name": "Hakeem Mohammad Yaseen Shah",
+     "party": "Jammu And Kashmir Peoples Democratic Front (secular)"
+    },
+    "turnout": 72.37
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:30",
+   "member": "Abdul Rahim Rather",
+   "listedAs": "Advocate Abdul Rahim Rather",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 35957,
+    "voteShare": 48.48,
+    "margin": 11496,
+    "marginPct": 15.5,
+    "runnerUp": {
+     "name": "Ghulam Nabi Lone",
+     "party": "JKPDP"
+    },
+    "turnout": 70.78
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:31",
+   "member": "Ali Mohammad Dar",
+   "listedAs": "Ali Mohammad Dar",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 31991,
+    "voteShare": 63.57,
+    "margin": 17218,
+    "marginPct": 34.22,
+    "runnerUp": {
+     "name": "Mohmad Yaseen Bhat",
+     "party": "JKPDP"
+    },
+    "turnout": 56.63
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:32",
+   "member": "Hasnain Masoodi",
+   "listedAs": "Hasnain Masoodi",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 15088,
+    "voteShare": 33.22,
+    "margin": 2763,
+    "marginPct": 6.08,
+    "runnerUp": {
+     "name": "Zahoor Ahmad Mir",
+     "party": "JKPDP"
+    },
+    "turnout": 45.23
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:33",
+   "member": "Rafiq Ahmad Naik",
+   "listedAs": "Rafiq Ahmad Naik",
+   "last": {
+    "year": 2024,
+    "party": "JKPDP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 10710,
+    "voteShare": 24.69,
+    "margin": 460,
+    "marginPct": 1.06,
+    "runnerUp": {
+     "name": "Surinder Singh",
+     "party": "INC"
+    },
+    "turnout": 44.06
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:34",
+   "member": "Waheed Ur Rehman Para",
+   "listedAs": "Waheed Ur Rehman Para",
+   "last": {
+    "year": 2024,
+    "party": "JKPDP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 24716,
+    "voteShare": 48.94,
+    "margin": 8148,
+    "marginPct": 16.13,
+    "runnerUp": {
+     "name": "Mohammad Khalil Band",
+     "party": "J&KNC"
+    },
+    "turnout": 50.62
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:35",
+   "member": "Ghulam Mohi-Ud-Din Mir",
+   "listedAs": "Ghulam Mohi Uddin Mir",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 25627,
+    "voteShare": 47.93,
+    "margin": 14313,
+    "marginPct": 26.77,
+    "runnerUp": {
+     "name": "Syed Bashir Ahmad",
+     "party": "JKPDP"
+    },
+    "turnout": 48.77
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:36",
+   "member": "Showkat Hussain Ganie",
+   "listedAs": "Showkat Hussain Ganie",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 28251,
+    "voteShare": 46.42,
+    "margin": 13233,
+    "marginPct": 21.74,
+    "runnerUp": {
+     "name": "Aijaz Ahmad Mir",
+     "party": "IND"
+    },
+    "turnout": 56.05
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:37",
+   "member": "Shabir Ahmad Kullay",
+   "listedAs": "Shabir Ahmad Kullay",
+   "last": {
+    "year": 2024,
+    "party": "IND",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 14113,
+    "voteShare": 23.74,
+    "margin": 1207,
+    "marginPct": 2.03,
+    "runnerUp": {
+     "name": "Sheikh Mohammad Rafi",
+     "party": "J&KNC"
+    },
+    "turnout": 59.09
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:38",
+   "member": "Sakina Itoo",
+   "listedAs": "Sakeena Masood",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 36623,
+    "voteShare": 53.45,
+    "margin": 17449,
+    "marginPct": 25.47,
+    "runnerUp": {
+     "name": "Gulzar Ahmad Dar",
+     "party": "JKPDP"
+    },
+    "turnout": 69.01
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:39",
+   "member": "Mohammad Yousuf Rather (Tarigami)",
+   "listedAs": "Mohamad Yousuf Tarigami",
+   "last": {
+    "year": 2024,
+    "party": "CPI(M)",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 33634,
+    "voteShare": 44.86,
+    "margin": 7838,
+    "marginPct": 10.45,
+    "runnerUp": {
+     "name": "Sayar Ahmad Reshi",
+     "party": "IND"
+    },
+    "turnout": 63.62
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:40",
+   "member": "Peerzada Feroze Ahmad",
+   "listedAs": "Peerzada Feroze Ahamad",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 18230,
+    "voteShare": 27.91,
+    "margin": 840,
+    "marginPct": 1.29,
+    "runnerUp": {
+     "name": "Mohammad Sartaj Madni",
+     "party": "JKPDP"
+    },
+    "turnout": 57.88
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:41",
+   "member": "Gulam Ahmad Mir",
+   "listedAs": "Gulam Ahmad Mir",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 44270,
+    "voteShare": 61.15,
+    "margin": 29728,
+    "marginPct": 41.06,
+    "runnerUp": {
+     "name": "Mohammad Ashraf Malik",
+     "party": "JKPDP"
+    },
+    "turnout": 61.71
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:42",
+   "member": "Zafar Ali Khatana",
+   "listedAs": "Zafar Ali Khatana",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 17949,
+    "voteShare": 31.23,
+    "margin": 6162,
+    "marginPct": 10.72,
+    "runnerUp": {
+     "name": "Haroon Rashid Khatana",
+     "party": "JKPDP"
+    },
+    "turnout": 62.81
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:43",
+   "member": "Abdul Majid Bhat (Larmi)",
+   "listedAs": "Abdul Majeed Bhat",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 25135,
+    "voteShare": 40.58,
+    "margin": 10435,
+    "marginPct": 16.85,
+    "runnerUp": {
+     "name": "Abdul Gaffar Sofi",
+     "party": "JKPDP"
+    },
+    "turnout": 48.97
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:45",
+   "member": "Dr. S Bashir Ahmed Shah Veeri",
+   "listedAs": "Bashir Ahmad Shah Veeri",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 33299,
+    "voteShare": 53.63,
+    "margin": 9770,
+    "marginPct": 15.73,
+    "runnerUp": {
+     "name": "Iltija Mehbooba Mufti",
+     "party": "JKPDP"
+    },
+    "turnout": 60.7
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:46",
+   "member": "Reyaz Ahmad Khan",
+   "listedAs": "Reyaz Ahmad Khan",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 30345,
+    "voteShare": 52.32,
+    "margin": 14532,
+    "marginPct": 25.06,
+    "runnerUp": {
+     "name": "Abdul Rehman Bhat",
+     "party": "JKPDP"
+    },
+    "turnout": 57.02
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:47",
+   "member": "Altaf Ahmad Wani",
+   "listedAs": "Altaf Ahmad Wani",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 26210,
+    "voteShare": 52.25,
+    "margin": 13756,
+    "marginPct": 27.42,
+    "runnerUp": {
+     "name": "Rafi Ahmed Mir",
+     "party": "JKAP"
+    },
+    "turnout": 71.97
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:48",
+   "member": "Payare Lal Sharma",
+   "listedAs": "Payare Lal Sharma",
+   "last": {
+    "year": 2024,
+    "party": "IND",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 14195,
+    "voteShare": 26.36,
+    "margin": 643,
+    "marginPct": 1.19,
+    "runnerUp": {
+     "name": "Ghulam Mohd Saroori",
+     "party": "IND"
+    },
+    "turnout": 83.88
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:49",
+   "member": "Shagun Parihar",
+   "listedAs": "Shagun Parihar",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 29053,
+    "voteShare": 48,
+    "margin": 521,
+    "marginPct": 0.86,
+    "runnerUp": {
+     "name": "Sajjad Ahmed Kichloo",
+     "party": "J&KNC"
+    },
+    "turnout": 80.5
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:50",
+   "member": "Sunil Kumar Sharma",
+   "listedAs": "Sunil Kumar Sharma",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 17036,
+    "voteShare": 50.41,
+    "margin": 1546,
+    "marginPct": 4.57,
+    "runnerUp": {
+     "name": "Pooja Thakur",
+     "party": "J&KNC"
+    },
+    "turnout": 82.61
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:51",
+   "member": "Daleep Singh Parihar",
+   "listedAs": "Daleep Singh",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 42128,
+    "voteShare": 48.98,
+    "margin": 10130,
+    "marginPct": 11.78,
+    "runnerUp": {
+     "name": "Sheikh Mehboob Iqbal",
+     "party": "J&KNC"
+    },
+    "turnout": 68.28
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:52",
+   "member": "Mehraj Malik",
+   "listedAs": "Mehraj Malik",
+   "last": {
+    "year": 2024,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 23228,
+    "voteShare": 31.83,
+    "margin": 4538,
+    "marginPct": 6.22,
+    "runnerUp": {
+     "name": "Gajay Singh Rana",
+     "party": "BJP"
+    },
+    "turnout": 73.7
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:53",
+   "member": "Shakti Raj Parihar",
+   "listedAs": "Shakti Raj Parihar",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 33964,
+    "voteShare": 49.99,
+    "margin": 3453,
+    "marginPct": 5.08,
+    "runnerUp": {
+     "name": "Pardeep Kumar",
+     "party": "INC"
+    },
+    "turnout": 77.19
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:54",
+   "member": "Arjun Singh Raju",
+   "listedAs": "Arjun Singh Raju",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 28425,
+    "voteShare": 41.07,
+    "margin": 9013,
+    "marginPct": 13.02,
+    "runnerUp": {
+     "name": "Suraj Singh Parihar",
+     "party": "IND"
+    },
+    "turnout": 70.23
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:55",
+   "member": "Sajjad Shaheen",
+   "listedAs": "Sajad Shaheen",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 33128,
+    "voteShare": 36.37,
+    "margin": 6110,
+    "marginPct": 6.71,
+    "runnerUp": {
+     "name": "Imtiaz Ahmed Shan",
+     "party": "JKPDP"
+    },
+    "turnout": 72.11
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:56",
+   "member": "Khurshied Ahmed",
+   "listedAs": "Khurshied Ahmed",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 30591,
+    "voteShare": 42.82,
+    "margin": 6527,
+    "marginPct": 9.14,
+    "runnerUp": {
+     "name": "Aijaz Ahmad Khan",
+     "party": "IND"
+    },
+    "turnout": 74.75
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:57",
+   "member": "Kuldeep Raj Dubey",
+   "listedAs": "Kuldeep Raj Dubey",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 39647,
+    "voteShare": 63.51,
+    "margin": 18815,
+    "marginPct": 30.14,
+    "runnerUp": {
+     "name": "Mumtaz Ahmed",
+     "party": "INC"
+    },
+    "turnout": 72.39
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:58",
+   "member": "Baldev Raj Sharma",
+   "listedAs": "Baldev Raj Sharma",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 18199,
+    "voteShare": 39.96,
+    "margin": 1995,
+    "marginPct": 4.38,
+    "runnerUp": {
+     "name": "Jugal Kishore",
+     "party": "IND"
+    },
+    "turnout": 80.21
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:59",
+   "member": "Pawan Kumar Gupta",
+   "listedAs": "Pawan Kumar Gupta",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 47164,
+    "voteShare": 52.06,
+    "margin": 20752,
+    "marginPct": 22.9,
+    "runnerUp": {
+     "name": "Sumeet Magotra",
+     "party": "INC"
+    },
+    "turnout": 77.43
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:60",
+   "member": "Ranbir Singh Pathania",
+   "listedAs": "Ranbir Singh Pathania",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 32996,
+    "voteShare": 41.64,
+    "margin": 2349,
+    "marginPct": 2.96,
+    "runnerUp": {
+     "name": "Pawan Khajuria",
+     "party": "IND"
+    },
+    "turnout": 77.65
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:61",
+   "member": "Balwant Singh Mankotia",
+   "listedAs": "Balwant Singh Mankotia",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 47990,
+    "voteShare": 56.41,
+    "margin": 15611,
+    "marginPct": 18.35,
+    "runnerUp": {
+     "name": "Harsh Dev Singh",
+     "party": "JKNPP"
+    },
+    "turnout": 77.32
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:62",
+   "member": "Dr. Sunil Bhardwaj",
+   "listedAs": "Sunil Bhardwaj",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 34550,
+    "voteShare": 48.5,
+    "margin": 9306,
+    "marginPct": 13.06,
+    "runnerUp": {
+     "name": "Ashri Devi",
+     "party": "JKNPP"
+    },
+    "turnout": 72.94
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:63",
+   "member": "Dr. Rameshwar Singh",
+   "listedAs": "Dr Rameshwar Singh",
+   "last": {
+    "year": 2024,
+    "party": "IND",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 18672,
+    "voteShare": 43.43,
+    "margin": 2048,
+    "marginPct": 4.76,
+    "runnerUp": {
+     "name": "Jewan Lal",
+     "party": "BJP"
+    },
+    "turnout": 73.9
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:64",
+   "member": "Satish Kumar Sharma",
+   "listedAs": "Satish Kumar Sharma",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 44629,
+    "voteShare": 64.38,
+    "margin": 21368,
+    "marginPct": 30.83,
+    "runnerUp": {
+     "name": "Manohar Lal Sharma",
+     "party": "INC"
+    },
+    "turnout": 72.05
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:65",
+   "member": "Darshan Kumar",
+   "listedAs": "Darshan Kumar",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 31874,
+    "voteShare": 65.38,
+    "margin": 16034,
+    "marginPct": 32.89,
+    "runnerUp": {
+     "name": "Ch. Lal Singh",
+     "party": "INC"
+    },
+    "turnout": 69.46
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:66",
+   "member": "Rajiv Jasrotia",
+   "listedAs": "Rajiv Jasrotia",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 34157,
+    "voteShare": 51.94,
+    "margin": 12420,
+    "marginPct": 18.88,
+    "runnerUp": {
+     "name": "Brijeshwar Singh",
+     "party": "IND"
+    },
+    "turnout": 73.02
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:67",
+   "member": "Dr. Bharat Bhushan",
+   "listedAs": "Dr. Bharat Bhushan",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 45944,
+    "voteShare": 55.19,
+    "margin": 12117,
+    "marginPct": 14.56,
+    "runnerUp": {
+     "name": "Sandeep Majotra",
+     "party": "BSP"
+    },
+    "turnout": 75.08
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:68",
+   "member": "Vijay Kumar",
+   "listedAs": "Vijay Kumar",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 36737,
+    "voteShare": 54.75,
+    "margin": 8610,
+    "marginPct": 12.83,
+    "runnerUp": {
+     "name": "Rakesh Kumar",
+     "party": "INC"
+    },
+    "turnout": 73.07
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:69",
+   "member": "Dr. Devinder Kumar Manyal",
+   "listedAs": "Dr Devinder Kumar Manyal",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 35672,
+    "voteShare": 51.53,
+    "margin": 14202,
+    "marginPct": 20.52,
+    "runnerUp": {
+     "name": "Yash Paul Kundal",
+     "party": "INC"
+    },
+    "turnout": 74.8
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:70",
+   "member": "Surjit Singh Slathia",
+   "listedAs": "Surjeet Singh Slathia",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 43182,
+    "voteShare": 61.74,
+    "margin": 30309,
+    "marginPct": 43.34,
+    "runnerUp": {
+     "name": "Ravinder Singh",
+     "party": "IND"
+    },
+    "turnout": 73.52
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:71",
+   "member": "Chander Parkash Ganga",
+   "listedAs": "Chander Parkash",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 32859,
+    "voteShare": 52.6,
+    "margin": 19040,
+    "marginPct": 30.48,
+    "runnerUp": {
+     "name": "Rajesh Kumar Pargotra",
+     "party": "J&KNC"
+    },
+    "turnout": 74.98
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:72",
+   "member": "Dr. Rajeev Kumar Bhagat",
+   "listedAs": "Rajeev Kumar",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 53435,
+    "voteShare": 56.48,
+    "margin": 15627,
+    "marginPct": 16.52,
+    "runnerUp": {
+     "name": "Neeraj Kundan",
+     "party": "INC"
+    },
+    "turnout": 75.98
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:73",
+   "member": "Prof. Gharu Ram Bhagat",
+   "listedAs": "Gharu Ram",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 39302,
+    "voteShare": 46.32,
+    "margin": 11141,
+    "marginPct": 13.13,
+    "runnerUp": {
+     "name": "Bhusan Lal",
+     "party": "INC"
+    },
+    "turnout": 71.89
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:74",
+   "member": "Dr. Narinder Singh Raina",
+   "listedAs": "Dr. Narinder Singh Raina",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 43317,
+    "voteShare": 49.23,
+    "margin": 1966,
+    "marginPct": 2.23,
+    "runnerUp": {
+     "name": "Raman Bhalla",
+     "party": "INC"
+    },
+    "turnout": 66.8
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:75",
+   "member": "Ch. Vikram Randhawa",
+   "listedAs": "Vikram Randhawa",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 40385,
+    "voteShare": 55.34,
+    "margin": 11251,
+    "marginPct": 15.42,
+    "runnerUp": {
+     "name": "Taranjit Singh Tony",
+     "party": "INC"
+    },
+    "turnout": 60.1
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:76",
+   "member": "Yudhvir Sethi",
+   "listedAs": "Yudhvir Sethi",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 42589,
+    "voteShare": 61.46,
+    "margin": 18114,
+    "marginPct": 26.14,
+    "runnerUp": {
+     "name": "Yogesh Sawhney",
+     "party": "INC"
+    },
+    "turnout": 64.51
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:77",
+   "member": "Devyani Rana",
+   "listedAs": "Devyani Rana",
+   "last": {
+    "year": 2025,
+    "byElection": true,
+    "date": "2025-11-14",
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-by-jammu-and-kashmir-77-2025-11",
+    "votes": 42350,
+    "voteShare": 57.36,
+    "margin": 24647,
+    "marginPct": 33.38,
+    "runnerUp": {
+     "name": "Harsh Dev Singh",
+     "party": "JKNPP"
+    },
+    "turnout": 74.35
+   },
+   "sourceId": "eci-by-jammu-and-kashmir-77-2025-11"
+  },
+  {
+   "seat": "jammu-and-kashmir:78",
+   "member": "Arvind Gupta",
+   "listedAs": "Arvind Gupta",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 41963,
+    "voteShare": 64.74,
+    "margin": 22127,
+    "marginPct": 34.14,
+    "runnerUp": {
+     "name": "Manmohan Singh",
+     "party": "INC"
+    },
+    "turnout": 60.82
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:79",
+   "member": "Sham Lal Sharma",
+   "listedAs": "Sham Lal Sharma",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 47219,
+    "voteShare": 63.66,
+    "margin": 27363,
+    "marginPct": 36.89,
+    "runnerUp": {
+     "name": "Ajay Kumar Sadhotra",
+     "party": "J&KNC"
+    },
+    "turnout": 65.7
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:80",
+   "member": "Surinder Kumar",
+   "listedAs": "Surinder Kumar",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 42563,
+    "voteShare": 55.25,
+    "margin": 23086,
+    "marginPct": 29.97,
+    "runnerUp": {
+     "name": "Mula Ram",
+     "party": "INC"
+    },
+    "turnout": 80.2
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:81",
+   "member": "Mohan Lal Bhagat",
+   "listedAs": "Mohan Lal",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 49927,
+    "voteShare": 64.87,
+    "margin": 24679,
+    "marginPct": 32.07,
+    "runnerUp": {
+     "name": "Ashok Kumar",
+     "party": "INC"
+    },
+    "turnout": 78.01
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:82",
+   "member": "Satish Sharma",
+   "listedAs": "Satish Sharma",
+   "last": {
+    "year": 2024,
+    "party": "IND",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 33985,
+    "voteShare": 39.09,
+    "margin": 6929,
+    "marginPct": 7.97,
+    "runnerUp": {
+     "name": "Rajeev Sharma",
+     "party": "BJP"
+    },
+    "turnout": 78.84
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:83",
+   "member": "Th. Randhir Singh",
+   "listedAs": "Randhir Singh",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 35010,
+    "voteShare": 50.81,
+    "margin": 14409,
+    "marginPct": 20.91,
+    "runnerUp": {
+     "name": "Yashu Vardhan Singh",
+     "party": "J&KNC"
+    },
+    "turnout": 69.05
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:84",
+   "member": "Surinder Choudhary",
+   "listedAs": "Surinder Kumar Choudhary",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 35069,
+    "voteShare": 54.16,
+    "margin": 7819,
+    "marginPct": 12.08,
+    "runnerUp": {
+     "name": "Ravinder Raina",
+     "party": "BJP"
+    },
+    "turnout": 72.54
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:85",
+   "member": "Iftkar Ahmed",
+   "listedAs": "Iftkar Ahmed",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 28923,
+    "voteShare": 45.04,
+    "margin": 1404,
+    "marginPct": 2.19,
+    "runnerUp": {
+     "name": "Vibod Kumar",
+     "party": "BJP"
+    },
+    "turnout": 70.73
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:86",
+   "member": "Javaid Iqbal",
+   "listedAs": "Javaid Iqbal",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 42043,
+    "voteShare": 61.49,
+    "margin": 18908,
+    "marginPct": 27.65,
+    "runnerUp": {
+     "name": "Chowdhary Zulfkar Ali",
+     "party": "BJP"
+    },
+    "turnout": 70.91
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:87",
+   "member": "Muzaffar Iqbal Khan",
+   "listedAs": "Muzaffar Iqbal Khan",
+   "last": {
+    "year": 2024,
+    "party": "IND",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 32645,
+    "voteShare": 35.72,
+    "margin": 6179,
+    "marginPct": 6.76,
+    "runnerUp": {
+     "name": "Mohd Iqbal Malik",
+     "party": "BJP"
+    },
+    "turnout": 73.59
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:88",
+   "member": "Choudhary Mohammed Akram",
+   "listedAs": "Choudhary Mohammed Akram",
+   "last": {
+    "year": 2024,
+    "party": "IND",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 34201,
+    "voteShare": 39.37,
+    "margin": 8851,
+    "marginPct": 10.19,
+    "runnerUp": {
+     "name": "Mohd Shahnawaz",
+     "party": "INC"
+    },
+    "turnout": 76.23
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:89",
+   "member": "Ajaz Ahmad Jan",
+   "listedAs": "Ajaz Ahmed Jan",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 41807,
+    "voteShare": 42.72,
+    "margin": 20879,
+    "marginPct": 21.34,
+    "runnerUp": {
+     "name": "Choudhary Abdul Ghani",
+     "party": "BJP"
+    },
+    "turnout": 75.21
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  },
+  {
+   "seat": "jammu-and-kashmir:90",
+   "member": "Javed Ahmad Rana",
+   "listedAs": "Javed Ahmed Rana",
+   "last": {
+    "year": 2024,
+    "party": "J&KNC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-jammu-and-kashmir-2024",
+    "votes": 32176,
+    "voteShare": 38.89,
+    "margin": 14906,
+    "marginPct": 18.02,
+    "runnerUp": {
+     "name": "Murtaza Ahmed Khan",
+     "party": "BJP"
+    },
+    "turnout": 74.37
+   },
+   "sourceId": "eci-jammu-and-kashmir-2024"
+  }
+ ],
+ "unmatched": []
+}

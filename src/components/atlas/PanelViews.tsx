@@ -13,7 +13,7 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { ArrowUpRight, Building2, ChevronDown, ChevronRight, CircleHelp, FileText, Plus, User, Route as RouteIcon, PenLine } from 'lucide-react';
-import type { ElectionContest, ElectionSummary, FactBasis, FinanceMeasure, LegislatureSeat, LocalBody, MoneyValue, MpladsSeat, Person, SourceCitation, TollRoad } from '@/types';
+import type { ElectionSummary, FactBasis, FinanceMeasure, LegislatureSeat, LocalBody, MoneyValue, MpladsSeat, Person, SourceCitation, TollRoad } from '@/types';
 import { partyColour } from '@/lib/parties';
 import type { AtlasRegion, MemberActivityBrief } from '@/services/country.service';
 import { estimateRecoveryProgress, getDataGaps, isEstablished, REVENUE_ASSUMPTIONS } from '@/services/toll-road-analytics';
@@ -489,7 +489,7 @@ export function PlaceView({ place, region, roads, people, seats, seatsLoading, l
                     <Tier tag="Union" name="Lok Sabha" does="Union law and budget">
                         {seatsLoading && <p className="text-xs text-ftw-faint">Loading Lok Sabha seats…</p>}
                         <SeatGroup seats={seats} role="MP" onSeat={onSeat} part={part} />
-                        {!seats.length && !seatsLoading && <Missing>The MPs for {place.name} are not on record yet (seat boundaries here were redrawn after the map we use).</Missing>}
+                        {!seats.length && !seatsLoading && <Missing>The MPs for {place.name} are not on record yet: no Lok Sabha seat on our map covers it.</Missing>}
                     </Tier>
                     <Tier tag="State" name={assembly?.house ?? 'State assembly'} does="State law and budget" last={!cities.length && !part}>
                         {people.length > 0 && (
@@ -792,12 +792,14 @@ const vacancy = (v?: Seat['vacatedBy']) => {
     return `: ${v.name} ${how}${v.date ? ` on ${fmtDate(v.date)}` : ''}`;
 };
 
-export function SeatView({ seat, house, stateName, districts, parent, parentHouse, inside, insideHouse, insideNote, cities, mplads, activity, election, country, onPlace, onSeat }: {
+export function SeatView({ seat, house, stateName, districts, cityWith, parent, parentHouse, inside, insideHouse, insideNote, cities, mplads, activity, election, noElection, country, onPlace, onSeat }: {
     seat: Seat;
     house: HouseInfo;
     stateName: string;
     /** The 2011 districts the seat covers, by name. */
     districts: { code: string; name: string }[];
+    /** The other Lok Sabha seats, by name, that share the city this seat's line is wrong in (`seat.sharedCity`). */
+    cityWith?: string[];
     /** For an assembly seat: the Lok Sabha seat it lies in. */
     parent?: Seat;
     parentHouse?: HouseInfo;
@@ -812,8 +814,10 @@ export function SeatView({ seat, house, stateName, districts, parent, parentHous
     mplads?: MpladsInfo;
     /** Lok Sabha seats: the member's attendance and questions, as the Secretariat records them. */
     activity?: ActivityInfo;
-    /** The member's election record, if they are matched to a person in the results archive. */
+    /** How the member was elected, if they are tied to a result. */
     election?: ElectionInfo;
+    /** Why there is no such record, or that it is still loading. */
+    noElection?: string;
     country: string;
     onPlace: (code: string) => void;
     onSeat: (id: string) => void;
@@ -824,7 +828,7 @@ export function SeatView({ seat, house, stateName, districts, parent, parentHous
     const bySource = m?.sinceSourceId ? house.otherSources?.find(s => s.id === m.sinceSourceId) : undefined;
     const leftSource = seat.vacatedBy?.sourceId ? house.otherSources?.find(s => s.id === seat.vacatedBy!.sourceId) : undefined;
     const noteSource = m?.noteSourceId ? house.otherSources?.find(s => s.id === m.noteSourceId) : undefined;
-    const sources = [house.source, ...(bySource ? [bySource] : []), ...(noteSource ? [noteSource] : []), ...(leftSource ? [leftSource] : []), ...(parent && parentHouse ? [parentHouse.source] : []), ...(inside?.length && insideHouse ? [insideHouse.source] : []), ...(mplads ? [mplads.source] : []), ...(activity ? [activity.source, activity.questionsSource] : []), ...(election ? [election.source] : []), ...cities.flatMap(c => c.sources)];
+    const sources = [house.source, ...(bySource ? [bySource] : []), ...(noteSource ? [noteSource] : []), ...(leftSource ? [leftSource] : []), ...(house.otherSources?.filter(s => s.id === seat.noArea?.sourceId) ?? []), ...(parent && parentHouse ? [parentHouse.source] : []), ...(inside?.length && insideHouse ? [insideHouse.source] : []), ...(mplads ? [mplads.source] : []), ...(activity ? [activity.source, activity.questionsSource] : []), ...(election?.sources ?? []), ...cities.flatMap(c => c.sources)];
     const cite = <Cite ids={[house.source.id]} sources={sources} />;
     // The holder of this seat, on its own rung of the ladder.
     const holder = m ? (
@@ -852,7 +856,7 @@ export function SeatView({ seat, house, stateName, districts, parent, parentHous
 
             {mplads && <MpladsSection info={mplads} sources={sources} country={country} seatName={seat.name} stateName={stateName} />}
             {activity && <ActivitySection info={activity} sources={sources} stateName={stateName} />}
-            {election && <ElectionSection info={election} sources={sources} />}
+            {election && <ElectionSection info={election} memberName={m?.name} sources={sources} />}
 
             <Section title="Who governs here">
                 <ol>
@@ -885,15 +889,22 @@ export function SeatView({ seat, house, stateName, districts, parent, parentHous
                     </div>
                 </Section>
             )}
+            {seat.sharedCity && cityWith && (
+                <Section title="Boundary">
+                    <p className="text-[13px] text-ftw-muted">The line is not right inside {seat.sharedCity.area}. The map we use draws the city whole, in one Lok Sabha seat, but parts of it vote in {seat.name} and other parts in {cityWith.join(' and ')}.</p>
+                </Section>
+            )}
             {!seat.drawn && (
                 <Section title="Boundary">
-                    <p className="text-[13px] text-ftw-muted">{assembly ? 'Not drawn: the map does not have the current boundary of this seat yet.' : 'Not drawn: this seat was redrawn by the delimitation after 2019, and the map does not have the new boundaries yet.'}</p>
+                    <p className="text-[13px] text-ftw-muted">Not drawn: {seat.noArea ? <>this seat has no area. By law, {seat.noArea.text}<Cite ids={[seat.noArea.sourceId]} sources={sources} />.</>
+                        : seat.undrawnIn ? `the map we use shows ${seat.undrawnIn.area} as one shape, not divided into its assembly seats.`
+                        : 'the map does not have the current boundary of this seat yet.'}</p>
                 </Section>
             )}
 
             <Unknowns country={country} items={[
                 'Declared assets, liabilities, education and criminal cases, from the election affidavit.',
-                !election && m && 'This member\'s election history: they are not matched to a person in the results archive yet.',
+                !election && m && `How this member was elected: ${noElection ?? 'no result on record yet'}.`,
                 ...(assembly ? [
                     `Local area development funds: the works this MLA recommended in ${seat.name}, what they cost and whether they were finished.`,
                     'Attendance and questions asked in the Assembly.',
@@ -935,11 +946,13 @@ function FundLine({ info }: { info: MpladsInfo }) {
     return <><b className="font-semibold text-ftw-text">{pct(m.recommended.amount, m.allocated)}%</b> of this seat&apos;s local fund proposed as works so far. All seats together: {info.nationalProposedShare}%.</>;
 }
 
-export function SpotView({ stateName, districtName, mp, mpHouse, fund, mla, mlaHouse, mlaElection, loading, mlaNote, noAssembly, mlaUndrawn, cities, country, onSeat, onDistrict, onState }: {
+export function SpotView({ stateName, districtName, mp, mpOneOf, mpHouse, fund, mla, mlaHouse, mlaElection, loading, mlaNote, noAssembly, mlaUndrawn, citySeats, cities, country, onSeat, onDistrict, onState }: {
     stateName: string;
     districtName?: string;
     /** The Lok Sabha seat the spot lies in, if its boundary is drawn. */
     mp?: Seat;
+    /** Set instead of `mp` in a city the map draws whole although its parts vote in all of these Lok Sabha seats. */
+    mpOneOf?: { area: string; seats: Seat[] };
     mpHouse?: HouseInfo;
     fund?: MpladsInfo;
     /** The assembly seat the spot lies in, if we have this state's assembly. */
@@ -953,6 +966,8 @@ export function SpotView({ stateName, districtName, mp, mpHouse, fund, mla, mlaH
     noAssembly?: boolean;
     /** We have the state's assembly but not its seat boundaries. */
     mlaUndrawn?: boolean;
+    /** Seats of a city in this district that the map does not divide into its seats: the spot may be in one of them. */
+    citySeats?: Seat[];
     /** Cities with part of this spot's assembly seat in them. */
     cities: LocalBody[];
     country: string;
@@ -960,11 +975,11 @@ export function SpotView({ stateName, districtName, mp, mpHouse, fund, mla, mlaH
     onDistrict?: () => void;
     onState: () => void;
 }) {
-    const sources = [...(mp && mpHouse ? [mpHouse.source] : []), ...(fund ? [fund.source] : []), ...(mla && mlaHouse ? [mlaHouse.source] : []), ...(mlaElection ? [mlaElection.source] : []), ...cities.flatMap(c => c.sources)];
+    const sources = [...((mp || mpOneOf) && mpHouse ? [mpHouse.source] : []), ...(fund ? [fund.source] : []), ...(mla && mlaHouse ? [mlaHouse.source] : []), ...(mlaElection?.sources ?? []), ...cities.flatMap(c => c.sources)];
     const blank = <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-ftw-raised"><CircleHelp className="h-4 w-4 text-ftw-faint" /></span>;
     return (
         <article>
-            <Header eyebrow="This spot" title={mla?.name ?? mp?.name ?? districtName ?? stateName}
+            <Header eyebrow="This spot" title={mla?.name ?? mp?.name ?? mpOneOf?.area ?? districtName ?? stateName}
                 sub={[districtName && `${districtName} district`, stateName].filter(Boolean).join(' · ')} />
             <div className="space-y-2 px-5 pb-5">
                 {mp ? (
@@ -972,19 +987,30 @@ export function SpotView({ stateName, districtName, mp, mpHouse, fund, mla, mlaH
                         chip={<PartyChip short={partyOf(mp)} title={mp.member?.party} />} onClick={() => onSeat(mp.id)}>
                         {fund ? <FundLine info={fund} /> : <>For {mp.name}. Nothing measurable on record yet.</>}
                     </SpotCard>
+                ) : mpOneOf ? (
+                    <>
+                        <SpotCard tier="MP · Lok Sabha" avatar={blank} name={`One of these ${mpOneOf.seats.length} MPs`}>
+                            Parts of {mpOneOf.area} vote in different Lok Sabha seats, and the map we use does not show where the lines run.
+                        </SpotCard>
+                        <ul className="space-y-0.5 pl-3">{mpOneOf.seats.map(s => <SeatRow key={s.id} seat={s} onSeat={onSeat} role="MP" />)}</ul>
+                    </>
                 ) : (
-                    <SpotCard tier="MP · Lok Sabha" avatar={blank} name={loading ? 'Finding the seat…' : 'Not on the map yet'}>
-                        {loading ? 'Loading Lok Sabha seats.' : 'The Lok Sabha seats here were redrawn after the map we use, so we cannot say which seat this spot is in.'}
+                    <SpotCard tier="MP · Lok Sabha" avatar={blank} name={loading ? 'Finding the seat…' : 'No seat here on the map'}>
+                        {loading ? 'Loading Lok Sabha seats.' : 'No Lok Sabha seat on our map covers this spot.'}
                     </SpotCard>
                 )}
                 {mla ? (
                     <SpotCard tier={`MLA · ${mlaHouse?.house ?? 'State assembly'}`} avatar={<Avatar name={mla.member?.name} party={partyOf(mla)} />} name={mla.member?.name ?? 'Vacant'}
                         chip={<PartyChip short={partyOf(mla)} title={mla.member?.party} />} onClick={() => onSeat(mla.id)}>
-                        {mlaElection?.summary.last ? <WinLine e={mlaElection.summary} /> : <>For {mla.name}. Nothing measurable on record yet.</>}
+                        {mlaElection ? <WinLine e={mlaElection.summary} /> : <>For {mla.name}. Nothing measurable on record yet.</>}
                     </SpotCard>
                 ) : (
-                    <SpotCard tier="MLA · State assembly" avatar={blank} name={noAssembly ? 'No assembly here' : mlaNote ? 'Finding the seat…' : mlaUndrawn ? 'Not on the map yet' : 'Not on record yet'}>
-                        {mlaNote ?? (mlaUndrawn ? `We have the members of this assembly but not its current seat boundaries, so we cannot say which seat this spot is in.` : `The assembly seats of ${stateName} are not on record here yet.`)}
+                    <SpotCard tier="MLA · State assembly" avatar={blank} name={noAssembly ? 'No assembly here' : mlaNote ? 'Finding the seat…' : loading ? 'Finding the seat…' : mlaUndrawn || citySeats?.length ? 'Not on the map yet' : mlaHouse ? 'No seat here on the map' : 'Not on record yet'}>
+                        {mlaNote ?? (mlaUndrawn ? `We have the members of this assembly but not its current seat boundaries, so we cannot say which seat this spot is in.` 
+                            : loading ? 'Loading assembly seats.'
+                            : citySeats?.length ? `This spot may be in one of the ${citySeats.length} seats of ${citySeats[0].undrawnIn!.area}: ${citySeats.map(x => x.name).join(', ')}. The map we use does not divide the city into them.`
+                            : mlaHouse ? 'No assembly seat on our map covers this spot.'
+                            : `The assembly seats of ${stateName} are not on record here yet.`)}
                     </SpotCard>
                 )}
                 {cities.map(c => (
@@ -1020,49 +1046,47 @@ export function SpotView({ stateName, districtName, mp, mpHouse, fund, mla, mlaH
 // ---------- elections ----------
 
 export interface ElectionInfo {
-    summary: Omit<ElectionSummary, 'seat' | 'sourceId'>;
-    source: SourceCitation;
-    /** Every contest of the member (public/data/elections/...). */
-    url: string;
+    summary: Omit<ElectionSummary, 'seat' | 'member'>;
+    /** The results its contests are read from. */
+    sources: SourceCitation[];
+    /** What the record covers (src/lib/elections.ts). */
+    scope: string;
+    /** What the Election Commission says about its figures. */
+    note: string;
 }
 
 const votes = (n?: number) => (n == null ? '' : n.toLocaleString('en-IN'));
 
-/** One line: the win that made them the sitting member, and how long they have been standing. */
+/** One line: the win that made them the sitting member. */
 function WinLine({ e }: { e: ElectionInfo['summary'] }) {
-    const w = e.last!;
+    const w = e.last;
+    if (w.unopposed) return <>Elected unopposed in {w.year}: nobody else was left in the contest, so no vote was held.</>;
     return (
         <>
-            Won in {w.year} by <b className="font-semibold text-ftw-text">{votes(w.margin)} votes</b>{w.marginPct != null ? ` (${w.marginPct}% of votes cast)` : ''}.
-            {' '}On record: {e.wins} {e.wins === 1 ? 'win' : 'wins'} in {e.contests} {e.contests === 1 ? 'contest' : 'contests'}{e.contests > 1 ? `, since ${e.first}` : ''}.
+            Won {w.byElection ? 'a by-election ' : ''}in {w.year} by <b className="font-semibold text-ftw-text">{votes(w.margin)} votes</b> ({w.marginPct}% of the votes counted).
         </>
     );
 }
 
-function ElectionSection({ info, sources }: { info: ElectionInfo; sources: SourceCitation[] }) {
+function ElectionSection({ info, memberName, sources }: { info: ElectionInfo; memberName?: string; sources: SourceCitation[] }) {
     const e = info.summary;
     const w = e.last;
-    const cite = <Cite ids={[info.source.id]} sources={sources} />;
-    const [contests, setContests] = useState<ElectionContest[] | null>(null);
-    useEffect(() => {
-        setContests(null);
-        let live = true;
-        fetch(info.url).then(r => (r.ok ? r.json() : null)).then(j => { if (live && j) setContests(j.contests); }).catch(() => {});
-        return () => { live = false; };
-    }, [info.url]);
-
+    const cite = <Cite ids={[w.sourceId]} sources={sources} />;
+    const plain = (s: string) => s.toLowerCase().replace(/[^a-z]/g, '');
     return (
-        <Section title={w ? `How they won, ${w.year}` : 'Elections before 2024'}>
-            {w ? (
+        <Section title={`How they won, ${w.byElection ? 'by-election of ' : ''}${w.year}`}>
+            {w.unopposed ? (
+                <p className="text-[13px] leading-snug">Elected unopposed: nobody else was left in the contest, so no vote was held.{cite}</p>
+            ) : (
                 <>
                     <div className="flex items-end gap-3">
-                        <span className="text-4xl font-semibold tabular-nums leading-none tracking-tight">{w.marginPct ?? '–'}%</span>
+                        <span className="text-4xl font-semibold tabular-nums leading-none tracking-tight">{w.marginPct}%</span>
                         <span className="pb-0.5 text-[13px] leading-snug text-ftw-muted">
                             lead over the runner-up{w.runnerUp ? <>,<br />{w.runnerUp.name} ({w.runnerUp.party})</> : null}{cite}
                         </span>
                     </div>
                     <dl className="mt-4 grid grid-cols-3 gap-2 text-center">
-                        {([[votes(w.margin), 'votes ahead'], [w.voteShare != null ? `${w.voteShare}%` : '–', 'of votes cast'], [w.turnout != null ? `${w.turnout}%` : '–', 'turnout']] as const).map(([v, label]) => (
+                        {([[votes(w.margin), 'votes ahead'], [`${w.voteShare}%`, 'of votes counted'], [w.turnout != null ? `${w.turnout}%` : '–', 'turnout']] as const).map(([v, label]) => (
                             <div key={label} className="rounded-lg bg-ftw-raised p-2">
                                 <dd className="text-lg font-semibold tabular-nums leading-tight">{v}</dd>
                                 <dt className="text-[11px] text-ftw-muted">{label}</dt>
@@ -1070,33 +1094,28 @@ function ElectionSection({ info, sources }: { info: ElectionInfo; sources: Sourc
                         ))}
                     </dl>
                 </>
-            ) : (
-                <p className="text-[13px] leading-snug text-ftw-muted">The results archive ends in June 2023, so the 2024 election that made them MP is not in it.{cite}</p>
             )}
-            <p className="mt-3 text-[13px] leading-snug">
-                On record: {e.wins} {e.wins === 1 ? 'win' : 'wins'} in {e.contests} {e.contests === 1 ? 'contest' : 'contests'}{e.contests > 1 ? `, the earliest in ${e.first}` : ''}. Earlier contests under another name or in another seat may be missing.
-            </p>
-            <More label="Every election they stood in">
-                {!contests && <p className="text-xs text-ftw-faint">Loading…</p>}
-                <ol className="space-y-1.5">
-                    {(contests ?? []).map((c, i) => (
-                        <li key={i} className="flex items-baseline gap-3 text-[13px] leading-snug">
-                            <span className="w-10 shrink-0 tabular-nums text-ftw-muted">{c.year}</span>
-                            <span className="min-w-0 flex-1">
-                                <span className="font-medium">{c.seat}</span>
-                                <span className="text-ftw-muted"> · {c.house === 'lok_sabha' ? 'Lok Sabha' : 'Assembly'}{c.byElection ? ' by-election' : ''} · {c.party}</span>
-                                <span className="block text-xs text-ftw-muted">
-                                    {votes(c.votes)} votes{c.voteShare != null ? ` (${c.voteShare}%)` : ''}{c.position === 1 && c.margin != null ? `, ahead by ${votes(c.margin)}` : ''}
+            {!!e.earlier?.length && (
+                <>
+                    <p className="mt-4 text-xs font-semibold text-ftw-muted">Earlier, in this seat</p>
+                    <ol className="mt-1.5 space-y-1.5">
+                        {e.earlier.map(c => (
+                            <li key={`${c.year}${c.date ?? ''}`} className="flex items-baseline gap-3 text-[13px] leading-snug">
+                                <span className="w-10 shrink-0 tabular-nums text-ftw-muted">{c.year}</span>
+                                <span className="min-w-0 flex-1">
+                                    <span className="font-medium">{c.party}</span>{c.byElection && <span className="text-ftw-muted"> · by-election</span>}<Cite ids={[c.sourceId]} sources={sources} />
+                                    <span className="block text-xs text-ftw-muted">
+                                        {c.unopposed ? 'No vote was held' : <>{votes(c.votes)} votes ({c.voteShare}%){c.margin != null ? `, ahead by ${votes(c.margin)}` : ''}</>}
+                                    </span>
                                 </span>
-                            </span>
-                            <span className={`shrink-0 text-xs font-semibold ${c.position === 1 ? 'text-ftw-free' : 'text-ftw-muted'}`}>{c.position === 1 ? 'Won' : `Lost (${ordinal(c.position)})`}</span>
-                        </li>
-                    ))}
-                </ol>
-            </More>
+                                <span className={`shrink-0 text-xs font-semibold ${c.position === 1 ? 'text-ftw-free' : 'text-ftw-muted'}`}>{c.position === 1 ? 'Won' : `Lost (${ordinal(c.position)})`}</span>
+                            </li>
+                        ))}
+                    </ol>
+                </>
+            )}
             <p className="mt-3 text-[11px] leading-snug text-ftw-faint">
-                From the Trivedi Centre&apos;s Lok Dhaba archive of Election Commission results, which ends in June 2023. This member is taken to be the {e.basis}.
-                Which contests belong to one person is the Centre&apos;s linking, extended here to the same seat and a matching name. It can be wrong or incomplete.
+                From the Election Commission&apos;s results. {memberName && plain(memberName) !== plain(e.listedAs) ? `They list this member as ${e.listedAs}. ` : ''}{info.scope} {info.note}
             </p>
         </Section>
     );

@@ -1,0 +1,1901 @@
+{
+ "id": "elections-manipur-assembly-12",
+ "house": "Manipur Legislative Assembly",
+ "state": "manipur",
+ "asOf": "2026-12-23",
+ "generalElections": [
+  2022,
+  2017
+ ],
+ "byElectionsSince": "2022-01",
+ "note": "The Commission compiles these reports from the index cards filled in for each seat, and says the returning officers' statutory forms are final.",
+ "sources": [
+  {
+   "id": "eci-manipur-2017",
+   "title": "Manipur Legislative Assembly, general election 2017: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2017/doc/3713",
+   "retrievedAt": "2026-12-23",
+   "sha256": "90ad2b84bb1eb203aa716e0dab76485ebd0a9e79c4a757f8d8c8816a14bf75f9"
+  },
+  {
+   "id": "eci-manipur-2022",
+   "title": "Manipur Legislative Assembly, general election 2022: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2022/doc/14166",
+   "retrievedAt": "2026-12-23",
+   "sha256": "f9259e3e01d0e471ae394f750edb13e65bfef7e82de204c597fd336126c61842"
+  }
+ ],
+ "seats": [
+  {
+   "seat": "manipur:1",
+   "member": "Thokchom Lokeshwar Singh",
+   "listedAs": "Thokchom Lokeshwar Singh",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-manipur-2022",
+    "votes": 12211,
+    "voteShare": 49.02,
+    "margin": 215,
+    "marginPct": 0.86,
+    "runnerUp": {
+     "name": "Thangjam Mohendro Singh",
+     "party": "BJP"
+    },
+    "turnout": 89.68
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-manipur-2017",
+     "votes": 12849,
+     "voteShare": 56.12,
+     "margin": 3059,
+     "marginPct": 13.36,
+     "runnerUp": {
+      "name": "Thangjam Mohendro Singh",
+      "party": "BJP"
+     },
+     "turnout": 89.79
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:2",
+   "member": "Nongthombam Biren Singh",
+   "listedAs": "Nongthombam Biren Singh",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-manipur-2022",
+    "votes": 24814,
+    "voteShare": 78.54,
+    "margin": 18271,
+    "marginPct": 57.83,
+    "runnerUp": {
+     "name": "Pangeijam Saratchandra Singh",
+     "party": "INC"
+    },
+    "turnout": 92.45
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-manipur-2017",
+     "votes": 10439,
+     "voteShare": 38.11,
+     "margin": 1206,
+     "marginPct": 4.4,
+     "runnerUp": {
+      "name": "Pangeijam Saratchandra Singh",
+      "party": "AITC"
+     },
+     "turnout": 89.94
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:3",
+   "member": "Leishangthem Susindro Meitei",
+   "listedAs": "Leishangthem Susindro Meitei",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-manipur-2022",
+    "votes": 11131,
+    "voteShare": 33.62,
+    "margin": 2237,
+    "marginPct": 6.76,
+    "runnerUp": {
+     "name": "Laitonjam Jayananda Singh",
+     "party": "NPP"
+    },
+    "turnout": 92.62
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-manipur-2017",
+     "votes": 15005,
+     "voteShare": 51.41,
+     "margin": 1944,
+     "marginPct": 6.66,
+     "runnerUp": {
+      "name": "Dr. Ngairangbam Bijoy Singh",
+      "party": "INC"
+     },
+     "turnout": 91.33
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:4",
+   "member": "Sheikh Noorul Hassan",
+   "listedAs": "Sheikh Noorul Hassan",
+   "last": {
+    "year": 2022,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-manipur-2022",
+    "votes": 13118,
+    "voteShare": 38.47,
+    "margin": 742,
+    "marginPct": 2.18,
+    "runnerUp": {
+     "name": "Nahakpam Indrajit Singh",
+     "party": "BJP"
+    },
+    "turnout": 92.57
+   },
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:5",
+   "member": "Thongam Biswajit Singh",
+   "listedAs": "Thongam Biswajit Singh",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-manipur-2022",
+    "votes": 15338,
+    "voteShare": 51.98,
+    "margin": 6689,
+    "marginPct": 22.67,
+    "runnerUp": {
+     "name": "Seram Neken Singh",
+     "party": "INC"
+    },
+    "turnout": 91.84
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-manipur-2017",
+     "votes": 16809,
+     "voteShare": 62.61,
+     "margin": 7301,
+     "marginPct": 27.2,
+     "runnerUp": {
+      "name": "Thokchom Ajit Singh",
+      "party": "INC"
+     },
+     "turnout": 89.09
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:6",
+   "member": "Lourembam Rameshwor Meetei",
+   "listedAs": "Lourembam Rameshwor Meetei",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-manipur-2022",
+    "votes": 17335,
+    "voteShare": 61.68,
+    "margin": 8209,
+    "marginPct": 29.21,
+    "runnerUp": {
+     "name": "Md. Nasiruddin Khan",
+     "party": "NPP"
+    },
+    "turnout": 92.98
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-manipur-2017",
+     "votes": 5959,
+     "voteShare": 22.81,
+     "margin": 538,
+     "marginPct": 2.06,
+     "runnerUp": {
+      "name": "Md. Nasiruddin Khan",
+      "party": "IND"
+     },
+     "turnout": 94.22
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:7",
+   "member": "Thounaojam Shyamkumar",
+   "listedAs": "Thounaojam Shyamkumar",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-manipur-2022",
+    "votes": 16739,
+    "voteShare": 50.08,
+    "margin": 1457,
+    "marginPct": 4.36,
+    "runnerUp": {
+     "name": "Lourembam Sanjoy Singh",
+     "party": "NPP"
+    },
+    "turnout": 93.02
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-manipur-2017",
+     "votes": 18948,
+     "voteShare": 63.06,
+     "margin": 8161,
+     "marginPct": 27.16,
+     "runnerUp": {
+      "name": "Dr. Nimaichand Luwang",
+      "party": "BJP"
+     },
+     "turnout": 90.85
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:8",
+   "member": "Khongbantabam Ibomcha",
+   "listedAs": "Khongbantabam Ibomcha",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-manipur-2022",
+    "votes": 10105,
+    "voteShare": 35.25,
+    "margin": 121,
+    "marginPct": 0.42,
+    "runnerUp": {
+     "name": "Kshetrimayum Biren Singh",
+     "party": "JD(U)"
+    },
+    "turnout": 94.37
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 3,
+     "sourceId": "eci-manipur-2017",
+     "votes": 11487,
+     "voteShare": 44.7,
+     "turnout": 94.44
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:9",
+   "member": "Khumukcham Joykisan Singh",
+   "listedAs": "Khumukcham Joykisan Singh",
+   "last": {
+    "year": 2022,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-manipur-2022",
+    "votes": 13629,
+    "voteShare": 56.08,
+    "margin": 3773,
+    "marginPct": 15.53,
+    "runnerUp": {
+     "name": "Jotin Waikhom",
+     "party": "BJP"
+    },
+    "turnout": 86.14
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-manipur-2017",
+     "votes": 11596,
+     "voteShare": 48.84,
+     "margin": 157,
+     "marginPct": 0.66,
+     "runnerUp": {
+      "name": "Jyotin Waikhom",
+      "party": "BJP"
+     },
+     "turnout": 83.37
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:10",
+   "member": "Khwairakpam Raghumani Singh",
+   "listedAs": "Khwairakpam Raghumani Singh",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-manipur-2022",
+    "votes": 8335,
+    "voteShare": 36.17,
+    "margin": 909,
+    "marginPct": 3.95,
+    "runnerUp": {
+     "name": "Yumnam Joykumar Singh",
+     "party": "NPP"
+    },
+    "turnout": 89.56
+   },
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:11",
+   "member": "R.K. Imo Singh",
+   "listedAs": "Rajkumar Imo Singh",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-manipur-2022",
+    "votes": 11054,
+    "voteShare": 54.6,
+    "margin": 2656,
+    "marginPct": 13.12,
+    "runnerUp": {
+     "name": "Dr. Khwairakpam Loken Singh",
+     "party": "JD(U)"
+    },
+    "turnout": 84.28
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-manipur-2017",
+     "votes": 9211,
+     "voteShare": 47.07,
+     "margin": 19,
+     "marginPct": 0.1,
+     "runnerUp": {
+      "name": "Dr. Khwairakpam Loken Singh",
+      "party": "BJP"
+     },
+     "turnout": 84.84
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:12",
+   "member": "Nishikant Sapam",
+   "listedAs": "Nishikant Sapam",
+   "last": {
+    "year": 2022,
+    "party": "IND",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-manipur-2022",
+    "votes": 8874,
+    "voteShare": 35,
+    "margin": 187,
+    "marginPct": 0.74,
+    "runnerUp": {
+     "name": "Maheshwar Thounaojam",
+     "party": "RPI(A)"
+    },
+    "turnout": 92.07
+   },
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:13",
+   "member": "Yumnam Khemchand Singh",
+   "listedAs": "Yumnam Khemchand Singh",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-manipur-2022",
+    "votes": 8709,
+    "voteShare": 45.8,
+    "margin": 2295,
+    "marginPct": 12.07,
+    "runnerUp": {
+     "name": "Oinam Romen Singh",
+     "party": "NPP"
+    },
+    "turnout": 91.71
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-manipur-2017",
+     "votes": 9459,
+     "voteShare": 53.84,
+     "margin": 1834,
+     "marginPct": 10.44,
+     "runnerUp": {
+      "name": "Irengbam Hemochandra Singh",
+      "party": "INC"
+     },
+     "turnout": 88.16
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:14",
+   "member": "Thokchom Satyabrata Singh",
+   "listedAs": "Thokchom Satyabrata Singh",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-manipur-2022",
+    "votes": 9724,
+    "voteShare": 40.25,
+    "margin": 632,
+    "marginPct": 2.62,
+    "runnerUp": {
+     "name": "Huidrom Vikramjit Singh",
+     "party": "NPP"
+    },
+    "turnout": 90.16
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-manipur-2017",
+     "votes": 8014,
+     "voteShare": 36.6,
+     "margin": 570,
+     "marginPct": 2.6,
+     "runnerUp": {
+      "name": "Elangbam Chand Singh",
+      "party": "INC"
+     },
+     "turnout": 86.33
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:15",
+   "member": "Thangjam Arunkumar",
+   "listedAs": "Thangjam Arunkumar",
+   "last": {
+    "year": 2022,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-manipur-2022",
+    "votes": 11593,
+    "voteShare": 35.71,
+    "margin": 753,
+    "marginPct": 2.32,
+    "runnerUp": {
+     "name": "Okram Henry",
+     "party": "BJP"
+    },
+    "turnout": 87.18
+   },
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:16",
+   "member": "Heikham Dingo Singh",
+   "listedAs": "Heikham Dingo Singh",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-manipur-2022",
+    "votes": 10010,
+    "voteShare": 36.8,
+    "margin": 3333,
+    "marginPct": 12.25,
+    "runnerUp": {
+     "name": "Ayangbam Oken Singh",
+     "party": "NPP"
+    },
+    "turnout": 89.22
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 2,
+     "sourceId": "eci-manipur-2017",
+     "votes": 13163,
+     "voteShare": 54.82,
+     "margin": 2532,
+     "marginPct": 10.54,
+     "runnerUp": {
+      "name": "Khwairakpam Devendro Singh",
+      "party": "INC"
+     },
+     "turnout": 89
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:17",
+   "member": "Sorokhaibam Rajen Singh",
+   "listedAs": "Sorokhaibam Rajen Singh",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-manipur-2022",
+    "votes": 15185,
+    "voteShare": 47.8,
+    "margin": 400,
+    "marginPct": 1.26,
+    "runnerUp": {
+     "name": "Pukhrambam Sumati Devi",
+     "party": "NPP"
+    },
+    "turnout": 94.03
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-manipur-2017",
+     "votes": 12593,
+     "voteShare": 44.93,
+     "margin": 1280,
+     "marginPct": 4.57,
+     "runnerUp": {
+      "name": "Wangkheimayum Brajabidhu Singh",
+      "party": "INC"
+     },
+     "turnout": 92.6
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:18",
+   "member": "Dr. Sapam Ranjan Singh",
+   "listedAs": "Dr. Sapam Ranjan Singh",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-manipur-2022",
+    "votes": 13432,
+    "voteShare": 47.29,
+    "margin": 394,
+    "marginPct": 1.39,
+    "runnerUp": {
+     "name": "Konthoujam Sharat Singh",
+     "party": "NPP"
+    },
+    "turnout": 94.62
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-manipur-2017",
+     "votes": 14313,
+     "voteShare": 54.99,
+     "margin": 2772,
+     "marginPct": 10.65,
+     "runnerUp": {
+      "name": "Konthoujam Sharat Singh",
+      "party": "INC"
+     },
+     "turnout": 93.15
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:20",
+   "member": "Karam Shyam",
+   "listedAs": "Karam Shyam",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-manipur-2022",
+    "votes": 10815,
+    "voteShare": 41.17,
+    "margin": 2053,
+    "marginPct": 7.82,
+    "runnerUp": {
+     "name": "Okram Joy Singh",
+     "party": "INC"
+    },
+    "turnout": 92.45
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "LJP",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-manipur-2017",
+     "votes": 9625,
+     "voteShare": 39,
+     "margin": 2331,
+     "marginPct": 9.44,
+     "runnerUp": {
+      "name": "O. Joy Singh",
+      "party": "BJP"
+     },
+     "turnout": 91.37
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:21",
+   "member": "Sagolsem Kebi Devi",
+   "listedAs": "Sagolshem Kebi Devi",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-manipur-2022",
+    "votes": 11058,
+    "voteShare": 33.55,
+    "margin": 531,
+    "marginPct": 1.61,
+    "runnerUp": {
+     "name": "Soibam Subhaschandra Singh",
+     "party": "NPP"
+    },
+    "turnout": 94.04
+   },
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:22",
+   "member": "Khuraijam Loken Singh",
+   "listedAs": "Khuraijam Loken Singh",
+   "last": {
+    "year": 2022,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-manipur-2022",
+    "votes": 15606,
+    "voteShare": 55.29,
+    "margin": 3266,
+    "marginPct": 11.57,
+    "runnerUp": {
+     "name": "Oinam Lukhoi Singh",
+     "party": "BJP"
+    },
+    "turnout": 93.98
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "NPP",
+     "position": 2,
+     "candidates": 5,
+     "sourceId": "eci-manipur-2017",
+     "votes": 7407,
+     "voteShare": 28.24,
+     "turnout": 94.63
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:23",
+   "member": "Kongkham Robindro Singh",
+   "listedAs": "Kongkham Robindro Singh",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-manipur-2022",
+    "votes": 14642,
+    "voteShare": 47.73,
+    "margin": 6129,
+    "marginPct": 19.98,
+    "runnerUp": {
+     "name": "Dr. Khumujam Ratankumar Singh",
+     "party": "INC"
+    },
+    "turnout": 95.71
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 2,
+     "sourceId": "eci-manipur-2017",
+     "votes": 15221,
+     "voteShare": 55.4,
+     "margin": 3094,
+     "marginPct": 11.26,
+     "runnerUp": {
+      "name": "Dr. Khumujam Ratankumar Singh",
+      "party": "INC"
+     },
+     "turnout": 94.96
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:24",
+   "member": "Thounaojam Basanta Kumar Singh",
+   "listedAs": "Thounaojam Basanta Kumar Singh",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-manipur-2022",
+    "votes": 16885,
+    "voteShare": 54.76,
+    "margin": 3060,
+    "marginPct": 9.92,
+    "runnerUp": {
+     "name": "Nameirakpam Loken Singh",
+     "party": "INC"
+    },
+    "turnout": 92.32
+   },
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:25",
+   "member": "Irengbam Nalini Devi",
+   "listedAs": "Irengbam Nalini Devi",
+   "last": {
+    "year": 2022,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-manipur-2022",
+    "votes": 10808,
+    "voteShare": 40.57,
+    "margin": 442,
+    "marginPct": 1.66,
+    "runnerUp": {
+     "name": "Laishram Radhakishore Singh",
+     "party": "BJP"
+    },
+    "turnout": 92.86
+   },
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:26",
+   "member": "Govindas Konthoujam",
+   "listedAs": "Konthoujam Govindas Singh",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-manipur-2022",
+    "votes": 13611,
+    "voteShare": 46.05,
+    "margin": 1409,
+    "marginPct": 4.77,
+    "runnerUp": {
+     "name": "Oinam Nabakishore Singh",
+     "party": "JD(U)"
+    },
+    "turnout": 92.04
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-manipur-2017",
+     "votes": 14150,
+     "voteShare": 53.11,
+     "margin": 5278,
+     "marginPct": 19.81,
+     "runnerUp": {
+      "name": "Konthoujam Krishna Kumar Singh",
+      "party": "BJP"
+     },
+     "turnout": 90.13
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:27",
+   "member": "Thongam Shanti Singh",
+   "listedAs": "Thongam Shanti Singh",
+   "last": {
+    "year": 2022,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-manipur-2022",
+    "votes": 14428,
+    "voteShare": 39.74,
+    "margin": 2222,
+    "marginPct": 6.12,
+    "runnerUp": {
+     "name": "Mairembam Prithviraj Singh",
+     "party": "BJP"
+    },
+    "turnout": 91.05
+   },
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:28",
+   "member": "Tongbram Robindro Singh",
+   "listedAs": "Tongbram Robindro Singh",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-manipur-2022",
+    "votes": 13095,
+    "voteShare": 61.96,
+    "margin": 5251,
+    "marginPct": 24.85,
+    "runnerUp": {
+     "name": "Birla Haobijam",
+     "party": "INC"
+    },
+    "turnout": 91.96
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "AITC",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-manipur-2017",
+     "votes": 6462,
+     "voteShare": 33.06,
+     "margin": 1005,
+     "marginPct": 5.14,
+     "runnerUp": {
+      "name": "Moirangthem Asnikumar Singh",
+      "party": "BJP"
+     },
+     "turnout": 93.43
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:29",
+   "member": "Sanasam Premchandra Singh",
+   "listedAs": "Sanasam Premchandra Singh",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-manipur-2022",
+    "votes": 8513,
+    "voteShare": 32.63,
+    "margin": 372,
+    "marginPct": 1.43,
+    "runnerUp": {
+     "name": "Ahanthem Shanjoy Singh",
+     "party": "JD(U)"
+    },
+    "turnout": 92.64
+   },
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:30",
+   "member": "Mohd Abdul Nasir",
+   "listedAs": "Mohd Abdul Nasir",
+   "last": {
+    "year": 2022,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-manipur-2022",
+    "votes": 16886,
+    "voteShare": 49.71,
+    "margin": 570,
+    "marginPct": 1.68,
+    "runnerUp": {
+     "name": "Y. Antas Khan",
+     "party": "BJP"
+    },
+    "turnout": 94.34
+   },
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:31",
+   "member": "Okram Ibobi Singh",
+   "listedAs": "Okram Ibobi Singh",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-manipur-2022",
+    "votes": 15085,
+    "voteShare": 51,
+    "margin": 2543,
+    "marginPct": 8.6,
+    "runnerUp": {
+     "name": "Leitanthem Basanta Singh",
+     "party": "BJP"
+    },
+    "turnout": 92.06
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-manipur-2017",
+     "votes": 18649,
+     "voteShare": 68.38,
+     "margin": 10470,
+     "marginPct": 38.39,
+     "runnerUp": {
+      "name": "Leitanthem Basanta Singh",
+      "party": "BJP"
+     },
+     "turnout": 90.9
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:32",
+   "member": "Keisham Meghachandra Singh",
+   "listedAs": "Keisham Meghachandra Singh",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-manipur-2022",
+    "votes": 8889,
+    "voteShare": 29.36,
+    "margin": 1292,
+    "marginPct": 4.27,
+    "runnerUp": {
+     "name": "Yumnam Nabachandra Singh",
+     "party": "BJP"
+    },
+    "turnout": 89.4
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-manipur-2017",
+     "votes": 11293,
+     "voteShare": 39.52,
+     "margin": 2880,
+     "marginPct": 10.08,
+     "runnerUp": {
+      "name": "Yumnam Nabachandra Singh",
+      "party": "North East India Development Party"
+     },
+     "turnout": 91.46
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:33",
+   "member": "Thokchom Radheshyam Singh",
+   "listedAs": "Thokchom Radheshyam Singh",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-manipur-2022",
+    "votes": 13589,
+    "voteShare": 42.8,
+    "margin": 403,
+    "marginPct": 1.27,
+    "runnerUp": {
+     "name": "Moirangthem Okendro",
+     "party": "INC"
+    },
+    "turnout": 95.92
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-manipur-2017",
+     "votes": 13389,
+     "voteShare": 46.63,
+     "margin": 1647,
+     "marginPct": 5.74,
+     "runnerUp": {
+      "name": "Moirangthem Okendro",
+      "party": "INC"
+     },
+     "turnout": 94.78
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:34",
+   "member": "Paonam Brojen Singh",
+   "listedAs": "Paonam Brojen Singh",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-manipur-2022",
+    "votes": 15765,
+    "voteShare": 51.69,
+    "margin": 1913,
+    "marginPct": 6.27,
+    "runnerUp": {
+     "name": "Moirangthem Hemanta Singh",
+     "party": "INC"
+    },
+    "turnout": 91.32
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-manipur-2017",
+     "votes": 12830,
+     "voteShare": 43.37,
+     "margin": 1863,
+     "marginPct": 6.3,
+     "runnerUp": {
+      "name": "Moirangthem Hemanta",
+      "party": "BJP"
+     },
+     "turnout": 92.17
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:35",
+   "member": "Surjakumar Okram",
+   "listedAs": "Surjakumar Okram",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-manipur-2022",
+    "votes": 17435,
+    "voteShare": 49.76,
+    "margin": 7803,
+    "marginPct": 22.27,
+    "runnerUp": {
+     "name": "Khundrakpam Menjor Mangang",
+     "party": "BJP"
+    },
+    "turnout": 92.96
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-manipur-2017",
+     "votes": 20781,
+     "voteShare": 64.22,
+     "margin": 9452,
+     "marginPct": 29.21,
+     "runnerUp": {
+      "name": "Thokchom Jadumani Singh",
+      "party": "BJP"
+     },
+     "turnout": 92.75
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:36",
+   "member": "Dr. Usham Deben Singh",
+   "listedAs": "Dr.Usham Deben Singh",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-manipur-2022",
+    "votes": 9138,
+    "voteShare": 31.13,
+    "margin": 50,
+    "marginPct": 0.17,
+    "runnerUp": {
+     "name": "Md.Fajur Rahim",
+     "party": "INC"
+    },
+    "turnout": 92.65
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 6,
+     "sourceId": "eci-manipur-2017",
+     "votes": 7713,
+     "voteShare": 27.92,
+     "turnout": 93.21
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:37",
+   "member": "Mayanglambam Rameshwar Singh",
+   "listedAs": "Mayanglambam Rameshwar Singh",
+   "last": {
+    "year": 2022,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-manipur-2022",
+    "votes": 8546,
+    "voteShare": 31.49,
+    "margin": 1205,
+    "marginPct": 4.44,
+    "runnerUp": {
+     "name": "Yengkhom Surchandra Singh",
+     "party": "BJP"
+    },
+    "turnout": 88.97
+   },
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:38",
+   "member": "Dr. Radheshyam Yumnam",
+   "listedAs": "Dr. Yumnam Radheshyam Singh",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-manipur-2022",
+    "votes": 8713,
+    "voteShare": 33.05,
+    "margin": 2129,
+    "marginPct": 8.08,
+    "runnerUp": {
+     "name": "Dr. Huidrom Jiten Singh",
+     "party": "INC"
+    },
+    "turnout": 94.4
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 2,
+     "sourceId": "eci-manipur-2017",
+     "votes": 13394,
+     "voteShare": 53.17,
+     "margin": 1725,
+     "marginPct": 6.85,
+     "runnerUp": {
+      "name": "Elangbam Dwijamani Singh",
+      "party": "INC"
+     },
+     "turnout": 95.24
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:39",
+   "member": "Kangujam Ranjit Singh",
+   "listedAs": "Kangujam Ranjit Singh",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-manipur-2022",
+    "votes": 12673,
+    "voteShare": 50.63,
+    "margin": 1016,
+    "marginPct": 4.06,
+    "runnerUp": {
+     "name": "Mayanglambam Binod",
+     "party": "BJP"
+    },
+    "turnout": 88.55
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 2,
+     "sourceId": "eci-manipur-2017",
+     "votes": 13331,
+     "voteShare": 56.19,
+     "margin": 3133,
+     "marginPct": 13.21,
+     "runnerUp": {
+      "name": "Yumnam Jiban Singh",
+      "party": "BJP"
+     },
+     "turnout": 88.61
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:40",
+   "member": "Md. Achab Uddin",
+   "listedAs": "Md. Achab Uddin",
+   "last": {
+    "year": 2022,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-manipur-2022",
+    "votes": 12313,
+    "voteShare": 46.21,
+    "margin": 416,
+    "marginPct": 1.56,
+    "runnerUp": {
+     "name": "Nameirakpam Budhachandra Singh",
+     "party": "BJP"
+    },
+    "turnout": 90.56
+   },
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:41",
+   "member": "SS. Olish",
+   "listedAs": "Ss. Olish",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-manipur-2022",
+    "votes": 37066,
+    "voteShare": 79.06,
+    "margin": 27341,
+    "marginPct": 58.32,
+    "runnerUp": {
+     "name": "Langhu Paulhring Anal",
+     "party": "NPF"
+    },
+    "turnout": 93.06
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 3,
+     "candidates": 7,
+     "sourceId": "eci-manipur-2017",
+     "votes": 9842,
+     "voteShare": 23.25,
+     "turnout": 89.04
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:42",
+   "member": "Letpao Haokip",
+   "listedAs": "Letpao Haokip",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-manipur-2022",
+    "votes": 21663,
+    "voteShare": 51.7,
+    "margin": 6411,
+    "marginPct": 15.3,
+    "runnerUp": {
+     "name": "D. Korungthang",
+     "party": "NPF"
+    },
+    "turnout": 93.29
+   },
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:43",
+   "member": "Leishiyo Keishing",
+   "listedAs": "Leishiyo Keishing",
+   "last": {
+    "year": 2022,
+    "party": "NPF",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-manipur-2022",
+    "votes": 11642,
+    "voteShare": 37.75,
+    "margin": 779,
+    "marginPct": 2.53,
+    "runnerUp": {
+     "name": "Awung Shimray Hopingson",
+     "party": "BJP"
+    },
+    "turnout": 88.64
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "NPF",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-manipur-2017",
+     "votes": 11900,
+     "voteShare": 47.68,
+     "margin": 4778,
+     "marginPct": 19.15,
+     "runnerUp": {
+      "name": "Somi Awungshi",
+      "party": "BJP"
+     },
+     "turnout": 82.73
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:44",
+   "member": "Ram Muivah",
+   "listedAs": "Ram Muivah",
+   "last": {
+    "year": 2022,
+    "party": "NPF",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-manipur-2022",
+    "votes": 15503,
+    "voteShare": 38.69,
+    "margin": 942,
+    "marginPct": 2.35,
+    "runnerUp": {
+     "name": "Alfred Kanngam S. Arthur",
+     "party": "INC"
+    },
+    "turnout": 82.95
+   },
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:45",
+   "member": "Khashim Vashum",
+   "listedAs": "Khashim Vashum",
+   "last": {
+    "year": 2022,
+    "party": "NPF",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-manipur-2022",
+    "votes": 12837,
+    "voteShare": 31.39,
+    "margin": 2336,
+    "marginPct": 5.71,
+    "runnerUp": {
+     "name": "Ningam Chamroy",
+     "party": "NPP"
+    },
+    "turnout": 86.19
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "NPF",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-manipur-2017",
+     "votes": 16582,
+     "voteShare": 51.7,
+     "margin": 7650,
+     "marginPct": 23.85,
+     "runnerUp": {
+      "name": "Sword Vashum",
+      "party": "BJP"
+     },
+     "turnout": 77.84
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:46",
+   "member": "Kimneo Haokip Hangshing",
+   "listedAs": "Kimneo Haokip Hangshing",
+   "last": {
+    "year": 2022,
+    "party": "KPA",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-manipur-2022",
+    "votes": 6710,
+    "voteShare": 25.38,
+    "margin": 1249,
+    "marginPct": 4.72,
+    "runnerUp": {
+     "name": "Kenn Raikhan",
+     "party": "IND"
+    },
+    "turnout": 89.87
+   },
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:47",
+   "member": "J Kumo Sha",
+   "listedAs": "J Kumo Sha",
+   "last": {
+    "year": 2022,
+    "party": "IND",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-manipur-2022",
+    "votes": 17191,
+    "voteShare": 34.83,
+    "margin": 3542,
+    "marginPct": 7.18,
+    "runnerUp": {
+     "name": "R Yuh Jonathan Tao",
+     "party": "BJP"
+    },
+    "turnout": 89.88
+   },
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:48",
+   "member": "Losii Dikho",
+   "listedAs": "Losii Dikho",
+   "last": {
+    "year": 2022,
+    "party": "NPF",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-manipur-2022",
+    "votes": 29591,
+    "voteShare": 58.05,
+    "margin": 8513,
+    "marginPct": 16.7,
+    "runnerUp": {
+     "name": "Woba Joram",
+     "party": "IND"
+    },
+    "turnout": 91.46
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "NPF",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-manipur-2017",
+     "votes": 25933,
+     "voteShare": 52.69,
+     "margin": 15414,
+     "marginPct": 31.32,
+     "runnerUp": {
+      "name": "Woba Joram",
+      "party": "BJP"
+     },
+     "turnout": 91.41
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:50",
+   "member": "Nemcha Kipgen",
+   "listedAs": "Nemcha Kipgen",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-manipur-2022",
+    "votes": 14412,
+    "voteShare": 57.37,
+    "margin": 5396,
+    "marginPct": 21.48,
+    "runnerUp": {
+     "name": "Soshim Gurung",
+     "party": "JD(U)"
+    },
+    "turnout": 89.32
+   },
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:51",
+   "member": "Haokholet Kipgen",
+   "listedAs": "Haokholet Kipgen",
+   "last": {
+    "year": 2022,
+    "party": "IND",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-manipur-2022",
+    "votes": 12456,
+    "voteShare": 31.52,
+    "margin": 2694,
+    "marginPct": 6.82,
+    "runnerUp": {
+     "name": "Ngamthang Haokip",
+     "party": "BJP"
+    },
+    "turnout": 88.42
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 3,
+     "sourceId": "eci-manipur-2017",
+     "votes": 15650,
+     "voteShare": 43,
+     "turnout": 86.36
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:52",
+   "member": "Awangbow Newmai",
+   "listedAs": "Awangbow Newmai",
+   "last": {
+    "year": 2022,
+    "party": "NPF",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-manipur-2022",
+    "votes": 19643,
+    "voteShare": 50.83,
+    "margin": 1698,
+    "marginPct": 4.39,
+    "runnerUp": {
+     "name": "Z. Kikhonbou Newmai",
+     "party": "NPP"
+    },
+    "turnout": 91.75
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "NPF",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-manipur-2017",
+     "votes": 15933,
+     "voteShare": 49.34,
+     "margin": 747,
+     "marginPct": 2.31,
+     "runnerUp": {
+      "name": "Z. Kikhonbou Newmai",
+      "party": "BJP"
+     },
+     "turnout": 88.66
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:53",
+   "member": "Janghemlung Panmei",
+   "listedAs": "Janghemlung Panmei",
+   "last": {
+    "year": 2022,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-manipur-2022",
+    "votes": 10456,
+    "voteShare": 34.11,
+    "margin": 1309,
+    "marginPct": 4.27,
+    "runnerUp": {
+     "name": "Huri Golmei",
+     "party": "BJP"
+    },
+    "turnout": 85.41
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "NPF",
+     "position": 2,
+     "candidates": 3,
+     "sourceId": "eci-manipur-2017",
+     "votes": 11019,
+     "voteShare": 45.21,
+     "turnout": 76.23
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:54",
+   "member": "Dinganglung Gangmei",
+   "listedAs": "Dinganglung Gangmei",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-manipur-2022",
+    "votes": 14464,
+    "voteShare": 57.39,
+    "margin": 3786,
+    "marginPct": 15.02,
+    "runnerUp": {
+     "name": "Gaikhangam",
+     "party": "INC"
+    },
+    "turnout": 85.4
+   },
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:55",
+   "member": "Ngursanglur Sanate",
+   "listedAs": "Ngursanglur Sanate",
+   "last": {
+    "year": 2022,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-manipur-2022",
+    "votes": 6267,
+    "voteShare": 49.24,
+    "margin": 1249,
+    "marginPct": 9.81,
+    "runnerUp": {
+     "name": "Chalton Lien Amo",
+     "party": "BJP"
+    },
+    "turnout": 68.41
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "NPP",
+     "position": 3,
+     "candidates": 5,
+     "sourceId": "eci-manipur-2017",
+     "votes": 2167,
+     "voteShare": 18.37,
+     "turnout": 66.05
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:57",
+   "member": "Letzamang Haokip",
+   "listedAs": "Letzamang Haokip",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-manipur-2022",
+    "votes": 13897,
+    "voteShare": 50.36,
+    "margin": 7848,
+    "marginPct": 28.44,
+    "runnerUp": {
+     "name": "T. Manga Vaiphei",
+     "party": "INC"
+    },
+    "turnout": 86.39
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "NPP",
+     "position": 3,
+     "candidates": 6,
+     "sourceId": "eci-manipur-2017",
+     "votes": 5146,
+     "voteShare": 21.64,
+     "turnout": 80.76
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:58",
+   "member": "LM. Khaute",
+   "listedAs": "L.M. Khaute",
+   "last": {
+    "year": 2022,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-manipur-2022",
+    "votes": 18231,
+    "voteShare": 38.24,
+    "margin": 624,
+    "marginPct": 1.31,
+    "runnerUp": {
+     "name": "V Hangkhanlian",
+     "party": "BJP"
+    },
+    "turnout": 72.98
+   },
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:59",
+   "member": "Paolienlal Haokip",
+   "listedAs": "Paolienlal Haokip",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-manipur-2022",
+    "votes": 18457,
+    "voteShare": 35.1,
+    "margin": 5871,
+    "marginPct": 11.16,
+    "runnerUp": {
+     "name": "Khaipao Haokip",
+     "party": "NPP"
+    },
+    "turnout": 83.99
+   },
+   "sourceId": "eci-manipur-2022"
+  },
+  {
+   "seat": "manipur:60",
+   "member": "Chinlunthang",
+   "listedAs": "Chinlunthang",
+   "last": {
+    "year": 2022,
+    "party": "KPA",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-manipur-2022",
+    "votes": 12098,
+    "voteShare": 51.41,
+    "margin": 2019,
+    "marginPct": 8.58,
+    "runnerUp": {
+     "name": "Ginsuanhau Zou",
+     "party": "BJP"
+    },
+    "turnout": 84.55
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 3,
+     "sourceId": "eci-manipur-2017",
+     "votes": 6969,
+     "voteShare": 38.01,
+     "turnout": 68.71
+    }
+   ],
+   "sourceId": "eci-manipur-2022"
+  }
+ ],
+ "unmatched": []
+}

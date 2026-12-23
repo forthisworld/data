@@ -2,7 +2,7 @@
  "id": "lok-sabha-18",
  "house": "Lok Sabha",
  "term": 18,
- "asOf": "2026-12-22",
+ "asOf": "2026-12-23",
  "sources": [
   {
    "id": "sansad-ls18-members",
@@ -10,7 +10,7 @@
    "publisher": "Lok Sabha Secretariat (sansad.in)",
    "type": "government_portal",
    "url": "https://sansad.in/ls/members",
-   "retrievedAt": "2026-12-22",
+   "retrievedAt": "2026-12-23",
    "note": "Read from the member list's JSON API (https://sansad.in/api_ls/member?loksabha=18&locale=en&page=1&size=600). Only each seat's member, party, terms and status are kept."
   }
  ],
@@ -91,7 +91,7 @@
    "member": {
     "name": "Gumma Thanuja Rani",
     "party": "Yuvajana Sramika Rythu Congress Party",
-    "partyShort": "YSR Congress Party",
+    "partyShort": "YSRCP",
     "lokSabhaTerms": [
      18
     ]
@@ -188,7 +188,7 @@
    "member": {
     "name": "Y S Avinash Reddy",
     "party": "Yuvajana Sramika Rythu Congress Party",
-    "partyShort": "YSR Congress Party",
+    "partyShort": "YSRCP",
     "lokSabhaTerms": [
      16,
      17,
@@ -359,7 +359,7 @@
    "member": {
     "name": "P V Midhun Reddy",
     "party": "Yuvajana Sramika Rythu Congress Party",
-    "partyShort": "YSR Congress Party",
+    "partyShort": "YSRCP",
     "lokSabhaTerms": [
      16,
      17,
@@ -395,7 +395,7 @@
    "member": {
     "name": "Maddila Gurumoorthy",
     "party": "Yuvajana Sramika Rythu Congress Party",
-    "partyShort": "YSR Congress Party",
+    "partyShort": "YSRCP",
     "lokSabhaTerms": [
      17,
      18
@@ -492,7 +492,7 @@
    "id": "assam:barpeta",
    "state": "assam",
    "name": "Barpeta",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Phani Bhusan Choudhury",
@@ -508,7 +508,7 @@
    "id": "assam:darrangudalguri",
    "state": "assam",
    "name": "Darrang Udalguri",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Dilip Saikia",
@@ -525,7 +525,7 @@
    "id": "assam:dhubri",
    "state": "assam",
    "name": "Dhubri",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Rakibul Hussain",
@@ -541,7 +541,7 @@
    "id": "assam:dibrugarh",
    "state": "assam",
    "name": "Dibrugarh",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Sarbananda Sonowal",
@@ -559,7 +559,7 @@
    "id": "assam:diphu",
    "state": "assam",
    "name": "Diphu",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Amarsing Tisso",
@@ -575,7 +575,7 @@
    "id": "assam:guwahati",
    "state": "assam",
    "name": "Guwahati",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Bijuli Kalita Medhi",
@@ -591,7 +591,7 @@
    "id": "assam:jorhat",
    "state": "assam",
    "name": "Jorhat",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Gaurav Gogoi",
@@ -609,7 +609,7 @@
    "id": "assam:karimganj",
    "state": "assam",
    "name": "Karimganj",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Kripanath Mallah",
@@ -626,7 +626,7 @@
    "id": "assam:kaziranga",
    "state": "assam",
    "name": "Kaziranga",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Kamakhya Prasad Tasa",
@@ -643,11 +643,11 @@
    "id": "assam:kokrajhar",
    "state": "assam",
    "name": "Kokrajhar",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Joyanta Basumatary",
-    "party": "United Peoples Party, Liberal",
+    "party": "United People's Party Liberal",
     "partyShort": "UPPL",
     "lokSabhaTerms": [
      18
@@ -659,7 +659,7 @@
    "id": "assam:lakhimpur",
    "state": "assam",
    "name": "Lakhimpur",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Pradan Baruah",
@@ -677,7 +677,7 @@
    "id": "assam:nagaon",
    "state": "assam",
    "name": "Nagaon",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Devasish Sharma",
@@ -693,7 +693,7 @@
    "id": "assam:silchar",
    "state": "assam",
    "name": "Silchar",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Parimal Suklabaidya",
@@ -709,7 +709,7 @@
    "id": "assam:sonitpur",
    "state": "assam",
    "name": "Sonitpur",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Ranjit Dutta",
@@ -1215,7 +1215,7 @@
    "member": {
     "name": "Rajesh Ranjan",
     "party": "Independent",
-    "partyShort": "Ind.",
+    "partyShort": "IND",
     "lokSabhaTerms": [
      10,
      11,
@@ -1642,7 +1642,7 @@
    "member": {
     "name": "Patel Umeshbhai Babubhai",
     "party": "Independent",
-    "partyShort": "Ind.",
+    "partyShort": "IND",
     "lokSabhaTerms": [
      18
     ]
@@ -1805,6 +1805,14 @@
    "state": "gujarat",
    "name": "Ahmedabad East",
    "drawn": true,
+   "sharedCity": {
+    "area": "Ahmedabad city",
+    "seats": [
+     "gujarat:24-6",
+     "gujarat:24-7",
+     "gujarat:24-8"
+    ]
+   },
    "status": "sitting",
    "member": {
     "name": "Hasmukhbhai Somabhai Patel",
@@ -1822,6 +1830,14 @@
    "state": "gujarat",
    "name": "Ahmedabad West",
    "drawn": true,
+   "sharedCity": {
+    "area": "Ahmedabad city",
+    "seats": [
+     "gujarat:24-6",
+     "gujarat:24-7",
+     "gujarat:24-8"
+    ]
+   },
    "status": "sitting",
    "member": {
     "name": "Dineshbhai Makwana",
@@ -1977,6 +1993,14 @@
    "state": "gujarat",
    "name": "Gandhinagar",
    "drawn": true,
+   "sharedCity": {
+    "area": "Ahmedabad city",
+    "seats": [
+     "gujarat:24-6",
+     "gujarat:24-7",
+     "gujarat:24-8"
+    ]
+   },
    "status": "sitting",
    "member": {
     "name": "Amit Shah",
@@ -2082,6 +2106,13 @@
    "state": "gujarat",
    "name": "Navsari",
    "drawn": true,
+   "sharedCity": {
+    "area": "Surat city",
+    "seats": [
+     "gujarat:24-24",
+     "gujarat:24-25"
+    ]
+   },
    "status": "sitting",
    "member": {
     "name": "Chandrakant Raghunath Patil",
@@ -2182,6 +2213,13 @@
    "state": "gujarat",
    "name": "Surat",
    "drawn": true,
+   "sharedCity": {
+    "area": "Surat city",
+    "seats": [
+     "gujarat:24-24",
+     "gujarat:24-25"
+    ]
+   },
    "status": "sitting",
    "member": {
     "name": "Mukeshkumar Chandrakaant Dalal",
@@ -2495,7 +2533,7 @@
    "id": "jammu-and-kashmir:anantnagrajouri",
    "state": "jammu-and-kashmir",
    "name": "Anantnag-Rajouri",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Mian Altaf Ahmad",
@@ -2511,12 +2549,12 @@
    "id": "jammu-and-kashmir:baramulla",
    "state": "jammu-and-kashmir",
    "name": "Baramulla",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Abdul Rashid Sheikh",
     "party": "Independent",
-    "partyShort": "Ind.",
+    "partyShort": "IND",
     "lokSabhaTerms": [
      18
     ]
@@ -2527,7 +2565,7 @@
    "id": "jammu-and-kashmir:jammu",
    "state": "jammu-and-kashmir",
    "name": "Jammu",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Jugal Kishore",
@@ -2545,7 +2583,7 @@
    "id": "jammu-and-kashmir:srinagar",
    "state": "jammu-and-kashmir",
    "name": "Srinagar",
-   "drawn": false,
+   "drawn": true,
    "status": "vacant",
    "vacatedBy": {
     "name": "Aga Syed Ruhullah Mehdi",
@@ -2557,7 +2595,7 @@
    "id": "jammu-and-kashmir:udhampur",
    "state": "jammu-and-kashmir",
    "name": "Udhampur",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Jitendra Singh",
@@ -3645,7 +3683,7 @@
    "member": {
     "name": "Mohmad Haneefa",
     "party": "Independent",
-    "partyShort": "Ind.",
+    "partyShort": "IND",
     "lokSabhaTerms": [
      18
     ]
@@ -4183,8 +4221,8 @@
    "status": "sitting",
    "member": {
     "name": "Nilesh Dnyandev Lanke",
-    "party": "Nationalist Congress Party - Sharadchandra Pawar",
-    "partyShort": "NCPSP",
+    "party": "Nationalist Congress Party (Sharadchandra Pawar)",
+    "partyShort": "NCP(SP)",
     "lokSabhaTerms": [
      18
     ]
@@ -4232,7 +4270,7 @@
    "member": {
     "name": "Bhumare Sandipanrao Asaram",
     "party": "Shiv Sena",
-    "partyShort": "SS",
+    "partyShort": "SHS",
     "lokSabhaTerms": [
      18
     ]
@@ -4247,8 +4285,8 @@
    "status": "sitting",
    "member": {
     "name": "Supriya Sule",
-    "party": "Nationalist Congress Party - Sharadchandra Pawar",
-    "partyShort": "NCPSP",
+    "party": "Nationalist Congress Party (Sharadchandra Pawar)",
+    "partyShort": "NCP(SP)",
     "lokSabhaTerms": [
      15,
      16,
@@ -4266,8 +4304,8 @@
    "status": "sitting",
    "member": {
     "name": "Bajrang Manohar Sonwane",
-    "party": "Nationalist Congress Party - Sharadchandra Pawar",
-    "partyShort": "NCPSP",
+    "party": "Nationalist Congress Party (Sharadchandra Pawar)",
+    "partyShort": "NCP(SP)",
     "lokSabhaTerms": [
      18
     ]
@@ -4298,8 +4336,8 @@
    "status": "sitting",
    "member": {
     "name": "Balya Mama Suresh Gopinath Mhatre",
-    "party": "Nationalist Congress Party - Sharadchandra Pawar",
-    "partyShort": "NCPSP",
+    "party": "Nationalist Congress Party (Sharadchandra Pawar)",
+    "partyShort": "NCP(SP)",
     "lokSabhaTerms": [
      18
     ]
@@ -4315,7 +4353,7 @@
    "member": {
     "name": "Prataprao Ganpatrao Jadhav",
     "party": "Shiv Sena",
-    "partyShort": "SS",
+    "partyShort": "SHS",
     "lokSabhaTerms": [
      15,
      16,
@@ -4365,8 +4403,8 @@
    "status": "sitting",
    "member": {
     "name": "Bhaskar Murlidhar Bhagare",
-    "party": "Nationalist Congress Party - Sharadchandra Pawar",
-    "partyShort": "NCPSP",
+    "party": "Nationalist Congress Party (Sharadchandra Pawar)",
+    "partyShort": "NCP(SP)",
     "lokSabhaTerms": [
      18
     ]
@@ -4398,7 +4436,7 @@
    "member": {
     "name": "Dhairyasheel Sambhajirao Mane",
     "party": "Shiv Sena",
-    "partyShort": "SS",
+    "partyShort": "SHS",
     "lokSabhaTerms": [
      17,
      18
@@ -4415,7 +4453,7 @@
    "member": {
     "name": "Aashtikar Patil Nagesh Bapurao",
     "party": "Shiv Sena",
-    "partyShort": "SS",
+    "partyShort": "SHS",
     "lokSabhaTerms": [
      18
     ]
@@ -4463,7 +4501,7 @@
    "member": {
     "name": "Shrikant Eknath Shinde",
     "party": "Shiv Sena",
-    "partyShort": "SS",
+    "partyShort": "SHS",
     "lokSabhaTerms": [
      16,
      17,
@@ -4512,8 +4550,8 @@
    "status": "sitting",
    "member": {
     "name": "Mohite Patil Dhairyasheel Rajsinh",
-    "party": "Nationalist Congress Party - Sharadchandra Pawar",
-    "partyShort": "NCPSP",
+    "party": "Nationalist Congress Party (Sharadchandra Pawar)",
+    "partyShort": "NCP(SP)",
     "lokSabhaTerms": [
      18
     ]
@@ -4529,7 +4567,7 @@
    "member": {
     "name": "Shrirang Appa Chandu Barne",
     "party": "Shiv Sena",
-    "partyShort": "SS",
+    "partyShort": "SHS",
     "lokSabhaTerms": [
      16,
      17,
@@ -4579,7 +4617,7 @@
    "member": {
     "name": "Sanjay Dina Patil",
     "party": "Shiv Sena",
-    "partyShort": "SS",
+    "partyShort": "SHS",
     "lokSabhaTerms": [
      15,
      18
@@ -4596,7 +4634,7 @@
    "member": {
     "name": "Ravindra Dattaram Waikar",
     "party": "Shiv Sena",
-    "partyShort": "SS",
+    "partyShort": "SHS",
     "lokSabhaTerms": [
      18
     ]
@@ -4611,8 +4649,8 @@
    "status": "sitting",
    "member": {
     "name": "Arvind Ganpat Sawant",
-    "party": "Shiv Sena (Uddhav Balasaheb Thackrey)",
-    "partyShort": "SHSUBT",
+    "party": "Shiv Sena (Uddhav Balasaheb Thackeray)",
+    "partyShort": "SHS(UBT)",
     "lokSabhaTerms": [
      16,
      17,
@@ -4629,8 +4667,8 @@
    "status": "sitting",
    "member": {
     "name": "Anil Yeshwant Desai",
-    "party": "Shiv Sena (Uddhav Balasaheb Thackrey)",
-    "partyShort": "SHSUBT",
+    "party": "Shiv Sena (Uddhav Balasaheb Thackeray)",
+    "partyShort": "SHS(UBT)",
     "lokSabhaTerms": [
      18
     ]
@@ -4695,8 +4733,8 @@
    "status": "sitting",
    "member": {
     "name": "Rajabhau Parag Prakash Waje",
-    "party": "Shiv Sena (Uddhav Balasaheb Thackrey)",
-    "partyShort": "SHSUBT",
+    "party": "Shiv Sena (Uddhav Balasaheb Thackeray)",
+    "partyShort": "SHS(UBT)",
     "lokSabhaTerms": [
      18
     ]
@@ -4712,7 +4750,7 @@
    "member": {
     "name": "Omprakash Bhupalsinh Alias Pavan Rajenimbalkar",
     "party": "Shiv Sena",
-    "partyShort": "SS",
+    "partyShort": "SHS",
     "lokSabhaTerms": [
      17,
      18
@@ -4745,7 +4783,7 @@
    "member": {
     "name": "Sanjay Haribhau Jadhav",
     "party": "Shiv Sena",
-    "partyShort": "SS",
+    "partyShort": "SHS",
     "lokSabhaTerms": [
      16,
      17,
@@ -4846,7 +4884,7 @@
    "member": {
     "name": "Vishaldada Prakashbapu Patil",
     "party": "Independent",
-    "partyShort": "Ind.",
+    "partyShort": "IND",
     "lokSabhaTerms": [
      18
     ]
@@ -4881,7 +4919,7 @@
    "member": {
     "name": "Bhausaheb Rajaram Wakchaure",
     "party": "Shiv Sena",
-    "partyShort": "SS",
+    "partyShort": "SHS",
     "lokSabhaTerms": [
      15,
      18
@@ -4897,8 +4935,8 @@
    "status": "sitting",
    "member": {
     "name": "Amol Ramsing Kolhe",
-    "party": "Nationalist Congress Party - Sharadchandra Pawar",
-    "partyShort": "NCPSP",
+    "party": "Nationalist Congress Party (Sharadchandra Pawar)",
+    "partyShort": "NCP(SP)",
     "lokSabhaTerms": [
      17,
      18
@@ -4931,7 +4969,7 @@
    "member": {
     "name": "Naresh Ganpat Mhaske",
     "party": "Shiv Sena",
-    "partyShort": "SS",
+    "partyShort": "SHS",
     "lokSabhaTerms": [
      18
     ]
@@ -4946,8 +4984,8 @@
    "status": "sitting",
    "member": {
     "name": "Amar Sharadrao Kale",
-    "party": "Nationalist Congress Party - Sharadchandra Pawar",
-    "partyShort": "NCPSP",
+    "party": "Nationalist Congress Party (Sharadchandra Pawar)",
+    "partyShort": "NCP(SP)",
     "lokSabhaTerms": [
      18
     ]
@@ -4963,7 +5001,7 @@
    "member": {
     "name": "Sanjay Uttamrao Deshmukh",
     "party": "Shiv Sena",
-    "partyShort": "SS",
+    "partyShort": "SHS",
     "lokSabhaTerms": [
      18
     ]
@@ -5038,7 +5076,7 @@
    "status": "sitting",
    "member": {
     "name": "Richard Vanlalhmangaiha",
-    "party": "Zoram Peoples Movement",
+    "party": "Zoram People's Movement",
     "partyShort": "ZPM",
     "lokSabhaTerms": [
      18
@@ -5502,7 +5540,7 @@
    "member": {
     "name": "Sarabjeet Singh Khalsa",
     "party": "Independent",
-    "partyShort": "Ind.",
+    "partyShort": "IND",
     "lokSabhaTerms": [
      18
     ]
@@ -5601,7 +5639,7 @@
    "member": {
     "name": "Amritpal Singh",
     "party": "Independent",
-    "partyShort": "Ind.",
+    "partyShort": "IND",
     "lokSabhaTerms": [
      18
     ]
@@ -6814,7 +6852,7 @@
    "status": "sitting",
    "member": {
     "name": "Asaduddin Owaisi",
-    "party": "All India Majlis-E-Ittehadul Muslimeen",
+    "party": "All India Majlis-e-Ittehadul Muslimeen",
     "partyShort": "AIMIM",
     "lokSabhaTerms": [
      14,
@@ -9236,5 +9274,5 @@
    "sourceId": "sansad-ls18-members"
   }
  ],
- "lastVerified": "2026-12-22"
+ "lastVerified": "2026-12-23"
 }

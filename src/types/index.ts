@@ -588,6 +588,15 @@ export interface LegislatureSeat {
   number?: number;
   /** Whether the map has a current boundary for this seat. */
   drawn: boolean;
+  /** A seat of a city that the map draws whole, not divided into its seats: the city, and its 2011 district. */
+  undrawnIn?: { area: string; district: string };
+  /**
+   * Lok Sabha: a city the map draws whole, inside one seat, although its parts vote in all of `seats` (ids, this seat
+   * among them). A spot in that city can be in any of them.
+   */
+  sharedCity?: { area: string; seats: string[] };
+  /** A seat that no map can have, and why ("only … vote in it"). */
+  noArea?: { text: string; sourceId: string };
   status: 'sitting' | 'vacant';
   member?: {
     name: string;
@@ -611,55 +620,64 @@ export interface LegislatureSeat {
   sourceId: string;
 }
 
-/** One election a person stood in, as the election results give it. */
+/** One election a member stood in, in the seat they hold now, as the Election Commission's results give it. */
 export interface ElectionContest {
   year: number;
-  house: 'assembly' | 'lok_sabha';
   byElection?: boolean;
-  /** The seat's name at that election. */
-  seat: string;
+  /** By-elections: the day the result was declared, YYYY-MM-DD. */
+  date?: string;
+  /** The short name where the party is a known one, otherwise as the Commission writes it. */
   party: string;
   /** 1 is the winner. */
   position: number;
+  /** How many stood, without NOTA. */
   candidates?: number;
+  /** The only candidate left: no vote was held, so there are no votes, margin or turnout. */
+  unopposed?: boolean;
   votes?: number;
-  /** Per cent of valid votes. */
+  /** Per cent of the votes counted, NOTA included. */
   voteShare?: number;
-  /** Winners only: the lead over the runner-up, in votes and in per cent of valid votes. */
+  /** Winners only: the lead over the runner-up, in votes and in per cent of the votes counted. */
   margin?: number;
   marginPct?: number;
   /** Per cent of electors who voted in the seat. */
   turnout?: number;
+  /** Winners only. */
   runnerUp?: { name: string; party: string };
+  sourceId: string;
 }
 
-/** A sitting member's election record in brief (data/<country>/elections). */
+/** How a sitting member was elected (data/<country>/elections). */
 export interface ElectionSummary {
   /** A LegislatureSeat id. */
   seat: string;
-  /** The person's id in the source. */
-  pid: string;
-  /** Why this person is taken to be the seat's member. */
-  basis: string;
-  contests: number;
-  wins: number;
-  /** The year of the first contest on record. */
-  first: number;
-  /** The most recent win on record, where it is the one that made them the sitting member. */
-  last?: ElectionContest;
-  sourceId: string;
+  /** The member the result was tied to, as the house's list named them. */
+  member: string;
+  /** The member's name in the results, which may be spelled another way than in the house's list. */
+  listedAs: string;
+  /** The win that made them the sitting member. */
+  last: ElectionContest;
+  /** Contests in the same seat before that one, latest first. */
+  earlier?: ElectionContest[];
 }
 
 export interface ElectionHistoryRecord {
   id: string;
   house: string;
   state?: string;
-  /** The date the source's data ends. */
+  /** The date the results were read. */
   asOf: string;
-  lastGeneralElection: number;
+  /** The general elections whose results were compared, latest first. */
+  generalElections: number[];
+  /** By-elections since this month (YYYY-MM) were compared too. */
+  byElectionsSince: string;
+  /** Lok Sabha: states whose seats were redrawn after an election, so that its results there are not compared. */
+  redrawn?: { year: number; states: string[] }[];
+  /** What the publisher says about its figures. */
+  note: string;
   sources: SourceCitation[];
   seats: ElectionSummary[];
-  /** Members not tied to a person in the source, and why. */
+  /** Members not tied to a result, and why. */
   unmatched: { seat: string; name?: string; why: string }[];
 }
 

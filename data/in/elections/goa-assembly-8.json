@@ -1,0 +1,1201 @@
+{
+ "id": "elections-goa-assembly-8",
+ "house": "Goa Legislative Assembly",
+ "state": "goa",
+ "asOf": "2026-12-23",
+ "generalElections": [
+  2022,
+  2017
+ ],
+ "byElectionsSince": "2022-01",
+ "note": "The Commission compiles these reports from the index cards filled in for each seat, and says the returning officers' statutory forms are final.",
+ "sources": [
+  {
+   "id": "eci-goa-2017",
+   "title": "Goa Legislative Assembly, general election 2017: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2017/doc/3862",
+   "retrievedAt": "2026-12-23",
+   "sha256": "dec8896b0b834260c6f97dd8f34ef49e7bed5c43d215378e4761a3d0c17b710a"
+  },
+  {
+   "id": "eci-goa-2022",
+   "title": "Goa Legislative Assembly, general election 2022: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2022/doc/14168",
+   "retrievedAt": "2026-12-23",
+   "sha256": "6537f57c6e71c6d608ad2a03b118270b6f438f6a994466cffe9668b5833f7533"
+  }
+ ],
+ "seats": [
+  {
+   "seat": "goa:1",
+   "member": "Jit Arolkar",
+   "listedAs": "Jit Vinayak Arolkar",
+   "last": {
+    "year": 2022,
+    "party": "MGP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-goa-2022",
+    "votes": 10387,
+    "voteShare": 35.04,
+    "margin": 715,
+    "marginPct": 2.41,
+    "runnerUp": {
+     "name": "Dayanand Raghunath Sopte",
+     "party": "BJP"
+    },
+    "turnout": 90.56
+   },
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:2",
+   "member": "Pravin Arlekar",
+   "listedAs": "Pravin Prabhakar Arlekar",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-goa-2022",
+    "votes": 13063,
+    "voteShare": 44.73,
+    "margin": 3418,
+    "marginPct": 11.7,
+    "runnerUp": {
+     "name": "Rajan Babuso Korgaonkar",
+     "party": "MGP"
+    },
+    "turnout": 87.93
+   },
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:3",
+   "member": "Chandrakant Shetye",
+   "listedAs": "Dr. Chandrakant Shetye",
+   "last": {
+    "year": 2022,
+    "party": "IND",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-goa-2022",
+    "votes": 9608,
+    "voteShare": 37.12,
+    "margin": 318,
+    "marginPct": 1.23,
+    "runnerUp": {
+     "name": "Naresh Rajaram Sawal",
+     "party": "MGP"
+    },
+    "turnout": 91.69
+   },
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:4",
+   "member": "Nilkanth Halarnkar",
+   "listedAs": "Nilkanth Ramnath Halarnkar",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-goa-2022",
+    "votes": 9414,
+    "voteShare": 39.34,
+    "margin": 2051,
+    "marginPct": 8.57,
+    "runnerUp": {
+     "name": "Kavita Kandolkar",
+     "party": "AITC"
+    },
+    "turnout": 82.14
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-goa-2017",
+     "votes": 11099,
+     "voteShare": 49.2,
+     "margin": 795,
+     "marginPct": 3.52,
+     "runnerUp": {
+      "name": "Kiran Mohan Kandolkar",
+      "party": "BJP"
+     },
+     "turnout": 84.89
+    }
+   ],
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:5",
+   "member": "Joshua De Souza",
+   "listedAs": "Joshua Peter De Souza",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-goa-2022",
+    "votes": 10195,
+    "voteShare": 44.06,
+    "margin": 1647,
+    "marginPct": 7.12,
+    "runnerUp": {
+     "name": "Sudhir Rama Kandolkar",
+     "party": "INC"
+    },
+    "turnout": 78.99
+   },
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:6",
+   "member": "Delilah Lobo",
+   "listedAs": "Delilah Michael Lobo",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-goa-2022",
+    "votes": 9699,
+    "voteShare": 38.89,
+    "margin": 1727,
+    "marginPct": 6.92,
+    "runnerUp": {
+     "name": "Dayanand Rayu Mandrekar",
+     "party": "BJP"
+    },
+    "turnout": 84.08
+   },
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:7",
+   "member": "Kedar Naik",
+   "listedAs": "Kedar Jayprakash Naik",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-goa-2022",
+    "votes": 10045,
+    "voteShare": 44.97,
+    "margin": 1899,
+    "marginPct": 8.5,
+    "runnerUp": {
+     "name": "Jayesh Salgaonkar",
+     "party": "BJP"
+    },
+    "turnout": 80.99
+   },
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:8",
+   "member": "Michael Lobo",
+   "listedAs": "Michael Vincent Lobo",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-goa-2022",
+    "votes": 9285,
+    "voteShare": 45.09,
+    "margin": 4979,
+    "marginPct": 24.18,
+    "runnerUp": {
+     "name": "Joseph Robert Sequeira",
+     "party": "BJP"
+    },
+    "turnout": 80.33
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-goa-2017",
+     "votes": 11136,
+     "voteShare": 55.45,
+     "margin": 3825,
+     "marginPct": 19.05,
+     "runnerUp": {
+      "name": "Joseph Robert Sequeira",
+      "party": "INC"
+     },
+     "turnout": 81.84
+    }
+   ],
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:9",
+   "member": "Rohan Khaunte",
+   "listedAs": "Rohan Khaunte",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-goa-2022",
+    "votes": 11714,
+    "voteShare": 55.16,
+    "margin": 7950,
+    "marginPct": 37.43,
+    "runnerUp": {
+     "name": "Sandeep Vazarkar",
+     "party": "AITC"
+    },
+    "turnout": 78.37
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "IND",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-goa-2017",
+     "votes": 11174,
+     "voteShare": 56.85,
+     "margin": 4213,
+     "marginPct": 21.43,
+     "runnerUp": {
+      "name": "Guruprasad R. Pawaskar",
+      "party": "BJP"
+     },
+     "turnout": 80.74
+    }
+   ],
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:10",
+   "member": "Carlos Ferreira",
+   "listedAs": "Carlos Alvares Ferreira",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-goa-2022",
+    "votes": 9320,
+    "voteShare": 41.43,
+    "margin": 1823,
+    "marginPct": 8.1,
+    "runnerUp": {
+     "name": "Glenn John Vijay Ambrose E Souza Ticlo",
+     "party": "BJP"
+    },
+    "turnout": 77.59
+   },
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:11",
+   "member": "Atanasio Monserrate",
+   "listedAs": "Atanasio Monserrate",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-goa-2022",
+    "votes": 6787,
+    "voteShare": 38.96,
+    "margin": 716,
+    "marginPct": 4.11,
+    "runnerUp": {
+     "name": "Utpal Manohar Parrikar",
+     "party": "IND"
+    },
+    "turnout": 77.74
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "UGP",
+     "position": 2,
+     "candidates": 7,
+     "sourceId": "eci-goa-2017",
+     "votes": 6855,
+     "voteShare": 39.54,
+     "turnout": 78.09
+    }
+   ],
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:13",
+   "member": "Rodolfo Fernandes",
+   "listedAs": "Rodolfo Louis Fernandes",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-goa-2022",
+    "votes": 8841,
+    "voteShare": 38.97,
+    "margin": 2464,
+    "marginPct": 10.86,
+    "runnerUp": {
+     "name": "Antonio Caetano Fernandes",
+     "party": "BJP"
+    },
+    "turnout": 77.43
+   },
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:14",
+   "member": "Viresh Borkar",
+   "listedAs": "Viresh Mukesh Borkar",
+   "last": {
+    "year": 2022,
+    "party": "RGP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-goa-2022",
+    "votes": 5395,
+    "voteShare": 33.14,
+    "margin": 76,
+    "marginPct": 0.47,
+    "runnerUp": {
+     "name": "Francisco Silveira",
+     "party": "BJP"
+    },
+    "turnout": 75.97
+   },
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:15",
+   "member": "Rajesh Faldessai",
+   "listedAs": "Rajesh Faldessai",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-goa-2022",
+    "votes": 6776,
+    "voteShare": 31.44,
+    "margin": 2827,
+    "marginPct": 13.12,
+    "runnerUp": {
+     "name": "Janita Pandurang Madkaikar",
+     "party": "BJP"
+    },
+    "turnout": 81.01
+   },
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:16",
+   "member": "Premendra Shet",
+   "listedAs": "Premendra Vishnu Shet",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-goa-2022",
+    "votes": 7874,
+    "voteShare": 30.89,
+    "margin": 3136,
+    "marginPct": 12.3,
+    "runnerUp": {
+     "name": "Santosh Kumar Sawant",
+     "party": "GFP"
+    },
+    "turnout": 88.14
+   },
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:17",
+   "member": "Pramod Sawant",
+   "listedAs": "Dr. Pramod Sawant",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-goa-2022",
+    "votes": 12250,
+    "voteShare": 47.73,
+    "margin": 666,
+    "marginPct": 2.59,
+    "runnerUp": {
+     "name": "Dharmesh Saglani",
+     "party": "INC"
+    },
+    "turnout": 91.93
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-goa-2017",
+     "votes": 10058,
+     "voteShare": 42.44,
+     "margin": 2131,
+     "marginPct": 8.99,
+     "runnerUp": {
+      "name": "Dharmesh Saglani",
+      "party": "INC"
+     },
+     "turnout": 90.43
+    }
+   ],
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:18",
+   "member": "Deviya Rane",
+   "listedAs": "Deviya Vishwajit Rane",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-goa-2022",
+    "votes": 17816,
+    "voteShare": 60.92,
+    "margin": 13943,
+    "marginPct": 47.68,
+    "runnerUp": {
+     "name": "Vishwajit Rane",
+     "party": "AAP"
+    },
+    "turnout": 88.66
+   },
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:19",
+   "member": "Vishwajit Rane",
+   "listedAs": "Vishwajit Pratapsingh Rane",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-goa-2022",
+    "votes": 14462,
+    "voteShare": 53.62,
+    "margin": 8085,
+    "marginPct": 29.98,
+    "runnerUp": {
+     "name": "Tukaram Bharat Parab",
+     "party": "RGP"
+    },
+    "turnout": 84.39
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-goa-2017",
+     "votes": 13493,
+     "voteShare": 53.28,
+     "margin": 5678,
+     "marginPct": 22.42,
+     "runnerUp": {
+      "name": "Satyavijay Subrai Naik",
+      "party": "BJP"
+     },
+     "turnout": 87.83
+    }
+   ],
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:20",
+   "member": "Govind Gaude",
+   "listedAs": "Govind Shepu Gaude",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-goa-2022",
+    "votes": 11019,
+    "voteShare": 39.26,
+    "margin": 213,
+    "marginPct": 0.76,
+    "runnerUp": {
+     "name": "Pandurang Alias Deepak Dhavalikar",
+     "party": "MGP"
+    },
+    "turnout": 90.48
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "IND",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-goa-2017",
+     "votes": 15149,
+     "voteShare": 56.22,
+     "margin": 4686,
+     "marginPct": 17.39,
+     "runnerUp": {
+      "name": "Pandurang Alias Deepak Madhav Dhavalikar",
+      "party": "MGP"
+     },
+     "turnout": 91.13
+    }
+   ],
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:22",
+   "member": "Subhash Shirodkar",
+   "listedAs": "Subhash Shirodkar",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-goa-2022",
+    "votes": 8307,
+    "voteShare": 33.18,
+    "margin": 2174,
+    "marginPct": 8.68,
+    "runnerUp": {
+     "name": "Mahadev Naik",
+     "party": "AAP"
+    },
+    "turnout": 84.35
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-goa-2017",
+     "votes": 11156,
+     "voteShare": 45.31,
+     "margin": 4870,
+     "marginPct": 19.78,
+     "runnerUp": {
+      "name": "Mahadev Narayan Naik",
+      "party": "BJP"
+     },
+     "turnout": 87.12
+    }
+   ],
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:23",
+   "member": "Ramkrishna alias Sudin Dhavalikar",
+   "listedAs": "Ramkrishna Alias Sudin Dhavalikar",
+   "last": {
+    "year": 2022,
+    "party": "MGP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-goa-2022",
+    "votes": 13963,
+    "voteShare": 58.86,
+    "margin": 9963,
+    "marginPct": 42,
+    "runnerUp": {
+     "name": "Sudesh Bhingi",
+     "party": "BJP"
+    },
+    "turnout": 83.9
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "MGP",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-goa-2017",
+     "votes": 17093,
+     "voteShare": 73.18,
+     "margin": 13680,
+     "marginPct": 58.57,
+     "runnerUp": {
+      "name": "Pradeep Pundalik Shet",
+      "party": "BJP"
+     },
+     "turnout": 86.55
+    }
+   ],
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:24",
+   "member": "Sankalp Amonkar",
+   "listedAs": "Sankalp Amonkar",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-goa-2022",
+    "votes": 9067,
+    "voteShare": 53.68,
+    "margin": 1941,
+    "marginPct": 11.49,
+    "runnerUp": {
+     "name": "Milind Sagun Naik",
+     "party": "BJP"
+    },
+    "turnout": 82.73
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 2,
+     "candidates": 6,
+     "sourceId": "eci-goa-2017",
+     "votes": 8326,
+     "voteShare": 48.02,
+     "turnout": 80.85
+    }
+   ],
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:25",
+   "member": "Krishna Salkar",
+   "listedAs": "Krishna V. Salkar",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-goa-2022",
+    "votes": 13118,
+    "voteShare": 51.43,
+    "margin": 3657,
+    "marginPct": 14.34,
+    "runnerUp": {
+     "name": "Jose Luis Carlos Almeida",
+     "party": "INC"
+    },
+    "turnout": 71.62
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "IND",
+     "position": 2,
+     "candidates": 8,
+     "sourceId": "eci-goa-2017",
+     "votes": 7414,
+     "voteShare": 28.41,
+     "turnout": 72.62
+    }
+   ],
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:26",
+   "member": "Mauvin Godinho",
+   "listedAs": "Mauvin Heliodoro Godinho",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-goa-2022",
+    "votes": 7594,
+    "voteShare": 40.51,
+    "margin": 1570,
+    "marginPct": 8.38,
+    "runnerUp": {
+     "name": "Captain Viriato Hipolito Mendonca Fernandes",
+     "party": "INC"
+    },
+    "turnout": 76.01
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-goa-2017",
+     "votes": 7234,
+     "voteShare": 41.4,
+     "margin": 2494,
+     "marginPct": 14.27,
+     "runnerUp": {
+      "name": "Premanand Nanoskar",
+      "party": "MGP"
+     },
+     "turnout": 77.14
+    }
+   ],
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:27",
+   "member": "Antonio Vas",
+   "listedAs": "Antonio Vas",
+   "last": {
+    "year": 2022,
+    "party": "IND",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-goa-2022",
+    "votes": 5522,
+    "voteShare": 23.08,
+    "margin": 1178,
+    "marginPct": 4.92,
+    "runnerUp": {
+     "name": "Olencio Simoes",
+     "party": "INC"
+    },
+    "turnout": 77.72
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "IND",
+     "position": 2,
+     "candidates": 10,
+     "sourceId": "eci-goa-2017",
+     "votes": 5148,
+     "voteShare": 21.92,
+     "turnout": 77.1
+    }
+   ],
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:28",
+   "member": "Aleixo Sequeira",
+   "listedAs": "Aleixo Sequeira",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-goa-2022",
+    "votes": 8745,
+    "voteShare": 40.09,
+    "margin": 4397,
+    "marginPct": 20.16,
+    "runnerUp": {
+     "name": "Arvind D'costa",
+     "party": "RGP"
+    },
+    "turnout": 76.73
+   },
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:29",
+   "member": "Aleixo Lourenco",
+   "listedAs": "Aleixo Reginaldo Lourenco",
+   "last": {
+    "year": 2022,
+    "party": "IND",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-goa-2022",
+    "votes": 8960,
+    "voteShare": 40.12,
+    "margin": 5055,
+    "marginPct": 22.63,
+    "runnerUp": {
+     "name": "Moreno Rebelo",
+     "party": "INC"
+    },
+    "turnout": 74.82
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-goa-2017",
+     "votes": 12841,
+     "voteShare": 60.28,
+     "margin": 7697,
+     "marginPct": 36.13,
+     "runnerUp": {
+      "name": "Arthur D’silva",
+      "party": "BJP"
+     },
+     "turnout": 75.58
+    }
+   ],
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:30",
+   "member": "Vijai Sardesai",
+   "listedAs": "Vijai Sardesai",
+   "last": {
+    "year": 2022,
+    "party": "GFP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-goa-2022",
+    "votes": 11063,
+    "voteShare": 45.81,
+    "margin": 1527,
+    "marginPct": 6.32,
+    "runnerUp": {
+     "name": "Damu G. Naik",
+     "party": "BJP"
+    },
+    "turnout": 78.29
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "GFP",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-goa-2017",
+     "votes": 10516,
+     "voteShare": 45.65,
+     "margin": 1334,
+     "marginPct": 5.79,
+     "runnerUp": {
+      "name": "Damu G. Naik",
+      "party": "BJP"
+     },
+     "turnout": 79.48
+    }
+   ],
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:31",
+   "member": "Digambar Kamat",
+   "listedAs": "Digambar Kamat",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-goa-2022",
+    "votes": 13674,
+    "voteShare": 60.42,
+    "margin": 7794,
+    "marginPct": 34.44,
+    "runnerUp": {
+     "name": "Ajgaonkar Manohar (Babu)",
+     "party": "BJP"
+    },
+    "turnout": 76.7
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-goa-2017",
+     "votes": 12105,
+     "voteShare": 54.15,
+     "margin": 4176,
+     "marginPct": 18.68,
+     "runnerUp": {
+      "name": "Sharmad Raiturkar",
+      "party": "BJP"
+     },
+     "turnout": 78.55
+    }
+   ],
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:32",
+   "member": "Venzy Viegas",
+   "listedAs": "Venzy Viegas",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-goa-2022",
+    "votes": 6411,
+    "voteShare": 30.36,
+    "margin": 1271,
+    "marginPct": 6.02,
+    "runnerUp": {
+     "name": "Churchill Alemao",
+     "party": "AITC"
+    },
+    "turnout": 72.91
+   },
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:33",
+   "member": "Ulhas Tuenkar",
+   "listedAs": "Ulhas Tuenkar",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-goa-2022",
+    "votes": 5168,
+    "voteShare": 24.23,
+    "margin": 430,
+    "marginPct": 2.02,
+    "runnerUp": {
+     "name": "Valanka Natasha Alemao",
+     "party": "AITC"
+    },
+    "turnout": 73.83
+   },
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:34",
+   "member": "Yuri Alemao",
+   "listedAs": "Alemao Yuri",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-goa-2022",
+    "votes": 9866,
+    "voteShare": 42.7,
+    "margin": 3234,
+    "marginPct": 14,
+    "runnerUp": {
+     "name": "Clafasio Dias",
+     "party": "BJP"
+    },
+    "turnout": 78.25
+   },
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:35",
+   "member": "Cruz Silva",
+   "listedAs": "Cruz Silva",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-goa-2022",
+    "votes": 5390,
+    "voteShare": 23.04,
+    "margin": 169,
+    "marginPct": 0.72,
+    "runnerUp": {
+     "name": "D'silva Savio",
+     "party": "INC"
+    },
+    "turnout": 74.17
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "AAP",
+     "position": 3,
+     "candidates": 12,
+     "sourceId": "eci-goa-2017",
+     "votes": 3423,
+     "voteShare": 14.55,
+     "turnout": 75.46
+    }
+   ],
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:36",
+   "member": "Altone D’Costa",
+   "listedAs": "Altone D'costa",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-goa-2022",
+    "votes": 14994,
+    "voteShare": 52.51,
+    "margin": 3601,
+    "marginPct": 12.61,
+    "runnerUp": {
+     "name": "Chandrakant Kavlekar",
+     "party": "BJP"
+    },
+    "turnout": 86.32
+   },
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:37",
+   "member": "Nilesh Cabral",
+   "listedAs": "Nilesh Cabral",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-goa-2022",
+    "votes": 9973,
+    "voteShare": 43.77,
+    "margin": 672,
+    "marginPct": 2.95,
+    "runnerUp": {
+     "name": "Amit Patkar",
+     "party": "INC"
+    },
+    "turnout": 82.91
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-goa-2017",
+     "votes": 12830,
+     "voteShare": 59.21,
+     "margin": 9088,
+     "marginPct": 41.94,
+     "runnerUp": {
+      "name": "Shyam Gopinath Satardekar",
+      "party": "Goa Suraksha Manch"
+     },
+     "turnout": 83.24
+    }
+   ],
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:38",
+   "member": "Dr. Ganesh Gaunker",
+   "listedAs": "Ganesh Gaonkar",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-goa-2022",
+    "votes": 11877,
+    "voteShare": 44.77,
+    "margin": 5190,
+    "marginPct": 19.56,
+    "runnerUp": {
+     "name": "Deepak Prabhu Pauskar",
+     "party": "IND"
+    },
+    "turnout": 89
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 4,
+     "sourceId": "eci-goa-2017",
+     "votes": 9354,
+     "voteShare": 36.86,
+     "turnout": 89.86
+    }
+   ],
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:39",
+   "member": "Subhash Phal Dessai",
+   "listedAs": "Subhash Uttam Phal Dessai",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-goa-2022",
+    "votes": 8724,
+    "voteShare": 36.73,
+    "margin": 1429,
+    "marginPct": 6.02,
+    "runnerUp": {
+     "name": "Savitri Chandrakant Kavlekar",
+     "party": "IND"
+    },
+    "turnout": 89.09
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 8,
+     "sourceId": "eci-goa-2017",
+     "votes": 6699,
+     "voteShare": 29.53,
+     "turnout": 88.02
+    }
+   ],
+   "sourceId": "eci-goa-2022"
+  },
+  {
+   "seat": "goa:40",
+   "member": "Ramesh Tawadkar",
+   "listedAs": "Ramesh Tawadkar",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-goa-2022",
+    "votes": 9063,
+    "voteShare": 31.11,
+    "margin": 3051,
+    "marginPct": 10.47,
+    "runnerUp": {
+     "name": "Isidore Aleixinho Fernandes",
+     "party": "IND"
+    },
+    "turnout": 85.07
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "IND",
+     "position": 3,
+     "candidates": 5,
+     "sourceId": "eci-goa-2017",
+     "votes": 7739,
+     "voteShare": 27.16,
+     "turnout": 85.73
+    }
+   ],
+   "sourceId": "eci-goa-2022"
+  }
+ ],
+ "unmatched": []
+}
