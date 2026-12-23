@@ -38,8 +38,9 @@ The owner's plan is `PLAN.md`; it is personal, kept on their machines only, and 
 - After a state election the assembly has a new number and `data:assemblies` stops for that state: check the new list, run it
   with `--new-assembly`, and delete the old file. If seats were redrawn, take the state out of `scripts/lib/assembly-seats.mjs`.
 - Maps need a licence that allows any use. Assam's assembly seats are not drawn: no open map of the 2023 seats was found.
-- The seat maps that may be used are wrong by kilometres in places, so `geo:ac` corrects them with 905,000 polling stations
-  (`scripts/lib/redraw-seats.mjs`). After `geo:build`, or a change to that script, run `geo:ac -- all`, then `geo:pc`.
+- The seat maps that may be used are wrong by kilometres in places, so `geo:ac` corrects them with polling stations and
+  village outlines (`scripts/lib/redraw-seats.mjs`). After `geo:build`, or a change to that script, run `geo:ac -- all`, then
+  `geo:pc`; both need about 5 GB of memory. `node scripts/test-seats.mjs <state>` measures how good the lines are.
 - A renamed state goes in `scripts/lib/state-names.mjs` and, with its gazette source, in `data/in/regions/states.json`.
   Its slug stays the same, so links keep working.
 - Folders starting with `_` are drafts and are not published. `data/in/affidavits/_pilot/` is waiting for a decision and a
