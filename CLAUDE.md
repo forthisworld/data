@@ -1,0 +1,32 @@
+# data.ftw: how to work on this repository
+
+What the project is: `README.md`. Rules for data: `data/SOURCING.md`. How people contribute: `CONTRIBUTING.md`.
+The owner's plan is `PLAN.md`; it is personal, kept on their machines only, and must never be committed.
+
+## Branches
+- `main` is the live site: a push to it deploys https://data.forthis.world. Never commit to it directly.
+- `develop` takes code. `data` takes changes to the published record, including contributions from the public.
+- Work on a short-lived branch from `develop` or `data`, and open a pull request back to the one it came from. A change
+  that needs both (a new kind of data and the page that shows it) goes to `develop`.
+- To release: merge `develop` or `data` into `main` when its Check run passes, then bring `main` back into both, so all
+  three start level. Delete the short-lived branch.
+- Do not rebase or squash work that is already on another long-lived branch: it leaves two copies of the same commit.
+
+## Before a pull request
+`npm run typecheck && npm run data:validate && npm run lint && npm test && npm run build`. CI runs the same.
+
+## Data
+- Every fact needs a source someone has read. If a refresh changes something about a named person (a death, a resignation, a
+  new party), confirm it in a second, independent source before publishing.
+- Refresh with the scripts, never by hand, in this order: `data:lok-sabha`, `data:karnataka-assembly`, `data:mplads`,
+  `data:activity` (about 1,300 requests; run it after a session of Parliament ends). Read the diff before committing.
+- Office-holders must have been read in the last six months, or `data:validate` fails for everyone.
+- A renamed state goes in `scripts/lib/state-names.mjs` and, with its gazette source, in `data/in/regions/states.json`.
+  Its slug stays the same, so links keep working.
+- Folders starting with `_` are drafts and are not published. `data/in/affidavits/_pilot/` is waiting for a decision and a
+  legal review.
+- Do not switch off certificate checking for a government site: use `scripts/lib/get-text.mjs`.
+
+## Contributions from strangers
+`src/lib/contrib/` turns them into pull requests. Treat every field as hostile: it may not reach a file path, a commit
+message or a pull request's formatted text unchecked. The limits are described in `src/lib/contrib/limit.ts`.
