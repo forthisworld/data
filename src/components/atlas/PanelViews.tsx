@@ -489,7 +489,7 @@ export function PlaceView({ place, region, roads, people, seats, seatsLoading, l
                     <Tier tag="Union" name="Lok Sabha" does="Union law and budget">
                         {seatsLoading && <p className="text-xs text-ftw-faint">Loading Lok Sabha seats…</p>}
                         <SeatGroup seats={seats} role="MP" onSeat={onSeat} part={part} />
-                        {!seats.length && !seatsLoading && <Missing>The MPs for {place.name} are not on record yet (seat boundaries here were redrawn after the map we use).</Missing>}
+                        {!seats.length && !seatsLoading && <Missing>The MPs for {place.name} are not on record yet: no Lok Sabha seat on our map covers it.</Missing>}
                     </Tier>
                     <Tier tag="State" name={assembly?.house ?? 'State assembly'} does="State law and budget" last={!cities.length && !part}>
                         {people.length > 0 && (
@@ -826,7 +826,7 @@ export function SeatView({ seat, house, stateName, districts, parent, parentHous
     const bySource = m?.sinceSourceId ? house.otherSources?.find(s => s.id === m.sinceSourceId) : undefined;
     const leftSource = seat.vacatedBy?.sourceId ? house.otherSources?.find(s => s.id === seat.vacatedBy!.sourceId) : undefined;
     const noteSource = m?.noteSourceId ? house.otherSources?.find(s => s.id === m.noteSourceId) : undefined;
-    const sources = [house.source, ...(bySource ? [bySource] : []), ...(noteSource ? [noteSource] : []), ...(leftSource ? [leftSource] : []), ...(parent && parentHouse ? [parentHouse.source] : []), ...(inside?.length && insideHouse ? [insideHouse.source] : []), ...(mplads ? [mplads.source] : []), ...(activity ? [activity.source, activity.questionsSource] : []), ...(election?.sources ?? []), ...cities.flatMap(c => c.sources)];
+    const sources = [house.source, ...(bySource ? [bySource] : []), ...(noteSource ? [noteSource] : []), ...(leftSource ? [leftSource] : []), ...(house.otherSources?.filter(s => s.id === seat.noArea?.sourceId) ?? []), ...(parent && parentHouse ? [parentHouse.source] : []), ...(inside?.length && insideHouse ? [insideHouse.source] : []), ...(mplads ? [mplads.source] : []), ...(activity ? [activity.source, activity.questionsSource] : []), ...(election?.sources ?? []), ...cities.flatMap(c => c.sources)];
     const cite = <Cite ids={[house.source.id]} sources={sources} />;
     // The holder of this seat, on its own rung of the ladder.
     const holder = m ? (
@@ -889,7 +889,9 @@ export function SeatView({ seat, house, stateName, districts, parent, parentHous
             )}
             {!seat.drawn && (
                 <Section title="Boundary">
-                    <p className="text-[13px] text-ftw-muted">{assembly ? 'Not drawn: the map does not have the current boundary of this seat yet.' : 'Not drawn: this seat was redrawn by the delimitation after 2019, and the map does not have the new boundaries yet.'}</p>
+                    <p className="text-[13px] text-ftw-muted">Not drawn: {seat.noArea ? <>this seat has no area. By law, {seat.noArea.text}<Cite ids={[seat.noArea.sourceId]} sources={sources} />.</>
+                        : seat.undrawnIn ? `the map we use shows ${seat.undrawnIn.area} as one shape, not divided into its assembly seats.`
+                        : 'the map does not have the current boundary of this seat yet.'}</p>
                 </Section>
             )}
 
@@ -937,7 +939,7 @@ function FundLine({ info }: { info: MpladsInfo }) {
     return <><b className="font-semibold text-ftw-text">{pct(m.recommended.amount, m.allocated)}%</b> of this seat&apos;s local fund proposed as works so far. All seats together: {info.nationalProposedShare}%.</>;
 }
 
-export function SpotView({ stateName, districtName, mp, mpHouse, fund, mla, mlaHouse, mlaElection, loading, mlaNote, noAssembly, mlaUndrawn, cities, country, onSeat, onDistrict, onState }: {
+export function SpotView({ stateName, districtName, mp, mpHouse, fund, mla, mlaHouse, mlaElection, loading, mlaNote, noAssembly, mlaUndrawn, citySeats, cities, country, onSeat, onDistrict, onState }: {
     stateName: string;
     districtName?: string;
     /** The Lok Sabha seat the spot lies in, if its boundary is drawn. */
@@ -955,6 +957,8 @@ export function SpotView({ stateName, districtName, mp, mpHouse, fund, mla, mlaH
     noAssembly?: boolean;
     /** We have the state's assembly but not its seat boundaries. */
     mlaUndrawn?: boolean;
+    /** Seats of a city in this district that the map does not divide into its seats: the spot may be in one of them. */
+    citySeats?: Seat[];
     /** Cities with part of this spot's assembly seat in them. */
     cities: LocalBody[];
     country: string;
@@ -975,8 +979,8 @@ export function SpotView({ stateName, districtName, mp, mpHouse, fund, mla, mlaH
                         {fund ? <FundLine info={fund} /> : <>For {mp.name}. Nothing measurable on record yet.</>}
                     </SpotCard>
                 ) : (
-                    <SpotCard tier="MP · Lok Sabha" avatar={blank} name={loading ? 'Finding the seat…' : 'Not on the map yet'}>
-                        {loading ? 'Loading Lok Sabha seats.' : 'The Lok Sabha seats here were redrawn after the map we use, so we cannot say which seat this spot is in.'}
+                    <SpotCard tier="MP · Lok Sabha" avatar={blank} name={loading ? 'Finding the seat…' : 'No seat here on the map'}>
+                        {loading ? 'Loading Lok Sabha seats.' : 'No Lok Sabha seat on our map covers this spot.'}
                     </SpotCard>
                 )}
                 {mla ? (
@@ -985,8 +989,12 @@ export function SpotView({ stateName, districtName, mp, mpHouse, fund, mla, mlaH
                         {mlaElection ? <WinLine e={mlaElection.summary} /> : <>For {mla.name}. Nothing measurable on record yet.</>}
                     </SpotCard>
                 ) : (
-                    <SpotCard tier="MLA · State assembly" avatar={blank} name={noAssembly ? 'No assembly here' : mlaNote ? 'Finding the seat…' : mlaUndrawn ? 'Not on the map yet' : 'Not on record yet'}>
-                        {mlaNote ?? (mlaUndrawn ? `We have the members of this assembly but not its current seat boundaries, so we cannot say which seat this spot is in.` : `The assembly seats of ${stateName} are not on record here yet.`)}
+                    <SpotCard tier="MLA · State assembly" avatar={blank} name={noAssembly ? 'No assembly here' : mlaNote ? 'Finding the seat…' : loading ? 'Finding the seat…' : mlaUndrawn || citySeats?.length ? 'Not on the map yet' : mlaHouse ? 'No seat here on the map' : 'Not on record yet'}>
+                        {mlaNote ?? (mlaUndrawn ? `We have the members of this assembly but not its current seat boundaries, so we cannot say which seat this spot is in.` 
+                            : loading ? 'Loading assembly seats.'
+                            : citySeats?.length ? `This spot may be in one of the ${citySeats.length} seats of ${citySeats[0].undrawnIn!.area}: ${citySeats.map(x => x.name).join(', ')}. The map we use does not divide the city into them.`
+                            : mlaHouse ? 'No assembly seat on our map covers this spot.'
+                            : `The assembly seats of ${stateName} are not on record here yet.`)}
                     </SpotCard>
                 )}
                 {cities.map(c => (

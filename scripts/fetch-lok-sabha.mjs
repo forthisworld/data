@@ -9,8 +9,7 @@
  * stored or committed.
  *
  * Each seat is joined to its boundary in public/geo/in/pc.geojson (npm run geo:pc) by state and
- * name; the join fails loudly on any seat it cannot place, except seats whose boundaries were
- * redrawn after 2019 (Assam, Jammu & Kashmir), which are listed without a boundary.
+ * name; the join fails loudly on any seat it cannot place.
  */
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -25,7 +24,6 @@ const today = new Date().toISOString().slice(0, 10);
 
 const STATE = { 'NCT of Delhi': 'delhi', 'Andaman and Nicobar Islands': 'andaman-and-nicobar' };
 const stateSlug = name => STATE[name] ?? renamedSlug(name) ?? name.toLowerCase().replace(/ /g, '-');
-const UNDRAWN = new Set(['assam', 'jammu-and-kashmir']);
 
 /** The Secretariat's spelling → the boundary file's spelling. */
 const ALIAS = {
@@ -73,7 +71,7 @@ for (const { state, name, rows } of seats.values()) {
     const key = geoKey.get(`${state}|${norm(ALIAS[name] ?? name)}`) ??
         // Ladakh, and Dadra & Nagar Haveli / Daman & Diu, sit in a different state in the 2019 file.
         geo.find(p => norm(p.name) === norm(ALIAS[name] ?? name) && (state === 'ladakh' || state.startsWith('dadra')))?.key;
-    if (!key && !UNDRAWN.has(state)) unplaced.push(`${name} (${state})`);
+    if (!key) unplaced.push(`${name} (${state})`);
     const s = sitting[0];
     const gone = rows.find(r => r.status !== 'Sitting');
     out.push({

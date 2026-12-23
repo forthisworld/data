@@ -588,6 +588,10 @@ export interface LegislatureSeat {
   number?: number;
   /** Whether the map has a current boundary for this seat. */
   drawn: boolean;
+  /** A seat of a city that the map draws whole, not divided into its seats: the city, and its 2011 district. */
+  undrawnIn?: { area: string; district: string };
+  /** A seat that no map can have, and why ("only … vote in it"). */
+  noArea?: { text: string; sourceId: string };
   status: 'sitting' | 'vacant';
   member?: {
     name: string;

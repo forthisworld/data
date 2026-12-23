@@ -492,7 +492,7 @@
    "id": "assam:barpeta",
    "state": "assam",
    "name": "Barpeta",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Phani Bhusan Choudhury",
@@ -508,7 +508,7 @@
    "id": "assam:darrangudalguri",
    "state": "assam",
    "name": "Darrang Udalguri",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Dilip Saikia",
@@ -525,7 +525,7 @@
    "id": "assam:dhubri",
    "state": "assam",
    "name": "Dhubri",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Rakibul Hussain",
@@ -541,7 +541,7 @@
    "id": "assam:dibrugarh",
    "state": "assam",
    "name": "Dibrugarh",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Sarbananda Sonowal",
@@ -559,7 +559,7 @@
    "id": "assam:diphu",
    "state": "assam",
    "name": "Diphu",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Amarsing Tisso",
@@ -575,7 +575,7 @@
    "id": "assam:guwahati",
    "state": "assam",
    "name": "Guwahati",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Bijuli Kalita Medhi",
@@ -591,7 +591,7 @@
    "id": "assam:jorhat",
    "state": "assam",
    "name": "Jorhat",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Gaurav Gogoi",
@@ -609,7 +609,7 @@
    "id": "assam:karimganj",
    "state": "assam",
    "name": "Karimganj",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Kripanath Mallah",
@@ -626,7 +626,7 @@
    "id": "assam:kaziranga",
    "state": "assam",
    "name": "Kaziranga",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Kamakhya Prasad Tasa",
@@ -643,7 +643,7 @@
    "id": "assam:kokrajhar",
    "state": "assam",
    "name": "Kokrajhar",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Joyanta Basumatary",
@@ -659,7 +659,7 @@
    "id": "assam:lakhimpur",
    "state": "assam",
    "name": "Lakhimpur",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Pradan Baruah",
@@ -677,7 +677,7 @@
    "id": "assam:nagaon",
    "state": "assam",
    "name": "Nagaon",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Devasish Sharma",
@@ -693,7 +693,7 @@
    "id": "assam:silchar",
    "state": "assam",
    "name": "Silchar",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Parimal Suklabaidya",
@@ -709,7 +709,7 @@
    "id": "assam:sonitpur",
    "state": "assam",
    "name": "Sonitpur",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Ranjit Dutta",
@@ -2495,7 +2495,7 @@
    "id": "jammu-and-kashmir:anantnagrajouri",
    "state": "jammu-and-kashmir",
    "name": "Anantnag-Rajouri",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Mian Altaf Ahmad",
@@ -2511,7 +2511,7 @@
    "id": "jammu-and-kashmir:baramulla",
    "state": "jammu-and-kashmir",
    "name": "Baramulla",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Abdul Rashid Sheikh",
@@ -2527,7 +2527,7 @@
    "id": "jammu-and-kashmir:jammu",
    "state": "jammu-and-kashmir",
    "name": "Jammu",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Jugal Kishore",
@@ -2545,7 +2545,7 @@
    "id": "jammu-and-kashmir:srinagar",
    "state": "jammu-and-kashmir",
    "name": "Srinagar",
-   "drawn": false,
+   "drawn": true,
    "status": "vacant",
    "vacatedBy": {
     "name": "Aga Syed Ruhullah Mehdi",
@@ -2557,7 +2557,7 @@
    "id": "jammu-and-kashmir:udhampur",
    "state": "jammu-and-kashmir",
    "name": "Udhampur",
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Jitendra Singh",

@@ -888,6 +888,7 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
                 body: <SpotView stateName={spot.stateName ?? placeName(spot.stateSlug)} districtName={spot.districtName}
                     mp={spot.pc} mpHouse={lokSabha ?? undefined} fund={spot.pc ? fundOf(spot.pc) : undefined}
                     mla={spot.ac} mlaHouse={house} mlaElection={spot.ac ? electionOf(spot.ac).info : undefined} loading={!seatGeo} mlaNote={assemblyNote(spot.stateSlug)} noAssembly={hasNoAssembly(spot.stateSlug)} mlaUndrawn={!!assemblies[spot.stateSlug] && !assemblies[spot.stateSlug].drawn}
+                    citySeats={house?.seats.filter(x => x.undrawnIn && x.undrawnIn.district === spot.districtCode)}
                     cities={spot.ac ? localBodies.filter(b => b.seats.ids.includes(spot.ac!.id)) : []}
                     country={countryCode} onSeat={id => openSeat(id)}
                     onDistrict={district ? () => openPlace(district) : undefined}
@@ -938,7 +939,7 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
         const assembly = houses[pl.stateSlug] ?? null;
         const mlasHere = !assembly ? [] : pl.kind === 'state'
             ? assembly.seats
-            : assembly.seats.filter(x => seatGeo?.get(x.id)?.districts.includes(pl.code!));
+            : assembly.seats.filter(x => seatGeo?.get(x.id)?.districts.includes(pl.code!) || x.undrawnIn?.district === pl.code);
         return {
             key: `place:${pl.kind}:${pl.code ?? pl.stateSlug}`,
             body: <PlaceView place={pl} region={regions[pl.stateSlug]} roads={inPlace} people={here} seats={seatsHere} seatsLoading={pl.kind === 'district' && !seatGeo} mlasNote={assemblyNote(pl.stateSlug)}
