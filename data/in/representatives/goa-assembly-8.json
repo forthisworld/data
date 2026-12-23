@@ -1,0 +1,619 @@
+{
+ "id": "goa-assembly-8",
+ "house": "Goa Legislative Assembly",
+ "state": "goa",
+ "term": 8,
+ "asOf": "2026-12-23",
+ "sources": [
+  {
+   "id": "goa-members-8",
+   "title": "Goa Legislative Assembly: members",
+   "publisher": "Goa Legislative Assembly",
+   "type": "government_portal",
+   "url": "https://www.goavidhansabha.gov.in/mlas.php",
+   "retrievedAt": "2026-12-23",
+   "note": "A seat that the list leaves out, or marks vacant, is shown as vacant."
+  }
+ ],
+ "seats": [
+  {
+   "id": "goa:1",
+   "state": "goa",
+   "name": "Mandrem",
+   "number": 1,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jit Arolkar",
+    "party": "Maharashtrawadi Gomantak Party",
+    "partyShort": "MGP"
+   },
+   "lokSabhaSeat": "goa:30-1",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:2",
+   "state": "goa",
+   "name": "Pernem",
+   "number": 2,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pravin Arlekar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "goa:30-1",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:3",
+   "state": "goa",
+   "name": "Bicholim",
+   "number": 3,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chandrakant Shetye",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "goa:30-1",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:4",
+   "state": "goa",
+   "name": "Tivim",
+   "number": 4,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nilkanth Halarnkar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "goa:30-1",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:5",
+   "state": "goa",
+   "name": "Mapusa",
+   "number": 5,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Joshua De Souza",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "goa:30-1",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:6",
+   "state": "goa",
+   "name": "Siolim",
+   "number": 6,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Delilah Lobo",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "goa:30-1",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:7",
+   "state": "goa",
+   "name": "Saligao",
+   "number": 7,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kedar Naik",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "goa:30-1",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:8",
+   "state": "goa",
+   "name": "Calangute",
+   "number": 8,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Michael Lobo",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "goa:30-1",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:9",
+   "state": "goa",
+   "name": "Porvorim",
+   "number": 9,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rohan Khaunte",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "goa:30-1",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:10",
+   "state": "goa",
+   "name": "Aldona",
+   "number": 10,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Carlos Ferreira",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "goa:30-1",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:11",
+   "state": "goa",
+   "name": "Panaji",
+   "number": 11,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Atanasio Monserrate",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "goa:30-1",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:12",
+   "state": "goa",
+   "name": "Taleigao",
+   "number": 12,
+   "drawn": true,
+   "status": "vacant",
+   "vacatedBy": {
+    "name": "Jennifer Monserrate",
+    "reason": "died"
+   },
+   "lokSabhaSeat": "goa:30-1",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:13",
+   "state": "goa",
+   "name": "St. Cruz",
+   "number": 13,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rodolfo Fernandes",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "goa:30-1",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:14",
+   "state": "goa",
+   "name": "St. Andre",
+   "number": 14,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Viresh Borkar",
+    "party": "Revolutionary Goans Party",
+    "partyShort": "RGP"
+   },
+   "lokSabhaSeat": "goa:30-1",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:15",
+   "state": "goa",
+   "name": "Cumbarjua",
+   "number": 15,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajesh Faldessai",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "goa:30-1",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:16",
+   "state": "goa",
+   "name": "Maem",
+   "number": 16,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Premendra Shet",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "goa:30-1",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:17",
+   "state": "goa",
+   "name": "Sanquelim",
+   "number": 17,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pramod Sawant",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "goa:30-1",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:18",
+   "state": "goa",
+   "name": "Poriem",
+   "number": 18,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Deviya Rane",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "goa:30-1",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:19",
+   "state": "goa",
+   "name": "Valpoi",
+   "number": 19,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vishwajit Rane",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "goa:30-1",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:20",
+   "state": "goa",
+   "name": "Priol",
+   "number": 20,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Govind Gaude",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "goa:30-1",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:21",
+   "state": "goa",
+   "name": "Ponda",
+   "number": 21,
+   "drawn": true,
+   "status": "vacant",
+   "vacatedBy": {
+    "name": "Ravi Naik",
+    "reason": "died"
+   },
+   "lokSabhaSeat": "goa:30-2",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:22",
+   "state": "goa",
+   "name": "Shiroda",
+   "number": 22,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Subhash Shirodkar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "goa:30-2",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:23",
+   "state": "goa",
+   "name": "Marcaim",
+   "number": 23,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramkrishna alias Sudin Dhavalikar",
+    "party": "Maharashtrawadi Gomantak Party",
+    "partyShort": "MGP"
+   },
+   "lokSabhaSeat": "goa:30-2",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:24",
+   "state": "goa",
+   "name": "Mormugao",
+   "number": 24,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sankalp Amonkar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "goa:30-2",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:25",
+   "state": "goa",
+   "name": "Vasco Da Gama",
+   "number": 25,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Krishna Salkar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "goa:30-2",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:26",
+   "state": "goa",
+   "name": "Dabolim",
+   "number": 26,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mauvin Godinho",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "goa:30-2",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:27",
+   "state": "goa",
+   "name": "Cortalim",
+   "number": 27,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Antonio Vas",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "goa:30-2",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:28",
+   "state": "goa",
+   "name": "Nuvem",
+   "number": 28,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Aleixo Sequeira",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "goa:30-2",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:29",
+   "state": "goa",
+   "name": "Curtorim",
+   "number": 29,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Aleixo Lourenco",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "goa:30-2",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:30",
+   "state": "goa",
+   "name": "Fatorda",
+   "number": 30,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vijai Sardesai",
+    "party": "Goa Forward Party",
+    "partyShort": "GFP"
+   },
+   "lokSabhaSeat": "goa:30-2",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:31",
+   "state": "goa",
+   "name": "Margao",
+   "number": 31,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Digambar Kamat",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "goa:30-2",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:32",
+   "state": "goa",
+   "name": "Benaulim",
+   "number": 32,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Venzy Viegas",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "goa:30-2",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:33",
+   "state": "goa",
+   "name": "Navelim",
+   "number": 33,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ulhas Tuenkar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "goa:30-2",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:34",
+   "state": "goa",
+   "name": "Cuncolim",
+   "number": 34,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Yuri Alemao",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "goa:30-2",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:35",
+   "state": "goa",
+   "name": "Velim",
+   "number": 35,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Cruz Silva",
+    "party": "Aam Aadmi Party",
+    "partyShort": "AAP"
+   },
+   "lokSabhaSeat": "goa:30-2",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:36",
+   "state": "goa",
+   "name": "Quepem",
+   "number": 36,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Altone D’Costa",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "goa:30-2",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:37",
+   "state": "goa",
+   "name": "Curchorem",
+   "number": 37,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nilesh Cabral",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "goa:30-2",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:38",
+   "state": "goa",
+   "name": "Sanvordem",
+   "number": 38,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Ganesh Gaunker",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "goa:30-2",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:39",
+   "state": "goa",
+   "name": "Sanguem",
+   "number": 39,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Subhash Phal Dessai",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "goa:30-2",
+   "sourceId": "goa-members-8"
+  },
+  {
+   "id": "goa:40",
+   "state": "goa",
+   "name": "Canacona",
+   "number": 40,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramesh Tawadkar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "goa:30-2",
+   "sourceId": "goa-members-8"
+  }
+ ],
+ "lastVerified": "2026-12-23"
+}

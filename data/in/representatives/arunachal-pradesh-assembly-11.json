@@ -1,0 +1,941 @@
+{
+ "id": "arunachal-pradesh-assembly-11",
+ "house": "Arunachal Pradesh Legislative Assembly",
+ "state": "arunachal-pradesh",
+ "term": 11,
+ "asOf": "2026-12-23",
+ "fromElection": true,
+ "sources": [
+  {
+   "id": "eci-308-arun-la-2024",
+   "title": "Notification No. 308/ARUN-LA/2024: members elected to the Arunachal Pradesh Legislative Assembly",
+   "publisher": "Election Commission of India, reproduced by the Chief Electoral Officer, Arunachal Pradesh",
+   "type": "gazette",
+   "publishedDate": "2024-06-02",
+   "url": "https://ceoarunachal.nic.in/componenthelper/getcomponentfile/34",
+   "retrievedAt": "2026-12-23",
+   "note": "The members as elected. Changes since then were looked for, and compared with a second list, on 2026-12-23; each has its own source."
+  },
+  {
+   "id": "indiatodayne-ppa-2025-06",
+   "title": "NPP faces major blow as four MLAs defect to People's Party of Arunachal",
+   "publisher": "India Today NE",
+   "type": "news_article",
+   "url": "https://www.indiatodayne.in/arunachal-pradesh/story/four-npp-mlas-defect-to-peoples-party-of-arunachal-1229889-2025-06-16",
+   "publishedDate": "2025-06-16",
+   "retrievedAt": "2026-12-23",
+   "note": "Reports the Assembly's bulletin recording the change."
+  }
+ ],
+ "seats": [
+  {
+   "id": "arunachal-pradesh:1",
+   "state": "arunachal-pradesh",
+   "name": "Lumla",
+   "number": 1,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tsering Lhamu",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:2",
+   "state": "arunachal-pradesh",
+   "name": "Tawang",
+   "number": 2,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Namgey Tsering",
+    "party": "People's Party of Arunachal",
+    "partyShort": "PPA",
+    "note": "Elected for the National People's Party; the Assembly recorded the change of party in June 2025",
+    "noteSourceId": "indiatodayne-ppa-2025-06"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:3",
+   "state": "arunachal-pradesh",
+   "name": "Mukto",
+   "number": 3,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pema Khandu",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:4",
+   "state": "arunachal-pradesh",
+   "name": "Dirang",
+   "number": 4,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Phurpa Tsering",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:5",
+   "state": "arunachal-pradesh",
+   "name": "Kalaktang",
+   "number": 5,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tseten Chombay Kee",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:6",
+   "state": "arunachal-pradesh",
+   "name": "Thrizino-Buragaon",
+   "number": 6,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tenzin Nyima Glow",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:7",
+   "state": "arunachal-pradesh",
+   "name": "Bomdila",
+   "number": 7,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dongru Siongju",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:8",
+   "state": "arunachal-pradesh",
+   "name": "Bameng",
+   "number": 8,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kumar Waii",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:9",
+   "state": "arunachal-pradesh",
+   "name": "Chayang Tajo",
+   "number": 9,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Hayeng Mangfi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:10",
+   "state": "arunachal-pradesh",
+   "name": "Seppa East",
+   "number": 10,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ealing Tallang",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:11",
+   "state": "arunachal-pradesh",
+   "name": "Seppa West",
+   "number": 11,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mama Natung",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:12",
+   "state": "arunachal-pradesh",
+   "name": "Pakke-Kessang",
+   "number": 12,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Biyuram Wahge",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:13",
+   "state": "arunachal-pradesh",
+   "name": "Itanagar",
+   "number": 13,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Techi Kaso",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:14",
+   "state": "arunachal-pradesh",
+   "name": "Doimukh",
+   "number": 14,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nabam Vivek",
+    "party": "People's Party of Arunachal",
+    "partyShort": "PPA"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:15",
+   "state": "arunachal-pradesh",
+   "name": "Sagalee",
+   "number": 15,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ratu Techi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:16",
+   "state": "arunachal-pradesh",
+   "name": "Yachuli",
+   "number": 16,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Toko Tatung",
+    "party": "Nationalist Congress Party",
+    "partyShort": "NCP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:17",
+   "state": "arunachal-pradesh",
+   "name": "Ziro-Hapoli",
+   "number": 17,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Hage Appa",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:18",
+   "state": "arunachal-pradesh",
+   "name": "Palin",
+   "number": 18,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Balo Raja",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:19",
+   "state": "arunachal-pradesh",
+   "name": "Nyapin",
+   "number": 19,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tai Nikio",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:20",
+   "state": "arunachal-pradesh",
+   "name": "Tali",
+   "number": 20,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jikke Tako",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:21",
+   "state": "arunachal-pradesh",
+   "name": "Koloriang",
+   "number": 21,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pani Taram",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:22",
+   "state": "arunachal-pradesh",
+   "name": "Nacho",
+   "number": 22,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nakap Nalo",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:23",
+   "state": "arunachal-pradesh",
+   "name": "Taliha",
+   "number": 23,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nyato Dukam",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:24",
+   "state": "arunachal-pradesh",
+   "name": "Daporijo",
+   "number": 24,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Taniya Soki",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:25",
+   "state": "arunachal-pradesh",
+   "name": "Raga",
+   "number": 25,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rotom Tebin",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:26",
+   "state": "arunachal-pradesh",
+   "name": "Dumporijo",
+   "number": 26,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rode Bui",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:27",
+   "state": "arunachal-pradesh",
+   "name": "Liromoba",
+   "number": 27,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pesi Jilen",
+    "party": "People's Party of Arunachal",
+    "partyShort": "PPA",
+    "note": "Elected for the National People's Party; the Assembly recorded the change of party in June 2025",
+    "noteSourceId": "indiatodayne-ppa-2025-06"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:28",
+   "state": "arunachal-pradesh",
+   "name": "Likabali",
+   "number": 28,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kardo Nyigyor",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:29",
+   "state": "arunachal-pradesh",
+   "name": "Basar",
+   "number": 29,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nyabi Jini Dirchi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:30",
+   "state": "arunachal-pradesh",
+   "name": "Along West",
+   "number": 30,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Topin Ete",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:31",
+   "state": "arunachal-pradesh",
+   "name": "Along East",
+   "number": 31,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kento Jini",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:32",
+   "state": "arunachal-pradesh",
+   "name": "Rumgong",
+   "number": 32,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Talem Taboh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:33",
+   "state": "arunachal-pradesh",
+   "name": "Mechukha",
+   "number": 33,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pasang Dorjee Sona",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-1",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:34",
+   "state": "arunachal-pradesh",
+   "name": "Tuting-Yingkiong",
+   "number": 34,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Alo Libang",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-2",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:35",
+   "state": "arunachal-pradesh",
+   "name": "Pangin",
+   "number": 35,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ojing Tasing",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-2",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:36",
+   "state": "arunachal-pradesh",
+   "name": "Nari-Koyu",
+   "number": 36,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tojir Kadu",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-2",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:37",
+   "state": "arunachal-pradesh",
+   "name": "Pasighat West",
+   "number": 37,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ninong Ering",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-2",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:38",
+   "state": "arunachal-pradesh",
+   "name": "Pasighat East",
+   "number": 38,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tapi Darang",
+    "party": "People's Party of Arunachal",
+    "partyShort": "PPA",
+    "note": "Elected for the National People's Party; the Assembly recorded the change of party in June 2025",
+    "noteSourceId": "indiatodayne-ppa-2025-06"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-2",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:39",
+   "state": "arunachal-pradesh",
+   "name": "Mebo",
+   "number": 39,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Oken Tayeng",
+    "party": "People's Party of Arunachal",
+    "partyShort": "PPA"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-2",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:40",
+   "state": "arunachal-pradesh",
+   "name": "Mariyang-Geku",
+   "number": 40,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Oni Panyang",
+    "party": "People's Party of Arunachal",
+    "partyShort": "PPA",
+    "note": "Elected for the National People's Party; the Assembly recorded the change of party in June 2025",
+    "noteSourceId": "indiatodayne-ppa-2025-06"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-2",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:41",
+   "state": "arunachal-pradesh",
+   "name": "Anini",
+   "number": 41,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mopi Mihu",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-2",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:42",
+   "state": "arunachal-pradesh",
+   "name": "Dambuk",
+   "number": 42,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Puinnyo Apum",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-2",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:43",
+   "state": "arunachal-pradesh",
+   "name": "Roing",
+   "number": 43,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mutchu Mithi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-2",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:44",
+   "state": "arunachal-pradesh",
+   "name": "Tezu",
+   "number": 44,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Mohesh Chai",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-2",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:45",
+   "state": "arunachal-pradesh",
+   "name": "Hayuliang",
+   "number": 45,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dasanglu Pul",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-2",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:46",
+   "state": "arunachal-pradesh",
+   "name": "Chowkham",
+   "number": 46,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chowna Mein",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-2",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:47",
+   "state": "arunachal-pradesh",
+   "name": "Namsai",
+   "number": 47,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chau Zingnu Namchoom",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-2",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:48",
+   "state": "arunachal-pradesh",
+   "name": "Lekang",
+   "number": 48,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Likha Soni",
+    "party": "Nationalist Congress Party",
+    "partyShort": "NCP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-2",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:49",
+   "state": "arunachal-pradesh",
+   "name": "Bordumsa-Diyum",
+   "number": 49,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nikh Kamin",
+    "party": "Nationalist Congress Party",
+    "partyShort": "NCP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-2",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:50",
+   "state": "arunachal-pradesh",
+   "name": "Miao",
+   "number": 50,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kamlung Mosang",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-2",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:51",
+   "state": "arunachal-pradesh",
+   "name": "Nampong",
+   "number": 51,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Laisam Simai",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-2",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:52",
+   "state": "arunachal-pradesh",
+   "name": "Changlang South",
+   "number": 52,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Hamjong Tangha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-2",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:53",
+   "state": "arunachal-pradesh",
+   "name": "Changlang North",
+   "number": 53,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tesam Pongte",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-2",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:54",
+   "state": "arunachal-pradesh",
+   "name": "Namsang",
+   "number": 54,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Wangki Lowang",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-2",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:55",
+   "state": "arunachal-pradesh",
+   "name": "Khonsa East",
+   "number": 55,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Wanglam Sawin",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-2",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:56",
+   "state": "arunachal-pradesh",
+   "name": "Khonsa West",
+   "number": 56,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chakat Aboh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-2",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:57",
+   "state": "arunachal-pradesh",
+   "name": "Borduria Bogapani",
+   "number": 57,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Wanglin Lowangdong",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-2",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:58",
+   "state": "arunachal-pradesh",
+   "name": "Kanubari",
+   "number": 58,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gabriel Denwang Wangsu",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-2",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:59",
+   "state": "arunachal-pradesh",
+   "name": "Longding Pumao",
+   "number": 59,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Thangwang Wangham",
+    "party": "National People's Party",
+    "partyShort": "NPP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-2",
+   "sourceId": "eci-308-arun-la-2024"
+  },
+  {
+   "id": "arunachal-pradesh:60",
+   "state": "arunachal-pradesh",
+   "name": "Pongchau-Wakka",
+   "number": 60,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Honchun Ngandam",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "arunachal-pradesh:12-2",
+   "sourceId": "eci-308-arun-la-2024"
+  }
+ ],
+ "lastVerified": "2026-12-23"
+}

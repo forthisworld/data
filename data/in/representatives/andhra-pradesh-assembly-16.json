@@ -1,0 +1,2646 @@
+{
+ "id": "andhra-pradesh-assembly-16",
+ "house": "Andhra Pradesh Legislative Assembly",
+ "state": "andhra-pradesh",
+ "term": 16,
+ "asOf": "2026-12-23",
+ "sources": [
+  {
+   "id": "neva-apa-16",
+   "title": "Andhra Pradesh Legislative Assembly: members",
+   "publisher": "Andhra Pradesh Legislative Assembly, on the National e-Vidhan Application (neva.gov.in)",
+   "type": "government_portal",
+   "url": "https://apa.neva.gov.in/ContactDirectory/MenuContactDirec",
+   "retrievedAt": "2026-12-23",
+   "note": "A seat that the list leaves out, or marks vacant, is shown as vacant."
+  }
+ ],
+ "seats": [
+  {
+   "id": "andhra-pradesh:1",
+   "state": "andhra-pradesh",
+   "name": "Ichchapuram",
+   "number": 1,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ashok Bendalam",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-2",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:2",
+   "state": "andhra-pradesh",
+   "name": "Palasa",
+   "number": 2,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gouthu Sireesha",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-2",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:3",
+   "state": "andhra-pradesh",
+   "name": "Tekkali",
+   "number": 3,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Atchannaidu Kinjarapu",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-2",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:4",
+   "state": "andhra-pradesh",
+   "name": "Pathapatnam",
+   "number": 4,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mamidi Govinda Rao",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-2",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:5",
+   "state": "andhra-pradesh",
+   "name": "Srikakulam",
+   "number": 5,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gondu Shankara Rao",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-2",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:6",
+   "state": "andhra-pradesh",
+   "name": "Amadalavalasa",
+   "number": 6,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Koona Ravi Kumar",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-2",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:7",
+   "state": "andhra-pradesh",
+   "name": "Etcherla",
+   "number": 7,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nadukuditi Eswara Rao",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-3",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:8",
+   "state": "andhra-pradesh",
+   "name": "Narasannapeta",
+   "number": 8,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Baggu Ramanamurthy",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-2",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:9",
+   "state": "andhra-pradesh",
+   "name": "Rajam",
+   "number": 9,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kondru Murali Mohan",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-3",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:10",
+   "state": "andhra-pradesh",
+   "name": "Palakonda",
+   "number": 10,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jayakrishna Nimmaka",
+    "party": "Janasena Party",
+    "partyShort": "JSP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-1",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:11",
+   "state": "andhra-pradesh",
+   "name": "Kurupam",
+   "number": 11,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jagadeeswari Thoyaka",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-1",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:12",
+   "state": "andhra-pradesh",
+   "name": "Parvathipuram",
+   "number": 12,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bonela Vijaya Chandra",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-1",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:13",
+   "state": "andhra-pradesh",
+   "name": "Salur",
+   "number": 13,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gummidi Sandhyarani",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-1",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:14",
+   "state": "andhra-pradesh",
+   "name": "Bobbili",
+   "number": 14,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "R.V.S.K.K. Ranga Rao alias Babynayana",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-3",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:15",
+   "state": "andhra-pradesh",
+   "name": "Cheepurupalli",
+   "number": 15,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kala Venkatarao Kimidi",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-3",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:16",
+   "state": "andhra-pradesh",
+   "name": "Gajapathinagaram",
+   "number": 16,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kondapalli Srinivas",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-3",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:17",
+   "state": "andhra-pradesh",
+   "name": "Nellimarla",
+   "number": 17,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lokam Naga Madhavi",
+    "party": "Janasena Party",
+    "partyShort": "JSP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-3",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:18",
+   "state": "andhra-pradesh",
+   "name": "Vizianagaram",
+   "number": 18,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Aditi Vijayalakshmi Gajapathi Raju Pusapati",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-3",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:19",
+   "state": "andhra-pradesh",
+   "name": "Srungavarapukota",
+   "number": 19,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kolla Lalitha Kumari",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-4",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:20",
+   "state": "andhra-pradesh",
+   "name": "Bhimili",
+   "number": 20,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ganta Srinivasa Rao",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-4",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:21",
+   "state": "andhra-pradesh",
+   "name": "Visakhapatnam East",
+   "number": 21,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramakrishna Babu Velagapudi",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-4",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:22",
+   "state": "andhra-pradesh",
+   "name": "Visakhapatnam South",
+   "number": 22,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ch. Vamsi Krishna Srinivas",
+    "party": "Janasena Party",
+    "partyShort": "JSP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-4",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:23",
+   "state": "andhra-pradesh",
+   "name": "Visakhapatnam North",
+   "number": 23,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vishnu Kumar Raju Penmetsa",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-4",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:24",
+   "state": "andhra-pradesh",
+   "name": "Visakhapatnam West",
+   "number": 24,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P. G. V. R. Naidu (Gana Babu)",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-4",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:25",
+   "state": "andhra-pradesh",
+   "name": "Gajuwaka",
+   "number": 25,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Palla Srinivasa Rao",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-4",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:26",
+   "state": "andhra-pradesh",
+   "name": "Chodavaram",
+   "number": 26,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Surya Naga Sanyasi Raju Kalidindi",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-5",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:27",
+   "state": "andhra-pradesh",
+   "name": "Madugula",
+   "number": 27,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bandaru Satyanarayana Murthy",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-5",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:28",
+   "state": "andhra-pradesh",
+   "name": "Araku Valley",
+   "number": 28,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Regam Matyalingam",
+    "party": "Yuvajana Sramika Rythu Congress Party",
+    "partyShort": "YSRCP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-1",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:29",
+   "state": "andhra-pradesh",
+   "name": "Paderu",
+   "number": 29,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Matsyarasa Visweswara Raju",
+    "party": "Yuvajana Sramika Rythu Congress Party",
+    "partyShort": "YSRCP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-1",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:30",
+   "state": "andhra-pradesh",
+   "name": "Anakapalli",
+   "number": 30,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Konathala Rama Krishna",
+    "party": "Janasena Party",
+    "partyShort": "JSP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-5",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:31",
+   "state": "andhra-pradesh",
+   "name": "Pendurthi",
+   "number": 31,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Panchakarla Ramesh Babu",
+    "party": "Janasena Party",
+    "partyShort": "JSP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-5",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:32",
+   "state": "andhra-pradesh",
+   "name": "Yelamanchili",
+   "number": 32,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sundarapu Vijay Kumar",
+    "party": "Janasena Party",
+    "partyShort": "JSP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-5",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:33",
+   "state": "andhra-pradesh",
+   "name": "Payakaraopet",
+   "number": 33,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anitha Vangalapudi",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-5",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:34",
+   "state": "andhra-pradesh",
+   "name": "Narsipatnam",
+   "number": 34,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ayyannapatrudu Chintakayala",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-5",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:35",
+   "state": "andhra-pradesh",
+   "name": "Tuni",
+   "number": 35,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Divya Yanamala",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-6",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:36",
+   "state": "andhra-pradesh",
+   "name": "Prathipadu",
+   "number": 36,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Varupula Satyaprabha",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-6",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:37",
+   "state": "andhra-pradesh",
+   "name": "Pithapuram",
+   "number": 37,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Konidala Pawan Kalyan",
+    "party": "Janasena Party",
+    "partyShort": "JSP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-6",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:38",
+   "state": "andhra-pradesh",
+   "name": "Kakinada Rural",
+   "number": 38,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pantam Venkateswara Rao (Pantam Nanaji)",
+    "party": "Janasena Party",
+    "partyShort": "JSP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-6",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:39",
+   "state": "andhra-pradesh",
+   "name": "Peddapuram",
+   "number": 39,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "China Rajappa Nimmakayala",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-6",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:40",
+   "state": "andhra-pradesh",
+   "name": "Anaparthy",
+   "number": 40,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramakrishna Reddy Nallamilli",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-8",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:41",
+   "state": "andhra-pradesh",
+   "name": "Kakinada City",
+   "number": 41,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vanamadi Venkateswara Rao alias Kondababu",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-6",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:42",
+   "state": "andhra-pradesh",
+   "name": "Ramachandrapuram",
+   "number": 42,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vasamsetti Subash",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-7",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:43",
+   "state": "andhra-pradesh",
+   "name": "Mummidivaram",
+   "number": 43,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Datla Subbaraju (Buchibabu)",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-7",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:44",
+   "state": "andhra-pradesh",
+   "name": "Amalapuram",
+   "number": 44,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Aithabathula Anandarao",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-7",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:45",
+   "state": "andhra-pradesh",
+   "name": "Razole",
+   "number": 45,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Deva Varaprasad",
+    "party": "Janasena Party",
+    "partyShort": "JSP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-7",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:46",
+   "state": "andhra-pradesh",
+   "name": "P. Gannavaram",
+   "number": 46,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Giddi Satyanarayana",
+    "party": "Janasena Party",
+    "partyShort": "JSP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-7",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:47",
+   "state": "andhra-pradesh",
+   "name": "Kothapeta",
+   "number": 47,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bandaru Satyananda Rao",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-7",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:48",
+   "state": "andhra-pradesh",
+   "name": "Mandapeta",
+   "number": 48,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "V. Jogeswara Rao",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-7",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:49",
+   "state": "andhra-pradesh",
+   "name": "Rajanagaram",
+   "number": 49,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bathula Balaramakrishna",
+    "party": "Janasena Party",
+    "partyShort": "JSP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-8",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:50",
+   "state": "andhra-pradesh",
+   "name": "Rajahmundry City",
+   "number": 50,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Adireddy Srinivas",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-8",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:51",
+   "state": "andhra-pradesh",
+   "name": "Rajahmundry Rural",
+   "number": 51,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gorantla Butchaiah Choudary",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-8",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:52",
+   "state": "andhra-pradesh",
+   "name": "Jaggampeta",
+   "number": 52,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jyothula Nehru",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-6",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:53",
+   "state": "andhra-pradesh",
+   "name": "Rampachodavaram",
+   "number": 53,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Miriyala Sirisha Devi",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-1",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:54",
+   "state": "andhra-pradesh",
+   "name": "Kovvur",
+   "number": 54,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Muppidi Venkateswara Rao",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-8",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:55",
+   "state": "andhra-pradesh",
+   "name": "Nidadavole",
+   "number": 55,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kandula Durgesh",
+    "party": "Janasena Party",
+    "partyShort": "JSP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-8",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:56",
+   "state": "andhra-pradesh",
+   "name": "Achanta",
+   "number": 56,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Satyanarayana Pithani",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-9",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:57",
+   "state": "andhra-pradesh",
+   "name": "Palacole",
+   "number": 57,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Nimmala Ramanaidu",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-9",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:58",
+   "state": "andhra-pradesh",
+   "name": "Narasapuram",
+   "number": 58,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bommidi Nayakar",
+    "party": "Janasena Party",
+    "partyShort": "JSP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-9",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:59",
+   "state": "andhra-pradesh",
+   "name": "Bhimavaram",
+   "number": 59,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramanjaneyulu Pulaparthi (Anji Babu)",
+    "party": "Janasena Party",
+    "partyShort": "JSP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-9",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:60",
+   "state": "andhra-pradesh",
+   "name": "Undi",
+   "number": 60,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kanumuru Raghu Rama Krishna Raju",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-9",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:61",
+   "state": "andhra-pradesh",
+   "name": "Tanuku",
+   "number": 61,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Arimilli Radhakrishna",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-9",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:62",
+   "state": "andhra-pradesh",
+   "name": "Tadepalligudem",
+   "number": 62,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bolisetty Srinivas",
+    "party": "Janasena Party",
+    "partyShort": "JSP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-9",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:63",
+   "state": "andhra-pradesh",
+   "name": "Unguturu",
+   "number": 63,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dharmaraju Patsamatla",
+    "party": "Janasena Party",
+    "partyShort": "JSP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-10",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:64",
+   "state": "andhra-pradesh",
+   "name": "Denduluru",
+   "number": 64,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chintamaneni Prabhakar",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-10",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:65",
+   "state": "andhra-pradesh",
+   "name": "Eluru",
+   "number": 65,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Badeti Radha Krishnayya (Chanti)",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-10",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:66",
+   "state": "andhra-pradesh",
+   "name": "Gopalapuram",
+   "number": 66,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Maddipati Venkata Raju",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-8",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:67",
+   "state": "andhra-pradesh",
+   "name": "Polavaram",
+   "number": 67,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chirri Balaraju",
+    "party": "Janasena Party",
+    "partyShort": "JSP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-10",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:68",
+   "state": "andhra-pradesh",
+   "name": "Chintalapudi",
+   "number": 68,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Roshan Kumar Songa",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-10",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:69",
+   "state": "andhra-pradesh",
+   "name": "Tiruvuru",
+   "number": 69,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kolikapudi Srinivasa Rao",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-12",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:70",
+   "state": "andhra-pradesh",
+   "name": "Nuzvid",
+   "number": 70,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kolusu Parthasarathy",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-10",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:71",
+   "state": "andhra-pradesh",
+   "name": "Gannavaram",
+   "number": 71,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Yarlagadda Venkata Rao",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-11",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:72",
+   "state": "andhra-pradesh",
+   "name": "Gudivada",
+   "number": 72,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Venigandla Ramu",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-11",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:73",
+   "state": "andhra-pradesh",
+   "name": "Kaikalur",
+   "number": 73,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kamineni Srinivas",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-10",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:74",
+   "state": "andhra-pradesh",
+   "name": "Pedana",
+   "number": 74,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kagitha Krishnaprasad",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-11",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:75",
+   "state": "andhra-pradesh",
+   "name": "Machilipatnam",
+   "number": 75,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kollu Ravindra",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-11",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:76",
+   "state": "andhra-pradesh",
+   "name": "Avanigadda",
+   "number": 76,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Buddha Prasad Mandali",
+    "party": "Janasena Party",
+    "partyShort": "JSP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-11",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:77",
+   "state": "andhra-pradesh",
+   "name": "Pamarru",
+   "number": 77,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kumar Raja Varla",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-11",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:78",
+   "state": "andhra-pradesh",
+   "name": "Penamaluru",
+   "number": 78,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bode Prasad",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-11",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:79",
+   "state": "andhra-pradesh",
+   "name": "Vijayawada West",
+   "number": 79,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Yalamanchili Satyanarayana Chowdary",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-12",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:80",
+   "state": "andhra-pradesh",
+   "name": "Vijayawada Central",
+   "number": 80,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bonda Umamaheswararao",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-12",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:81",
+   "state": "andhra-pradesh",
+   "name": "Vijayawada East",
+   "number": 81,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gadde Rama Mohan",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-12",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:82",
+   "state": "andhra-pradesh",
+   "name": "Mylavaram",
+   "number": 82,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vasantha Venkata Krishna Prasad",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-12",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:83",
+   "state": "andhra-pradesh",
+   "name": "Nandigama",
+   "number": 83,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tangirala Sowmya",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-12",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:84",
+   "state": "andhra-pradesh",
+   "name": "Jaggayyapeta",
+   "number": 84,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajagopal Sreeram (Tataiah)",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-12",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:85",
+   "state": "andhra-pradesh",
+   "name": "Pedakurapadu",
+   "number": 85,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bhashyam Praveen",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-14",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:86",
+   "state": "andhra-pradesh",
+   "name": "Tadikonda",
+   "number": 86,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tenali Sravan Kumar",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-13",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:87",
+   "state": "andhra-pradesh",
+   "name": "Mangalagiri",
+   "number": 87,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nara Lokesh",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-13",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:88",
+   "state": "andhra-pradesh",
+   "name": "Ponnuru",
+   "number": 88,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dhulipalla Narendra Kumar",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-13",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:89",
+   "state": "andhra-pradesh",
+   "name": "Vemuru",
+   "number": 89,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ananda Babu Nakka",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-15",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:90",
+   "state": "andhra-pradesh",
+   "name": "Repalle",
+   "number": 90,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anagani Satya Prasad",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-15",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:91",
+   "state": "andhra-pradesh",
+   "name": "Tenali",
+   "number": 91,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nadendla Manohar",
+    "party": "Janasena Party",
+    "partyShort": "JSP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-13",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:92",
+   "state": "andhra-pradesh",
+   "name": "Bapatla",
+   "number": 92,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vegesana Narendra Varma Raju",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-15",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:93",
+   "state": "andhra-pradesh",
+   "name": "Prathipadu",
+   "number": 93,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Burla Ramanjaneyulu",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-13",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:94",
+   "state": "andhra-pradesh",
+   "name": "Guntur West",
+   "number": 94,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Galla Madhavi",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-13",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:95",
+   "state": "andhra-pradesh",
+   "name": "Guntur East",
+   "number": 95,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mohammed Naseer Ahmed",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-13",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:96",
+   "state": "andhra-pradesh",
+   "name": "Chilakaluripet",
+   "number": 96,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prathipati Pulla Rao",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-14",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:97",
+   "state": "andhra-pradesh",
+   "name": "Narasaraopet",
+   "number": 97,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Chadalavada Aravinda Babu",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-14",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:98",
+   "state": "andhra-pradesh",
+   "name": "Sattenapalle",
+   "number": 98,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kanna Lakshminarayana",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-14",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:99",
+   "state": "andhra-pradesh",
+   "name": "Vinukonda",
+   "number": 99,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "G.V. Anzanneyllu",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-14",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:100",
+   "state": "andhra-pradesh",
+   "name": "Gurazala",
+   "number": 100,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Yarapathineni Srinivasa Rao",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-14",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:101",
+   "state": "andhra-pradesh",
+   "name": "Macherla",
+   "number": 101,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Julakanti Brahmananda Reddy",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-14",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:102",
+   "state": "andhra-pradesh",
+   "name": "Yerragondapalem",
+   "number": 102,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chandra Sekhar Tatiparthi",
+    "party": "Yuvajana Sramika Rythu Congress Party",
+    "partyShort": "YSRCP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-16",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:103",
+   "state": "andhra-pradesh",
+   "name": "Darsi",
+   "number": 103,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Buchepalli Siva Prasad Reddy",
+    "party": "Yuvajana Sramika Rythu Congress Party",
+    "partyShort": "YSRCP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-16",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:104",
+   "state": "andhra-pradesh",
+   "name": "Parchur",
+   "number": 104,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Yeluri Sambasiva Rao",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-15",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:105",
+   "state": "andhra-pradesh",
+   "name": "Addanki",
+   "number": 105,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gottipati Ravi Kumar",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-15",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:106",
+   "state": "andhra-pradesh",
+   "name": "Chirala",
+   "number": 106,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Madduluri Mala Kondaiah",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-15",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:107",
+   "state": "andhra-pradesh",
+   "name": "Santhanuthalapadu",
+   "number": 107,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "B.N. Vijay Kumar",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-15",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:108",
+   "state": "andhra-pradesh",
+   "name": "Ongole",
+   "number": 108,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Damacharla Janardhana Rao",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-16",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:109",
+   "state": "andhra-pradesh",
+   "name": "Kandukur",
+   "number": 109,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Inturi Nageswara Rao",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-22",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:110",
+   "state": "andhra-pradesh",
+   "name": "Kondapi",
+   "number": 110,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Dola Sree Bala Veeranjaneya Swamy",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-16",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:111",
+   "state": "andhra-pradesh",
+   "name": "Markapuram",
+   "number": 111,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kandula Narayana Reddy",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-16",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:112",
+   "state": "andhra-pradesh",
+   "name": "Giddalur",
+   "number": 112,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ashok Reddy Muthumula",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-16",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:113",
+   "state": "andhra-pradesh",
+   "name": "Kanigiri",
+   "number": 113,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Ugra Narasimha Reddy Mukku",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-16",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:114",
+   "state": "andhra-pradesh",
+   "name": "Kavali",
+   "number": 114,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dagumati Venkata Krishnareddy",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-22",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:115",
+   "state": "andhra-pradesh",
+   "name": "Atmakur",
+   "number": 115,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anam Ramanarayana Reddy",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-22",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:116",
+   "state": "andhra-pradesh",
+   "name": "Kovur",
+   "number": 116,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prashanthi Reddy Vemireddy",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-22",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:117",
+   "state": "andhra-pradesh",
+   "name": "Nellore City",
+   "number": 117,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Narayana Ponguru",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-22",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:118",
+   "state": "andhra-pradesh",
+   "name": "Nellore Rural",
+   "number": 118,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kotamreddy Sridhar Reddy",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-22",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:119",
+   "state": "andhra-pradesh",
+   "name": "Sarvepalli",
+   "number": 119,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chandra Mohan Reddy Somireddy",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-23",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:120",
+   "state": "andhra-pradesh",
+   "name": "Gudur",
+   "number": 120,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pasim Sunil Kumar",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-23",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:121",
+   "state": "andhra-pradesh",
+   "name": "Sullurpeta",
+   "number": 121,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nelavala Vijayasree",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-23",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:122",
+   "state": "andhra-pradesh",
+   "name": "Venkatagiri",
+   "number": 122,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kurugondla Ramakrishna",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-23",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:123",
+   "state": "andhra-pradesh",
+   "name": "Udayagiri",
+   "number": 123,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kakarla Suresh",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-22",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:124",
+   "state": "andhra-pradesh",
+   "name": "Badvel",
+   "number": 124,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Dasari Sudha",
+    "party": "Yuvajana Sramika Rythu Congress Party",
+    "partyShort": "YSRCP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-21",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:125",
+   "state": "andhra-pradesh",
+   "name": "Rajampet",
+   "number": 125,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Akepati Amarnath Reddy",
+    "party": "Yuvajana Sramika Rythu Congress Party",
+    "partyShort": "YSRCP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-24",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:126",
+   "state": "andhra-pradesh",
+   "name": "Kadapa",
+   "number": 126,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Madhavi Reddappagari",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-21",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:127",
+   "state": "andhra-pradesh",
+   "name": "Kodur",
+   "number": 127,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Arava Sreedhar",
+    "party": "Janasena Party",
+    "partyShort": "JSP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-24",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:128",
+   "state": "andhra-pradesh",
+   "name": "Rayachoti",
+   "number": 128,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mandipalli Ramprasad Reddy (Ramudu)",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-24",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:129",
+   "state": "andhra-pradesh",
+   "name": "Pulivendula",
+   "number": 129,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Y S Jagan Mohan Reddy",
+    "party": "Yuvajana Sramika Rythu Congress Party",
+    "partyShort": "YSRCP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-21",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:130",
+   "state": "andhra-pradesh",
+   "name": "Kamalapuram",
+   "number": 130,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Krishna Chaitanya Reddy Putha",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-21",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:131",
+   "state": "andhra-pradesh",
+   "name": "Jammalamadugu",
+   "number": 131,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Adinarayana Reddy Chadipirala",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-21",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:132",
+   "state": "andhra-pradesh",
+   "name": "Proddatur",
+   "number": 132,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nandyala Varada Rajula Reddy",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-21",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:133",
+   "state": "andhra-pradesh",
+   "name": "Mydukur",
+   "number": 133,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Putta Sudhakar Yadav",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-21",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:134",
+   "state": "andhra-pradesh",
+   "name": "Allagadda",
+   "number": 134,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Akhila Priya Bhuma",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-17",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:135",
+   "state": "andhra-pradesh",
+   "name": "Srisailam",
+   "number": 135,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Budda Rajasekhara Reddy",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-17",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:136",
+   "state": "andhra-pradesh",
+   "name": "Nandikotkur",
+   "number": 136,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "G Jaya Surya",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-17",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:137",
+   "state": "andhra-pradesh",
+   "name": "Kurnool",
+   "number": 137,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "T.G. Bharath",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-18",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:138",
+   "state": "andhra-pradesh",
+   "name": "Panyam",
+   "number": 138,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gowru Charitha Reddy",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-17",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:139",
+   "state": "andhra-pradesh",
+   "name": "Nandyal",
+   "number": 139,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nasyam Mohammed Farook",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-17",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:140",
+   "state": "andhra-pradesh",
+   "name": "Banaganapalle",
+   "number": 140,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "B. C. Janardhan Reddy",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-17",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:141",
+   "state": "andhra-pradesh",
+   "name": "Dhone",
+   "number": 141,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kotla Jaya Surya Prakesh Reddy",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-17",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:142",
+   "state": "andhra-pradesh",
+   "name": "Pattikonda",
+   "number": 142,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. E. Shyam Kumar",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-18",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:143",
+   "state": "andhra-pradesh",
+   "name": "Kodumur",
+   "number": 143,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Boggula Dastagiri",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-18",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:144",
+   "state": "andhra-pradesh",
+   "name": "Yemmiganur",
+   "number": 144,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "B. Jayanageswara Reddy",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-18",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:145",
+   "state": "andhra-pradesh",
+   "name": "Mantralayam",
+   "number": 145,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Y. Balanagi Reddy",
+    "party": "Yuvajana Sramika Rythu Congress Party",
+    "partyShort": "YSRCP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-18",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:146",
+   "state": "andhra-pradesh",
+   "name": "Adoni",
+   "number": 146,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Partha Sarathi Valmiki",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-18",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:147",
+   "state": "andhra-pradesh",
+   "name": "Alur",
+   "number": 147,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "B. Virupakshi",
+    "party": "Yuvajana Sramika Rythu Congress Party",
+    "partyShort": "YSRCP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-18",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:148",
+   "state": "andhra-pradesh",
+   "name": "Rayadurg",
+   "number": 148,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kalava Srinivasulu",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-19",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:149",
+   "state": "andhra-pradesh",
+   "name": "Uravakonda",
+   "number": 149,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Payyavula Keshav",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-19",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:150",
+   "state": "andhra-pradesh",
+   "name": "Guntakal",
+   "number": 150,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gummanur Jayaram",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-19",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:151",
+   "state": "andhra-pradesh",
+   "name": "Tadipatri",
+   "number": 151,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "J.C. Ashmit Reddy",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-19",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:152",
+   "state": "andhra-pradesh",
+   "name": "Singanamala",
+   "number": 152,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bandaru Sravani Sree",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-19",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:153",
+   "state": "andhra-pradesh",
+   "name": "Anantapur Urban",
+   "number": 153,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Daggupati Prasad",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-19",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:154",
+   "state": "andhra-pradesh",
+   "name": "Kalyandurg",
+   "number": 154,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Amilineni Surendra Babu",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-19",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:155",
+   "state": "andhra-pradesh",
+   "name": "Raptadu",
+   "number": 155,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Paritala Sunithamma",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-20",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:156",
+   "state": "andhra-pradesh",
+   "name": "Madakasira",
+   "number": 156,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M. S. Raju",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-20",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:157",
+   "state": "andhra-pradesh",
+   "name": "Hindupur",
+   "number": 157,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nandamuri Balakrishna",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-20",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:158",
+   "state": "andhra-pradesh",
+   "name": "Penukonda",
+   "number": 158,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S. Savitha",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-20",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:159",
+   "state": "andhra-pradesh",
+   "name": "Puttaparthi",
+   "number": 159,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Palle Sindura Reddy",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-20",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:160",
+   "state": "andhra-pradesh",
+   "name": "Dharmavaram",
+   "number": 160,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Satya Kumar Yadav",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-20",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:161",
+   "state": "andhra-pradesh",
+   "name": "Kadiri",
+   "number": 161,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kandikunta Venkata Prasad",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-20",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:162",
+   "state": "andhra-pradesh",
+   "name": "Thamballapalle",
+   "number": 162,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P. Dwarakanatha Reddy",
+    "party": "Yuvajana Sramika Rythu Congress Party",
+    "partyShort": "YSRCP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-24",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:163",
+   "state": "andhra-pradesh",
+   "name": "Pileru",
+   "number": 163,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nallari Kishan Kumar Reddy",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-24",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:164",
+   "state": "andhra-pradesh",
+   "name": "Madanapalle",
+   "number": 164,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M. Shajahan Basha (Jaha)",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-24",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:165",
+   "state": "andhra-pradesh",
+   "name": "Punganur",
+   "number": 165,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Peddireddi Ramachandra Reddy",
+    "party": "Yuvajana Sramika Rythu Congress Party",
+    "partyShort": "YSRCP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-24",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:166",
+   "state": "andhra-pradesh",
+   "name": "Chandragiri",
+   "number": 166,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pullivarthi Venkatamani Prasad (Nani)",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-25",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:167",
+   "state": "andhra-pradesh",
+   "name": "Tirupati",
+   "number": 167,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Aranii Srenevasulu (JMC)",
+    "party": "Janasena Party",
+    "partyShort": "JSP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-23",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:168",
+   "state": "andhra-pradesh",
+   "name": "Srikalahasti",
+   "number": 168,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bojjala Venkata Sudhir Reddy",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-23",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:169",
+   "state": "andhra-pradesh",
+   "name": "Satyavedu",
+   "number": 169,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Adimulam",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-23",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:170",
+   "state": "andhra-pradesh",
+   "name": "Nagari",
+   "number": 170,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gali Bhanu Prakash",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-25",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:171",
+   "state": "andhra-pradesh",
+   "name": "Gangadhara Nellore",
+   "number": 171,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. V. M. Thomas",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-25",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:172",
+   "state": "andhra-pradesh",
+   "name": "Chittoor",
+   "number": 172,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gurajala Jagan Mohan (GJM)",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-25",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:173",
+   "state": "andhra-pradesh",
+   "name": "Puthalapattu",
+   "number": 173,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. K. Murali Mohan",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-25",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:174",
+   "state": "andhra-pradesh",
+   "name": "Palamaner",
+   "number": 174,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "N. Amaranatha Reddy",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-25",
+   "sourceId": "neva-apa-16"
+  },
+  {
+   "id": "andhra-pradesh:175",
+   "state": "andhra-pradesh",
+   "name": "Kuppam",
+   "number": 175,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chandrababu Naidu Nara",
+    "party": "Telugu Desam Party",
+    "partyShort": "TDP"
+   },
+   "lokSabhaSeat": "andhra-pradesh:37-25",
+   "sourceId": "neva-apa-16"
+  }
+ ],
+ "lastVerified": "2026-12-23"
+}

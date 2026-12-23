@@ -62,7 +62,7 @@ export default async function ConnectPage() {
                 <ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-ftw-muted">
                     <li><b>search</b>: MPs, MLAs, their seats, states, districts, cities and toll roads, by old or new names</li>
                     <li><b>get_representative</b>: one seat and who holds it, with the local fund, attendance, questions, elections and what is not on record</li>
-                    <li><b>list_representatives</b>: a state&apos;s MPs (or the MLAs of {assembliesOnRecord('in')}) side by side</li>
+                    <li><b>list_representatives</b>: a state&apos;s MPs or MLAs side by side; MLAs are on record for {assembliesOnRecord('in')}</li>
                     <li><b>get_state_finances</b>: a state&apos;s audited accounts</li>
                     <li><b>get_entity</b>: a full record, with every number&apos;s source and how firm it is (court finding, audit, official record, filing, press report, or claim)</li>
                     <li><b>list_toll_roads</b> and <b>get_data_gaps</b>: what is still unknown, with RTI drafts</li>

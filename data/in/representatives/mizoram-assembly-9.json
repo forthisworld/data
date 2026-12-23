@@ -1,0 +1,621 @@
+{
+ "id": "mizoram-assembly-9",
+ "house": "Mizoram Legislative Assembly",
+ "state": "mizoram",
+ "term": 9,
+ "asOf": "2026-12-23",
+ "sources": [
+  {
+   "id": "neva-mizo-9",
+   "title": "Mizoram Legislative Assembly: members",
+   "publisher": "Mizoram Legislative Assembly, on the National e-Vidhan Application (neva.gov.in)",
+   "type": "government_portal",
+   "url": "https://mizo.neva.gov.in/ContactDirectory/MenuContactDirec",
+   "retrievedAt": "2026-12-23",
+   "note": "A seat that the list leaves out, or marks vacant, is shown as vacant."
+  }
+ ],
+ "seats": [
+  {
+   "id": "mizoram:1",
+   "state": "mizoram",
+   "name": "Hachhek",
+   "number": 1,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Robert Romawia Royte",
+    "party": "Mizo National Front",
+    "partyShort": "MNF"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:2",
+   "state": "mizoram",
+   "name": "Dampa",
+   "number": 2,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. R. Lalthangliana",
+    "party": "Mizo National Front",
+    "partyShort": "MNF"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:3",
+   "state": "mizoram",
+   "name": "Mamit",
+   "number": 3,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "H. Lalzirliana",
+    "party": "Mizo National Front",
+    "partyShort": "MNF"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:4",
+   "state": "mizoram",
+   "name": "Tuirial",
+   "number": 4,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Laldawngliana",
+    "party": "Mizo National Front",
+    "partyShort": "MNF"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:5",
+   "state": "mizoram",
+   "name": "Kolasib",
+   "number": 5,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lalfamkima",
+    "party": "Zoram People's Movement",
+    "partyShort": "ZPM"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:6",
+   "state": "mizoram",
+   "name": "Serlui",
+   "number": 6,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lalrinsanga Ralte",
+    "party": "Mizo National Front",
+    "partyShort": "MNF"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:7",
+   "state": "mizoram",
+   "name": "Tuivawl",
+   "number": 7,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lalchhandama Ralte",
+    "party": "Mizo National Front",
+    "partyShort": "MNF"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:8",
+   "state": "mizoram",
+   "name": "Chalfilh",
+   "number": 8,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lalbiakzama",
+    "party": "Zoram People's Movement",
+    "partyShort": "ZPM"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:9",
+   "state": "mizoram",
+   "name": "Tawi",
+   "number": 9,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prof. Lalnilawma",
+    "party": "Zoram People's Movement",
+    "partyShort": "ZPM"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:10",
+   "state": "mizoram",
+   "name": "Aizawl North 1",
+   "number": 10,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vanlalhlana",
+    "party": "Zoram People's Movement",
+    "partyShort": "ZPM"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:11",
+   "state": "mizoram",
+   "name": "Aizawl North 2",
+   "number": 11,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Vanlalthlana",
+    "party": "Zoram People's Movement",
+    "partyShort": "ZPM"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:12",
+   "state": "mizoram",
+   "name": "Aizawl North 3",
+   "number": 12,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Sapdanga",
+    "party": "Zoram People's Movement",
+    "partyShort": "ZPM"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:13",
+   "state": "mizoram",
+   "name": "Aizawl East 1",
+   "number": 13,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lalthansanga",
+    "party": "Zoram People's Movement",
+    "partyShort": "ZPM"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:14",
+   "state": "mizoram",
+   "name": "Aizawl East 2",
+   "number": 14,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "B. Lalchhanzova",
+    "party": "Zoram People's Movement",
+    "partyShort": "ZPM"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:15",
+   "state": "mizoram",
+   "name": "Aizawl West 1",
+   "number": 15,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "TBC. Lalvenchhunga",
+    "party": "Zoram People's Movement",
+    "partyShort": "ZPM"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:16",
+   "state": "mizoram",
+   "name": "Aizawl West 2",
+   "number": 16,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lalnghinglova Hmar",
+    "party": "Zoram People's Movement",
+    "partyShort": "ZPM"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:17",
+   "state": "mizoram",
+   "name": "Aizawl West 3",
+   "number": 17,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "V.L. Zaithanzama",
+    "party": "Zoram People's Movement",
+    "partyShort": "ZPM"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:18",
+   "state": "mizoram",
+   "name": "Aizawl South 1",
+   "number": 18,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "C. Lalsawivunga",
+    "party": "Zoram People's Movement",
+    "partyShort": "ZPM"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:19",
+   "state": "mizoram",
+   "name": "Aizawl South 2",
+   "number": 19,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lalchhuanthanga",
+    "party": "Zoram People's Movement",
+    "partyShort": "ZPM"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:20",
+   "state": "mizoram",
+   "name": "Aizawl South 3",
+   "number": 20,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Baryl Vanneihsangi",
+    "party": "Zoram People's Movement",
+    "partyShort": "ZPM"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:21",
+   "state": "mizoram",
+   "name": "Lengteng",
+   "number": 21,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "F. Rodingliana",
+    "party": "Zoram People's Movement",
+    "partyShort": "ZPM"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:22",
+   "state": "mizoram",
+   "name": "Tuichang",
+   "number": 22,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "W. Chhuanawma",
+    "party": "Zoram People's Movement",
+    "partyShort": "ZPM"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:23",
+   "state": "mizoram",
+   "name": "Champhai North",
+   "number": 23,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "H. Ginzalala",
+    "party": "Zoram People's Movement",
+    "partyShort": "ZPM"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:24",
+   "state": "mizoram",
+   "name": "Champhai South",
+   "number": 24,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lt. Col. Clement Lalhmingthanga",
+    "party": "Zoram People's Movement",
+    "partyShort": "ZPM"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:25",
+   "state": "mizoram",
+   "name": "East Tuipui",
+   "number": 25,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramthanmawia",
+    "party": "Mizo National Front",
+    "partyShort": "MNF"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:26",
+   "state": "mizoram",
+   "name": "Serchhip",
+   "number": 26,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lalduhoma",
+    "party": "Zoram People's Movement",
+    "partyShort": "ZPM"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:27",
+   "state": "mizoram",
+   "name": "Tuikum",
+   "number": 27,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P.C. Vanlalruata",
+    "party": "Zoram People's Movement",
+    "partyShort": "ZPM"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:28",
+   "state": "mizoram",
+   "name": "Hrangturzo",
+   "number": 28,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lalmuanpuia Punte",
+    "party": "Zoram People's Movement",
+    "partyShort": "ZPM"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:29",
+   "state": "mizoram",
+   "name": "South Tuipui",
+   "number": 29,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jeje Lalpekhlua",
+    "party": "Zoram People's Movement",
+    "partyShort": "ZPM"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:30",
+   "state": "mizoram",
+   "name": "Lunglei North",
+   "number": 30,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "V. Malsawmtluanga",
+    "party": "Zoram People's Movement",
+    "partyShort": "ZPM"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:31",
+   "state": "mizoram",
+   "name": "Lunglei East",
+   "number": 31,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lalrinpuii",
+    "party": "Zoram People's Movement",
+    "partyShort": "ZPM"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:32",
+   "state": "mizoram",
+   "name": "Lunglei West",
+   "number": 32,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "T. Lalhlimpuia",
+    "party": "Zoram People's Movement",
+    "partyShort": "ZPM"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:33",
+   "state": "mizoram",
+   "name": "Lunglei South",
+   "number": 33,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lalramliana Papuia",
+    "party": "Zoram People's Movement",
+    "partyShort": "ZPM"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:34",
+   "state": "mizoram",
+   "name": "Thorang",
+   "number": 34,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "R. Rohmingliana",
+    "party": "Mizo National Front",
+    "partyShort": "MNF"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:35",
+   "state": "mizoram",
+   "name": "West Tuipui",
+   "number": 35,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prova Chakma",
+    "party": "Mizo National Front",
+    "partyShort": "MNF"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:36",
+   "state": "mizoram",
+   "name": "Tuichawng",
+   "number": 36,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rasik Mohan Chakma",
+    "party": "Mizo National Front",
+    "partyShort": "MNF"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:37",
+   "state": "mizoram",
+   "name": "Lawngtlai West",
+   "number": 37,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "C. Ngunlianchunga",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:38",
+   "state": "mizoram",
+   "name": "Lawngtlai East",
+   "number": 38,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Lorrain Lalpekliana Chinzah",
+    "party": "Zoram People's Movement",
+    "partyShort": "ZPM"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:39",
+   "state": "mizoram",
+   "name": "Siaha",
+   "number": 39,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. K. Beichhua",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  },
+  {
+   "id": "mizoram:40",
+   "state": "mizoram",
+   "name": "Palak",
+   "number": 40,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Hrahmo",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "mizoram:15-1",
+   "sourceId": "neva-mizo-9"
+  }
+ ],
+ "lastVerified": "2026-12-23"
+}

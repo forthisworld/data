@@ -1,0 +1,1036 @@
+{
+ "id": "himachal-pradesh-assembly-14",
+ "house": "Himachal Pradesh Legislative Assembly",
+ "state": "himachal-pradesh",
+ "term": 14,
+ "asOf": "2026-12-23",
+ "sources": [
+  {
+   "id": "neva-hpvs-14",
+   "title": "Himachal Pradesh Legislative Assembly: members",
+   "publisher": "Himachal Pradesh Legislative Assembly, on the National e-Vidhan Application (neva.gov.in)",
+   "type": "government_portal",
+   "url": "https://hpvs.neva.gov.in/ContactDirectory/MenuContactDirec",
+   "retrievedAt": "2026-12-23",
+   "note": "A seat that the list leaves out, or marks vacant, is shown as vacant."
+  }
+ ],
+ "seats": [
+  {
+   "id": "himachal-pradesh:1",
+   "state": "himachal-pradesh",
+   "name": "Churah",
+   "number": 1,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Hans Raj",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-1",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:2",
+   "state": "himachal-pradesh",
+   "name": "Bharmour",
+   "number": 2,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Janak Raj",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-2",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:3",
+   "state": "himachal-pradesh",
+   "name": "Chamba",
+   "number": 3,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Neeraj Nayar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-1",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:4",
+   "state": "himachal-pradesh",
+   "name": "Dalhousie",
+   "number": 4,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "D.S. Thakur",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-1",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:5",
+   "state": "himachal-pradesh",
+   "name": "Bhattiyat",
+   "number": 5,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kuldeep Singh Pathania",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-1",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:6",
+   "state": "himachal-pradesh",
+   "name": "Nurpur",
+   "number": 6,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ranbir Singh (Nikka)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-1",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:7",
+   "state": "himachal-pradesh",
+   "name": "Indora",
+   "number": 7,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Malender Rajan",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-1",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:8",
+   "state": "himachal-pradesh",
+   "name": "Fatehpur",
+   "number": 8,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bhawani Singh Pathania",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-1",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:9",
+   "state": "himachal-pradesh",
+   "name": "Jawali",
+   "number": 9,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chander Kumar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-1",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:10",
+   "state": "himachal-pradesh",
+   "name": "Dehra",
+   "number": 10,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kamlesh Thakur",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-3",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:11",
+   "state": "himachal-pradesh",
+   "name": "Jaswan-Pragpur",
+   "number": 11,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bikram Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-3",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:12",
+   "state": "himachal-pradesh",
+   "name": "Jawalamukhi",
+   "number": 12,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjay Rattan",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-1",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:13",
+   "state": "himachal-pradesh",
+   "name": "Jaisinghpur",
+   "number": 13,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Yadvinder Goma",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-1",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:14",
+   "state": "himachal-pradesh",
+   "name": "Sullah",
+   "number": 14,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vipin Singh Parmar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-1",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:15",
+   "state": "himachal-pradesh",
+   "name": "Nagrota",
+   "number": 15,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "R.S. Bali",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-1",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:16",
+   "state": "himachal-pradesh",
+   "name": "Kangra",
+   "number": 16,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pawan Kumar Kajal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-1",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:17",
+   "state": "himachal-pradesh",
+   "name": "Shahpur",
+   "number": 17,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kewal Singh Pathania",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-1",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:18",
+   "state": "himachal-pradesh",
+   "name": "Dharamshala",
+   "number": 18,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sudhir Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-1",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:19",
+   "state": "himachal-pradesh",
+   "name": "Palampur",
+   "number": 19,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ashish Butail",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-1",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:20",
+   "state": "himachal-pradesh",
+   "name": "Baijnath",
+   "number": 20,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kishori Lal",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-1",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:21",
+   "state": "himachal-pradesh",
+   "name": "Lahaul & Spiti",
+   "number": 21,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anuradha Rana",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-2",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:22",
+   "state": "himachal-pradesh",
+   "name": "Manali",
+   "number": 22,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bhuvneshwar Gaur",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-2",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:23",
+   "state": "himachal-pradesh",
+   "name": "Kullu",
+   "number": 23,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sunder Singh Thakur",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-2",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:24",
+   "state": "himachal-pradesh",
+   "name": "Banjar",
+   "number": 24,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Surender Shourie",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-2",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:25",
+   "state": "himachal-pradesh",
+   "name": "Anni",
+   "number": 25,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lokender Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-2",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:26",
+   "state": "himachal-pradesh",
+   "name": "Karsog",
+   "number": 26,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Deep Raj",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-2",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:27",
+   "state": "himachal-pradesh",
+   "name": "Sundernagar",
+   "number": 27,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rakesh Jamwal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-2",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:28",
+   "state": "himachal-pradesh",
+   "name": "Nachan",
+   "number": 28,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vinod Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-2",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:29",
+   "state": "himachal-pradesh",
+   "name": "Seraj",
+   "number": 29,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jai Ram Thakur",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-2",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:30",
+   "state": "himachal-pradesh",
+   "name": "Darang",
+   "number": 30,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Puran Chand Thakur",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-2",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:31",
+   "state": "himachal-pradesh",
+   "name": "Jogindernagar",
+   "number": 31,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prakash Rana",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-2",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:32",
+   "state": "himachal-pradesh",
+   "name": "Dharampur",
+   "number": 32,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chander Shekhar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-3",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:33",
+   "state": "himachal-pradesh",
+   "name": "Mandi",
+   "number": 33,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anil Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-2",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:34",
+   "state": "himachal-pradesh",
+   "name": "Balh",
+   "number": 34,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Inder Singh Gandhi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-2",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:35",
+   "state": "himachal-pradesh",
+   "name": "Sarkaghat",
+   "number": 35,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dalip Thakur",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-2",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:36",
+   "state": "himachal-pradesh",
+   "name": "Bhoranj",
+   "number": 36,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Suresh Kumar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-3",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:37",
+   "state": "himachal-pradesh",
+   "name": "Sujanpur",
+   "number": 37,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Capt. Ranjit Singh Rana",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-3",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:38",
+   "state": "himachal-pradesh",
+   "name": "Hamirpur",
+   "number": 38,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ashish Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-3",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:39",
+   "state": "himachal-pradesh",
+   "name": "Barsar",
+   "number": 39,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Inder Dutt Lakhanpal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-3",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:40",
+   "state": "himachal-pradesh",
+   "name": "Nadaun",
+   "number": 40,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sukhvinder Singh Sukhu",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-3",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:41",
+   "state": "himachal-pradesh",
+   "name": "Chintpurni",
+   "number": 41,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sudarshan Singh (Babloo)",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-3",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:42",
+   "state": "himachal-pradesh",
+   "name": "Gagret",
+   "number": 42,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rakesh Kalia",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-3",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:43",
+   "state": "himachal-pradesh",
+   "name": "Haroli",
+   "number": 43,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mukesh Agnihotri",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-3",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:44",
+   "state": "himachal-pradesh",
+   "name": "Una",
+   "number": 44,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Satpal Singh Satti",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-3",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:45",
+   "state": "himachal-pradesh",
+   "name": "Kutlehar",
+   "number": 45,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vivek Sharma (Vicku)",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-3",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:46",
+   "state": "himachal-pradesh",
+   "name": "Jhanduta",
+   "number": 46,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jeet Ram Katwal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-3",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:47",
+   "state": "himachal-pradesh",
+   "name": "Ghumarwin",
+   "number": 47,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajesh Dharmani",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-3",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:48",
+   "state": "himachal-pradesh",
+   "name": "Bilaspur",
+   "number": 48,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Trilok Jamwal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-3",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:49",
+   "state": "himachal-pradesh",
+   "name": "Sri Naina Deviji",
+   "number": 49,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Randhir Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-3",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:50",
+   "state": "himachal-pradesh",
+   "name": "Arki",
+   "number": 50,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjay Awasthy",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-4",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:51",
+   "state": "himachal-pradesh",
+   "name": "Nalagarh",
+   "number": 51,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Hardeep Singh Bawa",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-4",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:52",
+   "state": "himachal-pradesh",
+   "name": "Doon",
+   "number": 52,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ram Kumar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-4",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:53",
+   "state": "himachal-pradesh",
+   "name": "Solan",
+   "number": 53,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. (Col.) Dhani Ram Shandil",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-4",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:54",
+   "state": "himachal-pradesh",
+   "name": "Kasauli",
+   "number": 54,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vinod Sultanpuri",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-4",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:55",
+   "state": "himachal-pradesh",
+   "name": "Pachhad",
+   "number": 55,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Reena Kashyap",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-4",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:56",
+   "state": "himachal-pradesh",
+   "name": "Nahan",
+   "number": 56,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ajay Solanki",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-4",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:57",
+   "state": "himachal-pradesh",
+   "name": "Sri Renukaji",
+   "number": 57,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vinay Kumar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-4",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:58",
+   "state": "himachal-pradesh",
+   "name": "Paonta Sahib",
+   "number": 58,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sukh Ram Chaudhary",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-4",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:59",
+   "state": "himachal-pradesh",
+   "name": "Shillai",
+   "number": 59,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Harshwardhan Chauhan",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-4",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:60",
+   "state": "himachal-pradesh",
+   "name": "Chopal",
+   "number": 60,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Balbir Singh Verma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-4",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:61",
+   "state": "himachal-pradesh",
+   "name": "Theog",
+   "number": 61,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kuldeep Singh Rathore",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-4",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:62",
+   "state": "himachal-pradesh",
+   "name": "Kasumpti",
+   "number": 62,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anirudh Singh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-4",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:63",
+   "state": "himachal-pradesh",
+   "name": "Shimla",
+   "number": 63,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Harish Janartha",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-4",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:64",
+   "state": "himachal-pradesh",
+   "name": "Shimla Rural",
+   "number": 64,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vikramaditya Singh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-4",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:65",
+   "state": "himachal-pradesh",
+   "name": "Jubbal-Kotkhai",
+   "number": 65,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rohit Thakur",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-4",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:66",
+   "state": "himachal-pradesh",
+   "name": "Rampur",
+   "number": 66,
+   "drawn": true,
+   "status": "vacant",
+   "lokSabhaSeat": "himachal-pradesh:2-2",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:67",
+   "state": "himachal-pradesh",
+   "name": "Rohru",
+   "number": 67,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mohan Lal Brakta",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-4",
+   "sourceId": "neva-hpvs-14"
+  },
+  {
+   "id": "himachal-pradesh:68",
+   "state": "himachal-pradesh",
+   "name": "Kinnaur",
+   "number": 68,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jagat Singh Negi",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "himachal-pradesh:2-2",
+   "sourceId": "neva-hpvs-14"
+  }
+ ],
+ "lastVerified": "2026-12-23"
+}

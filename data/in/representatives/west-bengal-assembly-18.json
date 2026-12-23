@@ -1,0 +1,4426 @@
+{
+ "id": "west-bengal-assembly-18",
+ "house": "West Bengal Legislative Assembly",
+ "state": "west-bengal",
+ "term": 18,
+ "asOf": "2026-12-23",
+ "sources": [
+  {
+   "id": "neva-wbla-18",
+   "title": "West Bengal Legislative Assembly: members",
+   "publisher": "West Bengal Legislative Assembly, on the National e-Vidhan Application (neva.gov.in)",
+   "type": "government_portal",
+   "url": "https://wbla.neva.gov.in/ContactDirectory/MenuContactDirec",
+   "retrievedAt": "2026-12-23",
+   "note": "A seat that the list leaves out, or marks vacant, is shown as vacant."
+  }
+ ],
+ "seats": [
+  {
+   "id": "west-bengal:1",
+   "state": "west-bengal",
+   "name": "Mekliganj",
+   "number": 1,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dodhiram Roy",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-3",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:2",
+   "state": "west-bengal",
+   "name": "Mathabhanga",
+   "number": 2,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nishith Pramanik",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-1",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:3",
+   "state": "west-bengal",
+   "name": "Cooch Behar Uttar",
+   "number": 3,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sukumar Roy",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-1",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:4",
+   "state": "west-bengal",
+   "name": "Coochbehar Dakshin",
+   "number": 4,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rathindra Bose",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-1",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:5",
+   "state": "west-bengal",
+   "name": "Sitalkuchi",
+   "number": 5,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sabitri Barman",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-1",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:6",
+   "state": "west-bengal",
+   "name": "Sitai",
+   "number": 6,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sangita Roy",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-1",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:7",
+   "state": "west-bengal",
+   "name": "Dinhata",
+   "number": 7,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ajoy Roy",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-1",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:8",
+   "state": "west-bengal",
+   "name": "Natabari",
+   "number": 8,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Girija Shankar Ray",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-1",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:9",
+   "state": "west-bengal",
+   "name": "Tufanganj",
+   "number": 9,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Malati Rava Roy",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-2",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:10",
+   "state": "west-bengal",
+   "name": "Kumargram",
+   "number": 10,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manoj Kumar Oraon",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-2",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:11",
+   "state": "west-bengal",
+   "name": "Kalchini",
+   "number": 11,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bishal Lama",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-2",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:12",
+   "state": "west-bengal",
+   "name": "Alipurduars",
+   "number": 12,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Paritosh Das",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-2",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:13",
+   "state": "west-bengal",
+   "name": "Falakata",
+   "number": 13,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dipak Barman",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-2",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:14",
+   "state": "west-bengal",
+   "name": "Madarihat",
+   "number": 14,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Laxuman Limbu",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-2",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:15",
+   "state": "west-bengal",
+   "name": "Dhupguri",
+   "number": 15,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Naresh Roy",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-3",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:16",
+   "state": "west-bengal",
+   "name": "Maynaguri",
+   "number": 16,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dalim Chandra Roy",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-3",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:17",
+   "state": "west-bengal",
+   "name": "Jalpaiguri",
+   "number": 17,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ananta Deb Adhikary",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-3",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:18",
+   "state": "west-bengal",
+   "name": "Rajganj",
+   "number": 18,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dinesh Sarkar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-3",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:19",
+   "state": "west-bengal",
+   "name": "Dabgram-Phulbari",
+   "number": 19,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sikha Chatterjee",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-3",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:20",
+   "state": "west-bengal",
+   "name": "Mal",
+   "number": 20,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sukra Munda",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-3",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:21",
+   "state": "west-bengal",
+   "name": "Nagrakata",
+   "number": 21,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Puna Bhengra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-2",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:22",
+   "state": "west-bengal",
+   "name": "Kalimpong",
+   "number": 22,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bharat Kumar Chetri",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-4",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:23",
+   "state": "west-bengal",
+   "name": "Darjeeling",
+   "number": 23,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Noman Rai",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-4",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:24",
+   "state": "west-bengal",
+   "name": "Kurseong",
+   "number": 24,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sonam Lama",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-4",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:25",
+   "state": "west-bengal",
+   "name": "Matigara Naxalbari",
+   "number": 25,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anandamay Barman",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-4",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:26",
+   "state": "west-bengal",
+   "name": "Siliguri",
+   "number": 26,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Shankar Ghosh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-4",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:27",
+   "state": "west-bengal",
+   "name": "Phansidewa",
+   "number": 27,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Durga Murmu",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-4",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:28",
+   "state": "west-bengal",
+   "name": "Chopra",
+   "number": 28,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Hamidul Rahaman",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-4",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:29",
+   "state": "west-bengal",
+   "name": "Islampur",
+   "number": 29,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kanaia Lal Agarwal",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-5",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:30",
+   "state": "west-bengal",
+   "name": "Goalpokhar",
+   "number": 30,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Md Ghulam Rabbani",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-5",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:31",
+   "state": "west-bengal",
+   "name": "Chakulia",
+   "number": 31,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Minhajul Arfin Azad",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-5",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:32",
+   "state": "west-bengal",
+   "name": "Karandighi",
+   "number": 32,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Biraj Biswas",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-5",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:33",
+   "state": "west-bengal",
+   "name": "Hemtabad",
+   "number": 33,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Haripada Barman",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-5",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:34",
+   "state": "west-bengal",
+   "name": "Kaliaganj",
+   "number": 34,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Utpal Brahmachari",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-5",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:35",
+   "state": "west-bengal",
+   "name": "Raiganj",
+   "number": 35,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Koushik Chowdhury",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-5",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:36",
+   "state": "west-bengal",
+   "name": "Itahar",
+   "number": 36,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mosaraf Hussen",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-6",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:37",
+   "state": "west-bengal",
+   "name": "Kushmandi",
+   "number": 37,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tapas Chandra Roy",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-6",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:38",
+   "state": "west-bengal",
+   "name": "Kumarganj",
+   "number": 38,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Toraf Hossain Mandal",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-6",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:39",
+   "state": "west-bengal",
+   "name": "Balurghat",
+   "number": 39,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bidyut Kumar Roy",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-6",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:40",
+   "state": "west-bengal",
+   "name": "Tapan",
+   "number": 40,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Budhrai Tudu",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-6",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:41",
+   "state": "west-bengal",
+   "name": "Gangarampur",
+   "number": 41,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Satyendra Nath Roy",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-6",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:42",
+   "state": "west-bengal",
+   "name": "Harirampur",
+   "number": 42,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Biplab Mitra",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-6",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:43",
+   "state": "west-bengal",
+   "name": "Habibpur",
+   "number": 43,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Joyel Murmu",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-7",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:44",
+   "state": "west-bengal",
+   "name": "Gazole",
+   "number": 44,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chinmoy Deb Barman",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-7",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:45",
+   "state": "west-bengal",
+   "name": "Chanchal",
+   "number": 45,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prasun Banerjee",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-7",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:46",
+   "state": "west-bengal",
+   "name": "Harishchandrapur",
+   "number": 46,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Md. Matibur Rahaman",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-7",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:47",
+   "state": "west-bengal",
+   "name": "Malatipur",
+   "number": 47,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Abdur Rahim Boxi",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-7",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:48",
+   "state": "west-bengal",
+   "name": "Ratua",
+   "number": 48,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Samar Mukherjee",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-7",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:49",
+   "state": "west-bengal",
+   "name": "Manikchak",
+   "number": 49,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gour Chandra Mandal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-8",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:50",
+   "state": "west-bengal",
+   "name": "Maldaha",
+   "number": 50,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gopal Chandra Saha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-7",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:51",
+   "state": "west-bengal",
+   "name": "English Bazar",
+   "number": 51,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Amlan Bhaduri (Buro)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-8",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:52",
+   "state": "west-bengal",
+   "name": "Mothabari",
+   "number": 52,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Md Najrul Islam",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-8",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:53",
+   "state": "west-bengal",
+   "name": "Sujapur",
+   "number": 53,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sabina Yeasmin",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-8",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:54",
+   "state": "west-bengal",
+   "name": "Baisnabnagar",
+   "number": 54,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Raju Karmakar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-8",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:55",
+   "state": "west-bengal",
+   "name": "Farakka",
+   "number": 55,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Motab Shaikh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "west-bengal:19-8",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:56",
+   "state": "west-bengal",
+   "name": "Samserganj",
+   "number": 56,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mohammed Noor Alam",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-8",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:57",
+   "state": "west-bengal",
+   "name": "Suti",
+   "number": 57,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Emani Biswas",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-9",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:58",
+   "state": "west-bengal",
+   "name": "Jangipur",
+   "number": 58,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chitta Mukherjee",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-9",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:59",
+   "state": "west-bengal",
+   "name": "Raghunathganj",
+   "number": 59,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Akhruzzaman",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-9",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:60",
+   "state": "west-bengal",
+   "name": "Sagardighi",
+   "number": 60,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bayron Biswas",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-9",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:61",
+   "state": "west-bengal",
+   "name": "Lalgola",
+   "number": 61,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Abdul Aziz",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-9",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:62",
+   "state": "west-bengal",
+   "name": "Bhagabangola",
+   "number": 62,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Reyat Hossain Sarkar",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-11",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:63",
+   "state": "west-bengal",
+   "name": "Raninagar",
+   "number": 63,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Julfikar Ali",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "west-bengal:19-11",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:64",
+   "state": "west-bengal",
+   "name": "Murshidabad",
+   "number": 64,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gouri Sankar Ghosh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-11",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:65",
+   "state": "west-bengal",
+   "name": "Nabagram",
+   "number": 65,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dilip Saha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-9",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:66",
+   "state": "west-bengal",
+   "name": "Khargram",
+   "number": 66,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mitali Mal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-9",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:67",
+   "state": "west-bengal",
+   "name": "Burwan",
+   "number": 67,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sukhen Kumar Bagdi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-10",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:68",
+   "state": "west-bengal",
+   "name": "Kandi",
+   "number": 68,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gargi Das Ghosh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-10",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:69",
+   "state": "west-bengal",
+   "name": "Bharatpur",
+   "number": 69,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mustafizur Rahaman",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-10",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:70",
+   "state": "west-bengal",
+   "name": "Rejinagar",
+   "number": 70,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shankharavh Sarkar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-10",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:71",
+   "state": "west-bengal",
+   "name": "Beldanga",
+   "number": 71,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bharat Kumar Jhawar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-10",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:72",
+   "state": "west-bengal",
+   "name": "Baharampur",
+   "number": 72,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Subrata Maitra (Kanchan)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-10",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:73",
+   "state": "west-bengal",
+   "name": "Hariharpara",
+   "number": 73,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Niamot Sheikh",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-11",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:74",
+   "state": "west-bengal",
+   "name": "Naoda",
+   "number": 74,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Humayun Kabir",
+    "party": "Aam Janata Unnayan Party",
+    "partyShort": "AJUP"
+   },
+   "lokSabhaSeat": "west-bengal:19-10",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:75",
+   "state": "west-bengal",
+   "name": "Domkal",
+   "number": 75,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Md. Mostafijur Rahaman",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "west-bengal:19-11",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:76",
+   "state": "west-bengal",
+   "name": "Jalangi",
+   "number": 76,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Babar Ali",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-11",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:77",
+   "state": "west-bengal",
+   "name": "Karimpur",
+   "number": 77,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Samarendranath Ghosh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-11",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:78",
+   "state": "west-bengal",
+   "name": "Tehatta",
+   "number": 78,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Subrata Kabiraj",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-12",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:79",
+   "state": "west-bengal",
+   "name": "Palashipara",
+   "number": 79,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rukbanur Rahman",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-12",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:80",
+   "state": "west-bengal",
+   "name": "Kaliganj",
+   "number": 80,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Alifa Ahmed",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-12",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:81",
+   "state": "west-bengal",
+   "name": "Nakashipara",
+   "number": 81,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Santanu Dey",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-12",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:82",
+   "state": "west-bengal",
+   "name": "Chapra",
+   "number": 82,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jeber Sekh",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-12",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:83",
+   "state": "west-bengal",
+   "name": "Krishnanagar Uttar",
+   "number": 83,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tarak Nath Chatterjee",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-12",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:84",
+   "state": "west-bengal",
+   "name": "Nabadwip",
+   "number": 84,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Srutisekhar Goswami",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-13",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:85",
+   "state": "west-bengal",
+   "name": "Krishnanagar Dakshin",
+   "number": 85,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sadhan Ghosh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-12",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:86",
+   "state": "west-bengal",
+   "name": "Santipur",
+   "number": 86,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Swapan Kumar Das",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-13",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:87",
+   "state": "west-bengal",
+   "name": "Ranaghat Uttar Paschim",
+   "number": 87,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Partha Sarathi Chatterjee (Babu)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-13",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:88",
+   "state": "west-bengal",
+   "name": "Krishnaganj",
+   "number": 88,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sukanta Biswas",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-13",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:89",
+   "state": "west-bengal",
+   "name": "Ranaghat Uttar Purba",
+   "number": 89,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ashim Biswas",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-13",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:90",
+   "state": "west-bengal",
+   "name": "Ranaghat Dakshin",
+   "number": 90,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ashim Kumar Biswas",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-13",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:91",
+   "state": "west-bengal",
+   "name": "Chakdaha",
+   "number": 91,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bankim Chandra Ghosh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-13",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:92",
+   "state": "west-bengal",
+   "name": "Kalyani",
+   "number": 92,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anupam Biswas",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-14",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:93",
+   "state": "west-bengal",
+   "name": "Haringhata",
+   "number": 93,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Asim Kumar Sarkar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-14",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:94",
+   "state": "west-bengal",
+   "name": "Bagda",
+   "number": 94,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Soma Thakur",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-14",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:95",
+   "state": "west-bengal",
+   "name": "Bangaon Uttar",
+   "number": 95,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ashok Kirtania",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-14",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:96",
+   "state": "west-bengal",
+   "name": "Bangaon Dakshin",
+   "number": 96,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Swapan Majumder",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-14",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:97",
+   "state": "west-bengal",
+   "name": "Gaighata",
+   "number": 97,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Subrata Thakur",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-14",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:98",
+   "state": "west-bengal",
+   "name": "Swarupnagar",
+   "number": 98,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bina Mondal",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-14",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:99",
+   "state": "west-bengal",
+   "name": "Baduria",
+   "number": 99,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Burhanul Mukaddim (Liton)",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-18",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:100",
+   "state": "west-bengal",
+   "name": "Habra",
+   "number": 100,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Debdas Mondal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-17",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:101",
+   "state": "west-bengal",
+   "name": "Ashoknagar",
+   "number": 101,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Sumay Hira",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-17",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:102",
+   "state": "west-bengal",
+   "name": "Amdanga",
+   "number": 102,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mohammad Kasem Siddique",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-15",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:103",
+   "state": "west-bengal",
+   "name": "Bijpur",
+   "number": 103,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sudipta Das",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-15",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:104",
+   "state": "west-bengal",
+   "name": "Naihati",
+   "number": 104,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sumitro Chatterjee",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-15",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:105",
+   "state": "west-bengal",
+   "name": "Bhatpara",
+   "number": 105,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pawan Kumar Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-15",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:106",
+   "state": "west-bengal",
+   "name": "Jagatdal",
+   "number": 106,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Rajesh Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-15",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:107",
+   "state": "west-bengal",
+   "name": "Noapara",
+   "number": 107,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Arjun Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-15",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:108",
+   "state": "west-bengal",
+   "name": "Barrackpur",
+   "number": 108,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Koustav Bagchi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-15",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:109",
+   "state": "west-bengal",
+   "name": "Khardaha",
+   "number": 109,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kalyan Chakraborti",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-16",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:110",
+   "state": "west-bengal",
+   "name": "Dum Dum Uttar",
+   "number": 110,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sourav Sikdar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-16",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:111",
+   "state": "west-bengal",
+   "name": "Panihati",
+   "number": 111,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ratna Debnath",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-16",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:112",
+   "state": "west-bengal",
+   "name": "Kamarhati",
+   "number": 112,
+   "drawn": true,
+   "status": "vacant",
+   "lokSabhaSeat": "west-bengal:19-16",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:113",
+   "state": "west-bengal",
+   "name": "Baranagar",
+   "number": 113,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sajal Ghosh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-16",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:114",
+   "state": "west-bengal",
+   "name": "Dum Dum",
+   "number": 114,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Arijit Bakshi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-16",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:115",
+   "state": "west-bengal",
+   "name": "Rajarhat New Town",
+   "number": 115,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Piyush Kanodia",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-17",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:116",
+   "state": "west-bengal",
+   "name": "Bidhannagar",
+   "number": 116,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Sharadwat Mukherjee",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-17",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:117",
+   "state": "west-bengal",
+   "name": "Rajarhat Gopalpur",
+   "number": 117,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tarunjyoti Tewari",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-16",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:118",
+   "state": "west-bengal",
+   "name": "Madhyamgram",
+   "number": 118,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rathin Ghosh",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-17",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:119",
+   "state": "west-bengal",
+   "name": "Barasat",
+   "number": 119,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sankar Chatterjee",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-17",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:120",
+   "state": "west-bengal",
+   "name": "Deganga",
+   "number": 120,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anisur Rahaman (Bidesh)",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-17",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:121",
+   "state": "west-bengal",
+   "name": "Haroa",
+   "number": 121,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Muhammad Abdul Matin",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-18",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:122",
+   "state": "west-bengal",
+   "name": "Minakhan",
+   "number": 122,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Usha Rani Mondal",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-18",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:123",
+   "state": "west-bengal",
+   "name": "Sandeshkhali",
+   "number": 123,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanat Sardar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-18",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:124",
+   "state": "west-bengal",
+   "name": "Basirhat Dakshin",
+   "number": 124,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Surajit Mitra (Badal)",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-18",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:125",
+   "state": "west-bengal",
+   "name": "Basirhat Uttar",
+   "number": 125,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Md. Tauseffur Rahman",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-18",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:126",
+   "state": "west-bengal",
+   "name": "Hingalganj",
+   "number": 126,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rekha Patra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-18",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:127",
+   "state": "west-bengal",
+   "name": "Gosaba",
+   "number": 127,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bikarna Naskar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-19",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:128",
+   "state": "west-bengal",
+   "name": "Basanti",
+   "number": 128,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nilima Mistry Bishal",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-19",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:129",
+   "state": "west-bengal",
+   "name": "Kultali",
+   "number": 129,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ganesh Chandra Mondal",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-19",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:130",
+   "state": "west-bengal",
+   "name": "Patharpratima",
+   "number": 130,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Samir Kumar Jana",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-20",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:131",
+   "state": "west-bengal",
+   "name": "Kakdwip",
+   "number": 131,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dipankar Jana",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-20",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:132",
+   "state": "west-bengal",
+   "name": "Sagar",
+   "number": 132,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sumanta Mandal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-20",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:133",
+   "state": "west-bengal",
+   "name": "Kulpi",
+   "number": 133,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Barnali Dhara",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-20",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:134",
+   "state": "west-bengal",
+   "name": "Raidighi",
+   "number": 134,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tapas Mondal",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-20",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:135",
+   "state": "west-bengal",
+   "name": "Mandirbazar",
+   "number": 135,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Joydeb Halder",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-20",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:136",
+   "state": "west-bengal",
+   "name": "Jaynagar",
+   "number": 136,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Biswanath Das",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-19",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:137",
+   "state": "west-bengal",
+   "name": "Baruipur Purba",
+   "number": 137,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bivas Sardar",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-22",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:138",
+   "state": "west-bengal",
+   "name": "Canning Paschim",
+   "number": 138,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Paresh Ram Das",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-19",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:139",
+   "state": "west-bengal",
+   "name": "Canning Purba",
+   "number": 139,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Md Baharul Islam",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-19",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:140",
+   "state": "west-bengal",
+   "name": "Baruipur Paschim",
+   "number": 140,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Biman Banerjee",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-22",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:141",
+   "state": "west-bengal",
+   "name": "Magrahat Purba",
+   "number": 141,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sarmistha Purkait",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-19",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:142",
+   "state": "west-bengal",
+   "name": "Magrahat Paschim",
+   "number": 142,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Md. Samim Ahamed Molla",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-20",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:143",
+   "state": "west-bengal",
+   "name": "Diamond Harbour",
+   "number": 143,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Panna Lal Halder",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-21",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:144",
+   "state": "west-bengal",
+   "name": "Falta",
+   "number": 144,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Debangshu Panda",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-21",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:145",
+   "state": "west-bengal",
+   "name": "Satgachhia",
+   "number": 145,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Agniswar Naskar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-21",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:146",
+   "state": "west-bengal",
+   "name": "Bishnupur",
+   "number": 146,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dilip Mondal",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-21",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:147",
+   "state": "west-bengal",
+   "name": "Sonarpur Dakshin",
+   "number": 147,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rupa Ganguly",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-22",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:148",
+   "state": "west-bengal",
+   "name": "Bhangar",
+   "number": 148,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Md Nawsad Siddique",
+    "party": "All India Secular Front",
+    "partyShort": "AISF"
+   },
+   "lokSabhaSeat": "west-bengal:19-22",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:149",
+   "state": "west-bengal",
+   "name": "Kasba",
+   "number": 149,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Javed Ahmed Khan",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-23",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:150",
+   "state": "west-bengal",
+   "name": "Jadavpur",
+   "number": 150,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sarbori Mukherjee",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-22",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:151",
+   "state": "west-bengal",
+   "name": "Sonarpur Uttar",
+   "number": 151,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Debasish Dhar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-22",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:152",
+   "state": "west-bengal",
+   "name": "Tollyganj",
+   "number": 152,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Papia Adhikary",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-22",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:153",
+   "state": "west-bengal",
+   "name": "Behala Purba",
+   "number": 153,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sankar Sikder",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-23",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:154",
+   "state": "west-bengal",
+   "name": "Behala Paschim",
+   "number": 154,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Indranil Khan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-23",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:155",
+   "state": "west-bengal",
+   "name": "Maheshtala",
+   "number": 155,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Subhasis Das",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-21",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:156",
+   "state": "west-bengal",
+   "name": "Budge Budge",
+   "number": 156,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ashok Kumar Deb",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-21",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:157",
+   "state": "west-bengal",
+   "name": "Metiaburuz",
+   "number": 157,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Abdul Khaleque Molla",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-21",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:158",
+   "state": "west-bengal",
+   "name": "Kolkata Port",
+   "number": 158,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Firhad Hakim",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-23",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:159",
+   "state": "west-bengal",
+   "name": "Bhabanipur",
+   "number": 159,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Suvendu Adhikari",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-23",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:160",
+   "state": "west-bengal",
+   "name": "Rashbehari",
+   "number": 160,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Swapan Dasgupta",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-23",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:161",
+   "state": "west-bengal",
+   "name": "Ballygunge",
+   "number": 161,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sobhandeb Chattopadhyay",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-23",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:162",
+   "state": "west-bengal",
+   "name": "Chowrangee",
+   "number": 162,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nayna Bandyopadhyay",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-24",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:163",
+   "state": "west-bengal",
+   "name": "Entally",
+   "number": 163,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sandipan Saha",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-24",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:164",
+   "state": "west-bengal",
+   "name": "Beleghata",
+   "number": 164,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kunal Kumar Ghosh",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-24",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:165",
+   "state": "west-bengal",
+   "name": "Jorasanko",
+   "number": 165,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vijay Ojha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-24",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:166",
+   "state": "west-bengal",
+   "name": "Shyampukur",
+   "number": 166,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Purnima Chakraborty",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-24",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:167",
+   "state": "west-bengal",
+   "name": "Maniktala",
+   "number": 167,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tapas Roy",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-24",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:168",
+   "state": "west-bengal",
+   "name": "Kashipur-Belgachhia",
+   "number": 168,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ritesh Tiwari",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-24",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:169",
+   "state": "west-bengal",
+   "name": "Bally",
+   "number": 169,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjay Kumar Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-25",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:170",
+   "state": "west-bengal",
+   "name": "Howrah Uttar",
+   "number": 170,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Umesh Rai",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-25",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:171",
+   "state": "west-bengal",
+   "name": "Howrah Madhya",
+   "number": 171,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Arup Roy",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-25",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:172",
+   "state": "west-bengal",
+   "name": "Shibpur",
+   "number": 172,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rudranil Ghosh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-25",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:173",
+   "state": "west-bengal",
+   "name": "Howrah Dakshin",
+   "number": 173,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nandita Chowdhury",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-25",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:174",
+   "state": "west-bengal",
+   "name": "Sankrail",
+   "number": 174,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Priya Paul",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-25",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:175",
+   "state": "west-bengal",
+   "name": "Panchla",
+   "number": 175,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gulsan Mullick",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-25",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:176",
+   "state": "west-bengal",
+   "name": "Uluberia Purba",
+   "number": 176,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ritabrata Banerjee",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-26",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:177",
+   "state": "west-bengal",
+   "name": "Uluberia Uttar",
+   "number": 177,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chiran Bera",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-26",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:178",
+   "state": "west-bengal",
+   "name": "Uluberia Dakshin",
+   "number": 178,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pulak Roy",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-26",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:179",
+   "state": "west-bengal",
+   "name": "Shyampur",
+   "number": 179,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Hiranmoy Chattopadhyaya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-26",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:180",
+   "state": "west-bengal",
+   "name": "Bagnan",
+   "number": 180,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Arunava Sen (Raja)",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-26",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:181",
+   "state": "west-bengal",
+   "name": "Amta",
+   "number": 181,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Amit Samanta",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-26",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:182",
+   "state": "west-bengal",
+   "name": "Udaynarayanpur",
+   "number": 182,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Samir Kumar Panja",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-26",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:183",
+   "state": "west-bengal",
+   "name": "Jagatballavpur",
+   "number": 183,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anupam Ghosh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-27",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:184",
+   "state": "west-bengal",
+   "name": "Domjur",
+   "number": 184,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tapas Maity",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-27",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:185",
+   "state": "west-bengal",
+   "name": "Uttarpara",
+   "number": 185,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dipanjan Chakraborty",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-27",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:186",
+   "state": "west-bengal",
+   "name": "Sreerampur",
+   "number": 186,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bhaskar Bhattacharya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-27",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:187",
+   "state": "west-bengal",
+   "name": "Champdani",
+   "number": 187,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dilip Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-27",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:188",
+   "state": "west-bengal",
+   "name": "Singur",
+   "number": 188,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Arup Kumar Das",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-28",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:189",
+   "state": "west-bengal",
+   "name": "Chandannagar",
+   "number": 189,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Deepanjan Kumar Guha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-28",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:190",
+   "state": "west-bengal",
+   "name": "Chunchura",
+   "number": 190,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Subir Nag",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-28",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:191",
+   "state": "west-bengal",
+   "name": "Balagarh",
+   "number": 191,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sumana Sarkar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-28",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:192",
+   "state": "west-bengal",
+   "name": "Pandua",
+   "number": 192,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tusar Kumar Majumdar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-28",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:193",
+   "state": "west-bengal",
+   "name": "Saptagram",
+   "number": 193,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Swaraj Ghosh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-28",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:194",
+   "state": "west-bengal",
+   "name": "Chanditala",
+   "number": 194,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Swati Khandoker",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-27",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:195",
+   "state": "west-bengal",
+   "name": "Jangipara",
+   "number": 195,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prosenjit Bag",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-27",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:196",
+   "state": "west-bengal",
+   "name": "Haripal",
+   "number": 196,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Madhumita Ghosh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-29",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:197",
+   "state": "west-bengal",
+   "name": "Dhanekhali",
+   "number": 197,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Asima Patra",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-28",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:198",
+   "state": "west-bengal",
+   "name": "Tarakeswar",
+   "number": 198,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Santu Pan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-29",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:199",
+   "state": "west-bengal",
+   "name": "Pursurah",
+   "number": 199,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Biman Ghosh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-29",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:200",
+   "state": "west-bengal",
+   "name": "Arambagh",
+   "number": 200,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Hemanta Bag",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-29",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:201",
+   "state": "west-bengal",
+   "name": "Goghat",
+   "number": 201,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prasanta Digar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-29",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:202",
+   "state": "west-bengal",
+   "name": "Khanakul",
+   "number": 202,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Susanta Ghosh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-29",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:203",
+   "state": "west-bengal",
+   "name": "Tamluk",
+   "number": 203,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Hare Krishna Bera",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-30",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:204",
+   "state": "west-bengal",
+   "name": "Panskura Purba",
+   "number": 204,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Subrata Maity (Rana)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-30",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:205",
+   "state": "west-bengal",
+   "name": "Panskura Paschim",
+   "number": 205,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sintu Senapati",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-32",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:206",
+   "state": "west-bengal",
+   "name": "Moyna",
+   "number": 206,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ashoke Dinda",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-30",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:207",
+   "state": "west-bengal",
+   "name": "Nandakumar",
+   "number": 207,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nirmal Khanra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-30",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:208",
+   "state": "west-bengal",
+   "name": "Mahisadal",
+   "number": 208,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Subhas Chandra Panja",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-30",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:209",
+   "state": "west-bengal",
+   "name": "Haldia",
+   "number": 209,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pradip Kumar Bijali",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-30",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:210",
+   "state": "west-bengal",
+   "name": "Nandigram",
+   "number": 210,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Hasirani Rath",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-30",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:211",
+   "state": "west-bengal",
+   "name": "Chandipur",
+   "number": 211,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pijush Kanti Das",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-31",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:212",
+   "state": "west-bengal",
+   "name": "Patashpur",
+   "number": 212,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tapan Maity",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-31",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:213",
+   "state": "west-bengal",
+   "name": "Kanthi Uttar",
+   "number": 213,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sumita Sinha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-31",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:214",
+   "state": "west-bengal",
+   "name": "Bhagabanpur",
+   "number": 214,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Santanu Pramanik",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-31",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:215",
+   "state": "west-bengal",
+   "name": "Khejuri",
+   "number": 215,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Subrata Paik",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-31",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:216",
+   "state": "west-bengal",
+   "name": "Kanthi Dakshin",
+   "number": 216,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Arup Kumar Das",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-31",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:217",
+   "state": "west-bengal",
+   "name": "Ramnagar",
+   "number": 217,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Chandra Sekhar Mondal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-31",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:218",
+   "state": "west-bengal",
+   "name": "Egra",
+   "number": 218,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dibyendu Adhikari",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-34",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:219",
+   "state": "west-bengal",
+   "name": "Dantan",
+   "number": 219,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ajit Kumar Jana",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-34",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:220",
+   "state": "west-bengal",
+   "name": "Nayagram",
+   "number": 220,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Amiya Kisku",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-33",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:221",
+   "state": "west-bengal",
+   "name": "Gopiballavpur",
+   "number": 221,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajesh Mahata",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-33",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:222",
+   "state": "west-bengal",
+   "name": "Jhargram",
+   "number": 222,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lakshmi Kanta Sau",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-33",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:223",
+   "state": "west-bengal",
+   "name": "Keshiary",
+   "number": 223,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bhadra Hemram",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-34",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:224",
+   "state": "west-bengal",
+   "name": "Kharagpur Sadar",
+   "number": 224,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dilip Ghosh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-34",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:225",
+   "state": "west-bengal",
+   "name": "Narayangarh",
+   "number": 225,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramaprasad Giri",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-34",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:226",
+   "state": "west-bengal",
+   "name": "Sabang",
+   "number": 226,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Amal Kumar Panda",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-32",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:227",
+   "state": "west-bengal",
+   "name": "Pingla",
+   "number": 227,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Swagata Manna",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-32",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:228",
+   "state": "west-bengal",
+   "name": "Kharagpur",
+   "number": 228,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dinen Roy",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-34",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:229",
+   "state": "west-bengal",
+   "name": "Debra",
+   "number": 229,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Subhashis Om",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-32",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:230",
+   "state": "west-bengal",
+   "name": "Daspur",
+   "number": 230,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tapan Kumar Dutta",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-32",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:231",
+   "state": "west-bengal",
+   "name": "Ghatal",
+   "number": 231,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sital Kapat",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-32",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:232",
+   "state": "west-bengal",
+   "name": "Chandrakona",
+   "number": 232,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sukanta Dolui",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-29",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:233",
+   "state": "west-bengal",
+   "name": "Garbeta",
+   "number": 233,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pradip Lodha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-33",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:234",
+   "state": "west-bengal",
+   "name": "Salboni",
+   "number": 234,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Biman Mahata",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-33",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:235",
+   "state": "west-bengal",
+   "name": "Keshpur",
+   "number": 235,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Seuli Saha",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-32",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:236",
+   "state": "west-bengal",
+   "name": "Medinipur",
+   "number": 236,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sankar Kumar Guchhait",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-34",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:237",
+   "state": "west-bengal",
+   "name": "Binpur",
+   "number": 237,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Pranat Tudu",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-33",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:238",
+   "state": "west-bengal",
+   "name": "Bandwan",
+   "number": 238,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Labsen Baskey",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-33",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:239",
+   "state": "west-bengal",
+   "name": "Balarampur",
+   "number": 239,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jaladhar Mahato",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-35",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:240",
+   "state": "west-bengal",
+   "name": "Baghmundi",
+   "number": 240,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rahidas Mahato",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-35",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:241",
+   "state": "west-bengal",
+   "name": "Joypur",
+   "number": 241,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Biswajit Mahato",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-35",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:242",
+   "state": "west-bengal",
+   "name": "Purulia",
+   "number": 242,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sudip Kumar Mukherjee",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-35",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:243",
+   "state": "west-bengal",
+   "name": "Manbazar",
+   "number": 243,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mayna Murmu",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-35",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:244",
+   "state": "west-bengal",
+   "name": "Kashipur",
+   "number": 244,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kamala Kanta Hansda",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-35",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:245",
+   "state": "west-bengal",
+   "name": "Para",
+   "number": 245,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nadiar Chand Bouri",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-35",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:246",
+   "state": "west-bengal",
+   "name": "Raghunathpur",
+   "number": 246,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mamoni Bauri",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-36",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:247",
+   "state": "west-bengal",
+   "name": "Saltora",
+   "number": 247,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chandana Bauri",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-36",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:248",
+   "state": "west-bengal",
+   "name": "Chhatna",
+   "number": 248,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Satyanarayan Mukhopadhyay",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-36",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:249",
+   "state": "west-bengal",
+   "name": "Ranibandh",
+   "number": 249,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kshudiram Tudu",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-36",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:250",
+   "state": "west-bengal",
+   "name": "Raipur",
+   "number": 250,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kshetramohan Hansda",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-36",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:251",
+   "state": "west-bengal",
+   "name": "Taldangra",
+   "number": 251,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Souvik Patra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-36",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:252",
+   "state": "west-bengal",
+   "name": "Bankura",
+   "number": 252,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Niladri Sekhar Dana",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-36",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:253",
+   "state": "west-bengal",
+   "name": "Barjora",
+   "number": 253,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Billeswar Sinha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-37",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:254",
+   "state": "west-bengal",
+   "name": "Onda",
+   "number": 254,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Amarnath Shakha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-37",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:255",
+   "state": "west-bengal",
+   "name": "Bishnupur",
+   "number": 255,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shukla Chatterjee",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-37",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:256",
+   "state": "west-bengal",
+   "name": "Katulpur",
+   "number": 256,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lakshmi Kanta Majumdar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-37",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:257",
+   "state": "west-bengal",
+   "name": "Indus",
+   "number": 257,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nirmal Kumar Dhara",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-37",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:258",
+   "state": "west-bengal",
+   "name": "Sonamukhi",
+   "number": 258,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dibakar Gharami",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-37",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:259",
+   "state": "west-bengal",
+   "name": "Khandaghosh",
+   "number": 259,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nabin Chandra Bag",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-37",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:260",
+   "state": "west-bengal",
+   "name": "Bardhaman Dakshin",
+   "number": 260,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Moumita Biswas Misra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-39",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:261",
+   "state": "west-bengal",
+   "name": "Raina",
+   "number": 261,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Subhash Patra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-38",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:262",
+   "state": "west-bengal",
+   "name": "Jamalpur",
+   "number": 262,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Arun Halder",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-38",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:263",
+   "state": "west-bengal",
+   "name": "Monteswar",
+   "number": 263,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Saikat Panja",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-39",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:264",
+   "state": "west-bengal",
+   "name": "Kalna",
+   "number": 264,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Siddhartha Majumdar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-38",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:265",
+   "state": "west-bengal",
+   "name": "Memari",
+   "number": 265,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manab Guha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-38",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:266",
+   "state": "west-bengal",
+   "name": "Bardhaman Uttar",
+   "number": 266,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nisith Kumar Malik",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-39",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:267",
+   "state": "west-bengal",
+   "name": "Bhatar",
+   "number": 267,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Soumen Karfa",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-39",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:268",
+   "state": "west-bengal",
+   "name": "Purbasthali Dakshin",
+   "number": 268,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pran Krishna Tapadar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-38",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:269",
+   "state": "west-bengal",
+   "name": "Purbasthali Uttar",
+   "number": 269,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gopal Chattopadhyay",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-38",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:270",
+   "state": "west-bengal",
+   "name": "Katwa",
+   "number": 270,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Krishna Ghosh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-38",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:271",
+   "state": "west-bengal",
+   "name": "Ketugram",
+   "number": 271,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anadi Ghosh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-41",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:272",
+   "state": "west-bengal",
+   "name": "Mangalkot",
+   "number": 272,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shishir Ghosh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-41",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:273",
+   "state": "west-bengal",
+   "name": "Ausgram",
+   "number": 273,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kalita Maji",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-41",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:274",
+   "state": "west-bengal",
+   "name": "Galsi",
+   "number": 274,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Raju Patra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-39",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:275",
+   "state": "west-bengal",
+   "name": "Pandabeswar",
+   "number": 275,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jitendra Kumar Tewari",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-40",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:276",
+   "state": "west-bengal",
+   "name": "Durgapur Purba",
+   "number": 276,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chandra Sekhar Banerjee",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-39",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:277",
+   "state": "west-bengal",
+   "name": "Durgapur Paschim",
+   "number": 277,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lakshman Chandra Ghorui",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-39",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:278",
+   "state": "west-bengal",
+   "name": "Raniganj",
+   "number": 278,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Partha Ghosh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-40",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:279",
+   "state": "west-bengal",
+   "name": "Jamuria",
+   "number": 279,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Bijan Mukherjee",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-40",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:280",
+   "state": "west-bengal",
+   "name": "Asansol Dakshin",
+   "number": 280,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Agnimitra Paul",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-40",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:281",
+   "state": "west-bengal",
+   "name": "Asansol Uttar",
+   "number": 281,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Krishnendu Mukherjee",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-40",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:282",
+   "state": "west-bengal",
+   "name": "Kulti",
+   "number": 282,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Ajay Kumar Poddar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-40",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:283",
+   "state": "west-bengal",
+   "name": "Barabani",
+   "number": 283,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Arijit Roy",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-40",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:284",
+   "state": "west-bengal",
+   "name": "Dubrajpur",
+   "number": 284,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anup Kumar Saha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-42",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:285",
+   "state": "west-bengal",
+   "name": "Suri",
+   "number": 285,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jagannath Chattopadhyay",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-42",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:286",
+   "state": "west-bengal",
+   "name": "Bolpur",
+   "number": 286,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chandranath Sinha",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-41",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:287",
+   "state": "west-bengal",
+   "name": "Nanoor",
+   "number": 287,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bidhan Chandra Majhi",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-41",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:288",
+   "state": "west-bengal",
+   "name": "Labpur",
+   "number": 288,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Debasis Ojha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-41",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:289",
+   "state": "west-bengal",
+   "name": "Sainthia",
+   "number": 289,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Krishna Kanta Saha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-42",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:290",
+   "state": "west-bengal",
+   "name": "Mayureswar",
+   "number": 290,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dudh Kumar Mondal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-41",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:291",
+   "state": "west-bengal",
+   "name": "Rampurhat",
+   "number": 291,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dhruba Saha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "west-bengal:19-42",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:292",
+   "state": "west-bengal",
+   "name": "Hansan",
+   "number": 292,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Fayezul Haque (Kajal Sk)",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-42",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:293",
+   "state": "west-bengal",
+   "name": "Nalhati",
+   "number": 293,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajendra Prasad Singh (Raju Singh)",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-42",
+   "sourceId": "neva-wbla-18"
+  },
+  {
+   "id": "west-bengal:294",
+   "state": "west-bengal",
+   "name": "Murarai",
+   "number": 294,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Mosarraf Hossain",
+    "party": "All India Trinamool Congress",
+    "partyShort": "AITC"
+   },
+   "lokSabhaSeat": "west-bengal:19-42",
+   "sourceId": "neva-wbla-18"
+  }
+ ],
+ "lastVerified": "2026-12-23"
+}

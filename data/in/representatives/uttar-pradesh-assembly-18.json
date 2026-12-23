@@ -1,0 +1,6029 @@
+{
+ "id": "uttar-pradesh-assembly-18",
+ "house": "Uttar Pradesh Legislative Assembly",
+ "state": "uttar-pradesh",
+ "term": 18,
+ "asOf": "2026-12-23",
+ "sources": [
+  {
+   "id": "neva-upvs-18",
+   "title": "Uttar Pradesh Legislative Assembly: members",
+   "publisher": "Uttar Pradesh Legislative Assembly, on the National e-Vidhan Application (neva.gov.in)",
+   "type": "government_portal",
+   "url": "https://upvs.neva.gov.in/ContactDirectory/MenuContactDirec",
+   "retrievedAt": "2026-12-23",
+   "note": "A seat that the list leaves out, or marks vacant, is shown as vacant."
+  }
+ ],
+ "seats": [
+  {
+   "id": "uttar-pradesh:1",
+   "state": "uttar-pradesh",
+   "name": "Behat",
+   "number": 1,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Umar Ali Khan",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-1",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:2",
+   "state": "uttar-pradesh",
+   "name": "Nakur",
+   "number": 2,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mukesh Choudhary",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-2",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:3",
+   "state": "uttar-pradesh",
+   "name": "Saharanpur Nagar",
+   "number": 3,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajeev Gumber",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-1",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:4",
+   "state": "uttar-pradesh",
+   "name": "Saharanpur",
+   "number": 4,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ashu Malik",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-1",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:5",
+   "state": "uttar-pradesh",
+   "name": "Deoband",
+   "number": 5,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Brijesh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-1",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:6",
+   "state": "uttar-pradesh",
+   "name": "Rampur Maniharan",
+   "number": 6,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Devender Kumar Nim",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-1",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:7",
+   "state": "uttar-pradesh",
+   "name": "Gangoh",
+   "number": 7,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kirat Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-2",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:8",
+   "state": "uttar-pradesh",
+   "name": "Kairana",
+   "number": 8,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nahid Hasan",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-2",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:9",
+   "state": "uttar-pradesh",
+   "name": "Thana Bhawan",
+   "number": 9,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ashraf Ali Khan",
+    "party": "Rashtriya Lok Dal",
+    "partyShort": "RLD"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-2",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:10",
+   "state": "uttar-pradesh",
+   "name": "Shamli",
+   "number": 10,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Persann Kumar",
+    "party": "Rashtriya Lok Dal",
+    "partyShort": "RLD"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-2",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:11",
+   "state": "uttar-pradesh",
+   "name": "Budhana",
+   "number": 11,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajpal Singh Baliyan",
+    "party": "Rashtriya Lok Dal",
+    "partyShort": "RLD"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-3",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:12",
+   "state": "uttar-pradesh",
+   "name": "Charthawal",
+   "number": 12,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pankaj Malik",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-3",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:13",
+   "state": "uttar-pradesh",
+   "name": "Purqazi",
+   "number": 13,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anil Kumar",
+    "party": "Rashtriya Lok Dal",
+    "partyShort": "RLD"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-4",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:14",
+   "state": "uttar-pradesh",
+   "name": "Muzaffar Nagar",
+   "number": 14,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kapil Dev Agarwal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-3",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:15",
+   "state": "uttar-pradesh",
+   "name": "Khatauli",
+   "number": 15,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Madan Bhaiya",
+    "party": "Rashtriya Lok Dal",
+    "partyShort": "RLD"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-3",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:16",
+   "state": "uttar-pradesh",
+   "name": "Meerapur",
+   "number": 16,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mithlesh Pal",
+    "party": "Rashtriya Lok Dal",
+    "partyShort": "RLD"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-4",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:17",
+   "state": "uttar-pradesh",
+   "name": "Najibabad",
+   "number": 17,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tasleem Ahmad",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-5",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:18",
+   "state": "uttar-pradesh",
+   "name": "Nagina",
+   "number": 18,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manoj Kumar Paras",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-5",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:19",
+   "state": "uttar-pradesh",
+   "name": "Barhapur",
+   "number": 19,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kunwar Sushant Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-6",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:20",
+   "state": "uttar-pradesh",
+   "name": "Dhampur",
+   "number": 20,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ashok Kumar Rana",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-5",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:21",
+   "state": "uttar-pradesh",
+   "name": "Nehtaur",
+   "number": 21,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Omkumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-5",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:22",
+   "state": "uttar-pradesh",
+   "name": "Bijnor",
+   "number": 22,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Suchi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-4",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:23",
+   "state": "uttar-pradesh",
+   "name": "Chandpur",
+   "number": 23,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Swami Omvesh",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-4",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:24",
+   "state": "uttar-pradesh",
+   "name": "Noorpur",
+   "number": 24,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramavatar Singh Saini",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-5",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:25",
+   "state": "uttar-pradesh",
+   "name": "Kanth",
+   "number": 25,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kamal Akhtar",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-6",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:26",
+   "state": "uttar-pradesh",
+   "name": "Thakurdwara",
+   "number": 26,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Navab Jan",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-6",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:27",
+   "state": "uttar-pradesh",
+   "name": "Moradabad Rural",
+   "number": 27,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mohd. Haji Nasir Qureshi",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-6",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:28",
+   "state": "uttar-pradesh",
+   "name": "Moradabad Nagar",
+   "number": 28,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ritesh Kumar Gupta",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-6",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:29",
+   "state": "uttar-pradesh",
+   "name": "Kundarki",
+   "number": 29,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramveer Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-8",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:30",
+   "state": "uttar-pradesh",
+   "name": "Bilari",
+   "number": 30,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mohd. Faheem Irfan",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-8",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:31",
+   "state": "uttar-pradesh",
+   "name": "Chandausi",
+   "number": 31,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gulab Debi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-8",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:32",
+   "state": "uttar-pradesh",
+   "name": "Asmoli",
+   "number": 32,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pinki Singh",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-8",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:33",
+   "state": "uttar-pradesh",
+   "name": "Sambhal",
+   "number": 33,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Iqbal Mehmood",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-8",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:34",
+   "state": "uttar-pradesh",
+   "name": "Suar",
+   "number": 34,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shafiq Ahmed Ansari",
+    "party": "Apna Dal (Soneylal)",
+    "partyShort": "Apna Dal (S)"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-7",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:35",
+   "state": "uttar-pradesh",
+   "name": "Chamraua",
+   "number": 35,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Naseer Ahmad Khan",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-7",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:36",
+   "state": "uttar-pradesh",
+   "name": "Bilaspur",
+   "number": 36,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Baldev Singh Aulakh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-7",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:37",
+   "state": "uttar-pradesh",
+   "name": "Rampur",
+   "number": 37,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Akash Saxena (Hani)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-7",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:38",
+   "state": "uttar-pradesh",
+   "name": "Milak",
+   "number": 38,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajbala Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-7",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:39",
+   "state": "uttar-pradesh",
+   "name": "Dhanaura",
+   "number": 39,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajeev Tarara",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-9",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:40",
+   "state": "uttar-pradesh",
+   "name": "Naugawan Sadat",
+   "number": 40,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Samarpal Singh",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-9",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:41",
+   "state": "uttar-pradesh",
+   "name": "Amroha",
+   "number": 41,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mehboob Ali",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-9",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:42",
+   "state": "uttar-pradesh",
+   "name": "Hasanpur",
+   "number": 42,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mahendra Singh Khadagvanshi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-9",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:43",
+   "state": "uttar-pradesh",
+   "name": "Siwalkhas",
+   "number": 43,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ghulam Mohammad",
+    "party": "Rashtriya Lok Dal",
+    "partyShort": "RLD"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-11",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:44",
+   "state": "uttar-pradesh",
+   "name": "Sardhana",
+   "number": 44,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Atul Pradhan",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-3",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:45",
+   "state": "uttar-pradesh",
+   "name": "Hastinapur",
+   "number": 45,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dinesh Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-4",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:46",
+   "state": "uttar-pradesh",
+   "name": "Kithore",
+   "number": 46,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shahid Manzoor",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-10",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:47",
+   "state": "uttar-pradesh",
+   "name": "Meerut Cantt.",
+   "number": 47,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Amit Agarwal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-10",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:48",
+   "state": "uttar-pradesh",
+   "name": "Meerut",
+   "number": 48,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rafiq Ansari",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-10",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:49",
+   "state": "uttar-pradesh",
+   "name": "Meerut South",
+   "number": 49,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Somendra Singh Tomar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-10",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:50",
+   "state": "uttar-pradesh",
+   "name": "Chhaprauli",
+   "number": 50,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Ajay Kumar",
+    "party": "Rashtriya Lok Dal",
+    "partyShort": "RLD"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-11",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:51",
+   "state": "uttar-pradesh",
+   "name": "Baraut",
+   "number": 51,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Krishan Pal Malik",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-11",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:52",
+   "state": "uttar-pradesh",
+   "name": "Baghpat",
+   "number": 52,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Yogesh Dhama",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-11",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:53",
+   "state": "uttar-pradesh",
+   "name": "Loni",
+   "number": 53,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nandkishor",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-12",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:54",
+   "state": "uttar-pradesh",
+   "name": "Muradnagar",
+   "number": 54,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ajit Pal Tyagi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-12",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:55",
+   "state": "uttar-pradesh",
+   "name": "Sahibabad",
+   "number": 55,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sunil Kumar Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-12",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:56",
+   "state": "uttar-pradesh",
+   "name": "Ghaziabad",
+   "number": 56,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjeev Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-12",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:57",
+   "state": "uttar-pradesh",
+   "name": "Modi Nagar",
+   "number": 57,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Manju Shiwach",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-11",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:58",
+   "state": "uttar-pradesh",
+   "name": "Dholana",
+   "number": 58,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dharmesh Singh Tomar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-12",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:59",
+   "state": "uttar-pradesh",
+   "name": "Hapur",
+   "number": 59,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vijaypal (Aadhti)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-10",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:60",
+   "state": "uttar-pradesh",
+   "name": "Garhmukteshwar",
+   "number": 60,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Harendra Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-9",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:61",
+   "state": "uttar-pradesh",
+   "name": "Noida",
+   "number": 61,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pankaj Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-13",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:62",
+   "state": "uttar-pradesh",
+   "name": "Dadri",
+   "number": 62,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tejpal Singh Nagar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-13",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:63",
+   "state": "uttar-pradesh",
+   "name": "Jewar",
+   "number": 63,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dhirendra Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-13",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:64",
+   "state": "uttar-pradesh",
+   "name": "Sikandrabad",
+   "number": 64,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lakshmi Raj Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-13",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:65",
+   "state": "uttar-pradesh",
+   "name": "Bulandshahr",
+   "number": 65,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pradeep Kumar Chaudhary",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-14",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:66",
+   "state": "uttar-pradesh",
+   "name": "Syana",
+   "number": 66,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Devendra Singh Lodhi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-14",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:67",
+   "state": "uttar-pradesh",
+   "name": "Anupshahr",
+   "number": 67,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjay Kumar Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-14",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:68",
+   "state": "uttar-pradesh",
+   "name": "Debai",
+   "number": 68,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chandrapal Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-14",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:69",
+   "state": "uttar-pradesh",
+   "name": "Shikarpur",
+   "number": 69,
+   "drawn": true,
+   "status": "vacant",
+   "lokSabhaSeat": "uttar-pradesh:9-14",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:70",
+   "state": "uttar-pradesh",
+   "name": "Khurja",
+   "number": 70,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Meenakshi Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-13",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:71",
+   "state": "uttar-pradesh",
+   "name": "Khair",
+   "number": 71,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Surender Diler",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-15",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:72",
+   "state": "uttar-pradesh",
+   "name": "Barauli",
+   "number": 72,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jaiveer Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-15",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:73",
+   "state": "uttar-pradesh",
+   "name": "Atrauli",
+   "number": 73,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sandeep Kumar Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-15",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:74",
+   "state": "uttar-pradesh",
+   "name": "Chharra",
+   "number": 74,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ravendra Pal Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-16",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:75",
+   "state": "uttar-pradesh",
+   "name": "Koil",
+   "number": 75,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anil Parashar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-15",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:76",
+   "state": "uttar-pradesh",
+   "name": "Aligarh",
+   "number": 76,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mukta Sanjeev Raja",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-15",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:77",
+   "state": "uttar-pradesh",
+   "name": "Iglas",
+   "number": 77,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajkumar Sahyogi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-16",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:78",
+   "state": "uttar-pradesh",
+   "name": "Hathras",
+   "number": 78,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anjula Singh Mahaur",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-16",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:79",
+   "state": "uttar-pradesh",
+   "name": "Sadabad",
+   "number": 79,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pradeep Kumar Singh alias Guddu Chaudhary",
+    "party": "Rashtriya Lok Dal",
+    "partyShort": "RLD"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-16",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:80",
+   "state": "uttar-pradesh",
+   "name": "Sikandra Rao",
+   "number": 80,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Birendra Singh Rana",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-16",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:81",
+   "state": "uttar-pradesh",
+   "name": "Chhata",
+   "number": 81,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Laxmi Narayan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-17",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:82",
+   "state": "uttar-pradesh",
+   "name": "Mant",
+   "number": 82,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajesh Pal Singh alias Rajesh Chaudhary",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-17",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:83",
+   "state": "uttar-pradesh",
+   "name": "Goverdhan",
+   "number": 83,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Meghshyam",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-17",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:84",
+   "state": "uttar-pradesh",
+   "name": "Mathura",
+   "number": 84,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shrikant Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-17",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:85",
+   "state": "uttar-pradesh",
+   "name": "Baldev",
+   "number": 85,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Puran Prakash",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-17",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:86",
+   "state": "uttar-pradesh",
+   "name": "Etmadpur",
+   "number": 86,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Dharmpal Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-18",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:87",
+   "state": "uttar-pradesh",
+   "name": "Agra Cantt.",
+   "number": 87,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. G S Dharmesh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-18",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:88",
+   "state": "uttar-pradesh",
+   "name": "Agra South",
+   "number": 88,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Yogendra Upadhyaya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-18",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:89",
+   "state": "uttar-pradesh",
+   "name": "Agra North",
+   "number": 89,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Purushottam Khandelwal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-18",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:90",
+   "state": "uttar-pradesh",
+   "name": "Agra Rural",
+   "number": 90,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Baby Rani Maurya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-19",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:91",
+   "state": "uttar-pradesh",
+   "name": "Fatehpur Sikri",
+   "number": 91,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Babulal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-19",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:92",
+   "state": "uttar-pradesh",
+   "name": "Kheragarh",
+   "number": 92,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bhagwan Singh Kushwaha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-19",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:93",
+   "state": "uttar-pradesh",
+   "name": "Fatehabad",
+   "number": 93,
+   "drawn": true,
+   "status": "vacant",
+   "lokSabhaSeat": "uttar-pradesh:9-19",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:94",
+   "state": "uttar-pradesh",
+   "name": "Bah",
+   "number": 94,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rani Pakshalika Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-19",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:95",
+   "state": "uttar-pradesh",
+   "name": "Tundla",
+   "number": 95,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prem Pal Singh Dhangar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-20",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:96",
+   "state": "uttar-pradesh",
+   "name": "Jasrana",
+   "number": 96,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sachin Yadav alias Jakhai",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-20",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:97",
+   "state": "uttar-pradesh",
+   "name": "Firozabad",
+   "number": 97,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manish Asija",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-20",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:98",
+   "state": "uttar-pradesh",
+   "name": "Shikohabad",
+   "number": 98,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Mukesh Chandra Verma",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-20",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:99",
+   "state": "uttar-pradesh",
+   "name": "Sirsaganj",
+   "number": 99,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sarvesh Singh",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-20",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:100",
+   "state": "uttar-pradesh",
+   "name": "Kasganj",
+   "number": 100,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Devendra Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-22",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:101",
+   "state": "uttar-pradesh",
+   "name": "Amanpur",
+   "number": 101,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Hariom",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-22",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:102",
+   "state": "uttar-pradesh",
+   "name": "Patiyali",
+   "number": 102,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nadira Sultan alias Bitiya",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-22",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:103",
+   "state": "uttar-pradesh",
+   "name": "Aliganj",
+   "number": 103,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Satyapal Singh Rathore",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-40",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:104",
+   "state": "uttar-pradesh",
+   "name": "Etah",
+   "number": 104,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vipin Kumar David",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-22",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:105",
+   "state": "uttar-pradesh",
+   "name": "Marhara",
+   "number": 105,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Virendra Singh Lodhi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-22",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:106",
+   "state": "uttar-pradesh",
+   "name": "Jalesar",
+   "number": 106,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjeev Kumar Diwakar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-18",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:107",
+   "state": "uttar-pradesh",
+   "name": "Mainpuri",
+   "number": 107,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jayveer Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-21",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:108",
+   "state": "uttar-pradesh",
+   "name": "Bhongaon",
+   "number": 108,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ram Naresh Agnihotri",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-21",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:109",
+   "state": "uttar-pradesh",
+   "name": "Kishani",
+   "number": 109,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Brajesh Katheriya",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-21",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:110",
+   "state": "uttar-pradesh",
+   "name": "Karhal",
+   "number": 110,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tej Pratap Singh",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-21",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:111",
+   "state": "uttar-pradesh",
+   "name": "Gunnaur",
+   "number": 111,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramkhiladi Singh",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-23",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:112",
+   "state": "uttar-pradesh",
+   "name": "Bisauli",
+   "number": 112,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ashutosh Maurya alias Raju",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-23",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:113",
+   "state": "uttar-pradesh",
+   "name": "Sahaswan",
+   "number": 113,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Brajesh Yadav",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-23",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:114",
+   "state": "uttar-pradesh",
+   "name": "Bilsi",
+   "number": 114,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Harish Chandra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-23",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:115",
+   "state": "uttar-pradesh",
+   "name": "Badaun",
+   "number": 115,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mahesh Chandra Gupta",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-23",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:116",
+   "state": "uttar-pradesh",
+   "name": "Shekhupur",
+   "number": 116,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Himanshu Yadav",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-24",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:117",
+   "state": "uttar-pradesh",
+   "name": "Dataganj",
+   "number": 117,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajeev Singh alias Babbu Bhaiya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-24",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:118",
+   "state": "uttar-pradesh",
+   "name": "Baheri",
+   "number": 118,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ataur Rehman",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-26",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:119",
+   "state": "uttar-pradesh",
+   "name": "Meerganj",
+   "number": 119,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. D. C. Verma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-25",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:120",
+   "state": "uttar-pradesh",
+   "name": "Bhojipura",
+   "number": 120,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shazil Islam Ansari",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-25",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:121",
+   "state": "uttar-pradesh",
+   "name": "Nawabganj",
+   "number": 121,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. M. P. Arya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-25",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:122",
+   "state": "uttar-pradesh",
+   "name": "Faridpur",
+   "number": 122,
+   "drawn": true,
+   "status": "vacant",
+   "lokSabhaSeat": "uttar-pradesh:9-24",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:123",
+   "state": "uttar-pradesh",
+   "name": "Bithari Chainpur",
+   "number": 123,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Raghavendra Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-24",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:124",
+   "state": "uttar-pradesh",
+   "name": "Bareilly",
+   "number": 124,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Arun Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-25",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:125",
+   "state": "uttar-pradesh",
+   "name": "Bareilly Cantt.",
+   "number": 125,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjeev Agarwal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-25",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:126",
+   "state": "uttar-pradesh",
+   "name": "Aonla",
+   "number": 126,
+   "drawn": true,
+   "status": "vacant",
+   "lokSabhaSeat": "uttar-pradesh:9-24",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:127",
+   "state": "uttar-pradesh",
+   "name": "Pilibhit",
+   "number": 127,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjay Singh Gangwar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-26",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:128",
+   "state": "uttar-pradesh",
+   "name": "Barkhera",
+   "number": 128,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jaydrath alias Pravaktanand",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-26",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:129",
+   "state": "uttar-pradesh",
+   "name": "Puranpur",
+   "number": 129,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Baburam",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-26",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:130",
+   "state": "uttar-pradesh",
+   "name": "Bisalpur",
+   "number": 130,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vivek Kumar Verma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-26",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:131",
+   "state": "uttar-pradesh",
+   "name": "Katra",
+   "number": 131,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Veer Vikram Singh (Prince)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-27",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:132",
+   "state": "uttar-pradesh",
+   "name": "Jalalabad",
+   "number": 132,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Hari Prakash Verma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-27",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:133",
+   "state": "uttar-pradesh",
+   "name": "Tilhar",
+   "number": 133,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Salona Kushwaha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-27",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:134",
+   "state": "uttar-pradesh",
+   "name": "Powayan",
+   "number": 134,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chetram",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-27",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:135",
+   "state": "uttar-pradesh",
+   "name": "Shahjahanpur",
+   "number": 135,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Suresh Kumar Khanna",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-27",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:136",
+   "state": "uttar-pradesh",
+   "name": "Dadraul",
+   "number": 136,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Arvind Kumar Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-27",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:137",
+   "state": "uttar-pradesh",
+   "name": "Palia",
+   "number": 137,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Harvinder Kumar Sahni alias Romi Sahni",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-28",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:138",
+   "state": "uttar-pradesh",
+   "name": "Nighasan",
+   "number": 138,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shashank Verma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-28",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:139",
+   "state": "uttar-pradesh",
+   "name": "Gola Gokrannath",
+   "number": 139,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Aman Giri",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-28",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:140",
+   "state": "uttar-pradesh",
+   "name": "Sri Nagar",
+   "number": 140,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manju Tyagi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-28",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:141",
+   "state": "uttar-pradesh",
+   "name": "Dhaurahra",
+   "number": 141,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vinod Shankar Awasthi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-29",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:142",
+   "state": "uttar-pradesh",
+   "name": "Lakhimpur",
+   "number": 142,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Yogesh Verma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-28",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:143",
+   "state": "uttar-pradesh",
+   "name": "Kasta",
+   "number": 143,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Saurabh Singh Sonu",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-29",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:144",
+   "state": "uttar-pradesh",
+   "name": "Mohammdi",
+   "number": 144,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lokendra Pratap Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-29",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:145",
+   "state": "uttar-pradesh",
+   "name": "Maholi",
+   "number": 145,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shashank Trivedi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-29",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:146",
+   "state": "uttar-pradesh",
+   "name": "Sitapur",
+   "number": 146,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rakesh Rathour",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-30",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:147",
+   "state": "uttar-pradesh",
+   "name": "Hargaon",
+   "number": 147,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Suresh Rahi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-29",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:148",
+   "state": "uttar-pradesh",
+   "name": "Laharpur",
+   "number": 148,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anil Kumar Verma",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-30",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:149",
+   "state": "uttar-pradesh",
+   "name": "Biswan",
+   "number": 149,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nirmal Verma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-30",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:150",
+   "state": "uttar-pradesh",
+   "name": "Sevata",
+   "number": 150,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gyan Tiwari",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-30",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:151",
+   "state": "uttar-pradesh",
+   "name": "Mahmoodabad",
+   "number": 151,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Asha Maurya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-30",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:152",
+   "state": "uttar-pradesh",
+   "name": "Sidhauli",
+   "number": 152,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manish Rawat",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-34",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:153",
+   "state": "uttar-pradesh",
+   "name": "Misrikh",
+   "number": 153,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ram Krishna Bhargava",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-32",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:154",
+   "state": "uttar-pradesh",
+   "name": "Sawaijpur",
+   "number": 154,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Madhavendra Pratap Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-31",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:155",
+   "state": "uttar-pradesh",
+   "name": "Shahabad",
+   "number": 155,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajni Tiwari",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-31",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:156",
+   "state": "uttar-pradesh",
+   "name": "Hardoi",
+   "number": 156,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nitin Agarwal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-31",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:157",
+   "state": "uttar-pradesh",
+   "name": "Gopamau",
+   "number": 157,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shyam Prakash",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-31",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:158",
+   "state": "uttar-pradesh",
+   "name": "Sandi",
+   "number": 158,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prabhash Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-31",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:159",
+   "state": "uttar-pradesh",
+   "name": "Bilgram-Mallanwan",
+   "number": 159,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ashish Kumar Singh (Ashu)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-32",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:160",
+   "state": "uttar-pradesh",
+   "name": "Balamau",
+   "number": 160,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rampal Verma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-32",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:161",
+   "state": "uttar-pradesh",
+   "name": "Sandila",
+   "number": 161,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Alka Singh (Arkvanshi)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-32",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:162",
+   "state": "uttar-pradesh",
+   "name": "Bangermau",
+   "number": 162,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shrikant Katiyar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-33",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:163",
+   "state": "uttar-pradesh",
+   "name": "Safipur",
+   "number": 163,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bamba Lal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-33",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:164",
+   "state": "uttar-pradesh",
+   "name": "Mohan",
+   "number": 164,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Brajesh Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-33",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:165",
+   "state": "uttar-pradesh",
+   "name": "Unnao",
+   "number": 165,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pankaj Gupta",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-33",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:166",
+   "state": "uttar-pradesh",
+   "name": "Bhagwant Nagar",
+   "number": 166,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ashutosh Shukla",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-33",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:167",
+   "state": "uttar-pradesh",
+   "name": "Purwa",
+   "number": 167,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anil Kumar Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-33",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:168",
+   "state": "uttar-pradesh",
+   "name": "Malihabad",
+   "number": 168,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jai Devi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-34",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:169",
+   "state": "uttar-pradesh",
+   "name": "Bakshi Kaa Talab",
+   "number": 169,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Yogesh Shukla",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-34",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:170",
+   "state": "uttar-pradesh",
+   "name": "Sarojini Nagar",
+   "number": 170,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Rajeshwar Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-34",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:171",
+   "state": "uttar-pradesh",
+   "name": "Lucknow West",
+   "number": 171,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Armaan Khan",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-35",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:172",
+   "state": "uttar-pradesh",
+   "name": "Lucknow North",
+   "number": 172,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Neeraj Bora",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-35",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:173",
+   "state": "uttar-pradesh",
+   "name": "Lucknow East",
+   "number": 173,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "O.P. Srivastava",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-35",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:174",
+   "state": "uttar-pradesh",
+   "name": "Lucknow Central",
+   "number": 174,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ravidas Mehrotra",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-35",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:175",
+   "state": "uttar-pradesh",
+   "name": "Lucknow Cantt.",
+   "number": 175,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Brajesh Pathak",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-35",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:176",
+   "state": "uttar-pradesh",
+   "name": "Mohanlalganj",
+   "number": 176,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Amresh Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-34",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:177",
+   "state": "uttar-pradesh",
+   "name": "Bachhrawan",
+   "number": 177,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shyam Sunder",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-36",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:178",
+   "state": "uttar-pradesh",
+   "name": "Tiloi",
+   "number": 178,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mayankeshwar Sharan Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-37",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:179",
+   "state": "uttar-pradesh",
+   "name": "Harchandpur",
+   "number": 179,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rahul Rajpoot alias Rahul Lodhi",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-36",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:180",
+   "state": "uttar-pradesh",
+   "name": "Raebareli",
+   "number": 180,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Aditi Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-36",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:181",
+   "state": "uttar-pradesh",
+   "name": "Salon",
+   "number": 181,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ashok Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-37",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:182",
+   "state": "uttar-pradesh",
+   "name": "Sareni",
+   "number": 182,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Devendra Pratap Singh",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-36",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:183",
+   "state": "uttar-pradesh",
+   "name": "Unchahar",
+   "number": 183,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manoj Kumar Pandey",
+    "party": "Unattached",
+    "partyShort": "Unattached",
+    "note": "Listed by the house as unattached to any party"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-36",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:184",
+   "state": "uttar-pradesh",
+   "name": "Jagdishpur",
+   "number": 184,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Suresh Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-37",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:185",
+   "state": "uttar-pradesh",
+   "name": "Gauriganj",
+   "number": 185,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rakesh Pratap Singh",
+    "party": "Unattached",
+    "partyShort": "Unattached",
+    "note": "Listed by the house as unattached to any party"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-37",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:186",
+   "state": "uttar-pradesh",
+   "name": "Amethi",
+   "number": 186,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Maharaji Prajapati",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-37",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:187",
+   "state": "uttar-pradesh",
+   "name": "Isauli",
+   "number": 187,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mohd. Tahir Khan",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-38",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:188",
+   "state": "uttar-pradesh",
+   "name": "Sultanpur",
+   "number": 188,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vinod Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-38",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:189",
+   "state": "uttar-pradesh",
+   "name": "Sadar",
+   "number": 189,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Raj Prasad Upadhyay",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-38",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:190",
+   "state": "uttar-pradesh",
+   "name": "Lambhua",
+   "number": 190,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sitaram Verma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-38",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:191",
+   "state": "uttar-pradesh",
+   "name": "Kadipur",
+   "number": 191,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajesh Kumar Gautam",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-38",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:192",
+   "state": "uttar-pradesh",
+   "name": "Kaimganj",
+   "number": 192,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Surabhi",
+    "party": "Apna Dal (Soneylal)",
+    "partyShort": "Apna Dal (S)"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-40",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:193",
+   "state": "uttar-pradesh",
+   "name": "Amritpur",
+   "number": 193,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sushil Kumar Shakya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-40",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:194",
+   "state": "uttar-pradesh",
+   "name": "Farrukhabad",
+   "number": 194,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Major Sunil Dutt Dwivedi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-40",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:195",
+   "state": "uttar-pradesh",
+   "name": "Bhojpur",
+   "number": 195,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nagendra Singh Rathour",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-40",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:196",
+   "state": "uttar-pradesh",
+   "name": "Chhibramau",
+   "number": 196,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Archana Pandey",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-42",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:197",
+   "state": "uttar-pradesh",
+   "name": "Tirwa",
+   "number": 197,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kailash Rajput",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-42",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:198",
+   "state": "uttar-pradesh",
+   "name": "Kannauj",
+   "number": 198,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Asim Arun",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-42",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:199",
+   "state": "uttar-pradesh",
+   "name": "Jaswantnagar",
+   "number": 199,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shivpal Singh Yadav",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-21",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:200",
+   "state": "uttar-pradesh",
+   "name": "Etawah",
+   "number": 200,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sarita Bhadauriya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-41",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:201",
+   "state": "uttar-pradesh",
+   "name": "Bharthana",
+   "number": 201,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Raghvendra Kumar Singh",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-41",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:202",
+   "state": "uttar-pradesh",
+   "name": "Bidhuna",
+   "number": 202,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rekha Verma",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-42",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:203",
+   "state": "uttar-pradesh",
+   "name": "Dibiyapur",
+   "number": 203,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pradeep Kumar Yadav",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-41",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:204",
+   "state": "uttar-pradesh",
+   "name": "Auraiya",
+   "number": 204,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gudiya Devi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-41",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:205",
+   "state": "uttar-pradesh",
+   "name": "Rasulabad",
+   "number": 205,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Poonam Sankhwar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-42",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:206",
+   "state": "uttar-pradesh",
+   "name": "Akbarpur-Raniya",
+   "number": 206,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pratibha Shukla",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-44",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:207",
+   "state": "uttar-pradesh",
+   "name": "Sikandra",
+   "number": 207,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ajit Singh Pal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-41",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:208",
+   "state": "uttar-pradesh",
+   "name": "Bhognipur",
+   "number": 208,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rakesh Sachan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-45",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:209",
+   "state": "uttar-pradesh",
+   "name": "Bilhaur",
+   "number": 209,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mohit Sonkar (Rahul Bachha)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-32",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:210",
+   "state": "uttar-pradesh",
+   "name": "Bithoor",
+   "number": 210,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Abhijeet Singh Sanga",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-44",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:211",
+   "state": "uttar-pradesh",
+   "name": "Kalyanpur",
+   "number": 211,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Neelima Katiyar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-44",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:212",
+   "state": "uttar-pradesh",
+   "name": "Govindnagar",
+   "number": 212,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Surendra Maithani",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-43",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:213",
+   "state": "uttar-pradesh",
+   "name": "Sishamau",
+   "number": 213,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Naseem Solanki",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-43",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:214",
+   "state": "uttar-pradesh",
+   "name": "Arya Nagar",
+   "number": 214,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Amitabh Bajpai",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-43",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:215",
+   "state": "uttar-pradesh",
+   "name": "Kidwai Nagar",
+   "number": 215,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mahesh Trivedi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-43",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:216",
+   "state": "uttar-pradesh",
+   "name": "Kanpur Cantt.",
+   "number": 216,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mohammad Hasan Roomi",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-43",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:217",
+   "state": "uttar-pradesh",
+   "name": "Maharajpur",
+   "number": 217,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Satish Mahana",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-44",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:218",
+   "state": "uttar-pradesh",
+   "name": "Ghatampur",
+   "number": 218,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Saroj Kureel",
+    "party": "Apna Dal (Soneylal)",
+    "partyShort": "Apna Dal (S)"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-44",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:219",
+   "state": "uttar-pradesh",
+   "name": "Madhaugarh",
+   "number": 219,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mool Chandra Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-45",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:220",
+   "state": "uttar-pradesh",
+   "name": "Kalpi",
+   "number": 220,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vinod Chaturvedi",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-45",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:221",
+   "state": "uttar-pradesh",
+   "name": "Orai",
+   "number": 221,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gauri Shankar Verma (Kori)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-45",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:222",
+   "state": "uttar-pradesh",
+   "name": "Babina",
+   "number": 222,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajeev Singh (Parichha)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-46",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:223",
+   "state": "uttar-pradesh",
+   "name": "Jhansi Nagar",
+   "number": 223,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ravi Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-46",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:224",
+   "state": "uttar-pradesh",
+   "name": "Mauranipur",
+   "number": 224,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Rashmi Arya",
+    "party": "Apna Dal (Soneylal)",
+    "partyShort": "Apna Dal (S)"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-46",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:225",
+   "state": "uttar-pradesh",
+   "name": "Garautha",
+   "number": 225,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jawahar Lal Rajput",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-45",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:226",
+   "state": "uttar-pradesh",
+   "name": "Lalitpur",
+   "number": 226,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramratan Kushwaha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-46",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:227",
+   "state": "uttar-pradesh",
+   "name": "Mehroni",
+   "number": 227,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manohar Lal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-46",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:228",
+   "state": "uttar-pradesh",
+   "name": "Hamirpur",
+   "number": 228,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Manoj Kumar Prajapati",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-47",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:229",
+   "state": "uttar-pradesh",
+   "name": "Rath",
+   "number": 229,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manisha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-47",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:230",
+   "state": "uttar-pradesh",
+   "name": "Mahoba",
+   "number": 230,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rakesh Kumar Goswami",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-47",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:231",
+   "state": "uttar-pradesh",
+   "name": "Charkhari",
+   "number": 231,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Brijbhushan Rajput",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-47",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:232",
+   "state": "uttar-pradesh",
+   "name": "Tindwari",
+   "number": 232,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramkesh Nishad",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-47",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:233",
+   "state": "uttar-pradesh",
+   "name": "Baberu",
+   "number": 233,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vishambhar Singh Yadav",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-48",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:234",
+   "state": "uttar-pradesh",
+   "name": "Naraini",
+   "number": 234,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ommani Varma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-48",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:235",
+   "state": "uttar-pradesh",
+   "name": "Banda",
+   "number": 235,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prakash Dwivedi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-48",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:236",
+   "state": "uttar-pradesh",
+   "name": "Chitrakoot",
+   "number": 236,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anil Pradhan",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-48",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:237",
+   "state": "uttar-pradesh",
+   "name": "Manikpur",
+   "number": 237,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Avinash Chandra Dwivedi",
+    "party": "Apna Dal (Soneylal)",
+    "partyShort": "Apna Dal (S)"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-48",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:238",
+   "state": "uttar-pradesh",
+   "name": "Jahanabad",
+   "number": 238,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajendra Singh Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-49",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:239",
+   "state": "uttar-pradesh",
+   "name": "Bindki",
+   "number": 239,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jai Kumar Singh Jaiki",
+    "party": "Apna Dal (Soneylal)",
+    "partyShort": "Apna Dal (S)"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-49",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:240",
+   "state": "uttar-pradesh",
+   "name": "Fatehpur",
+   "number": 240,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chandra Prakash Lodhi (Advocate)",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-49",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:241",
+   "state": "uttar-pradesh",
+   "name": "Ayah Shah",
+   "number": 241,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vikas Gupta",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-49",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:242",
+   "state": "uttar-pradesh",
+   "name": "Husainganj",
+   "number": 242,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Usha Maurya alias Aneela Maurya",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-49",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:243",
+   "state": "uttar-pradesh",
+   "name": "Khaga",
+   "number": 243,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Krishna Paswan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-49",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:244",
+   "state": "uttar-pradesh",
+   "name": "Rampur Khas",
+   "number": 244,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Aradhana Mishra, Mona",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-39",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:245",
+   "state": "uttar-pradesh",
+   "name": "Babaganj",
+   "number": 245,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vinod Saroj",
+    "party": "Jansatta Dal (Loktantrik)",
+    "partyShort": "JSS"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-50",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:246",
+   "state": "uttar-pradesh",
+   "name": "Kunda",
+   "number": 246,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Raghuraj Pratap Singh",
+    "party": "Jansatta Dal (Loktantrik)",
+    "partyShort": "JSS"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-50",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:247",
+   "state": "uttar-pradesh",
+   "name": "Bishwavnathganj",
+   "number": 247,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jeet Lal Patel",
+    "party": "Apna Dal (Soneylal)",
+    "partyShort": "Apna Dal (S)"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-39",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:248",
+   "state": "uttar-pradesh",
+   "name": "Pratapgarh",
+   "number": 248,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajendra Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-39",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:249",
+   "state": "uttar-pradesh",
+   "name": "Patti",
+   "number": 249,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ram Singh Patel",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-39",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:250",
+   "state": "uttar-pradesh",
+   "name": "Raniganj",
+   "number": 250,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Rakesh Kumar Verma alias Dr. R. K. Verma",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-39",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:251",
+   "state": "uttar-pradesh",
+   "name": "Sirathu",
+   "number": 251,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Pallavi Patel",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-50",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:252",
+   "state": "uttar-pradesh",
+   "name": "Manjhanpur",
+   "number": 252,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Indrajeet Saroj",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-50",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:253",
+   "state": "uttar-pradesh",
+   "name": "Chail",
+   "number": 253,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pooja Pal",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-50",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:254",
+   "state": "uttar-pradesh",
+   "name": "Phaphamau",
+   "number": 254,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Guru Prasad Maurya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-51",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:255",
+   "state": "uttar-pradesh",
+   "name": "Soraon",
+   "number": 255,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Geeta Shastri (Pasi)",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-51",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:256",
+   "state": "uttar-pradesh",
+   "name": "Phulpur",
+   "number": 256,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Deepak Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-51",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:257",
+   "state": "uttar-pradesh",
+   "name": "Pratappur",
+   "number": 257,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vijama Yadav",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-78",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:258",
+   "state": "uttar-pradesh",
+   "name": "Handia",
+   "number": 258,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Hakim Lal Bind",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-78",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:259",
+   "state": "uttar-pradesh",
+   "name": "Meja",
+   "number": 259,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sandeep Singh",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-52",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:260",
+   "state": "uttar-pradesh",
+   "name": "Karachhana",
+   "number": 260,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Piyush Ranjan Nishad",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-52",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:261",
+   "state": "uttar-pradesh",
+   "name": "Allahabad West",
+   "number": 261,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sidharth Nath Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-51",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:262",
+   "state": "uttar-pradesh",
+   "name": "Allahabad North",
+   "number": 262,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Harshvardhan Bajpai",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-51",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:263",
+   "state": "uttar-pradesh",
+   "name": "Allahabad South",
+   "number": 263,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nand Gopal Gupta (Nandi)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-52",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:264",
+   "state": "uttar-pradesh",
+   "name": "Bara",
+   "number": 264,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vachaspati",
+    "party": "Apna Dal (Soneylal)",
+    "partyShort": "Apna Dal (S)"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-52",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:265",
+   "state": "uttar-pradesh",
+   "name": "Koraon",
+   "number": 265,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Raj Mani",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-52",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:266",
+   "state": "uttar-pradesh",
+   "name": "Kursi",
+   "number": 266,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sakendra Pratap Verma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-53",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:267",
+   "state": "uttar-pradesh",
+   "name": "Ram Nagar",
+   "number": 267,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Fareed Mahfooz Kidwai",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-53",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:268",
+   "state": "uttar-pradesh",
+   "name": "Barabanki",
+   "number": 268,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dharmraj Singh Yadav",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-53",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:269",
+   "state": "uttar-pradesh",
+   "name": "Zaidpur",
+   "number": 269,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gaurav Kumar",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-53",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:270",
+   "state": "uttar-pradesh",
+   "name": "Dariyabad",
+   "number": 270,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Satish Chandra Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-54",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:271",
+   "state": "uttar-pradesh",
+   "name": "Rudauli",
+   "number": 271,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ram Chandra Yadav",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-54",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:272",
+   "state": "uttar-pradesh",
+   "name": "Haidergarh",
+   "number": 272,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dinesh Rawat",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-53",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:273",
+   "state": "uttar-pradesh",
+   "name": "Milkipur",
+   "number": 273,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chandrabhanu Paswan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-54",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:274",
+   "state": "uttar-pradesh",
+   "name": "Bikapur",
+   "number": 274,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Amit Singh Chauhan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-54",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:275",
+   "state": "uttar-pradesh",
+   "name": "Ayodhya",
+   "number": 275,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ved Prakash Gupta",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-54",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:276",
+   "state": "uttar-pradesh",
+   "name": "Goshainganj",
+   "number": 276,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Abhay Singh",
+    "party": "Unattached",
+    "partyShort": "Unattached",
+    "note": "Listed by the house as unattached to any party"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-55",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:277",
+   "state": "uttar-pradesh",
+   "name": "Katehari",
+   "number": 277,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dharmraj Nishad",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-55",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:278",
+   "state": "uttar-pradesh",
+   "name": "Tanda",
+   "number": 278,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ram Murti Verma",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-55",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:279",
+   "state": "uttar-pradesh",
+   "name": "Alapur",
+   "number": 279,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tribhuwan Dutt",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-62",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:280",
+   "state": "uttar-pradesh",
+   "name": "Jalalpur",
+   "number": 280,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rakesh Pandey",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-55",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:281",
+   "state": "uttar-pradesh",
+   "name": "Akbarpur",
+   "number": 281,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ram Achal Rajbhar",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-55",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:282",
+   "state": "uttar-pradesh",
+   "name": "Balha",
+   "number": 282,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Saroj Sonkar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-56",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:283",
+   "state": "uttar-pradesh",
+   "name": "Nanpara",
+   "number": 283,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ram Niwas Verma",
+    "party": "Apna Dal (Soneylal)",
+    "partyShort": "Apna Dal (S)"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-56",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:284",
+   "state": "uttar-pradesh",
+   "name": "Matera",
+   "number": 284,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mariya Ali",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-56",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:285",
+   "state": "uttar-pradesh",
+   "name": "Mahasi",
+   "number": 285,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sureshwar Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-56",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:286",
+   "state": "uttar-pradesh",
+   "name": "Bahraich",
+   "number": 286,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anupma Jaiswal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-56",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:287",
+   "state": "uttar-pradesh",
+   "name": "Payagpur",
+   "number": 287,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Subhash Tripathi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-57",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:288",
+   "state": "uttar-pradesh",
+   "name": "Kaiserganj",
+   "number": 288,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anand Kumar Yadav",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-57",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:289",
+   "state": "uttar-pradesh",
+   "name": "Bhinga",
+   "number": 289,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Indrani Devi",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-58",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:290",
+   "state": "uttar-pradesh",
+   "name": "Shrawasti",
+   "number": 290,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ram Feran Pandey",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-58",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:291",
+   "state": "uttar-pradesh",
+   "name": "Tulsipur",
+   "number": 291,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kailash Nath",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-58",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:292",
+   "state": "uttar-pradesh",
+   "name": "Gainsari",
+   "number": 292,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rakesh Kumar Yadav",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-58",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:293",
+   "state": "uttar-pradesh",
+   "name": "Utraula",
+   "number": 293,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rampratap Verma alias Shashikant Verma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-59",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:294",
+   "state": "uttar-pradesh",
+   "name": "Balrampur",
+   "number": 294,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Paltoo Ram",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-58",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:295",
+   "state": "uttar-pradesh",
+   "name": "Mehnaun",
+   "number": 295,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vinay Kumar Diwvedi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-59",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:296",
+   "state": "uttar-pradesh",
+   "name": "Gonda",
+   "number": 296,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prateek Bhushan Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-59",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:297",
+   "state": "uttar-pradesh",
+   "name": "Katra Bazar",
+   "number": 297,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bawan Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-57",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:298",
+   "state": "uttar-pradesh",
+   "name": "Colonelganj",
+   "number": 298,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ajay",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-57",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:299",
+   "state": "uttar-pradesh",
+   "name": "Tarabganj",
+   "number": 299,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prem Nrayan Pandey",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-57",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:300",
+   "state": "uttar-pradesh",
+   "name": "Mankapur",
+   "number": 300,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramapati Shastri",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-59",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:301",
+   "state": "uttar-pradesh",
+   "name": "Gaura",
+   "number": 301,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prabhat Kumar Verma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-59",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:302",
+   "state": "uttar-pradesh",
+   "name": "Shohratgarh",
+   "number": 302,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vinay Verma",
+    "party": "Apna Dal (Soneylal)",
+    "partyShort": "Apna Dal (S)"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-60",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:303",
+   "state": "uttar-pradesh",
+   "name": "Kapilvastu",
+   "number": 303,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shyamdhani Rahi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-60",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:304",
+   "state": "uttar-pradesh",
+   "name": "Bansi",
+   "number": 304,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jai Pratap Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-60",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:305",
+   "state": "uttar-pradesh",
+   "name": "Itwa",
+   "number": 305,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mata Prasad Pandey",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-60",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:306",
+   "state": "uttar-pradesh",
+   "name": "Domariyaganj",
+   "number": 306,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Saiyada Khatoon",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-60",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:307",
+   "state": "uttar-pradesh",
+   "name": "Harraiya",
+   "number": 307,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ajay Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-61",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:308",
+   "state": "uttar-pradesh",
+   "name": "Kaptanganj",
+   "number": 308,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kavindra Chaudhary",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-61",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:309",
+   "state": "uttar-pradesh",
+   "name": "Rudhauli",
+   "number": 309,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajendra Prasad Chaudhary",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-61",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:310",
+   "state": "uttar-pradesh",
+   "name": "Basti Sadar",
+   "number": 310,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mahendra Nath Yadav",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-61",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:311",
+   "state": "uttar-pradesh",
+   "name": "Mahadewa",
+   "number": 311,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dudhram",
+    "party": "Suheldev Bharatiya Samaj Party",
+    "partyShort": "SBSP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-61",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:312",
+   "state": "uttar-pradesh",
+   "name": "Menhdawal",
+   "number": 312,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anil Kumar Tripathi",
+    "party": "Nirbal Indian Shoshit Hamara Aam Dal",
+    "partyShort": "NISHAD"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-62",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:313",
+   "state": "uttar-pradesh",
+   "name": "Khalilabad",
+   "number": 313,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ankur Tiwari",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-62",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:314",
+   "state": "uttar-pradesh",
+   "name": "Dhanghata",
+   "number": 314,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ganesh Chandra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-62",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:315",
+   "state": "uttar-pradesh",
+   "name": "Pharenda",
+   "number": 315,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Virendra Chaudhary",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-63",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:316",
+   "state": "uttar-pradesh",
+   "name": "Nautanwa",
+   "number": 316,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rishi Tripathi",
+    "party": "Nirbal Indian Shoshit Hamara Aam Dal",
+    "partyShort": "NISHAD"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-63",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:317",
+   "state": "uttar-pradesh",
+   "name": "Siswa",
+   "number": 317,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Premsagar Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-63",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:318",
+   "state": "uttar-pradesh",
+   "name": "Maharajganj",
+   "number": 318,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jay Mangal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-63",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:319",
+   "state": "uttar-pradesh",
+   "name": "Paniyara",
+   "number": 319,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gyanendra Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-63",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:320",
+   "state": "uttar-pradesh",
+   "name": "Caimpiyarganj",
+   "number": 320,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Fateh Bahadur",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-64",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:321",
+   "state": "uttar-pradesh",
+   "name": "Pipraich",
+   "number": 321,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mahendra Pal Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-64",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:322",
+   "state": "uttar-pradesh",
+   "name": "Gorakhpur Urban",
+   "number": 322,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Yogi Adityanath",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-64",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:323",
+   "state": "uttar-pradesh",
+   "name": "Gorakhpur Rural",
+   "number": 323,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bipin Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-64",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:324",
+   "state": "uttar-pradesh",
+   "name": "Sahajanwa",
+   "number": 324,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pradeep Shukla",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-64",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:325",
+   "state": "uttar-pradesh",
+   "name": "Khajani",
+   "number": 325,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shriram Chauhan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-62",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:326",
+   "state": "uttar-pradesh",
+   "name": "Chauri-Chaura",
+   "number": 326,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sarvan Kumar Nishad",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-67",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:327",
+   "state": "uttar-pradesh",
+   "name": "Bansgaon",
+   "number": 327,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Vimlesh Paswan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-67",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:328",
+   "state": "uttar-pradesh",
+   "name": "Chillupar",
+   "number": 328,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajesh Tripathi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-67",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:329",
+   "state": "uttar-pradesh",
+   "name": "Khadda",
+   "number": 329,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Viveka Nand Pandey",
+    "party": "Nirbal Indian Shoshit Hamara Aam Dal",
+    "partyShort": "NISHAD"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-65",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:330",
+   "state": "uttar-pradesh",
+   "name": "Padrauna",
+   "number": 330,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manish Kumar alias Mantu",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-65",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:331",
+   "state": "uttar-pradesh",
+   "name": "Tamkuhi Raj",
+   "number": 331,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Asim Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-66",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:332",
+   "state": "uttar-pradesh",
+   "name": "Fazilnagar",
+   "number": 332,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Surendra Kumar Kushwaha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-66",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:333",
+   "state": "uttar-pradesh",
+   "name": "Kushinagar",
+   "number": 333,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Panchanand Pathak (P.N. Pathak)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-65",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:334",
+   "state": "uttar-pradesh",
+   "name": "Hata",
+   "number": 334,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mohan Verma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-65",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:335",
+   "state": "uttar-pradesh",
+   "name": "Ramkola",
+   "number": 335,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vinay Prakash Gond",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-65",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:336",
+   "state": "uttar-pradesh",
+   "name": "Rudrapur",
+   "number": 336,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jai Prakash Nishad",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-67",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:337",
+   "state": "uttar-pradesh",
+   "name": "Deoria",
+   "number": 337,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Shalabh Mani Tripathi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-66",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:338",
+   "state": "uttar-pradesh",
+   "name": "Pathardeva",
+   "number": 338,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Surya Pratap Shahi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-66",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:339",
+   "state": "uttar-pradesh",
+   "name": "Rampur Karkhana",
+   "number": 339,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Surendra Chaurasiya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-66",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:340",
+   "state": "uttar-pradesh",
+   "name": "Bhatpar Rani",
+   "number": 340,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sabhakunwar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-71",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:341",
+   "state": "uttar-pradesh",
+   "name": "Salempur",
+   "number": 341,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vijaylaxmi Gautam",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-71",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:342",
+   "state": "uttar-pradesh",
+   "name": "Barhaj",
+   "number": 342,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Deepak Kumar Mishra (Shaka)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-67",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:343",
+   "state": "uttar-pradesh",
+   "name": "Atrauliya",
+   "number": 343,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Sangram Yadav",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-68",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:344",
+   "state": "uttar-pradesh",
+   "name": "Gopalpur",
+   "number": 344,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nafees Ahmad",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-69",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:345",
+   "state": "uttar-pradesh",
+   "name": "Sagri",
+   "number": 345,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Hriday Narayan Singh Patel",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-69",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:346",
+   "state": "uttar-pradesh",
+   "name": "Mubarakpur",
+   "number": 346,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Akhilesh",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-69",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:347",
+   "state": "uttar-pradesh",
+   "name": "Azamgarh",
+   "number": 347,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Durga Prasad Yadav",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-69",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:348",
+   "state": "uttar-pradesh",
+   "name": "Nizamabad",
+   "number": 348,
+   "drawn": true,
+   "status": "vacant",
+   "lokSabhaSeat": "uttar-pradesh:9-68",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:349",
+   "state": "uttar-pradesh",
+   "name": "Phoolpur Pawai",
+   "number": 349,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramakant Yadav",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-68",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:350",
+   "state": "uttar-pradesh",
+   "name": "Didarganj",
+   "number": 350,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kamlakant Rajbhar alias Pappu",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-68",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:351",
+   "state": "uttar-pradesh",
+   "name": "Lalganj",
+   "number": 351,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bechai Saroj",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-68",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:352",
+   "state": "uttar-pradesh",
+   "name": "Mehnagar",
+   "number": 352,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Puja",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-69",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:353",
+   "state": "uttar-pradesh",
+   "name": "Madhuban",
+   "number": 353,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ram Bilash Chauhan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-70",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:354",
+   "state": "uttar-pradesh",
+   "name": "Ghosi",
+   "number": 354,
+   "drawn": true,
+   "status": "vacant",
+   "lokSabhaSeat": "uttar-pradesh:9-70",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:355",
+   "state": "uttar-pradesh",
+   "name": "Muhammadabad-Gohna",
+   "number": 355,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajendra Kumar",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-70",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:356",
+   "state": "uttar-pradesh",
+   "name": "Mau",
+   "number": 356,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Abbas Ansari",
+    "party": "Suheldev Bharatiya Samaj Party",
+    "partyShort": "SBSP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-70",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:357",
+   "state": "uttar-pradesh",
+   "name": "Belthara Road",
+   "number": 357,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Hansu Ram",
+    "party": "Suheldev Bharatiya Samaj Party",
+    "partyShort": "SBSP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-71",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:358",
+   "state": "uttar-pradesh",
+   "name": "Rasara",
+   "number": 358,
+   "drawn": true,
+   "status": "vacant",
+   "lokSabhaSeat": "uttar-pradesh:9-70",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:359",
+   "state": "uttar-pradesh",
+   "name": "Sikanderpur",
+   "number": 359,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ziyauddin Rizivi",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-71",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:360",
+   "state": "uttar-pradesh",
+   "name": "Phephana",
+   "number": 360,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sangram Singh",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-72",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:361",
+   "state": "uttar-pradesh",
+   "name": "Ballia Nagar",
+   "number": 361,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Daya Shankar Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-72",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:362",
+   "state": "uttar-pradesh",
+   "name": "Bansdih",
+   "number": 362,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ketakee Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-71",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:363",
+   "state": "uttar-pradesh",
+   "name": "Bairia",
+   "number": 363,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jai Prakash Anchal",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-72",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:364",
+   "state": "uttar-pradesh",
+   "name": "Badlapur",
+   "number": 364,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramesh Chandra Mishra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-73",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:365",
+   "state": "uttar-pradesh",
+   "name": "Shahganj",
+   "number": 365,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramesh Singh",
+    "party": "Nirbal Indian Shoshit Hamara Aam Dal",
+    "partyShort": "NISHAD"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-73",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:366",
+   "state": "uttar-pradesh",
+   "name": "Jaunpur",
+   "number": 366,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Girish Chandra Yadav",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-73",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:367",
+   "state": "uttar-pradesh",
+   "name": "Malhani",
+   "number": 367,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lucky Yadav",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-73",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:368",
+   "state": "uttar-pradesh",
+   "name": "Mungra Badshahpur",
+   "number": 368,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pankaj Patel",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-73",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:369",
+   "state": "uttar-pradesh",
+   "name": "Machhlishahr",
+   "number": 369,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Ragini",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-74",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:370",
+   "state": "uttar-pradesh",
+   "name": "Mariyahu",
+   "number": 370,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. R.K. Patel",
+    "party": "Apna Dal (Soneylal)",
+    "partyShort": "Apna Dal (S)"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-74",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:371",
+   "state": "uttar-pradesh",
+   "name": "Zafrabad",
+   "number": 371,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jagdish Narayan",
+    "party": "Suheldev Bharatiya Samaj Party",
+    "partyShort": "SBSP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-74",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:372",
+   "state": "uttar-pradesh",
+   "name": "Kerakat",
+   "number": 372,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tufani Saroj",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-74",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:373",
+   "state": "uttar-pradesh",
+   "name": "Jakhanian",
+   "number": 373,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bedi",
+    "party": "Suheldev Bharatiya Samaj Party",
+    "partyShort": "SBSP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-75",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:374",
+   "state": "uttar-pradesh",
+   "name": "Saidpur",
+   "number": 374,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ankit Bharti",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-75",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:375",
+   "state": "uttar-pradesh",
+   "name": "Ghazipur",
+   "number": 375,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jai Kishan Sahu",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-75",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:376",
+   "state": "uttar-pradesh",
+   "name": "Jangipur",
+   "number": 376,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Virendra Yadav",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-75",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:377",
+   "state": "uttar-pradesh",
+   "name": "Zahoorabad",
+   "number": 377,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Om Prakash Rajbhar",
+    "party": "Suheldev Bharatiya Samaj Party",
+    "partyShort": "SBSP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-72",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:378",
+   "state": "uttar-pradesh",
+   "name": "Mohammadabad",
+   "number": 378,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Suhaib alias Mannu Ansari",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-72",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:379",
+   "state": "uttar-pradesh",
+   "name": "Zamania",
+   "number": 379,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Om Prakash",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-75",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:380",
+   "state": "uttar-pradesh",
+   "name": "Mughalsarai",
+   "number": 380,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramesh Jaiswal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-76",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:381",
+   "state": "uttar-pradesh",
+   "name": "Sakaldiha",
+   "number": 381,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prabhu Narayan Yadav",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-76",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:382",
+   "state": "uttar-pradesh",
+   "name": "Saiyadraja",
+   "number": 382,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shushil Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-76",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:383",
+   "state": "uttar-pradesh",
+   "name": "Chakia",
+   "number": 383,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kailash",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-80",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:384",
+   "state": "uttar-pradesh",
+   "name": "Pindra",
+   "number": 384,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Awadhesh Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-74",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:385",
+   "state": "uttar-pradesh",
+   "name": "Ajagara",
+   "number": 385,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tribhuwan Raw",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-76",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:386",
+   "state": "uttar-pradesh",
+   "name": "Shivpur",
+   "number": 386,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anil Rajbhar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-76",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:387",
+   "state": "uttar-pradesh",
+   "name": "Rohaniya",
+   "number": 387,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Sunil Patel",
+    "party": "Apna Dal (Soneylal)",
+    "partyShort": "Apna Dal (S)"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-77",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:388",
+   "state": "uttar-pradesh",
+   "name": "Varanasi North",
+   "number": 388,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ravindra Jaiswal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-77",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:389",
+   "state": "uttar-pradesh",
+   "name": "Varanasi South",
+   "number": 389,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Neelkanth Tiwari",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-77",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:390",
+   "state": "uttar-pradesh",
+   "name": "Varanasi Cantt.",
+   "number": 390,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Saurabh Srivastava",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-77",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:391",
+   "state": "uttar-pradesh",
+   "name": "Sevapuri",
+   "number": 391,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Neel Ratan Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-77",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:392",
+   "state": "uttar-pradesh",
+   "name": "Bhadohi",
+   "number": 392,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Zahid",
+    "party": "Samajwadi Party",
+    "partyShort": "SP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-78",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:393",
+   "state": "uttar-pradesh",
+   "name": "Gyanpur",
+   "number": 393,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vipul Dubey",
+    "party": "Nirbal Indian Shoshit Hamara Aam Dal",
+    "partyShort": "NISHAD"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-78",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:394",
+   "state": "uttar-pradesh",
+   "name": "Aurai",
+   "number": 394,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dinanath Bhashkar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-78",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:395",
+   "state": "uttar-pradesh",
+   "name": "Chhanbey",
+   "number": 395,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rinki Kol",
+    "party": "Apna Dal (Soneylal)",
+    "partyShort": "Apna Dal (S)"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-79",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:396",
+   "state": "uttar-pradesh",
+   "name": "Mirzapur",
+   "number": 396,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ratnakar Mishra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-79",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:397",
+   "state": "uttar-pradesh",
+   "name": "Majhawan",
+   "number": 397,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Suchismita Maurya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-79",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:398",
+   "state": "uttar-pradesh",
+   "name": "Chunar",
+   "number": 398,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anurag Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-79",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:399",
+   "state": "uttar-pradesh",
+   "name": "Marihan",
+   "number": 399,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rama Shankar Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-79",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:400",
+   "state": "uttar-pradesh",
+   "name": "Ghorawal",
+   "number": 400,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Anil Kumar Maurya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-80",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:401",
+   "state": "uttar-pradesh",
+   "name": "Robertsganj",
+   "number": 401,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bhupesh Chaubey",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-80",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:402",
+   "state": "uttar-pradesh",
+   "name": "Obra",
+   "number": 402,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjeev Kumar Gond",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttar-pradesh:9-80",
+   "sourceId": "neva-upvs-18"
+  },
+  {
+   "id": "uttar-pradesh:403",
+   "state": "uttar-pradesh",
+   "name": "Duddhi",
+   "number": 403,
+   "drawn": true,
+   "status": "vacant",
+   "lokSabhaSeat": "uttar-pradesh:9-80",
+   "sourceId": "neva-upvs-18"
+  }
+ ],
+ "lastVerified": "2026-12-23"
+}

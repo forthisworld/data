@@ -1,0 +1,3016 @@
+{
+ "id": "rajasthan-assembly-16",
+ "house": "Rajasthan Legislative Assembly",
+ "state": "rajasthan",
+ "term": 16,
+ "asOf": "2026-12-23",
+ "sources": [
+  {
+   "id": "neva-raj-16",
+   "title": "Rajasthan Legislative Assembly: members",
+   "publisher": "Rajasthan Legislative Assembly, on the National e-Vidhan Application (neva.gov.in)",
+   "type": "government_portal",
+   "url": "https://raj.neva.gov.in/ContactDirectory/MenuContactDirec",
+   "retrievedAt": "2026-12-23",
+   "note": "A seat that the list leaves out, or marks vacant, is shown as vacant."
+  }
+ ],
+ "seats": [
+  {
+   "id": "rajasthan:1",
+   "state": "rajasthan",
+   "name": "Sadulshahar",
+   "number": 1,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gurveer Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-1",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:2",
+   "state": "rajasthan",
+   "name": "Ganganagar",
+   "number": 2,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jaydeep Bihani",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-1",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:3",
+   "state": "rajasthan",
+   "name": "Karanpur",
+   "number": 3,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rupinder Singh Kooner",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-1",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:4",
+   "state": "rajasthan",
+   "name": "Suratgarh",
+   "number": 4,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dungarram Gedar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-1",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:5",
+   "state": "rajasthan",
+   "name": "Raisinghnagar",
+   "number": 5,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sohan Lal Nayak",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-1",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:6",
+   "state": "rajasthan",
+   "name": "Anupgarh",
+   "number": 6,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shimla Devi",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-2",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:7",
+   "state": "rajasthan",
+   "name": "Sangaria",
+   "number": 7,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Abhimanyu",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-1",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:8",
+   "state": "rajasthan",
+   "name": "Hanumangarh",
+   "number": 8,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ganeshraj Bansal",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "rajasthan:8-1",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:9",
+   "state": "rajasthan",
+   "name": "Pilibanga",
+   "number": 9,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vinod Kumar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-1",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:10",
+   "state": "rajasthan",
+   "name": "Nohar",
+   "number": 10,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Amit Chachan",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-3",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:11",
+   "state": "rajasthan",
+   "name": "Bhadra",
+   "number": 11,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjeev Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-3",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:12",
+   "state": "rajasthan",
+   "name": "Khajuwala",
+   "number": 12,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Vishwanath Meghwal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-2",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:13",
+   "state": "rajasthan",
+   "name": "Bikaner West",
+   "number": 13,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jethanand Vyas",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-2",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:14",
+   "state": "rajasthan",
+   "name": "Bikaner East",
+   "number": 14,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Siddhi Kumari",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-2",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:15",
+   "state": "rajasthan",
+   "name": "Kolayat",
+   "number": 15,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anshuman Singh Bhati",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-2",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:16",
+   "state": "rajasthan",
+   "name": "Lunkaransar",
+   "number": 16,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sumit Godara",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-2",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:17",
+   "state": "rajasthan",
+   "name": "Dungargarh",
+   "number": 17,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tarachand",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-2",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:18",
+   "state": "rajasthan",
+   "name": "Nokha",
+   "number": 18,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sushila Rameshwar Dudi",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-2",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:19",
+   "state": "rajasthan",
+   "name": "Sadulpur",
+   "number": 19,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manoj Kumar",
+    "party": "Bahujan Samaj Party",
+    "partyShort": "BSP"
+   },
+   "lokSabhaSeat": "rajasthan:8-3",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:20",
+   "state": "rajasthan",
+   "name": "TaraNagar",
+   "number": 20,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Narendra Budania",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-3",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:21",
+   "state": "rajasthan",
+   "name": "Sardarshahar",
+   "number": 21,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anil Kumar Sharma",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-3",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:22",
+   "state": "rajasthan",
+   "name": "Churu",
+   "number": 22,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Harlal Saharan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-3",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:23",
+   "state": "rajasthan",
+   "name": "Ratangarh",
+   "number": 23,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Poosaram Godara",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-3",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:24",
+   "state": "rajasthan",
+   "name": "Sujangarh",
+   "number": 24,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manoj Kumar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-3",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:25",
+   "state": "rajasthan",
+   "name": "Pilani",
+   "number": 25,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pitram Singh Kala",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-4",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:26",
+   "state": "rajasthan",
+   "name": "Surajgarh",
+   "number": 26,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sharwan Kumar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-4",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:27",
+   "state": "rajasthan",
+   "name": "Jhunjhunu",
+   "number": 27,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajendra Bhamboo",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-4",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:28",
+   "state": "rajasthan",
+   "name": "Mandawa",
+   "number": 28,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rita Chaudhary",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-4",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:29",
+   "state": "rajasthan",
+   "name": "Nawalgarh",
+   "number": 29,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vikram Singh Jakhal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-4",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:30",
+   "state": "rajasthan",
+   "name": "Udaipurwati",
+   "number": 30,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bhagawana Ram Saini",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-4",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:31",
+   "state": "rajasthan",
+   "name": "Khetri",
+   "number": 31,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dharmpal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-4",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:32",
+   "state": "rajasthan",
+   "name": "Fatehpur",
+   "number": 32,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Hakam Ali Khan",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-4",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:33",
+   "state": "rajasthan",
+   "name": "Lachhmangarh",
+   "number": 33,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Govind Singh Dotasara",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-5",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:34",
+   "state": "rajasthan",
+   "name": "Dhod",
+   "number": 34,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gordhan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-5",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:35",
+   "state": "rajasthan",
+   "name": "Sikar",
+   "number": 35,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajendra Pareek",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-5",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:36",
+   "state": "rajasthan",
+   "name": "Dantaramgarh",
+   "number": 36,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Virendra Singh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-5",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:37",
+   "state": "rajasthan",
+   "name": "Khandela",
+   "number": 37,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Subhash Meel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-5",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:38",
+   "state": "rajasthan",
+   "name": "Neemkathana",
+   "number": 38,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Suresh Modi",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-5",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:39",
+   "state": "rajasthan",
+   "name": "Srimadhopur",
+   "number": 39,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jhabar Singh Kharra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-5",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:40",
+   "state": "rajasthan",
+   "name": "Kotputli",
+   "number": 40,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Hansraj Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-6",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:41",
+   "state": "rajasthan",
+   "name": "Viratnagar",
+   "number": 41,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kuldeep",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-6",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:42",
+   "state": "rajasthan",
+   "name": "Shahpura",
+   "number": 42,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manish Yadav",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-6",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:43",
+   "state": "rajasthan",
+   "name": "Chomu",
+   "number": 43,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Shikha Meel Barala",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-5",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:44",
+   "state": "rajasthan",
+   "name": "Phulera",
+   "number": 44,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vidhyadhar Singh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-6",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:45",
+   "state": "rajasthan",
+   "name": "Dudu",
+   "number": 45,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Prem Chand Bairwa",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-13",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:46",
+   "state": "rajasthan",
+   "name": "Jhotwara",
+   "number": 46,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Col. Rajyavardhan Rathore",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-6",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:47",
+   "state": "rajasthan",
+   "name": "Amber",
+   "number": 47,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prashant Sharma",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-6",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:48",
+   "state": "rajasthan",
+   "name": "Jamwa Ramgarh",
+   "number": 48,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mahendra Pal Meena",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-6",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:49",
+   "state": "rajasthan",
+   "name": "Hawamahal",
+   "number": 49,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Balmukundachary",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-7",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:50",
+   "state": "rajasthan",
+   "name": "Vidhyadhar Nagar",
+   "number": 50,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Diya Kumari",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-7",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:51",
+   "state": "rajasthan",
+   "name": "Civil Lines",
+   "number": 51,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gopal Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-7",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:52",
+   "state": "rajasthan",
+   "name": "Kishanpole",
+   "number": 52,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Amin Kagzi",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-7",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:53",
+   "state": "rajasthan",
+   "name": "Adarsh Nagar",
+   "number": 53,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rafeek Khan",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-7",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:54",
+   "state": "rajasthan",
+   "name": "Malviya Nagar",
+   "number": 54,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kalicharan Saraf",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-7",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:55",
+   "state": "rajasthan",
+   "name": "Sanganer",
+   "number": 55,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bhajan Lal Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-7",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:56",
+   "state": "rajasthan",
+   "name": "Bagru",
+   "number": 56,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kailash Chand Verma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-7",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:57",
+   "state": "rajasthan",
+   "name": "Bassi",
+   "number": 57,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Laxman",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-11",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:58",
+   "state": "rajasthan",
+   "name": "Chaksu",
+   "number": 58,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramavtar Bairwa",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-11",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:59",
+   "state": "rajasthan",
+   "name": "Tijara",
+   "number": 59,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mahant Balak Nath",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-8",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:60",
+   "state": "rajasthan",
+   "name": "Kishangarhbas",
+   "number": 60,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Deepchand Khairiya",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-8",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:61",
+   "state": "rajasthan",
+   "name": "Mundawar",
+   "number": 61,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lalit Yadav",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-8",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:62",
+   "state": "rajasthan",
+   "name": "Behror",
+   "number": 62,
+   "drawn": true,
+   "status": "vacant",
+   "lokSabhaSeat": "rajasthan:8-8",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:63",
+   "state": "rajasthan",
+   "name": "Bansur",
+   "number": 63,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Devi Singh Shekhawat",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-6",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:64",
+   "state": "rajasthan",
+   "name": "Thanagazi",
+   "number": 64,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kanti Prasad",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-11",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:65",
+   "state": "rajasthan",
+   "name": "Alwar Rural",
+   "number": 65,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tika Ram Jully",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-8",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:66",
+   "state": "rajasthan",
+   "name": "Alwar Urban",
+   "number": 66,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjay Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-8",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:67",
+   "state": "rajasthan",
+   "name": "Ramgarh",
+   "number": 67,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sukhavant Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-8",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:68",
+   "state": "rajasthan",
+   "name": "Rajgarh-Laxmangarh",
+   "number": 68,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mangelal Meena",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-8",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:69",
+   "state": "rajasthan",
+   "name": "Kathumar",
+   "number": 69,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramesh Khinchi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-9",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:70",
+   "state": "rajasthan",
+   "name": "Kaman",
+   "number": 70,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nauksham",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-9",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:71",
+   "state": "rajasthan",
+   "name": "Nagar",
+   "number": 71,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jawaharsingh Bedham",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-9",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:72",
+   "state": "rajasthan",
+   "name": "Deeg-Kumher",
+   "number": 72,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Shailesh Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-9",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:73",
+   "state": "rajasthan",
+   "name": "Bharatpur",
+   "number": 73,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Subhash Garg",
+    "party": "Rashtriya Lok Dal",
+    "partyShort": "RLD"
+   },
+   "lokSabhaSeat": "rajasthan:8-9",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:74",
+   "state": "rajasthan",
+   "name": "Nadbai",
+   "number": 74,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jagat Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-9",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:75",
+   "state": "rajasthan",
+   "name": "Weir",
+   "number": 75,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bahadur Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-9",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:76",
+   "state": "rajasthan",
+   "name": "Bayana",
+   "number": 76,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Ritu Banawat",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "rajasthan:8-9",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:77",
+   "state": "rajasthan",
+   "name": "Baseri",
+   "number": 77,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjay Kumar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-10",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:78",
+   "state": "rajasthan",
+   "name": "Bari",
+   "number": 78,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jaswant Singh Gurjar",
+    "party": "Bahujan Samaj Party",
+    "partyShort": "BSP"
+   },
+   "lokSabhaSeat": "rajasthan:8-10",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:79",
+   "state": "rajasthan",
+   "name": "Dholpur",
+   "number": 79,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shobharani Kushwah",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-10",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:80",
+   "state": "rajasthan",
+   "name": "Rajakhera",
+   "number": 80,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rohit Bohra",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-10",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:81",
+   "state": "rajasthan",
+   "name": "Todabhim",
+   "number": 81,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ghanshyam",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-10",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:82",
+   "state": "rajasthan",
+   "name": "Hindaun",
+   "number": 82,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anita Jatav",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-10",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:83",
+   "state": "rajasthan",
+   "name": "Karauli",
+   "number": 83,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Darshan Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-10",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:84",
+   "state": "rajasthan",
+   "name": "Sapotra",
+   "number": 84,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Hansraj Meena",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-10",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:85",
+   "state": "rajasthan",
+   "name": "Bandikui",
+   "number": 85,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bhagchand Tankda",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-11",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:86",
+   "state": "rajasthan",
+   "name": "Mahuwa",
+   "number": 86,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajendra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-11",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:87",
+   "state": "rajasthan",
+   "name": "Sikrai",
+   "number": 87,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vikram Bansiwal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-11",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:88",
+   "state": "rajasthan",
+   "name": "Dausa",
+   "number": 88,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Deen Dayal",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-11",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:89",
+   "state": "rajasthan",
+   "name": "Lalsot",
+   "number": 89,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rambilas",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-11",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:90",
+   "state": "rajasthan",
+   "name": "Gangapur",
+   "number": 90,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramkesh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-12",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:91",
+   "state": "rajasthan",
+   "name": "Bamanwas",
+   "number": 91,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Indra",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-12",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:92",
+   "state": "rajasthan",
+   "name": "Sawaimadhopur",
+   "number": 92,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kirodi Lal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-12",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:93",
+   "state": "rajasthan",
+   "name": "Khandar",
+   "number": 93,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jitendra Kumar Gothwal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-12",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:94",
+   "state": "rajasthan",
+   "name": "Malpura",
+   "number": 94,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kanhiya Lal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-12",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:95",
+   "state": "rajasthan",
+   "name": "Niwai",
+   "number": 95,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ram Sahay Varma (Regar)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-12",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:96",
+   "state": "rajasthan",
+   "name": "Tonk",
+   "number": 96,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sachin Pilot",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-12",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:97",
+   "state": "rajasthan",
+   "name": "Deoli-Uniara",
+   "number": 97,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajendra Gurjar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-12",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:98",
+   "state": "rajasthan",
+   "name": "Kishangarh",
+   "number": 98,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vikash Choudhary",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-13",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:99",
+   "state": "rajasthan",
+   "name": "Pushkar",
+   "number": 99,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Suresh Singh Rawat",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-13",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:100",
+   "state": "rajasthan",
+   "name": "Ajmer North",
+   "number": 100,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vasudev Devnani",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-13",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:101",
+   "state": "rajasthan",
+   "name": "Ajmer South",
+   "number": 101,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anita Bhadel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-13",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:102",
+   "state": "rajasthan",
+   "name": "Nasirabad",
+   "number": 102,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramswaroop Lamba",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-13",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:103",
+   "state": "rajasthan",
+   "name": "Beawar",
+   "number": 103,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shankar Singh Rawat",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-22",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:104",
+   "state": "rajasthan",
+   "name": "Masuda",
+   "number": 104,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Virendra Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-13",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:105",
+   "state": "rajasthan",
+   "name": "Kekri",
+   "number": 105,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shatrughan Gautam",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-13",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:106",
+   "state": "rajasthan",
+   "name": "Ladnun",
+   "number": 106,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mukesh Bhakar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-14",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:107",
+   "state": "rajasthan",
+   "name": "Deedwana",
+   "number": 107,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Yoonus Khan",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "rajasthan:8-14",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:108",
+   "state": "rajasthan",
+   "name": "Jayal",
+   "number": 108,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Manju Baghmar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-14",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:109",
+   "state": "rajasthan",
+   "name": "Nagaur",
+   "number": 109,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Harendra Mirdha",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-14",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:110",
+   "state": "rajasthan",
+   "name": "Khinwsar",
+   "number": 110,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rewant Ram Danga",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-14",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:111",
+   "state": "rajasthan",
+   "name": "Merta",
+   "number": 111,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Laxman Ram",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-22",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:112",
+   "state": "rajasthan",
+   "name": "Degana",
+   "number": 112,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ajay Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-22",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:113",
+   "state": "rajasthan",
+   "name": "Makrana",
+   "number": 113,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jakir Hussain Gesawat",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-14",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:114",
+   "state": "rajasthan",
+   "name": "Parbatsar",
+   "number": 114,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramniwas Gawriya",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-14",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:115",
+   "state": "rajasthan",
+   "name": "Nawan",
+   "number": 115,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vijay Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-14",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:116",
+   "state": "rajasthan",
+   "name": "Jaitaran",
+   "number": 116,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Avinash Gehlot",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-22",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:117",
+   "state": "rajasthan",
+   "name": "Sojat",
+   "number": 117,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shobha Chauhan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-15",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:118",
+   "state": "rajasthan",
+   "name": "Pali",
+   "number": 118,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bheem Raj Bhati",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-15",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:119",
+   "state": "rajasthan",
+   "name": "Marwar Junction",
+   "number": 119,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kesaram Choudhary",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-15",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:120",
+   "state": "rajasthan",
+   "name": "Bali",
+   "number": 120,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pushpendra Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-15",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:121",
+   "state": "rajasthan",
+   "name": "Sumerpur",
+   "number": 121,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Joraram Kumawat",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-15",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:122",
+   "state": "rajasthan",
+   "name": "Phalodi",
+   "number": 122,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pabba Ram Bishnoi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-16",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:123",
+   "state": "rajasthan",
+   "name": "Lohawat",
+   "number": 123,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gajendra Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-16",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:124",
+   "state": "rajasthan",
+   "name": "Shergarh",
+   "number": 124,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Babu Singh Rathor",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-16",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:125",
+   "state": "rajasthan",
+   "name": "Osian",
+   "number": 125,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bhera Ram Choudhary (Siyol)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-15",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:126",
+   "state": "rajasthan",
+   "name": "Bhopalgarh",
+   "number": 126,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Geeta Barwar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-15",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:127",
+   "state": "rajasthan",
+   "name": "Sardarpura",
+   "number": 127,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ashok Gehlot",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-16",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:128",
+   "state": "rajasthan",
+   "name": "Jodhpur",
+   "number": 128,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Atul Bhansali",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-16",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:129",
+   "state": "rajasthan",
+   "name": "Soorsagar",
+   "number": 129,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Devendra Joshi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-16",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:130",
+   "state": "rajasthan",
+   "name": "Luni",
+   "number": 130,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jogaram Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-16",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:131",
+   "state": "rajasthan",
+   "name": "Bilara",
+   "number": 131,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Arjun Lal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-15",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:132",
+   "state": "rajasthan",
+   "name": "Jaisalmer",
+   "number": 132,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chhotu Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-17",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:133",
+   "state": "rajasthan",
+   "name": "Pokaran",
+   "number": 133,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pratap Puri",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-16",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:134",
+   "state": "rajasthan",
+   "name": "Sheo",
+   "number": 134,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ravindra Singh Bhati",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "rajasthan:8-17",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:135",
+   "state": "rajasthan",
+   "name": "Barmer",
+   "number": 135,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Priyanka Chowdhary",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "rajasthan:8-17",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:136",
+   "state": "rajasthan",
+   "name": "Baytoo",
+   "number": 136,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Harish Chaudhary",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-17",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:137",
+   "state": "rajasthan",
+   "name": "Pachpadra",
+   "number": 137,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Arun Choudhary",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-17",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:138",
+   "state": "rajasthan",
+   "name": "Siwana",
+   "number": 138,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Hameer Singh Bhayal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-17",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:139",
+   "state": "rajasthan",
+   "name": "Gudamalani",
+   "number": 139,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Krishan Kumar K.K. Vishnoi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-17",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:140",
+   "state": "rajasthan",
+   "name": "Chohtan",
+   "number": 140,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Adu Ram Meghwal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-17",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:141",
+   "state": "rajasthan",
+   "name": "Ahore",
+   "number": 141,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chhagan Singh Rajpurohit",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-18",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:142",
+   "state": "rajasthan",
+   "name": "Jalore",
+   "number": 142,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jogeshwar Garg",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-18",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:143",
+   "state": "rajasthan",
+   "name": "Bhinmal",
+   "number": 143,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Samarjit Singh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-18",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:144",
+   "state": "rajasthan",
+   "name": "Sanchore",
+   "number": 144,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jiva Ram Choudhary",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "rajasthan:8-18",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:145",
+   "state": "rajasthan",
+   "name": "Raniwara",
+   "number": 145,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ratan Devasi",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-18",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:146",
+   "state": "rajasthan",
+   "name": "Sirohi",
+   "number": 146,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ota Ram Dewasi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-18",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:147",
+   "state": "rajasthan",
+   "name": "Pindwara Abu",
+   "number": 147,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Samaram",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-18",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:148",
+   "state": "rajasthan",
+   "name": "Reodar",
+   "number": 148,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Motiram",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-18",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:149",
+   "state": "rajasthan",
+   "name": "Gogunda",
+   "number": 149,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pratap Lal Bheel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-19",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:150",
+   "state": "rajasthan",
+   "name": "Jhadol",
+   "number": 150,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Babulal Kharadi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-19",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:151",
+   "state": "rajasthan",
+   "name": "Kherwara",
+   "number": 151,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Dayaram Parmar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-19",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:152",
+   "state": "rajasthan",
+   "name": "Udaipur Rural",
+   "number": 152,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Phool Singh Meena",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-19",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:153",
+   "state": "rajasthan",
+   "name": "Udaipur",
+   "number": 153,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tarachand Jain",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-19",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:154",
+   "state": "rajasthan",
+   "name": "Mavli",
+   "number": 154,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pushkar Lal Dangi",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-21",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:155",
+   "state": "rajasthan",
+   "name": "Vallabhnagar",
+   "number": 155,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Udailal Dangi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-21",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:156",
+   "state": "rajasthan",
+   "name": "Salumber",
+   "number": 156,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shanta Amritlal Meena",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-19",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:157",
+   "state": "rajasthan",
+   "name": "Dhariawad",
+   "number": 157,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Thavar Chand",
+    "party": "Bharat Adivasi Party",
+    "partyShort": "BAP"
+   },
+   "lokSabhaSeat": "rajasthan:8-19",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:158",
+   "state": "rajasthan",
+   "name": "Dungarpur",
+   "number": 158,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ganesh Ghogra",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-20",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:159",
+   "state": "rajasthan",
+   "name": "Aspur",
+   "number": 159,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Umesh Meena",
+    "party": "Bharat Adivasi Party",
+    "partyShort": "BAP"
+   },
+   "lokSabhaSeat": "rajasthan:8-19",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:160",
+   "state": "rajasthan",
+   "name": "Sagwara",
+   "number": 160,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shankarlal Decha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-20",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:161",
+   "state": "rajasthan",
+   "name": "Chorasi",
+   "number": 161,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anil Kumar Katara",
+    "party": "Bharat Adivasi Party",
+    "partyShort": "BAP"
+   },
+   "lokSabhaSeat": "rajasthan:8-20",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:162",
+   "state": "rajasthan",
+   "name": "Ghatol",
+   "number": 162,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nanalal Ninama",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-20",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:163",
+   "state": "rajasthan",
+   "name": "Garhi",
+   "number": 163,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kailash Chandra Meena",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-20",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:164",
+   "state": "rajasthan",
+   "name": "Banswara",
+   "number": 164,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Arjun Singh Bamaniya",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-20",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:165",
+   "state": "rajasthan",
+   "name": "Bagidora",
+   "number": 165,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jaikrishn Patel",
+    "party": "Bharat Adivasi Party",
+    "partyShort": "BAP"
+   },
+   "lokSabhaSeat": "rajasthan:8-20",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:166",
+   "state": "rajasthan",
+   "name": "Kushalgarh",
+   "number": 166,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramila Khadiya",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-20",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:167",
+   "state": "rajasthan",
+   "name": "Kapasan",
+   "number": 167,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Arjun Lal Jingar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-21",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:168",
+   "state": "rajasthan",
+   "name": "Begun",
+   "number": 168,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Suresh Dhakar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-21",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:169",
+   "state": "rajasthan",
+   "name": "Chittorgarh",
+   "number": 169,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chandrabhan Singh Chouhan",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "rajasthan:8-21",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:170",
+   "state": "rajasthan",
+   "name": "Nimbahera",
+   "number": 170,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shrichand Kriplani",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-21",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:171",
+   "state": "rajasthan",
+   "name": "Bari Sadri",
+   "number": 171,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gautam Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-21",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:172",
+   "state": "rajasthan",
+   "name": "Pratapgarh",
+   "number": 172,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Hemant Meena",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-21",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:173",
+   "state": "rajasthan",
+   "name": "Bhim",
+   "number": 173,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Hari Singh Rawat",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-22",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:174",
+   "state": "rajasthan",
+   "name": "Kumbhalgarh",
+   "number": 174,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Surendra Singh Rathore",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-22",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:175",
+   "state": "rajasthan",
+   "name": "Rajsamand",
+   "number": 175,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Deepti Kiran Maheshwari",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-22",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:176",
+   "state": "rajasthan",
+   "name": "Nathdwara",
+   "number": 176,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vishvaraj Singh Mewar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-22",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:177",
+   "state": "rajasthan",
+   "name": "Asind",
+   "number": 177,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jabbar Singh Sankhala",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-23",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:178",
+   "state": "rajasthan",
+   "name": "Mandal",
+   "number": 178,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Udai Lal Bhadana",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-23",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:179",
+   "state": "rajasthan",
+   "name": "Sahara",
+   "number": 179,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ladu Lal Pitliya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-23",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:180",
+   "state": "rajasthan",
+   "name": "Bhilwara",
+   "number": 180,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ashok Kumar Kothari",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "rajasthan:8-23",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:181",
+   "state": "rajasthan",
+   "name": "Shahpura",
+   "number": 181,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Lalaram Bairwa",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-23",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:182",
+   "state": "rajasthan",
+   "name": "Jahazpur",
+   "number": 182,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gopichand Meena",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-23",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:183",
+   "state": "rajasthan",
+   "name": "Mandalgarh",
+   "number": 183,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gopal Lal Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-23",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:184",
+   "state": "rajasthan",
+   "name": "Hindoli",
+   "number": 184,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ashok",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-23",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:185",
+   "state": "rajasthan",
+   "name": "Keshoraipatan",
+   "number": 185,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chunnilal C.L. Premi Bairwa",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-24",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:186",
+   "state": "rajasthan",
+   "name": "Bundi",
+   "number": 186,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Harimohan Sharma",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-24",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:187",
+   "state": "rajasthan",
+   "name": "Pipalda",
+   "number": 187,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chetan Patel Kolana",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-24",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:188",
+   "state": "rajasthan",
+   "name": "Sangod",
+   "number": 188,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Heeralal Nagar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-24",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:189",
+   "state": "rajasthan",
+   "name": "Kota North",
+   "number": 189,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shanti Dhariwal",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-24",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:190",
+   "state": "rajasthan",
+   "name": "Kota South",
+   "number": 190,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sandeep Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-24",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:191",
+   "state": "rajasthan",
+   "name": "Ladpura",
+   "number": 191,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kalpana Devi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-24",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:192",
+   "state": "rajasthan",
+   "name": "Ramganj Mandi",
+   "number": 192,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Madan Dilawar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-24",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:193",
+   "state": "rajasthan",
+   "name": "Anta",
+   "number": 193,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pramod Jain (Bhaya)",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-25",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:194",
+   "state": "rajasthan",
+   "name": "Kishanganj",
+   "number": 194,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lalit Meena",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-25",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:195",
+   "state": "rajasthan",
+   "name": "Baran-Atru",
+   "number": 195,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Radheyshyam Bairwa",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-25",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:196",
+   "state": "rajasthan",
+   "name": "Chhabra",
+   "number": 196,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pratap Singh Singhvi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-25",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:197",
+   "state": "rajasthan",
+   "name": "Dag",
+   "number": 197,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kaluram",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-25",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:198",
+   "state": "rajasthan",
+   "name": "Jhalrapatan",
+   "number": 198,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vasundhara Raje",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-25",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:199",
+   "state": "rajasthan",
+   "name": "Khanpur",
+   "number": 199,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Suresh Gurjar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "rajasthan:8-25",
+   "sourceId": "neva-raj-16"
+  },
+  {
+   "id": "rajasthan:200",
+   "state": "rajasthan",
+   "name": "Manohar Thana",
+   "number": 200,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Govind Prasad",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "rajasthan:8-25",
+   "sourceId": "neva-raj-16"
+  }
+ ],
+ "lastVerified": "2026-12-23"
+}

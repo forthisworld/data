@@ -49,7 +49,7 @@ export default function QuickSettings({ country, theme, onTheme, onRoads }: { co
                     <div className="space-y-1.5 px-3 pb-2 text-xs text-ftw-muted">
                         <p className="flex items-center gap-2"><span className="h-1 w-6 rounded-full bg-ftw-tolled" />Toll road, tolled today</p>
                         <p className="flex items-center gap-2"><span className="h-1 w-6 rounded-full bg-ftw-free" />Toll road, now toll-free</p>
-                        <p className="flex items-center gap-2"><span className="h-3 w-6 rounded-sm border border-ftw-accent/40 bg-ftw-accent/10" />State with records</p>
+                        <p className="flex items-center gap-2"><span className="h-3 w-6 rounded-sm border border-ftw-accent/40 bg-ftw-accent/10" />State with a toll road on record</p>
                     </div>
 
                     <p className="px-3 pb-1 pt-2 text-[11px] font-semibold uppercase tracking-[0.12em] text-ftw-muted">Explore and help</p>

@@ -92,9 +92,8 @@ export async function getAtlasRegions(countryCode: string): Promise<Record<strin
 }
 
 /**
- * Everything the atlas needs to work on its own (search, panel, offline): the
- * regions, and the full published road and people records. Small for now; split
- * per state and load on demand once it grows.
+ * Everything on record that the atlas shows. The server uses it whole (page titles, the AI tools);
+ * the browser gets it in parts, so pages stay small as states are added (src/lib/atlas-files.ts).
  */
 export interface AtlasData {
     regions: Record<string, AtlasRegion>;
@@ -142,10 +141,10 @@ export interface MemberActivityBrief {
 const median = (xs: number[]) => { const a = [...xs].sort((x, y) => x - y); return a.length ? a[Math.floor((a.length - 1) / 2)] : 0; };
 
 /** A house's seats for the atlas; every seat cites the same list, so the source is sent once, with any others apart. */
-export interface HouseData { house: string; term: number; asOf: string; source: SourceCitation; otherSources: SourceCitation[]; seats: Omit<LegislatureSeat, 'sourceId'>[] }
+export interface HouseData { house: string; term: number; asOf: string; fromElection?: boolean; source: SourceCitation; otherSources: SourceCitation[]; seats: Omit<LegislatureSeat, 'sourceId'>[] }
 
-function houseData(l: { house: string; term: number; asOf: string; sources: SourceCitation[]; seats: LegislatureSeat[] }): HouseData {
-    return { house: l.house, term: l.term, asOf: l.asOf, source: l.sources[0], otherSources: l.sources.slice(1), seats: l.seats.map(seat => { const { sourceId, ...rest } = seat; void sourceId; return rest; }) };
+function houseData(l: { house: string; term: number; asOf: string; fromElection?: boolean; sources: SourceCitation[]; seats: LegislatureSeat[] }): HouseData {
+    return { house: l.house, term: l.term, asOf: l.asOf, fromElection: l.fromElection, source: l.sources[0], otherSources: l.sources.slice(1), seats: l.seats.map(seat => { const { sourceId, ...rest } = seat; void sourceId; return rest; }) };
 }
 
 export async function getAtlasData(countryCode: string): Promise<AtlasData> {

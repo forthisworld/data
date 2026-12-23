@@ -1,0 +1,1391 @@
+{
+ "id": "chhattisgarh-assembly-6",
+ "house": "Chhattisgarh Legislative Assembly",
+ "state": "chhattisgarh",
+ "term": 6,
+ "asOf": "2026-12-23",
+ "sources": [
+  {
+   "id": "chhattisgarh-members-6",
+   "title": "Chhattisgarh Legislative Assembly: members",
+   "publisher": "Chhattisgarh Legislative Assembly",
+   "type": "government_portal",
+   "url": "https://cgvidhansabha.gov.in/hindi_new/mla_current.htm",
+   "retrievedAt": "2026-12-23",
+   "note": "A seat that the list leaves out, or marks vacant, is shown as vacant."
+  },
+  {
+   "id": "eci-chhattisgarh-2023",
+   "title": "State Election, 2023 to the Legislative Assembly of Chhattisgarh: List of Successful Candidates",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "publishedDate": "2024-01-09",
+   "url": "https://www.eci.gov.in/eci-backend/public/all_files/full-statistical-reports/chhattisgarh/2023/List_of_Successful_Candidates.pdf",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "statesman-raipur-2024-11",
+   "title": "Landslide victory for BJP in Raipur South by-poll",
+   "publisher": "The Statesman",
+   "type": "news_article",
+   "url": "https://www.thestatesman.com/india/landslide-victory-for-bjp-in-raipur-south-by-poll-1503368164.html",
+   "publishedDate": "2024-11-23",
+   "retrievedAt": "2026-12-23"
+  }
+ ],
+ "seats": [
+  {
+   "id": "chhattisgarh:1",
+   "state": "chhattisgarh",
+   "name": "Bharatpur-Sonhat",
+   "number": 1,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Renuka Singh Saruta",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-4",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:2",
+   "state": "chhattisgarh",
+   "name": "Manendragarh",
+   "number": 2,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shyam Bihari Jaiswal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-4",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:3",
+   "state": "chhattisgarh",
+   "name": "Baikunthpur",
+   "number": 3,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bhaiya Lal Rajwade",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-4",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:4",
+   "state": "chhattisgarh",
+   "name": "Premnagar",
+   "number": 4,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bhulan Singh Marabi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-1",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:5",
+   "state": "chhattisgarh",
+   "name": "Bhatgaon",
+   "number": 5,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Laxmi Rajwade",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-1",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:6",
+   "state": "chhattisgarh",
+   "name": "Pratappur",
+   "number": 6,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shakuntala Singh Portey",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-1",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:7",
+   "state": "chhattisgarh",
+   "name": "Ramanujganj",
+   "number": 7,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ram Vichar Netam",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-1",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:8",
+   "state": "chhattisgarh",
+   "name": "Samri",
+   "number": 8,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Udhheshwari Paikra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-1",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:9",
+   "state": "chhattisgarh",
+   "name": "Lundra",
+   "number": 9,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prabodh Minz",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-1",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:10",
+   "state": "chhattisgarh",
+   "name": "Ambikapur",
+   "number": 10,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajesh Agrawal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-1",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:11",
+   "state": "chhattisgarh",
+   "name": "Sitapur",
+   "number": 11,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramkumar Toppo",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-1",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:12",
+   "state": "chhattisgarh",
+   "name": "Jashpur",
+   "number": 12,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Raymuni Bhagat",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-2",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:13",
+   "state": "chhattisgarh",
+   "name": "Kunkuri",
+   "number": 13,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vishnu Deo Sai",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-2",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:14",
+   "state": "chhattisgarh",
+   "name": "Pathalgaon",
+   "number": 14,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gomati Sai",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-2",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:15",
+   "state": "chhattisgarh",
+   "name": "Lailunga",
+   "number": 15,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vidyawati Sidar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-2",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:16",
+   "state": "chhattisgarh",
+   "name": "Raigarh",
+   "number": 16,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "O. P. Choudhary",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-2",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:17",
+   "state": "chhattisgarh",
+   "name": "Sarangarh",
+   "number": 17,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Uttari Ganpat Jangde",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-2",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:18",
+   "state": "chhattisgarh",
+   "name": "Kharsia",
+   "number": 18,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Umesh Patel",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-2",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:19",
+   "state": "chhattisgarh",
+   "name": "Dharamjaigarh",
+   "number": 19,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Laljeet Singh Rathia",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-2",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:20",
+   "state": "chhattisgarh",
+   "name": "Rampur",
+   "number": 20,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Phoolsingh Rathiya",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-4",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:21",
+   "state": "chhattisgarh",
+   "name": "Korba",
+   "number": 21,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lakhanlal Devangan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-4",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:22",
+   "state": "chhattisgarh",
+   "name": "Katghora",
+   "number": 22,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Premchand Patel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-4",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:23",
+   "state": "chhattisgarh",
+   "name": "Pali-Tanakhar",
+   "number": 23,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tuleshwar Hira Singh Markam",
+    "party": "Gondwana Ganatantra Party",
+    "partyShort": "GGP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-4",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:24",
+   "state": "chhattisgarh",
+   "name": "Marwahi",
+   "number": 24,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pranav Kumar Marpachi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-4",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:25",
+   "state": "chhattisgarh",
+   "name": "Kota",
+   "number": 25,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Atal Shrivastava",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-5",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:26",
+   "state": "chhattisgarh",
+   "name": "Lormi",
+   "number": 26,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Arun Sao",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-5",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:27",
+   "state": "chhattisgarh",
+   "name": "Mungeli",
+   "number": 27,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Punnulal Mohle",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-5",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:28",
+   "state": "chhattisgarh",
+   "name": "Takhatpur",
+   "number": 28,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dharmjeet Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-5",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:29",
+   "state": "chhattisgarh",
+   "name": "Bilha",
+   "number": 29,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dharam Lal Kaushik",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-5",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:30",
+   "state": "chhattisgarh",
+   "name": "Bilaspur",
+   "number": 30,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Amar Agrawal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-5",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:31",
+   "state": "chhattisgarh",
+   "name": "Beltara",
+   "number": 31,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sushant Shukla",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-5",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:32",
+   "state": "chhattisgarh",
+   "name": "Masturi",
+   "number": 32,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dilip Lahariya",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-5",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:33",
+   "state": "chhattisgarh",
+   "name": "Akaltara",
+   "number": 33,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Raghavendra Kumar Singh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-3",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:34",
+   "state": "chhattisgarh",
+   "name": "Janjgir-Champa",
+   "number": 34,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Byas Kashyap",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-3",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:35",
+   "state": "chhattisgarh",
+   "name": "Sakti",
+   "number": 35,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Charan Das Mahant",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-3",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:36",
+   "state": "chhattisgarh",
+   "name": "Chandrapur",
+   "number": 36,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramkumar Yadav",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-3",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:37",
+   "state": "chhattisgarh",
+   "name": "Jaijaipur",
+   "number": 37,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Baleshwar Sahu",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-3",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:38",
+   "state": "chhattisgarh",
+   "name": "Pamgarh",
+   "number": 38,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sheshraj Harvansh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-3",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:39",
+   "state": "chhattisgarh",
+   "name": "Saraipali",
+   "number": 39,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chaturi Nand",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-9",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:40",
+   "state": "chhattisgarh",
+   "name": "Basna",
+   "number": 40,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sampat Agrawal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-9",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:41",
+   "state": "chhattisgarh",
+   "name": "Khallari",
+   "number": 41,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dwarikadhish Yadav",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-9",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:42",
+   "state": "chhattisgarh",
+   "name": "Mahasamund",
+   "number": 42,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Yogeshwar Raju Sinha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-9",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:43",
+   "state": "chhattisgarh",
+   "name": "Bilaigarh",
+   "number": 43,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kavita Pran Lahrey",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-3",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:44",
+   "state": "chhattisgarh",
+   "name": "Kasdol",
+   "number": 44,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sandeep Sahu",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-3",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:45",
+   "state": "chhattisgarh",
+   "name": "Baloda Bazar",
+   "number": 45,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tank Ram Verma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-8",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:46",
+   "state": "chhattisgarh",
+   "name": "Bhatapara",
+   "number": 46,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Indra Sao",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-8",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:47",
+   "state": "chhattisgarh",
+   "name": "Dharsiwa",
+   "number": 47,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anuj Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-8",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:48",
+   "state": "chhattisgarh",
+   "name": "Raipur Rural",
+   "number": 48,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Motilal Sahu",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-8",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:49",
+   "state": "chhattisgarh",
+   "name": "Raipur City West",
+   "number": 49,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajesh Munat",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-8",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:50",
+   "state": "chhattisgarh",
+   "name": "Raipur City North",
+   "number": 50,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Purandar Mishra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-8",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:51",
+   "state": "chhattisgarh",
+   "name": "Raipur City South",
+   "number": 51,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sunil Kumar Soni",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP",
+    "since": "2024-11-23",
+    "sinceSourceId": "statesman-raipur-2024-11"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-8",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:52",
+   "state": "chhattisgarh",
+   "name": "Arang",
+   "number": 52,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Guru Khushwant Saheb",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-8",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:53",
+   "state": "chhattisgarh",
+   "name": "Abhanpur",
+   "number": 53,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Indra Kumar Sahu",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-8",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:54",
+   "state": "chhattisgarh",
+   "name": "Rajim",
+   "number": 54,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rohit Sahu",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-9",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:55",
+   "state": "chhattisgarh",
+   "name": "Bindranawagarh",
+   "number": 55,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Janak Dhruw",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-9",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:56",
+   "state": "chhattisgarh",
+   "name": "Sihawa",
+   "number": 56,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ambika Markam",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-11",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:57",
+   "state": "chhattisgarh",
+   "name": "Kurud",
+   "number": 57,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ajay Chandrakar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-9",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:58",
+   "state": "chhattisgarh",
+   "name": "Dhamtari",
+   "number": 58,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Onkar Sahu",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-9",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:59",
+   "state": "chhattisgarh",
+   "name": "Sanjari Balod",
+   "number": 59,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sangeeta Sinha",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-11",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:60",
+   "state": "chhattisgarh",
+   "name": "Dondi Lohara",
+   "number": 60,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anila Bhendia",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-11",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:61",
+   "state": "chhattisgarh",
+   "name": "Gunderdehi",
+   "number": 61,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kunwer Singh Nishad",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-11",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:62",
+   "state": "chhattisgarh",
+   "name": "Patan",
+   "number": 62,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bhupesh Baghel",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-7",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:63",
+   "state": "chhattisgarh",
+   "name": "Durg-Rural",
+   "number": 63,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lalit Chandrakar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-7",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:64",
+   "state": "chhattisgarh",
+   "name": "Durg City",
+   "number": 64,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gajendra Yadav",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-7",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:65",
+   "state": "chhattisgarh",
+   "name": "Bhilai Nagar",
+   "number": 65,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Devendra Yadav",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-7",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:66",
+   "state": "chhattisgarh",
+   "name": "Vaishali Nagar",
+   "number": 66,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rikesh Sen",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-7",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:67",
+   "state": "chhattisgarh",
+   "name": "Ahiwara",
+   "number": 67,
+   "drawn": true,
+   "status": "vacant",
+   "vacatedBy": {
+    "name": "Domanlal Korsewada",
+    "reason": "died",
+    "date": "2026-10-30"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-7",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:68",
+   "state": "chhattisgarh",
+   "name": "Saja",
+   "number": 68,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ishwar Sahu",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-7",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:69",
+   "state": "chhattisgarh",
+   "name": "Bemetara",
+   "number": 69,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dipesh Sahu",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-7",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:70",
+   "state": "chhattisgarh",
+   "name": "Nawagarh",
+   "number": 70,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dayaldas Baghel",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-7",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:71",
+   "state": "chhattisgarh",
+   "name": "Pandariya",
+   "number": 71,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bhawna Bohra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-6",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:72",
+   "state": "chhattisgarh",
+   "name": "Kawardha",
+   "number": 72,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vijay Sharma",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-6",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:73",
+   "state": "chhattisgarh",
+   "name": "Khairagarh",
+   "number": 73,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Yashoda Nilamber Verma",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-6",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:74",
+   "state": "chhattisgarh",
+   "name": "Dongargarh",
+   "number": 74,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Harshita Swami Baghel",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-6",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:75",
+   "state": "chhattisgarh",
+   "name": "Rajnandgaon",
+   "number": 75,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Raman Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-6",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:76",
+   "state": "chhattisgarh",
+   "name": "Dongargaon",
+   "number": 76,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Daleshwar Sahu",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-6",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:77",
+   "state": "chhattisgarh",
+   "name": "Khujji",
+   "number": 77,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bholaram Sahu",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-6",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:78",
+   "state": "chhattisgarh",
+   "name": "Mohla-Manpur",
+   "number": 78,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Indrashah Mandavi",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-6",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:79",
+   "state": "chhattisgarh",
+   "name": "Antagarh",
+   "number": 79,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vikram Usendi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-11",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:80",
+   "state": "chhattisgarh",
+   "name": "Bhanupratappur",
+   "number": 80,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Savitri Manoj Mandavi",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-11",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:81",
+   "state": "chhattisgarh",
+   "name": "Kanker",
+   "number": 81,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Asha Ram Netam",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-11",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:82",
+   "state": "chhattisgarh",
+   "name": "Keshkal",
+   "number": 82,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Neelkanth Tekam",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-11",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:83",
+   "state": "chhattisgarh",
+   "name": "Kondagaon",
+   "number": 83,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lata Usendi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-10",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:84",
+   "state": "chhattisgarh",
+   "name": "Narayanpur",
+   "number": 84,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kedar Kashyap",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-10",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:85",
+   "state": "chhattisgarh",
+   "name": "Bastar",
+   "number": 85,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Baghel Lakheshwar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-10",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:86",
+   "state": "chhattisgarh",
+   "name": "Jagdalpur",
+   "number": 86,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kiran Deo",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-10",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:87",
+   "state": "chhattisgarh",
+   "name": "Chitrakot",
+   "number": 87,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vinayak Goyal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-10",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:88",
+   "state": "chhattisgarh",
+   "name": "Dantewada",
+   "number": 88,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chaitram Atami",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-10",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:89",
+   "state": "chhattisgarh",
+   "name": "Bijapur",
+   "number": 89,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vikram Mandavi",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-10",
+   "sourceId": "chhattisgarh-members-6"
+  },
+  {
+   "id": "chhattisgarh:90",
+   "state": "chhattisgarh",
+   "name": "Konta",
+   "number": 90,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kawasi Lakhma",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "chhattisgarh:22-10",
+   "sourceId": "chhattisgarh-members-6"
+  }
+ ],
+ "lastVerified": "2026-12-23"
+}

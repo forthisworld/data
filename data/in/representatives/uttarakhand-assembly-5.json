@@ -1,0 +1,1071 @@
+{
+ "id": "uttarakhand-assembly-5",
+ "house": "Uttarakhand Legislative Assembly",
+ "state": "uttarakhand",
+ "term": 5,
+ "asOf": "2026-12-23",
+ "sources": [
+  {
+   "id": "neva-utkh-5",
+   "title": "Uttarakhand Legislative Assembly: members",
+   "publisher": "Uttarakhand Legislative Assembly, on the National e-Vidhan Application (neva.gov.in)",
+   "type": "government_portal",
+   "url": "https://utkh.neva.gov.in/ContactDirectory/MenuContactDirec",
+   "retrievedAt": "2026-12-23",
+   "note": "A seat that the list leaves out, or marks vacant, is shown as vacant."
+  }
+ ],
+ "seats": [
+  {
+   "id": "uttarakhand:1",
+   "state": "uttarakhand",
+   "name": "Purola",
+   "number": 1,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Durgeshwar Lal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-1",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:2",
+   "state": "uttarakhand",
+   "name": "Yamunotri",
+   "number": 2,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjay Dobhal",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "uttarakhand:5-1",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:3",
+   "state": "uttarakhand",
+   "name": "Gangotri",
+   "number": 3,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Suresh Singh Chauhan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-1",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:4",
+   "state": "uttarakhand",
+   "name": "Badrinath",
+   "number": 4,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Lakhpat Singh Butola",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "uttarakhand:5-2",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:5",
+   "state": "uttarakhand",
+   "name": "Tharali",
+   "number": 5,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bhupal Ram Tamta",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-2",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:6",
+   "state": "uttarakhand",
+   "name": "Karnprayag",
+   "number": 6,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anil Nautiyal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-2",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:7",
+   "state": "uttarakhand",
+   "name": "Kedarnath",
+   "number": 7,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Asha Nautiyal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-2",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:8",
+   "state": "uttarakhand",
+   "name": "Rudraprayag",
+   "number": 8,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bharat Singh Chaudhary",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-2",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:9",
+   "state": "uttarakhand",
+   "name": "Ghanshali",
+   "number": 9,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shakti Lal Shah",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-1",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:10",
+   "state": "uttarakhand",
+   "name": "Devprayag",
+   "number": 10,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vinod Kandari",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-2",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:11",
+   "state": "uttarakhand",
+   "name": "Narendranagar",
+   "number": 11,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Subodh Uniyal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-2",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:12",
+   "state": "uttarakhand",
+   "name": "Pratapnagar",
+   "number": 12,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vikram Singh Negi",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "uttarakhand:5-1",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:13",
+   "state": "uttarakhand",
+   "name": "Tehri",
+   "number": 13,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kishore Upadhyay",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-1",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:14",
+   "state": "uttarakhand",
+   "name": "Dhanaulti",
+   "number": 14,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pritam Singh Panwar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-1",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:15",
+   "state": "uttarakhand",
+   "name": "Chakrata",
+   "number": 15,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pritam Singh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "uttarakhand:5-1",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:16",
+   "state": "uttarakhand",
+   "name": "Vikasnagar",
+   "number": 16,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Munna Singh Chauhan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-1",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:17",
+   "state": "uttarakhand",
+   "name": "Sahaspur",
+   "number": 17,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sahdev Singh Pundir",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-1",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:18",
+   "state": "uttarakhand",
+   "name": "Dharampur",
+   "number": 18,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vinod Chamoli",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-5",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:19",
+   "state": "uttarakhand",
+   "name": "Raipur",
+   "number": 19,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Umesh Sharma (Kau)",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-1",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:20",
+   "state": "uttarakhand",
+   "name": "Rajpur Road",
+   "number": 20,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Khajan Das",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-1",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:21",
+   "state": "uttarakhand",
+   "name": "Dehradun Cantt.",
+   "number": 21,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Savita Kapoor",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-1",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:22",
+   "state": "uttarakhand",
+   "name": "Mussoorie",
+   "number": 22,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ganesh Joshi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-1",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:23",
+   "state": "uttarakhand",
+   "name": "Doiwala",
+   "number": 23,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Brij Bhushan Gairola",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-5",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:24",
+   "state": "uttarakhand",
+   "name": "Rishikesh",
+   "number": 24,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prem Chand Aggarwal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-5",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:25",
+   "state": "uttarakhand",
+   "name": "Haridwar",
+   "number": 25,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Madan Kaushik",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-5",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:26",
+   "state": "uttarakhand",
+   "name": "B.H.E.L. Ranipur",
+   "number": 26,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Adesh Chauhan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-5",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:27",
+   "state": "uttarakhand",
+   "name": "Jwalapur",
+   "number": 27,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ravi Bahadur",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "uttarakhand:5-5",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:28",
+   "state": "uttarakhand",
+   "name": "Bhagwanpur",
+   "number": 28,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mamta Rakesh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "uttarakhand:5-5",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:29",
+   "state": "uttarakhand",
+   "name": "Jhabrera",
+   "number": 29,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Virendra Kumar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "uttarakhand:5-5",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:30",
+   "state": "uttarakhand",
+   "name": "Pirankaliyar",
+   "number": 30,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Furkan Ahmad",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "uttarakhand:5-5",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:31",
+   "state": "uttarakhand",
+   "name": "Roorkee",
+   "number": 31,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pradeep Batra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-5",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:32",
+   "state": "uttarakhand",
+   "name": "Khanpur",
+   "number": 32,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Umesh Kumar Patrakar",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "uttarakhand:5-5",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:33",
+   "state": "uttarakhand",
+   "name": "Manglaur",
+   "number": 33,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Qazi Mohd. Nijamuddin",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "uttarakhand:5-5",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:34",
+   "state": "uttarakhand",
+   "name": "Laksar",
+   "number": 34,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shahzad",
+    "party": "Bahujan Samaj Party",
+    "partyShort": "BSP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-5",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:35",
+   "state": "uttarakhand",
+   "name": "Haridwar Rural",
+   "number": 35,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anupama Rawat",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "uttarakhand:5-5",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:36",
+   "state": "uttarakhand",
+   "name": "Yamkeshwar",
+   "number": 36,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Renu Bisht",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-2",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:37",
+   "state": "uttarakhand",
+   "name": "Pauri",
+   "number": 37,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajkumar Pori",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-2",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:38",
+   "state": "uttarakhand",
+   "name": "Srinagar",
+   "number": 38,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Dhan Singh Rawat",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-2",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:39",
+   "state": "uttarakhand",
+   "name": "Chaubattakhal",
+   "number": 39,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Satpal Maharaj",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-2",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:40",
+   "state": "uttarakhand",
+   "name": "Lansdowne",
+   "number": 40,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dalip Singh Rawat",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-2",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:41",
+   "state": "uttarakhand",
+   "name": "Kotdwar",
+   "number": 41,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ritu Khanduri Bhushan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-2",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:42",
+   "state": "uttarakhand",
+   "name": "Dharchula",
+   "number": 42,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Harish Singh Dhami",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "uttarakhand:5-3",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:43",
+   "state": "uttarakhand",
+   "name": "Didihat",
+   "number": 43,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vishan Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-3",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:44",
+   "state": "uttarakhand",
+   "name": "Pithoragarh",
+   "number": 44,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mayukh Singh Mahar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "uttarakhand:5-3",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:45",
+   "state": "uttarakhand",
+   "name": "Gangolihat",
+   "number": 45,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Fakir Ram",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-3",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:46",
+   "state": "uttarakhand",
+   "name": "Kapkot",
+   "number": 46,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Suresh Gariya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-3",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:47",
+   "state": "uttarakhand",
+   "name": "Bageshwar",
+   "number": 47,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Parvati Das",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-3",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:48",
+   "state": "uttarakhand",
+   "name": "Dwarahat",
+   "number": 48,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Madan Singh Bisht",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "uttarakhand:5-3",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:49",
+   "state": "uttarakhand",
+   "name": "Salt",
+   "number": 49,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mahesh Jeena",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-3",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:50",
+   "state": "uttarakhand",
+   "name": "Ranikhet",
+   "number": 50,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pramod Nainwal",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-3",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:51",
+   "state": "uttarakhand",
+   "name": "Someshwar",
+   "number": 51,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rekha Arya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-3",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:52",
+   "state": "uttarakhand",
+   "name": "Almora",
+   "number": 52,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manoj Tiwari",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "uttarakhand:5-3",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:53",
+   "state": "uttarakhand",
+   "name": "Jageshwar",
+   "number": 53,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mohan Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-3",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:54",
+   "state": "uttarakhand",
+   "name": "Lohaghat",
+   "number": 54,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Khushal Singh Adhikari",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "uttarakhand:5-3",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:55",
+   "state": "uttarakhand",
+   "name": "Champawat",
+   "number": 55,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pushkar Singh Dhami",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-3",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:56",
+   "state": "uttarakhand",
+   "name": "Lalkuan",
+   "number": 56,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Mohan Singh Bisht",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-4",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:57",
+   "state": "uttarakhand",
+   "name": "Bhimtal",
+   "number": 57,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ram Singh Kaira",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-4",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:58",
+   "state": "uttarakhand",
+   "name": "Nainital",
+   "number": 58,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sarita Arya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-4",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:59",
+   "state": "uttarakhand",
+   "name": "Haldwani",
+   "number": 59,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sumit Hridayesh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "uttarakhand:5-4",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:60",
+   "state": "uttarakhand",
+   "name": "Kaladhungi",
+   "number": 60,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Banshidhar Bhagat",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-4",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:61",
+   "state": "uttarakhand",
+   "name": "Ramnagar",
+   "number": 61,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Diwan Singh Bisht",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-2",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:62",
+   "state": "uttarakhand",
+   "name": "Jaspur",
+   "number": 62,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Adesh Singh Chauhan",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "uttarakhand:5-4",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:63",
+   "state": "uttarakhand",
+   "name": "Kashipur",
+   "number": 63,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Trilok Singh Cheema",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-4",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:64",
+   "state": "uttarakhand",
+   "name": "Bajpur",
+   "number": 64,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Yashpal Arya",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "uttarakhand:5-4",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:65",
+   "state": "uttarakhand",
+   "name": "Gadarpur",
+   "number": 65,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Arvind Pandey",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-4",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:66",
+   "state": "uttarakhand",
+   "name": "Rudrapur",
+   "number": 66,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shiv Arora",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-4",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:67",
+   "state": "uttarakhand",
+   "name": "Kichha",
+   "number": 67,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tilak Raj Behad",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "uttarakhand:5-4",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:68",
+   "state": "uttarakhand",
+   "name": "Sitarganj",
+   "number": 68,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Saurabh Bahuguna",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "uttarakhand:5-4",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:69",
+   "state": "uttarakhand",
+   "name": "Nanakmatta",
+   "number": 69,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gopal Singh Rana",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "uttarakhand:5-4",
+   "sourceId": "neva-utkh-5"
+  },
+  {
+   "id": "uttarakhand:70",
+   "state": "uttarakhand",
+   "name": "Khatima",
+   "number": 70,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bhuwan Chandra Kapri",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "uttarakhand:5-4",
+   "sourceId": "neva-utkh-5"
+  }
+ ],
+ "lastVerified": "2026-12-23"
+}

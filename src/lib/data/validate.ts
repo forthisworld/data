@@ -110,6 +110,8 @@ export function validateLegislature(l: Legislature, today = new Date()): string[
         seen.add(seat.id);
         checkRef(seat.sourceId, where, ids, errors);
         if (seat.member?.sinceSourceId) checkRef(seat.member.sinceSourceId, where, ids, errors);
+        if (seat.member?.noteSourceId) checkRef(seat.member.noteSourceId, where, ids, errors);
+        if (seat.vacatedBy?.sourceId) checkRef(seat.vacatedBy.sourceId, where, ids, errors);
         if (seat.status === 'sitting' && (!seat.member?.name || !seat.member.party)) errors.push(`${where}: a sitting seat needs the member's name and party`);
         if (seat.status === 'vacant' && seat.member) errors.push(`${where}: a vacant seat has no member`);
     }

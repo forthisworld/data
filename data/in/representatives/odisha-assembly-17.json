@@ -1,0 +1,2226 @@
+{
+ "id": "odisha-assembly-17",
+ "house": "Odisha Legislative Assembly",
+ "state": "odisha",
+ "term": 17,
+ "asOf": "2026-12-23",
+ "sources": [
+  {
+   "id": "neva-odisha-17",
+   "title": "Odisha Legislative Assembly: members",
+   "publisher": "Odisha Legislative Assembly, on the National e-Vidhan Application (neva.gov.in)",
+   "type": "government_portal",
+   "url": "https://odisha.neva.gov.in/ContactDirectory/MenuContactDirec",
+   "retrievedAt": "2026-12-23",
+   "note": "A seat that the list leaves out, or marks vacant, is shown as vacant."
+  }
+ ],
+ "seats": [
+  {
+   "id": "odisha:1",
+   "state": "odisha",
+   "name": "Padampur",
+   "number": 1,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Barsha Singh Bariha",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-1",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:2",
+   "state": "odisha",
+   "name": "Bijepur",
+   "number": 2,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanat Kumar Gartia",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-1",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:3",
+   "state": "odisha",
+   "name": "Bargarh",
+   "number": 3,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ashwini Kumar Sarangi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-1",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:4",
+   "state": "odisha",
+   "name": "Attabira",
+   "number": 4,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nihar Ranjan Mahanand",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-1",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:5",
+   "state": "odisha",
+   "name": "Bhatli",
+   "number": 5,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Irasis Acharya",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-1",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:6",
+   "state": "odisha",
+   "name": "Brajarajnagar",
+   "number": 6,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Suresh Pujari",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-1",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:7",
+   "state": "odisha",
+   "name": "Jharsuguda",
+   "number": 7,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tankadhar Tripathy",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-1",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:8",
+   "state": "odisha",
+   "name": "Talsara",
+   "number": 8,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bhabani Shankar Bhoi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-2",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:9",
+   "state": "odisha",
+   "name": "Sundargarh",
+   "number": 9,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jogesh Kumar Singh",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-2",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:10",
+   "state": "odisha",
+   "name": "Biramitrapur",
+   "number": 10,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rohit Joseph Tirkey",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-2",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:11",
+   "state": "odisha",
+   "name": "Raghunathpali",
+   "number": 11,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Durga Charan Tanti",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-2",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:12",
+   "state": "odisha",
+   "name": "Rourkela",
+   "number": 12,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sarada Prasad Nayak",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-2",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:13",
+   "state": "odisha",
+   "name": "Rajgangpur",
+   "number": 13,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. C S Raazen Ekka",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "odisha:21-2",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:14",
+   "state": "odisha",
+   "name": "Bonai",
+   "number": 14,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Laxman Munda",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "odisha:21-2",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:15",
+   "state": "odisha",
+   "name": "Kuchinda",
+   "number": 15,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rabi Narayan Naik",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-3",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:16",
+   "state": "odisha",
+   "name": "Rengali",
+   "number": 16,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sudarshan Haripal",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-3",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:17",
+   "state": "odisha",
+   "name": "Sambalpur",
+   "number": 17,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jayanarayan Mishra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-3",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:18",
+   "state": "odisha",
+   "name": "Rairakhol",
+   "number": 18,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prasanna Acharya",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-3",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:19",
+   "state": "odisha",
+   "name": "Deogarh",
+   "number": 19,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Romancha Ranjan Biswal",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-3",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:20",
+   "state": "odisha",
+   "name": "Telkoi",
+   "number": 20,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Fakir Mohan Naik",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-4",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:21",
+   "state": "odisha",
+   "name": "Ghasipura",
+   "number": 21,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Badri Narayan Patra",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-4",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:22",
+   "state": "odisha",
+   "name": "Anandapur",
+   "number": 22,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Abhimanyu Sethi",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-4",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:23",
+   "state": "odisha",
+   "name": "Patna",
+   "number": 23,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Akhila Chandra Naik",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-4",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:24",
+   "state": "odisha",
+   "name": "Keonjhar",
+   "number": 24,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mohan Charan Majhi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-4",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:25",
+   "state": "odisha",
+   "name": "Champua",
+   "number": 25,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanatan Mahakud",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-4",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:26",
+   "state": "odisha",
+   "name": "Jashipur",
+   "number": 26,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ganesh Ram Singhkhuntia",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-5",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:27",
+   "state": "odisha",
+   "name": "Saraskana",
+   "number": 27,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bhadav Hansdah",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-5",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:28",
+   "state": "odisha",
+   "name": "Rairangpur",
+   "number": 28,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jalen Naik",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-5",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:29",
+   "state": "odisha",
+   "name": "Bangriposi",
+   "number": 29,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjali Murmu",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-5",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:30",
+   "state": "odisha",
+   "name": "Karanjia",
+   "number": 30,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Padmacharan Haiburu",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-4",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:31",
+   "state": "odisha",
+   "name": "Udala",
+   "number": 31,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bhaskar Madhei",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-5",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:32",
+   "state": "odisha",
+   "name": "Badasahi",
+   "number": 32,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanatana Bijuli",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-6",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:33",
+   "state": "odisha",
+   "name": "Baripada",
+   "number": 33,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prakash Soren",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-5",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:34",
+   "state": "odisha",
+   "name": "Morada",
+   "number": 34,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Krushna Chandra Mahapatra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-5",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:35",
+   "state": "odisha",
+   "name": "Jaleswar",
+   "number": 35,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Aswini Kumar Patra",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-6",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:36",
+   "state": "odisha",
+   "name": "Bhograi",
+   "number": 36,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Goutam Buddha Das",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-6",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:37",
+   "state": "odisha",
+   "name": "Basta",
+   "number": 37,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Subasini Jena",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-6",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:38",
+   "state": "odisha",
+   "name": "Balasore",
+   "number": 38,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manas Kumar Dutta",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-6",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:39",
+   "state": "odisha",
+   "name": "Remuna",
+   "number": 39,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gobinda Chandra Das",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-6",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:40",
+   "state": "odisha",
+   "name": "Nilgiri",
+   "number": 40,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Santosh Khatua",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-6",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:41",
+   "state": "odisha",
+   "name": "Soro",
+   "number": 41,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Madhab Dhada",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-7",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:42",
+   "state": "odisha",
+   "name": "Simulia",
+   "number": 42,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Padmalochan Panda",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-7",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:43",
+   "state": "odisha",
+   "name": "BhandariPokhari",
+   "number": 43,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sanjib Kumar Mallick",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-7",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:44",
+   "state": "odisha",
+   "name": "Bhadrak",
+   "number": 44,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sitansu Sekhar Mohapatra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-7",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:45",
+   "state": "odisha",
+   "name": "Basudevpur",
+   "number": 45,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ashok Kumar Das",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "odisha:21-7",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:46",
+   "state": "odisha",
+   "name": "Dhamnagar",
+   "number": 46,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Suryabanshi Suraj",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-7",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:47",
+   "state": "odisha",
+   "name": "Chandabali",
+   "number": 47,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Byomakesh Ray",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-7",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:48",
+   "state": "odisha",
+   "name": "Binjharpur",
+   "number": 48,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pramila Mallik",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-8",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:49",
+   "state": "odisha",
+   "name": "Bari",
+   "number": 49,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Biswaranjan Mallick",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-8",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:50",
+   "state": "odisha",
+   "name": "Barachana",
+   "number": 50,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Amar Kumar Nayak",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-8",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:51",
+   "state": "odisha",
+   "name": "Dharmasala",
+   "number": 51,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Himanshu Sekhar Sahoo",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "odisha:21-8",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:52",
+   "state": "odisha",
+   "name": "Jajpur",
+   "number": 52,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sujata Sahu",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-8",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:53",
+   "state": "odisha",
+   "name": "Korei",
+   "number": 53,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Akash Das Nayak",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-8",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:54",
+   "state": "odisha",
+   "name": "Sukinda",
+   "number": 54,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pradeep Bal Samanta",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-8",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:55",
+   "state": "odisha",
+   "name": "Dhenkanal",
+   "number": 55,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Krushna Chandra Patra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-9",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:56",
+   "state": "odisha",
+   "name": "Hindol",
+   "number": 56,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Simarani Nayak",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-9",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:57",
+   "state": "odisha",
+   "name": "Kamakhyanagar",
+   "number": 57,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Satrughan Jena",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-9",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:58",
+   "state": "odisha",
+   "name": "Parjanga",
+   "number": 58,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bibhuti Bhusan Pradhan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-9",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:59",
+   "state": "odisha",
+   "name": "Pallahara",
+   "number": 59,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ashok Mohanty",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-9",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:60",
+   "state": "odisha",
+   "name": "Talcher",
+   "number": 60,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Braja Kishore Pradhan",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-9",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:61",
+   "state": "odisha",
+   "name": "Angul",
+   "number": 61,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pratap Chandra Pradhan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-9",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:62",
+   "state": "odisha",
+   "name": "Chhendipada",
+   "number": 62,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Agasti Behera",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-3",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:63",
+   "state": "odisha",
+   "name": "Athamallik",
+   "number": 63,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nalini Kanta Pradhan",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-3",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:64",
+   "state": "odisha",
+   "name": "Birmaharajpur",
+   "number": 64,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Raghunath Jagadala",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-10",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:65",
+   "state": "odisha",
+   "name": "Sonepur",
+   "number": 65,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Niranjan Pujari",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-10",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:66",
+   "state": "odisha",
+   "name": "Loisingha",
+   "number": 66,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Mukesh Mahaling",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-10",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:67",
+   "state": "odisha",
+   "name": "Patnagarh",
+   "number": 67,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kanak Vardhan Singh Deo",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-10",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:68",
+   "state": "odisha",
+   "name": "Bolangir",
+   "number": 68,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kalikesh Narayan Singh Deo",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-10",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:69",
+   "state": "odisha",
+   "name": "Titlagarh",
+   "number": 69,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nabin Kumar Jain",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-10",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:70",
+   "state": "odisha",
+   "name": "Kantabanji",
+   "number": 70,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Laxman Bag",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-10",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:71",
+   "state": "odisha",
+   "name": "Nuapada",
+   "number": 71,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jay Dholakia",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-11",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:72",
+   "state": "odisha",
+   "name": "Khariar",
+   "number": 72,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Adhiraj Mohan Panigrahi",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-11",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:73",
+   "state": "odisha",
+   "name": "Umerkote",
+   "number": 73,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nityananda Gond",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-12",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:74",
+   "state": "odisha",
+   "name": "Jharigam",
+   "number": 74,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Narsing Bhatra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-12",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:75",
+   "state": "odisha",
+   "name": "Nabarangpur",
+   "number": 75,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gouri Shankar Majhi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-12",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:76",
+   "state": "odisha",
+   "name": "Dabugam",
+   "number": 76,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manohar Randhari",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-12",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:77",
+   "state": "odisha",
+   "name": "Lanjigarh",
+   "number": 77,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pradip Kumar Dishari",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-11",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:78",
+   "state": "odisha",
+   "name": "Junagarh",
+   "number": 78,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dibya Sankar Mishra",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-11",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:79",
+   "state": "odisha",
+   "name": "Dharmgarh",
+   "number": 79,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sudhir Ranjan Pattjoshi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-11",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:80",
+   "state": "odisha",
+   "name": "Bhawanipatna",
+   "number": 80,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sagar Charan Das",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "odisha:21-11",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:81",
+   "state": "odisha",
+   "name": "Narla",
+   "number": 81,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manorama Mohanty",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-11",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:82",
+   "state": "odisha",
+   "name": "Baliguda",
+   "number": 82,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chakramani Kanhar",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-13",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:83",
+   "state": "odisha",
+   "name": "G.Udayagiri",
+   "number": 83,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prafulla Chandra Pradhan",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "odisha:21-13",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:84",
+   "state": "odisha",
+   "name": "Phulbani",
+   "number": 84,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Uma Charan Mallick",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-13",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:85",
+   "state": "odisha",
+   "name": "Kantamal",
+   "number": 85,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kanhai Charan Danga",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-13",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:86",
+   "state": "odisha",
+   "name": "Boudh",
+   "number": 86,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Saroj Kumar Pradhan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-13",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:87",
+   "state": "odisha",
+   "name": "Baramba",
+   "number": 87,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bijaya Kumar Dalabehera",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "odisha:21-14",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:88",
+   "state": "odisha",
+   "name": "Banki",
+   "number": 88,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Devi Ranjan Tripathy",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-14",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:89",
+   "state": "odisha",
+   "name": "Athagarh",
+   "number": 89,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ranendra Pratap Swain",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-14",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:90",
+   "state": "odisha",
+   "name": "Barabati-Cuttack",
+   "number": 90,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sofia Firdous",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "odisha:21-14",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:91",
+   "state": "odisha",
+   "name": "Choudwar-Cuttack",
+   "number": 91,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Souvic Biswal",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-14",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:92",
+   "state": "odisha",
+   "name": "Niali",
+   "number": 92,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chhabi Malik",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-16",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:93",
+   "state": "odisha",
+   "name": "Cuttack Sadar",
+   "number": 93,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prakash Chandra Sethi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-14",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:94",
+   "state": "odisha",
+   "name": "Salipur",
+   "number": 94,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prasanta Behera",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-15",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:95",
+   "state": "odisha",
+   "name": "Mahanga",
+   "number": 95,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sarada Prasad Padhan",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "odisha:21-15",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:96",
+   "state": "odisha",
+   "name": "Patkura",
+   "number": 96,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Arvind Mohapatra",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-15",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:97",
+   "state": "odisha",
+   "name": "Kendrapara",
+   "number": 97,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ganeswar Behera",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-15",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:98",
+   "state": "odisha",
+   "name": "Aul",
+   "number": 98,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pratap Keshari Deb",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-15",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:99",
+   "state": "odisha",
+   "name": "Rajanagar",
+   "number": 99,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dhruba Charan Sahoo",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-15",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:100",
+   "state": "odisha",
+   "name": "Mahakalapada",
+   "number": 100,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Durga Prasan Nayak",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-15",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:101",
+   "state": "odisha",
+   "name": "Paradeep",
+   "number": 101,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sampad Chandra Swain",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-16",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:102",
+   "state": "odisha",
+   "name": "Tirtol",
+   "number": 102,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Ramakanta Bhoi",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-16",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:103",
+   "state": "odisha",
+   "name": "Balikuda-Erasama",
+   "number": 103,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sarada Prasanna Jena",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-16",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:104",
+   "state": "odisha",
+   "name": "Jagatsinghpur",
+   "number": 104,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Amarendra Das",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-16",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:105",
+   "state": "odisha",
+   "name": "Kakatpur",
+   "number": 105,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tusharkanti Behera",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-16",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:106",
+   "state": "odisha",
+   "name": "Nimapara",
+   "number": 106,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pravati Parida",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-16",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:107",
+   "state": "odisha",
+   "name": "Puri",
+   "number": 107,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sunil Kumar Mohanty",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-17",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:108",
+   "state": "odisha",
+   "name": "Brahmagiri",
+   "number": 108,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Upasna Mohapatra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-17",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:109",
+   "state": "odisha",
+   "name": "Satyabadi",
+   "number": 109,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Om Prakash Mishra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-17",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:110",
+   "state": "odisha",
+   "name": "Pipili",
+   "number": 110,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ashrit Pattanayak",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-17",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:111",
+   "state": "odisha",
+   "name": "Jayadev",
+   "number": 111,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Naba Kishor Mallick",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-18",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:112",
+   "state": "odisha",
+   "name": "Bhubaneswar Central (Madhya)",
+   "number": 112,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ananta Narayan Jena",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-18",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:113",
+   "state": "odisha",
+   "name": "Bhubaneswar North (Uttar)",
+   "number": 113,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Susant Kumar Rout",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-18",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:114",
+   "state": "odisha",
+   "name": "Ekamra-Bhubaneswar",
+   "number": 114,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Babu Singh",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-18",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:115",
+   "state": "odisha",
+   "name": "Jatani",
+   "number": 115,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bibhuti Bhusana Balabantaray",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-18",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:116",
+   "state": "odisha",
+   "name": "Begunia",
+   "number": 116,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pradip Kumar Sahu",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-18",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:117",
+   "state": "odisha",
+   "name": "Khurda",
+   "number": 117,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prasanta Kumar Jagadev",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-18",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:118",
+   "state": "odisha",
+   "name": "Chilika",
+   "number": 118,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Prithiviraj Harichandan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-17",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:119",
+   "state": "odisha",
+   "name": "Ranpur",
+   "number": 119,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Surama Padhy",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-17",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:120",
+   "state": "odisha",
+   "name": "Khandapada",
+   "number": 120,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dusmanta Kumar Swain",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-14",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:121",
+   "state": "odisha",
+   "name": "Daspalla",
+   "number": 121,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramesh Chandra Behera",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-13",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:122",
+   "state": "odisha",
+   "name": "Nayagarh",
+   "number": 122,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Arun Kumar Sahoo",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-17",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:123",
+   "state": "odisha",
+   "name": "Bhanjanagar",
+   "number": 123,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pradyumna Kumar Nayak",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-13",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:124",
+   "state": "odisha",
+   "name": "Polasara",
+   "number": 124,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Gokulananda Mallik",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-19",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:125",
+   "state": "odisha",
+   "name": "Kabisurya Nagar",
+   "number": 125,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pratap Chandra Nayak",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-19",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:126",
+   "state": "odisha",
+   "name": "Khalikote",
+   "number": 126,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Purna Chandra Sethy",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-19",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:127",
+   "state": "odisha",
+   "name": "Chhatrapur",
+   "number": 127,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Krushna Chandra Nayak",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-20",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:128",
+   "state": "odisha",
+   "name": "Aska",
+   "number": 128,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Saroj Kumar Padhi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-19",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:129",
+   "state": "odisha",
+   "name": "Surada",
+   "number": 129,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nilamani Bisoyi",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-19",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:130",
+   "state": "odisha",
+   "name": "Sanakhemundi",
+   "number": 130,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramesh Chandra Jena",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "odisha:21-19",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:131",
+   "state": "odisha",
+   "name": "Hinjili",
+   "number": 131,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Naveen Patnaik",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-19",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:132",
+   "state": "odisha",
+   "name": "Gopalpur",
+   "number": 132,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bibhuti Bhusan Jena",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-20",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:133",
+   "state": "odisha",
+   "name": "Berhampur",
+   "number": 133,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kundala Anil Kumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-20",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:134",
+   "state": "odisha",
+   "name": "Digapahandi",
+   "number": 134,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sidhant Mohapatra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-20",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:135",
+   "state": "odisha",
+   "name": "Chikiti",
+   "number": 135,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manoranjan Dyan Samantara",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-20",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:136",
+   "state": "odisha",
+   "name": "Mohana",
+   "number": 136,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dasarathi Gomango",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "odisha:21-20",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:137",
+   "state": "odisha",
+   "name": "Paralakhemundi",
+   "number": 137,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rupesh Kumar Panigrahi",
+    "party": "Biju Janata Dal",
+    "partyShort": "BJD"
+   },
+   "lokSabhaSeat": "odisha:21-20",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:138",
+   "state": "odisha",
+   "name": "Gunupur",
+   "number": 138,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Satyajeet Gomango",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "odisha:21-21",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:139",
+   "state": "odisha",
+   "name": "Bissam-Cuttack",
+   "number": 139,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nilamadhab Hikaka",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "odisha:21-21",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:140",
+   "state": "odisha",
+   "name": "Rayagada",
+   "number": 140,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kadraka Appalaswamy",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "odisha:21-21",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:141",
+   "state": "odisha",
+   "name": "Lakshmipur",
+   "number": 141,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pabitra Saunta",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "odisha:21-21",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:142",
+   "state": "odisha",
+   "name": "Kotpad",
+   "number": 142,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rupu Bhatra",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-12",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:143",
+   "state": "odisha",
+   "name": "Jeypore",
+   "number": 143,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tara Prasad Bahinipati",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "odisha:21-21",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:144",
+   "state": "odisha",
+   "name": "Koraput",
+   "number": 144,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Raghuram Machha",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-21",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:145",
+   "state": "odisha",
+   "name": "Pottangi",
+   "number": 145,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rama Chandra Kadam",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "odisha:21-21",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:146",
+   "state": "odisha",
+   "name": "Malkangiri",
+   "number": 146,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Narasinga Madkami",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "odisha:21-12",
+   "sourceId": "neva-odisha-17"
+  },
+  {
+   "id": "odisha:147",
+   "state": "odisha",
+   "name": "Chitrakonda",
+   "number": 147,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mangu Khilla",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "odisha:21-12",
+   "sourceId": "neva-odisha-17"
+  }
+ ],
+ "lastVerified": "2026-12-23"
+}
