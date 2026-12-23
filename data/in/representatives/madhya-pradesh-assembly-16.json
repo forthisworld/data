@@ -3075,7 +3075,7 @@
   {
    "id": "madhya-pradesh:204",
    "state": "madhya-pradesh",
-   "name": "Indore",
+   "name": "Indore-1",
    "number": 204,
    "drawn": false,
    "status": "sitting",
@@ -3094,7 +3094,7 @@
   {
    "id": "madhya-pradesh:205",
    "state": "madhya-pradesh",
-   "name": "Indore",
+   "name": "Indore-2",
    "number": 205,
    "drawn": false,
    "status": "sitting",
@@ -3113,7 +3113,7 @@
   {
    "id": "madhya-pradesh:206",
    "state": "madhya-pradesh",
-   "name": "Indore",
+   "name": "Indore-3",
    "number": 206,
    "drawn": false,
    "status": "sitting",
@@ -3132,7 +3132,7 @@
   {
    "id": "madhya-pradesh:207",
    "state": "madhya-pradesh",
-   "name": "Indore",
+   "name": "Indore-4",
    "number": 207,
    "drawn": false,
    "status": "sitting",
@@ -3151,7 +3151,7 @@
   {
    "id": "madhya-pradesh:208",
    "state": "madhya-pradesh",
-   "name": "Indore",
+   "name": "Indore-5",
    "number": 208,
    "drawn": false,
    "status": "sitting",
