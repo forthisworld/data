@@ -1,0 +1,140 @@
+{
+ "id": "surat",
+ "slug": "surat",
+ "name": "Surat",
+ "state": "gujarat",
+ "asOf": "2026-12-23",
+ "body": "Surat Municipal Corporation (SMC)",
+ "bodyShort": "City corporation",
+ "council": {
+  "status": "elected",
+  "label": "Elected council since April 2026",
+  "runBy": "Mayor: Maya Mavani (BJP)",
+  "lastElection": "2026-04-26"
+ },
+ "does": {
+  "text": "City matters, such as roads, solid waste, building rules and parks.",
+  "sourceIds": [
+   "twelfth-schedule"
+  ]
+ },
+ "facts": [
+  {
+   "label": "Mayor",
+   "text": "Maya Mavani (BJP) became mayor on 28 May 2026. The deputy mayor is Sudhakar Chaudhary, and Rajan Patel heads the standing committee.",
+   "sourceIds": [
+    "deshgujarat-2026-05-28",
+    "loktej-2026-05-28"
+   ]
+  },
+  {
+   "label": "Last election",
+   "text": "Held on 26 April 2026, for 120 seats. The BJP won 115, the AAP 4 and the Congress 1.",
+   "sourceIds": [
+    "newsonair-2026-04-28",
+    "deshgujarat-2026-04-28"
+   ]
+  },
+  {
+   "label": "What a corporation does",
+   "text": "The Constitution lists 18 subjects that a state may hand to its cities. Among them are building rules, roads and bridges, water supply, solid waste, parks, burial grounds, street lighting, and the registration of births and deaths. The state decides which of them a city gets.",
+   "sourceIds": [
+    "twelfth-schedule"
+   ]
+  }
+ ],
+ "services": [
+  {
+   "service": "Metro",
+   "body": "GMRC",
+   "bodyName": "Gujarat Metro Rail Corporation",
+   "sourceId": "gmrc-site"
+  }
+ ],
+ "seats": {
+  "ids": [
+   "gujarat:159",
+   "gujarat:160",
+   "gujarat:161",
+   "gujarat:162",
+   "gujarat:163",
+   "gujarat:165",
+   "gujarat:166",
+   "gujarat:167",
+   "gujarat:155",
+   "gujarat:158",
+   "gujarat:164",
+   "gujarat:168"
+  ],
+  "note": "Assembly seats with at least a twentieth of their land inside the city, by its mapped boundary.",
+  "sourceId": "sbm-towns"
+ },
+ "openQuestions": [
+  "The ward that covers each address, and who its councillor is: the ward map and the list of councillors are not here yet.",
+  "What the corporation raises and spends each year.",
+  "Which of the 18 subjects in the Constitution's list the state has handed to this city.",
+  "Who supplies electricity in each part of the city: we could not open a source for it yet."
+ ],
+ "sources": [
+  {
+   "id": "deshgujarat-2026-05-28",
+   "title": "Surat Gets New Mayor",
+   "publisher": "DeshGujarat",
+   "type": "news",
+   "url": "https://deshgujarat.com/2026/05/28/surat-gets-new-mayor/",
+   "date": "2026-05-28",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "loktej-2026-05-28",
+   "title": "Surat: The Municipal Corporation gets new 'captains': Maya Mawani becomes the new Mayor of the city",
+   "publisher": "Loktej",
+   "type": "news",
+   "url": "https://english.loktej.com/article/27133/surat--the-municipal-corporation-gets-new--captains---maya-mawani-becomes-the-new-mayor-of-the-city--rajan-patel-again-takes-charge-of-the-standing-committee",
+   "date": "2026-05-28",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "newsonair-2026-04-28",
+   "title": "BJP wins 15 municipal corporations in Gujarat",
+   "publisher": "Akashvani News",
+   "type": "news",
+   "url": "https://newsonair.gov.in/bjp-wins-15-municipal-corporations-in-gujarat-makes-clean-sweep-in-morbi-and-porbandar/",
+   "date": "2026-04-28",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "deshgujarat-2026-04-28",
+   "title": "BJP sweeps Surat Municipal Corporation election",
+   "publisher": "DeshGujarat",
+   "type": "news",
+   "url": "https://deshgujarat.com/2026/04/28/bjp-sweeps-surat-municipal-corporation-election/",
+   "date": "2026-04-28",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "gmrc-site",
+   "title": "Surat Metro rolls out 1st Diamond Corridor trial",
+   "publisher": "GMRC, a joint venture of the Governments of India and Gujarat",
+   "type": "government_portal",
+   "url": "https://www.gujaratmetrorail.com/surat/",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "twelfth-schedule",
+   "title": "Constitution of India, Twelfth Schedule (Article 243W)",
+   "publisher": "Centre for Law and Policy Research, constitutionofindia.net",
+   "type": "legislative_record",
+   "url": "https://www.constitutionofindia.net/schedules/twelfth-schedule/",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "sbm-towns",
+   "title": "Swachh Bharat Mission: boundaries of urban local bodies",
+   "publisher": "Ministry of Housing and Urban Affairs, collected by ramSeraph",
+   "type": "statistics",
+   "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+   "retrievedAt": "2026-12-23"
+  }
+ ]
+}

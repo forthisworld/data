@@ -29,6 +29,12 @@ const electionCaveats = (e: HouseElections, state: string) => [electionScope(e, 
 
 const stateName = (country: string, slug: string) => places[country]?.states[slug] ?? slug;
 
+/** The cities whose government is on record: "Ahmedabad, Bengaluru and Chennai". */
+export function citiesOnRecord(country: string): string {
+    const names = (getCountryData(country)?.localBodies ?? []).map(b => b.name).sort();
+    return names.length > 1 ? `${names.slice(0, -1).join(', ')} and ${names.at(-1)}` : names.join('');
+}
+
 /** Which assemblies are on record, in words: "25 of the 31 state assemblies (not yet: Goa and Kerala)". */
 export function assembliesOnRecord(country: string): string {
     const have = new Set((getCountryData(country)?.legislatures ?? []).flatMap(l => (l.state ? [l.state] : [])));

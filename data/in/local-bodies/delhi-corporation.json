@@ -1,0 +1,270 @@
+{
+ "id": "delhi-corporation",
+ "slug": "delhi-corporation",
+ "name": "Delhi",
+ "state": "delhi",
+ "asOf": "2026-12-23",
+ "body": "Municipal Corporation of Delhi (MCD)",
+ "bodyShort": "City corporation",
+ "council": {
+  "status": "elected",
+  "label": "Elected council since December 2022",
+  "runBy": "Mayor: Pravesh Wahi (BJP)",
+  "lastElection": "2022-12-04"
+ },
+ "does": {
+  "text": "City matters, such as roads, solid waste, building rules and parks.",
+  "sourceIds": [
+   "twelfth-schedule"
+  ]
+ },
+ "facts": [
+  {
+   "label": "Mayor",
+   "text": "Pravesh Wahi (BJP) was elected mayor on 29 April 2026. The deputy mayor, Monika Pant (BJP), was elected unopposed the same day.",
+   "sourceIds": [
+    "ani-2026-04-29",
+    "wion-2026-04-29",
+    "fpj-2026-04-29"
+   ]
+  },
+  {
+   "label": "Last election",
+   "text": "Held on 4 December 2022, for 250 wards. The AAP won 134, the BJP 104, the Congress 9 and independents 3.",
+   "sourceIds": [
+    "fpj-2022-12-07",
+    "bt-2022-12-07"
+   ]
+  },
+  {
+   "label": "Not all of Delhi",
+   "text": "The New Delhi Municipal Council and the Delhi Cantonment are separate from the corporation, so the seats of New Delhi and Delhi Cantt are only partly in it.",
+   "sourceIds": [
+    "sbm-towns"
+   ]
+  },
+  {
+   "label": "What a corporation does",
+   "text": "The Constitution lists 18 subjects that a state may hand to its cities. Among them are building rules, roads and bridges, water supply, solid waste, parks, burial grounds, street lighting, and the registration of births and deaths. The state decides which of them a city gets.",
+   "sourceIds": [
+    "twelfth-schedule"
+   ]
+  }
+ ],
+ "services": [
+  {
+   "service": "Water and sewerage",
+   "body": "DJB",
+   "bodyName": "Delhi Jal Board",
+   "sourceId": "djb-site"
+  },
+  {
+   "service": "City buses",
+   "body": "DTC",
+   "bodyName": "Delhi Transport Corporation",
+   "sourceId": "dtc-site"
+  },
+  {
+   "service": "Metro",
+   "body": "DMRC",
+   "bodyName": "Delhi Metro Rail Corporation",
+   "sourceId": "dmrc-site"
+  },
+  {
+   "service": "Electricity, part of the city",
+   "body": "BSES",
+   "bodyName": "BSES Rajdhani Power and BSES Yamuna Power",
+   "sourceId": "bses-site"
+  },
+  {
+   "service": "Electricity, other parts",
+   "body": "Tata Power-DDL",
+   "bodyName": "Tata Power Delhi Distribution",
+   "sourceId": "tpddl-site"
+  }
+ ],
+ "seats": {
+  "ids": [
+   "delhi:4",
+   "delhi:5",
+   "delhi:6",
+   "delhi:7",
+   "delhi:8",
+   "delhi:9",
+   "delhi:10",
+   "delhi:11",
+   "delhi:12",
+   "delhi:13",
+   "delhi:14",
+   "delhi:15",
+   "delhi:16",
+   "delhi:17",
+   "delhi:18",
+   "delhi:19",
+   "delhi:20",
+   "delhi:22",
+   "delhi:24",
+   "delhi:25",
+   "delhi:26",
+   "delhi:27",
+   "delhi:29",
+   "delhi:30",
+   "delhi:31",
+   "delhi:32",
+   "delhi:48",
+   "delhi:50",
+   "delhi:51",
+   "delhi:57",
+   "delhi:58",
+   "delhi:60",
+   "delhi:61",
+   "delhi:63",
+   "delhi:64",
+   "delhi:65",
+   "delhi:66",
+   "delhi:67",
+   "delhi:1",
+   "delhi:2",
+   "delhi:3",
+   "delhi:21",
+   "delhi:23",
+   "delhi:28",
+   "delhi:33",
+   "delhi:34",
+   "delhi:35",
+   "delhi:36",
+   "delhi:37",
+   "delhi:38",
+   "delhi:39",
+   "delhi:40",
+   "delhi:41",
+   "delhi:42",
+   "delhi:43",
+   "delhi:44",
+   "delhi:45",
+   "delhi:46",
+   "delhi:47",
+   "delhi:49",
+   "delhi:52",
+   "delhi:53",
+   "delhi:54",
+   "delhi:55",
+   "delhi:56",
+   "delhi:59",
+   "delhi:62",
+   "delhi:68",
+   "delhi:69",
+   "delhi:70"
+  ],
+  "note": "Assembly seats with at least a twentieth of their land inside the city, by its mapped boundary.",
+  "sourceId": "sbm-towns"
+ },
+ "openQuestions": [
+  "The ward that covers each address, and who its councillor is: the ward map and the list of councillors are not here yet.",
+  "What the corporation raises and spends each year.",
+  "Which of the 18 subjects in the Constitution's list the state has handed to this city."
+ ],
+ "sources": [
+  {
+   "id": "ani-2026-04-29",
+   "title": "BJP corporator Pravesh Wahi elected Delhi Mayor, Monika Pant Deputy Mayor",
+   "publisher": "ANI",
+   "type": "news",
+   "url": "https://aninews.in/news/national/politics/bjp-corporator-pravesh-wahi-elected-delhi-mayor-monika-pant-deputy-mayor20260429180435/",
+   "date": "2026-04-29",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "wion-2026-04-29",
+   "title": "BJP sweeps MCD: Pravesh Wahi becomes Delhi mayor, deputy mayor elected unopposed",
+   "publisher": "WION",
+   "type": "news",
+   "url": "https://www.wionews.com/india-news/bjp-sweeps-mcd-pravesh-wahi-becomes-delhi-mayor-deputy-mayor-elected-unopposed-1777470714866",
+   "date": "2026-04-29",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "fpj-2026-04-29",
+   "title": "MCD Elections: Pravesh Wahi takes charge as new Delhi mayor, while Monika Pant is elected unopposed as deputy mayor",
+   "publisher": "The Free Press Journal",
+   "type": "news",
+   "url": "https://www.freepressjournal.in/india/mcd-elections-pravesh-wahi-takes-charge-as-new-delhi-mayor-while-monika-pant-is-elected-unopposed-as-deputy-mayor",
+   "date": "2026-04-29",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "fpj-2022-12-07",
+   "title": "Delhi MCD Election Results 2022: AAP wins the civic polls with 134 wins, BJP left with 104 wins",
+   "publisher": "The Free Press Journal",
+   "type": "news",
+   "url": "https://www.freepressjournal.in/india/delhi-mcd-polls-2022-results-counting-of-votes-for-250-wards-to-begin-at-8-am",
+   "date": "2022-12-07",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "bt-2022-12-07",
+   "title": "AAP vs BJP in Delhi: Important highlights from 2022 MCD poll results",
+   "publisher": "Business Today",
+   "type": "news",
+   "url": "https://www.businesstoday.in/latest/trends/story/aap-vs-bjp-in-delhi-important-highlights-from-2022-mcd-poll-results-355594-2022-12-07",
+   "date": "2022-12-07",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "djb-site",
+   "title": "Delhi Jal Board",
+   "publisher": "Delhi Jal Board, Government of Delhi",
+   "type": "government_portal",
+   "url": "https://delhijalboard.delhi.gov.in/",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "dtc-site",
+   "title": "Delhi Transport Corporation",
+   "publisher": "DTC, Government of Delhi",
+   "type": "government_portal",
+   "url": "https://dtc.delhi.gov.in/",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "dmrc-site",
+   "title": "Delhi Metro Rail Corporation",
+   "publisher": "DMRC",
+   "type": "government_portal",
+   "url": "https://delhimetrorail.com/",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "bses-site",
+   "title": "BSES: BSES Rajdhani Power Ltd and BSES Yamuna Power Ltd",
+   "publisher": "BSES",
+   "type": "government_portal",
+   "url": "https://www.bsesdelhi.com/",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "tpddl-site",
+   "title": "Tata Power-DDL",
+   "publisher": "Tata Power Delhi Distribution",
+   "type": "government_portal",
+   "url": "https://www.tatapower-ddl.com/",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "twelfth-schedule",
+   "title": "Constitution of India, Twelfth Schedule (Article 243W)",
+   "publisher": "Centre for Law and Policy Research, constitutionofindia.net",
+   "type": "legislative_record",
+   "url": "https://www.constitutionofindia.net/schedules/twelfth-schedule/",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "sbm-towns",
+   "title": "Swachh Bharat Mission: boundaries of urban local bodies",
+   "publisher": "Ministry of Housing and Urban Affairs, collected by ramSeraph",
+   "type": "statistics",
+   "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+   "retrievedAt": "2026-12-23"
+  }
+ ]
+}
