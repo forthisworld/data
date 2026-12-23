@@ -132,6 +132,17 @@ export function undrawnSeats(state) {
     }));
 }
 
+/**
+ * Cities the map draws whole although their parts vote in more than one Lok Sabha seat. The map has to put such a city
+ * in one of them, so a spot in it says nothing of its MP: { area, seats: [Lok Sabha keys] }.
+ */
+export function sharedCities() {
+    return Object.keys(ASSEMBLY_STATES).flatMap(state => {
+        const areas = Map.groupBy(undrawnSeats(state), s => s.area);
+        return [...areas].map(([area, list]) => ({ area, seats: [...new Set(list.map(s => s.pcKey))].sort() }));
+    }).filter(c => c.seats.length > 1);
+}
+
 const inRing = ([px, py], ring) => {
     let inside = false;
     for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {

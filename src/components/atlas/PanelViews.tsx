@@ -792,12 +792,14 @@ const vacancy = (v?: Seat['vacatedBy']) => {
     return `: ${v.name} ${how}${v.date ? ` on ${fmtDate(v.date)}` : ''}`;
 };
 
-export function SeatView({ seat, house, stateName, districts, parent, parentHouse, inside, insideHouse, insideNote, cities, mplads, activity, election, noElection, country, onPlace, onSeat }: {
+export function SeatView({ seat, house, stateName, districts, cityWith, parent, parentHouse, inside, insideHouse, insideNote, cities, mplads, activity, election, noElection, country, onPlace, onSeat }: {
     seat: Seat;
     house: HouseInfo;
     stateName: string;
     /** The 2011 districts the seat covers, by name. */
     districts: { code: string; name: string }[];
+    /** The other Lok Sabha seats, by name, that share the city this seat's line is wrong in (`seat.sharedCity`). */
+    cityWith?: string[];
     /** For an assembly seat: the Lok Sabha seat it lies in. */
     parent?: Seat;
     parentHouse?: HouseInfo;
@@ -887,6 +889,11 @@ export function SeatView({ seat, house, stateName, districts, parent, parentHous
                     </div>
                 </Section>
             )}
+            {seat.sharedCity && cityWith && (
+                <Section title="Boundary">
+                    <p className="text-[13px] text-ftw-muted">The line is not right inside {seat.sharedCity.area}. The map we use draws the city whole, in one Lok Sabha seat, but parts of it vote in {seat.name} and other parts in {cityWith.join(' and ')}.</p>
+                </Section>
+            )}
             {!seat.drawn && (
                 <Section title="Boundary">
                     <p className="text-[13px] text-ftw-muted">Not drawn: {seat.noArea ? <>this seat has no area. By law, {seat.noArea.text}<Cite ids={[seat.noArea.sourceId]} sources={sources} />.</>
@@ -939,11 +946,13 @@ function FundLine({ info }: { info: MpladsInfo }) {
     return <><b className="font-semibold text-ftw-text">{pct(m.recommended.amount, m.allocated)}%</b> of this seat&apos;s local fund proposed as works so far. All seats together: {info.nationalProposedShare}%.</>;
 }
 
-export function SpotView({ stateName, districtName, mp, mpHouse, fund, mla, mlaHouse, mlaElection, loading, mlaNote, noAssembly, mlaUndrawn, citySeats, cities, country, onSeat, onDistrict, onState }: {
+export function SpotView({ stateName, districtName, mp, mpOneOf, mpHouse, fund, mla, mlaHouse, mlaElection, loading, mlaNote, noAssembly, mlaUndrawn, citySeats, cities, country, onSeat, onDistrict, onState }: {
     stateName: string;
     districtName?: string;
     /** The Lok Sabha seat the spot lies in, if its boundary is drawn. */
     mp?: Seat;
+    /** Set instead of `mp` in a city the map draws whole although its parts vote in all of these Lok Sabha seats. */
+    mpOneOf?: { area: string; seats: Seat[] };
     mpHouse?: HouseInfo;
     fund?: MpladsInfo;
     /** The assembly seat the spot lies in, if we have this state's assembly. */
@@ -966,11 +975,11 @@ export function SpotView({ stateName, districtName, mp, mpHouse, fund, mla, mlaH
     onDistrict?: () => void;
     onState: () => void;
 }) {
-    const sources = [...(mp && mpHouse ? [mpHouse.source] : []), ...(fund ? [fund.source] : []), ...(mla && mlaHouse ? [mlaHouse.source] : []), ...(mlaElection?.sources ?? []), ...cities.flatMap(c => c.sources)];
+    const sources = [...((mp || mpOneOf) && mpHouse ? [mpHouse.source] : []), ...(fund ? [fund.source] : []), ...(mla && mlaHouse ? [mlaHouse.source] : []), ...(mlaElection?.sources ?? []), ...cities.flatMap(c => c.sources)];
     const blank = <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-ftw-raised"><CircleHelp className="h-4 w-4 text-ftw-faint" /></span>;
     return (
         <article>
-            <Header eyebrow="This spot" title={mla?.name ?? mp?.name ?? districtName ?? stateName}
+            <Header eyebrow="This spot" title={mla?.name ?? mp?.name ?? mpOneOf?.area ?? districtName ?? stateName}
                 sub={[districtName && `${districtName} district`, stateName].filter(Boolean).join(' · ')} />
             <div className="space-y-2 px-5 pb-5">
                 {mp ? (
@@ -978,6 +987,13 @@ export function SpotView({ stateName, districtName, mp, mpHouse, fund, mla, mlaH
                         chip={<PartyChip short={partyOf(mp)} title={mp.member?.party} />} onClick={() => onSeat(mp.id)}>
                         {fund ? <FundLine info={fund} /> : <>For {mp.name}. Nothing measurable on record yet.</>}
                     </SpotCard>
+                ) : mpOneOf ? (
+                    <>
+                        <SpotCard tier="MP · Lok Sabha" avatar={blank} name={`One of these ${mpOneOf.seats.length} MPs`}>
+                            Parts of {mpOneOf.area} vote in different Lok Sabha seats, and the map we use does not show where the lines run.
+                        </SpotCard>
+                        <ul className="space-y-0.5 pl-3">{mpOneOf.seats.map(s => <SeatRow key={s.id} seat={s} onSeat={onSeat} role="MP" />)}</ul>
+                    </>
                 ) : (
                     <SpotCard tier="MP · Lok Sabha" avatar={blank} name={loading ? 'Finding the seat…' : 'No seat here on the map'}>
                         {loading ? 'Loading Lok Sabha seats.' : 'No Lok Sabha seat on our map covers this spot.'}

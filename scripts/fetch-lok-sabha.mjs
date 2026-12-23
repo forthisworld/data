@@ -15,6 +15,7 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { partyName, partyShort } from './lib/party-names.mjs';
 import { renamedSlug } from './lib/state-names.mjs';
+import { sharedCities } from './lib/assembly-seats.mjs';
 
 const ROOT = resolve(import.meta.dirname, '..');
 const TERM = 18;
@@ -63,6 +64,7 @@ for (const m of members) {
     seats.set(id, seat);
 }
 
+const cities = sharedCities();
 const out = [];
 const unplaced = [];
 for (const { state, name, rows } of seats.values()) {
@@ -73,12 +75,14 @@ for (const { state, name, rows } of seats.values()) {
         geo.find(p => norm(p.name) === norm(ALIAS[name] ?? name) && (state === 'ladakh' || state.startsWith('dadra')))?.key;
     if (!key) unplaced.push(`${name} (${state})`);
     const s = sitting[0];
+    const city = cities.find(c => c.seats.includes(key));
     const gone = rows.find(r => r.status !== 'Sitting');
     out.push({
         id: key ?? `${state}:${norm(name)}`,
         state,
         name,
         drawn: !!key,
+        ...(city ? { sharedCity: city } : {}),
         status: s ? 'sitting' : 'vacant',
         ...(s ? {
             member: {

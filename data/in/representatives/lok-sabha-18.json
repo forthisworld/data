@@ -1805,6 +1805,14 @@
    "state": "gujarat",
    "name": "Ahmedabad East",
    "drawn": true,
+   "sharedCity": {
+    "area": "Ahmedabad city",
+    "seats": [
+     "gujarat:24-6",
+     "gujarat:24-7",
+     "gujarat:24-8"
+    ]
+   },
    "status": "sitting",
    "member": {
     "name": "Hasmukhbhai Somabhai Patel",
@@ -1822,6 +1830,14 @@
    "state": "gujarat",
    "name": "Ahmedabad West",
    "drawn": true,
+   "sharedCity": {
+    "area": "Ahmedabad city",
+    "seats": [
+     "gujarat:24-6",
+     "gujarat:24-7",
+     "gujarat:24-8"
+    ]
+   },
    "status": "sitting",
    "member": {
     "name": "Dineshbhai Makwana",
@@ -1977,6 +1993,14 @@
    "state": "gujarat",
    "name": "Gandhinagar",
    "drawn": true,
+   "sharedCity": {
+    "area": "Ahmedabad city",
+    "seats": [
+     "gujarat:24-6",
+     "gujarat:24-7",
+     "gujarat:24-8"
+    ]
+   },
    "status": "sitting",
    "member": {
     "name": "Amit Shah",
@@ -2082,6 +2106,13 @@
    "state": "gujarat",
    "name": "Navsari",
    "drawn": true,
+   "sharedCity": {
+    "area": "Surat city",
+    "seats": [
+     "gujarat:24-24",
+     "gujarat:24-25"
+    ]
+   },
    "status": "sitting",
    "member": {
     "name": "Chandrakant Raghunath Patil",
@@ -2182,6 +2213,13 @@
    "state": "gujarat",
    "name": "Surat",
    "drawn": true,
+   "sharedCity": {
+    "area": "Surat city",
+    "seats": [
+     "gujarat:24-24",
+     "gujarat:24-25"
+    ]
+   },
    "status": "sitting",
    "member": {
     "name": "Mukeshkumar Chandrakaant Dalal",
