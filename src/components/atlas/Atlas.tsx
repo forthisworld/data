@@ -721,6 +721,9 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
         if (state && assemblies[state]) ensureAssembly(state).catch(() => {});
     }, [view, ready, ensurePc, ensureAssembly, assemblies]);
 
+    // The Lok Sabha and assembly shapes arrive in any order: until the first are here, a spot's MP is still being found.
+    const pcReady = useMemo(() => !!seatGeo && [...seatGeo.keys()].some(k => !isAssemblySeat(k)), [seatGeo]);
+
     // ---------- this spot ----------
     // Every level of government for the tapped point. The MP comes from the assembly seat's own Lok Sabha
     // seat where we have one, so the two always agree; otherwise from the Lok Sabha seat shapes.
@@ -890,7 +893,7 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
                 key: `spot:${spot.at.join(',')}`,
                 body: <SpotView stateName={spot.stateName ?? placeName(spot.stateSlug)} districtName={spot.districtName}
                     mp={spot.pc} mpOneOf={spot.oneOf} mpHouse={lokSabha ?? undefined} fund={spot.pc ? fundOf(spot.pc) : undefined}
-                    mla={spot.ac} mlaHouse={house} mlaElection={spot.ac ? electionOf(spot.ac).info : undefined} loading={!seatGeo} mlaNote={assemblyNote(spot.stateSlug)} noAssembly={hasNoAssembly(spot.stateSlug)} mlaUndrawn={!!assemblies[spot.stateSlug] && !assemblies[spot.stateSlug].drawn}
+                    mla={spot.ac} mlaHouse={house} mlaElection={spot.ac ? electionOf(spot.ac).info : undefined} loading={!pcReady} mlaNote={assemblyNote(spot.stateSlug)} noAssembly={hasNoAssembly(spot.stateSlug)} mlaUndrawn={!!assemblies[spot.stateSlug] && !assemblies[spot.stateSlug].drawn}
                     citySeats={house?.seats.filter(x => x.undrawnIn && x.undrawnIn.district === spot.districtCode)}
                     cities={spot.ac ? localBodies.filter(b => b.seats.ids.includes(spot.ac!.id)) : []}
                     country={countryCode} onSeat={id => openSeat(id)}
@@ -946,7 +949,7 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
             : assembly.seats.filter(x => seatGeo?.get(x.id)?.districts.includes(pl.code!) || x.undrawnIn?.district === pl.code);
         return {
             key: `place:${pl.kind}:${pl.code ?? pl.stateSlug}`,
-            body: <PlaceView place={pl} region={regions[pl.stateSlug]} roads={inPlace} people={here} seats={seatsHere} seatsLoading={pl.kind === 'district' && !seatGeo} mlasNote={assemblyNote(pl.stateSlug)}
+            body: <PlaceView place={pl} region={regions[pl.stateSlug]} roads={inPlace} people={here} seats={seatsHere} seatsLoading={pl.kind === 'district' && !pcReady} mlasNote={assemblyNote(pl.stateSlug)}
                 undrawn={pl.kind === 'district' && !!assemblies[pl.stateSlug] && !assemblies[pl.stateSlug].drawn}
                 lokSabha={lokSabha} mlas={mlasHere} assembly={assembly} country={countryCode} finances={pl.kind === 'state' ? financeOf(pl.stateSlug) : undefined}
                 cities={pl.kind === 'district' ? localBodies.filter(b => mlasHere.some(x => b.seats.ids.includes(x.id))) : []} onRoad={s => openRoad(s)} onPerson={s => openPerson(s)} onSeat={id => openSeat(id)} />,
