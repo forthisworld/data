@@ -118,6 +118,7 @@ export async function getRepresentative(country: string, path: string) {
             caveats: electionCaveats(results, seat.state), sources: results.sources.filter(s => cited.has(s.id)),
         },
         lokSabhaSeat: parent && link(lokSabha, parent),
+        mapCaveat: seat.sharedCity && `Our map draws ${seat.sharedCity.area} whole, in one Lok Sabha seat, but its parts vote in ${seat.sharedCity.seats.map(id => house.seats.find(s => s.id === id)?.name ?? id).join(', ')}. A place in the city cannot be put in one of them from the map.`,
         assemblySeatsInside: inside.length ? inside.map(s => link(stateHouse, s)) : undefined,
         cities: d.localBodies.filter(b => seatIds.some(id => b.seats.ids.includes(id))).map(b => ({ name: b.name, slug: b.slug, council: b.council.label })),
         notOnRecord,

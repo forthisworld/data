@@ -32,7 +32,7 @@ import { useTheme } from '@/lib/theme';
 import Sheet, { PEEK_PX, useWide, type Snap } from './Sheet';
 import QuickSettings from './QuickSettings';
 import { addBasemap, paintBasemap, BASEMAP_GLYPHS, BASEMAP_PALETTE } from './basemap';
-import { PlaceView, RoadView, PersonView, RoadsView, SeatView, SpotView, ROLE, shortName, type MpladsInfo, type ElectionInfo, type ActivityInfo, type FinanceInfo } from './PanelViews';
+import { PlaceView, RoadView, PersonView, RoadsView, SeatView, SpotView, ROLE, shortName, type MpladsInfo, type ElectionInfo, type ActivityInfo, type FinanceInfo, type Seat } from './PanelViews';
 import { loadSeats, paintSeats, showLines, seatFillLayers, seatAt, pointIn, SEAT_PALETTE, SEAT_ZOOM, type SeatGeo, type SeatPrefix } from './seats';
 import { PLACE_ALIASES, seatSpellings } from '@/lib/place-aliases';
 import { activityStanding, financeStanding, fundStanding } from '@/lib/standing';
@@ -732,7 +732,10 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
         const acKey = seatGeo ? seatAt(seatGeo, at, isAssemblySeat) : undefined;
         const ac = acKey ? seatById.get(acKey) : undefined;
         const pcKey = ac?.lokSabhaSeat ?? (seatGeo ? seatAt(seatGeo, at, k => !isAssemblySeat(k)) : undefined);
-        return { at, stateSlug: state?.slug, stateName: state?.name, districtCode: district?.census2011Code, districtName: district?.name, ac, pc: pcKey ? seatById.get(pcKey) : undefined };
+        const pc = pcKey ? seatById.get(pcKey) : undefined;
+        // In a city the map draws whole although it votes in several Lok Sabha seats, the shape does not say which.
+        const oneOf = !ac && pc?.sharedCity ? { area: pc.sharedCity.area, seats: pc.sharedCity.seats.map(id => seatById.get(id)).filter((s): s is Seat => !!s) } : undefined;
+        return { at, stateSlug: state?.slug, stateName: state?.name, districtCode: district?.census2011Code, districtName: district?.name, ac, pc: oneOf ? undefined : pc, oneOf };
     }, [view, ready, seatGeo, seatById]);
 
     // Mark the spot, and outline the most local seat it lies in (the Lok Sabha seat when those lines show).
@@ -886,7 +889,7 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
             return {
                 key: `spot:${spot.at.join(',')}`,
                 body: <SpotView stateName={spot.stateName ?? placeName(spot.stateSlug)} districtName={spot.districtName}
-                    mp={spot.pc} mpHouse={lokSabha ?? undefined} fund={spot.pc ? fundOf(spot.pc) : undefined}
+                    mp={spot.pc} mpOneOf={spot.oneOf} mpHouse={lokSabha ?? undefined} fund={spot.pc ? fundOf(spot.pc) : undefined}
                     mla={spot.ac} mlaHouse={house} mlaElection={spot.ac ? electionOf(spot.ac).info : undefined} loading={!seatGeo} mlaNote={assemblyNote(spot.stateSlug)} noAssembly={hasNoAssembly(spot.stateSlug)} mlaUndrawn={!!assemblies[spot.stateSlug] && !assemblies[spot.stateSlug].drawn}
                     citySeats={house?.seats.filter(x => x.undrawnIn && x.undrawnIn.district === spot.districtCode)}
                     cities={spot.ac ? localBodies.filter(b => b.seats.ids.includes(spot.ac!.id)) : []}
@@ -914,6 +917,7 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
                 key: `seat:${seat.id}`,
                 body: <SeatView seat={seat} house={house} stateName={placeName(seat.state)} country={countryCode}
                     districts={districts.map(d => ({ code: d.code!, name: d.name }))}
+                    cityWith={seat.sharedCity?.seats.filter(id => id !== seat.id).map(id => seatById.get(id)?.name ?? id)}
                     parent={parent} parentHouse={lokSabha ?? undefined} inside={inside} insideHouse={houses[seat.state]} insideNote={note} cities={cities}
                     mplads={ac ? undefined : fundOf(seat)} activity={ac ? undefined : activityOf(seat)} election={election.info} noElection={election.missing}
                     onPlace={c => { const d = districts.find(x => x.code === c); if (d) openPlace(d); }} onSeat={id => openSeat(id)} />,
