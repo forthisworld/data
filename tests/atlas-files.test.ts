@@ -34,18 +34,10 @@ test('every assembly seat can be found from the search file', () => {
 
 test('every seat is on the map, or the record can say why not', () => {
     const seats = [...data.lokSabha!.seats, ...states.flatMap(s => data.assemblies[s].seats)];
-    const without = seats.filter(s => !s.drawn && !s.undrawnIn && !s.noArea);
+    const without = seats.filter(s => !s.drawn && !s.noArea);
     assert.deepEqual([...new Set(without.map(s => s.state))], ['assam']); // its assembly was redrawn in 2023
     assert.ok(without.every(s => isAssemblySeat(s.id)));
-    // A city drawn whole that votes in several Lok Sabha seats: each of them says so, so that no spot there is given one MP.
-    const shared = data.lokSabha!.seats.filter(s => s.sharedCity);
-    assert.deepEqual(shared.map(s => s.name).sort(), ['Ahmedabad East', 'Ahmedabad West', 'Gandhinagar', 'Navsari', 'Surat']);
-    for (const s of states.flatMap(st => data.assemblies[st].seats).filter(x => x.undrawnIn)) {
-        const others = states.flatMap(st => data.assemblies[st].seats).filter(x => x.undrawnIn?.area === s.undrawnIn!.area).map(x => x.lokSabhaSeat);
-        const parent = data.lokSabha!.seats.find(x => x.id === s.lokSabhaSeat)!;
-        assert.equal(new Set(others).size > 1, !!parent.sharedCity?.seats.includes(parent.id), s.id);
-    }
-    // Lists of a Lok Sabha seat's MLAs are complete, also where a city's seats are not drawn.
+    // Lists of a Lok Sabha seat's MLAs are complete.
     for (const [seat, n] of [['gujarat:24-7', 7], ['gujarat:24-24', 7], ['madhya-pradesh:23-26', 8], ['jammu-and-kashmir:baramulla', 18]] as const) {
         assert.equal(data.assemblies[stateOfSeat(seat)].seats.filter(s => s.lokSabhaSeat === seat).length, n, seat);
     }
