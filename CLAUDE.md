@@ -25,6 +25,9 @@ The owner's plan is `PLAN.md`; it is personal, kept on their machines only, and 
   the Commission has published it: add its page to `scripts/lib/elections.mjs`, run, and read `temp/eci/doubtful.txt`, the
   names that matched loosely. Until then a new member is shown without a result. Only www.eci.gov.in may be read by a script:
   old.eci.gov.in forbids it (robots.txt). Do not use the Trivedi Centre's Lok Dhaba archive: its terms are non-commercial.
+- Cities (`data/in/local-bodies/`) are written by hand, each fact about a person from two sources. `data:cities` fills in their
+  assembly seats; run it after adding a city or redrawing a state. A city's slug may not be a state's (Delhi is
+  `delhi-corporation`). Kolkata's next hearing is on 6 January 2027; the three Hyderabad corporations have no poll date yet.
 - One party has one name and one short name everywhere, from `scripts/lib/party-names.mjs`; `data:validate` checks it.
 - `.github/workflows/refresh.yml` does this on a schedule (`scripts/refresh.mjs`): member lists every Monday, the rest on the
   2nd of each month. It opens an issue with what changed; a person opens and merges the pull request into `data`.
@@ -34,8 +37,9 @@ The owner's plan is `PLAN.md`; it is personal, kept on their machines only, and 
   stop when a seat has a new name: look the person up, then correct `scripts/elected/<state>.json`.
 - After a state election the assembly has a new number and `data:assemblies` stops for that state: check the new list, run it
   with `--new-assembly`, and delete the old file. If seats were redrawn, take the state out of `scripts/lib/assembly-seats.mjs`.
-- Maps need a licence that allows any use. Assam's assembly seats, and 27 city seats in Ahmedabad, Surat and Indore, are not drawn:
-  the complete maps found are non-commercial or carry no licence.
+- Maps need a licence that allows any use. Assam's assembly seats are not drawn: no open map of the 2023 seats was found.
+- The seat maps that may be used are wrong by kilometres in places, so `geo:ac` corrects them with 905,000 polling stations
+  (`scripts/lib/redraw-seats.mjs`). After `geo:build`, or a change to that script, run `geo:ac -- all`, then `geo:pc`.
 - A renamed state goes in `scripts/lib/state-names.mjs` and, with its gazette source, in `data/in/regions/states.json`.
   Its slug stays the same, so links keep working.
 - Folders starting with `_` are drafts and are not published. `data/in/affidavits/_pilot/` is waiting for a decision and a

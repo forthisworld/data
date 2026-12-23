@@ -1,0 +1,185 @@
+{
+ "id": "kolkata",
+ "slug": "kolkata",
+ "name": "Kolkata",
+ "state": "west-bengal",
+ "asOf": "2026-12-23",
+ "body": "Kolkata Municipal Corporation (KMC)",
+ "bodyShort": "City corporation",
+ "council": {
+  "status": "none",
+  "label": "No elected council since June 2026",
+  "runBy": "Run by an administrator, Smita Pandey",
+  "lastElection": "2021-12-19"
+ },
+ "does": {
+  "text": "City matters, such as roads, solid waste, building rules and parks.",
+  "sourceIds": [
+   "twelfth-schedule"
+  ]
+ },
+ "facts": [
+  {
+   "label": "Who runs the city",
+   "text": "On 8 June 2026, after Mayor Firhad Hakim resigned, West Bengal dissolved the elected board and made the commissioner, Smita Pandey, administrator. In December 2026 the state extended this by six months.",
+   "sourceIds": [
+    "ap7am-2026-06-09",
+    "millenniumpost-2026-12-10",
+    "thehawk-2026-12-09"
+   ]
+  },
+  {
+   "label": "Next election",
+   "text": "On hold. The state wants to raise the number of wards from 144 to 209, and a former councillor has challenged this in the Calcutta High Court. The Supreme Court has barred the election notice until that court decides. The next hearing is on 6 January 2027.",
+   "sourceIds": [
+    "thehawk-2026-12-09",
+    "uni-2026-11-30"
+   ]
+  },
+  {
+   "label": "Last election",
+   "text": "Held on 19 December 2021, for 144 wards. The Trinamool Congress won 134, the BJP 3, the Left 2, the Congress 2 and independents 3.",
+   "sourceIds": [
+    "scroll-2021-12-21",
+    "fpj-2021-12-21"
+   ]
+  },
+  {
+   "label": "What a corporation does",
+   "text": "The Constitution lists 18 subjects that a state may hand to its cities. Among them are building rules, roads and bridges, water supply, solid waste, parks, burial grounds, street lighting, and the registration of births and deaths. The state decides which of them a city gets.",
+   "sourceIds": [
+    "twelfth-schedule"
+   ]
+  }
+ ],
+ "services": [
+  {
+   "service": "Electricity",
+   "body": "CESC",
+   "bodyName": "CESC Limited",
+   "sourceId": "cesc-site"
+  },
+  {
+   "service": "Metro",
+   "body": "Metro Railway",
+   "bodyName": "Metro Railway, Kolkata (Indian Railways)",
+   "sourceId": "metro-site"
+  }
+ ],
+ "seats": {
+  "ids": [
+   "west-bengal:160",
+   "west-bengal:161",
+   "west-bengal:163",
+   "west-bengal:167",
+   "west-bengal:149",
+   "west-bengal:150",
+   "west-bengal:152",
+   "west-bengal:153",
+   "west-bengal:154",
+   "west-bengal:157",
+   "west-bengal:158",
+   "west-bengal:159",
+   "west-bengal:162",
+   "west-bengal:164",
+   "west-bengal:165",
+   "west-bengal:166",
+   "west-bengal:168"
+  ],
+  "note": "Assembly seats with at least a twentieth of their land inside the city, by its mapped boundary.",
+  "sourceId": "town-wards"
+ },
+ "openQuestions": [
+  "The ward that covers each address, and who its councillor is: the ward map and the list of councillors are not here yet.",
+  "What the corporation raises and spends each year.",
+  "Which of the 18 subjects in the Constitution's list the state has handed to this city."
+ ],
+ "sources": [
+  {
+   "id": "ap7am-2026-06-09",
+   "title": "Bengal: Trinamool-run KMC Board dissolved, administrator appointed",
+   "publisher": "AP7AM",
+   "type": "news",
+   "url": "https://www.ap7am.com/en/128747/bengal-trinamool-run-kmc-board-dissolved-administrator-appointed",
+   "date": "2026-06-09",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "millenniumpost-2026-12-10",
+   "title": "KMC admin Smita Pandey gets another six months in office",
+   "publisher": "Millennium Post",
+   "type": "news",
+   "url": "https://www.millenniumpost.in/bengal/kmc-admin-smita-pandey-gets-another-six-months-in-office-686373",
+   "date": "2026-12-10",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "thehawk-2026-12-09",
+   "title": "Kolkata civic ward delimitation case deferred to Jan 6; polls remain on hold",
+   "publisher": "The Hawk",
+   "type": "news",
+   "url": "https://www.thehawk.in/news/states-and-uts/west-bengal/kolkata-civic-ward-delimitation-case-deferred-to-jan-6-polls-remain-on-hold",
+   "date": "2026-12-09",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "uni-2026-11-30",
+   "title": "We are ready for civic polls: Urban Development Minister",
+   "publisher": "UNI",
+   "type": "news",
+   "url": "https://www.uniindia.com/east-india/admin-wb-civic-polls-minister/262349",
+   "date": "2026-11-30",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "scroll-2021-12-21",
+   "title": "Kolkata civic polls: Trinamool Congress wins 134 out of 144 wards, Left secures more votes than BJP",
+   "publisher": "Scroll.in",
+   "type": "news",
+   "url": "https://scroll.in/latest/1013305/scroll_in",
+   "date": "2021-12-21",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "fpj-2021-12-21",
+   "title": "TMC decimates opposition, gains control of KMC for 3rd time in row",
+   "publisher": "The Free Press Journal",
+   "type": "news",
+   "url": "https://www.freepressjournal.in/india/victory-for-national-politics-says-west-bengal-cm-mamata-banerjee-as-tmc-decimates-opposition-gains-control-of-kmc-for-3rd-time-in-row",
+   "date": "2021-12-21",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "cesc-site",
+   "title": "CESC: Reliable Electricity Supply Across Kolkata & Howrah",
+   "publisher": "CESC Limited",
+   "type": "government_portal",
+   "url": "https://www.cesc.co.in/",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "metro-site",
+   "title": "Metro Railway, Kolkata",
+   "publisher": "Indian Railways",
+   "type": "government_portal",
+   "url": "https://mtp.indianrailways.gov.in/",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "twelfth-schedule",
+   "title": "Constitution of India, Twelfth Schedule (Article 243W)",
+   "publisher": "Centre for Law and Policy Research, constitutionofindia.net",
+   "type": "legislative_record",
+   "url": "https://www.constitutionofindia.net/schedules/twelfth-schedule/",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "town-wards",
+   "title": "Ward boundaries of towns (Kolkata: the 144 wards)",
+   "publisher": "Government ward maps, collected by ramSeraph",
+   "type": "statistics",
+   "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+   "retrievedAt": "2026-12-23"
+  }
+ ]
+}

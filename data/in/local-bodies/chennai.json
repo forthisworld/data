@@ -1,0 +1,182 @@
+{
+ "id": "chennai",
+ "slug": "chennai",
+ "name": "Chennai",
+ "state": "tamil-nadu",
+ "asOf": "2026-12-23",
+ "body": "Greater Chennai Corporation (GCC)",
+ "bodyShort": "City corporation",
+ "council": {
+  "status": "elected",
+  "label": "Elected council since February 2022",
+  "runBy": "Mayor: R. Priya (DMK)",
+  "lastElection": "2022-02-19"
+ },
+ "does": {
+  "text": "City matters, such as roads, solid waste, building rules and parks.",
+  "sourceIds": [
+   "twelfth-schedule"
+  ]
+ },
+ "facts": [
+  {
+   "label": "Mayor",
+   "text": "R. Priya (DMK) became mayor on 4 March 2022, and was in office when last reported, on 16 October 2026.",
+   "sourceIds": [
+    "dh-2022-03-04",
+    "newstoday-2026-10-16"
+   ]
+  },
+  {
+   "label": "Last election",
+   "text": "Held on 19 February 2022, for 200 wards. The DMK won 153, the AIADMK 15, the Congress 13 and the BJP 1. The other 18 went to others.",
+   "sourceIds": [
+    "quint-2022-02-23"
+   ]
+  },
+  {
+   "label": "What a corporation does",
+   "text": "The Constitution lists 18 subjects that a state may hand to its cities. Among them are building rules, roads and bridges, water supply, solid waste, parks, burial grounds, street lighting, and the registration of births and deaths. The state decides which of them a city gets.",
+   "sourceIds": [
+    "twelfth-schedule"
+   ]
+  }
+ ],
+ "services": [
+  {
+   "service": "Water and sewerage",
+   "body": "CMWSSB",
+   "bodyName": "Chennai Metropolitan Water Supply and Sewerage Board",
+   "sourceId": "cmwssb-site"
+  },
+  {
+   "service": "Electricity",
+   "body": "TNPDCL",
+   "bodyName": "Tamil Nadu Power Distribution Corporation",
+   "sourceId": "tnpdcl-site"
+  },
+  {
+   "service": "City buses",
+   "body": "MTC",
+   "bodyName": "Metropolitan Transport Corporation (Chennai)",
+   "sourceId": "mtc-site"
+  },
+  {
+   "service": "Metro",
+   "body": "CMRL",
+   "bodyName": "Chennai Metro Rail",
+   "sourceId": "cmrl-site"
+  }
+ ],
+ "seats": {
+  "ids": [
+   "tamil-nadu:12",
+   "tamil-nadu:13",
+   "tamil-nadu:14",
+   "tamil-nadu:15",
+   "tamil-nadu:16",
+   "tamil-nadu:17",
+   "tamil-nadu:18",
+   "tamil-nadu:20",
+   "tamil-nadu:21",
+   "tamil-nadu:22",
+   "tamil-nadu:23",
+   "tamil-nadu:24",
+   "tamil-nadu:7",
+   "tamil-nadu:8",
+   "tamil-nadu:9",
+   "tamil-nadu:10",
+   "tamil-nadu:11",
+   "tamil-nadu:19",
+   "tamil-nadu:25",
+   "tamil-nadu:26",
+   "tamil-nadu:27",
+   "tamil-nadu:28"
+  ],
+  "note": "Assembly seats with at least a twentieth of their land inside the city, by its mapped boundary.",
+  "sourceId": "sbm-towns"
+ },
+ "openQuestions": [
+  "The ward that covers each address, and who its councillor is: the ward map and the list of councillors are not here yet.",
+  "When the next election will be held.",
+  "What the corporation raises and spends each year.",
+  "Which of the 18 subjects in the Constitution's list the state has handed to this city."
+ ],
+ "sources": [
+  {
+   "id": "dh-2022-03-04",
+   "title": "R Priya becomes first-ever Dalit woman Mayor of Greater Chennai Corporation",
+   "publisher": "Deccan Herald",
+   "type": "news",
+   "url": "https://www.deccanherald.com/amp/story/india%2Fr-priya-becomes-first-ever-dalit-woman-mayor-of-greater-chennai-corporation-1087898.html",
+   "date": "2022-03-04",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "newstoday-2026-10-16",
+   "title": "Mayor Priya criticizes the cancellation of ₹700-crore civic tenders",
+   "publisher": "News Today",
+   "type": "news",
+   "url": "https://newstodaynet.com/2026/10/16/mayor-priya-criticizes-the-cancellation-of-%E2%82%B9700-crore-civic-tenders/",
+   "date": "2026-10-16",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "quint-2022-02-23",
+   "title": "Tamil Nadu Urban Local Body Elections 2022: DMK sweeps fourth consecutive poll",
+   "publisher": "The Quint",
+   "type": "news",
+   "url": "https://www.thequint.com/news/india/dmk-tamil-nadu-aiadmk-lags-bjp-urban-local-body-elections-tn-mnm-vijay",
+   "date": "2022-02-23",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "cmwssb-site",
+   "title": "Chennai Metropolitan Water Supply and Sewerage Board",
+   "publisher": "CMWSSB, Government of Tamil Nadu",
+   "type": "government_portal",
+   "url": "https://cmwssb.tn.gov.in/",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "tnpdcl-site",
+   "title": "Tamil Nadu Power Distribution Corporation",
+   "publisher": "TNPDCL, Government of Tamil Nadu",
+   "type": "government_portal",
+   "url": "https://www.tnpdcl.org/en/tnpdcl/",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "mtc-site",
+   "title": "Metropolitan Transport Corporation (Chennai) Ltd",
+   "publisher": "MTC, Government of Tamil Nadu",
+   "type": "government_portal",
+   "url": "https://mtcbus.tn.gov.in/",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "cmrl-site",
+   "title": "Chennai Metro Rail",
+   "publisher": "CMRL",
+   "type": "government_portal",
+   "url": "https://chennaimetrorail.org/",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "twelfth-schedule",
+   "title": "Constitution of India, Twelfth Schedule (Article 243W)",
+   "publisher": "Centre for Law and Policy Research, constitutionofindia.net",
+   "type": "legislative_record",
+   "url": "https://www.constitutionofindia.net/schedules/twelfth-schedule/",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "sbm-towns",
+   "title": "Swachh Bharat Mission: boundaries of urban local bodies",
+   "publisher": "Ministry of Housing and Urban Affairs, collected by ramSeraph",
+   "type": "statistics",
+   "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+   "retrievedAt": "2026-12-23"
+  }
+ ]
+}

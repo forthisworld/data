@@ -157,8 +157,22 @@ test('a by-election the house\'s own list does not mark comes with the source it
 test('every assembly seat whose place is known lies in a Lok Sabha seat of its own state', () => {
     const known = new Set(lokSabha.seats.map(s => s.id));
     for (const s of india.legislatures.filter(l => l.state).flatMap(l => l.seats)) {
-        if (!s.drawn && !s.undrawnIn) { assert.equal(s.lokSabhaSeat, undefined, s.id); continue; }
+        if (!s.drawn) { assert.equal(s.lokSabhaSeat, undefined, s.id); continue; }
         assert.ok(known.has(s.lokSabhaSeat!) && s.lokSabhaSeat!.startsWith(`${s.state}:`), s.id);
     }
     assert.equal(india.legislatures.find(l => l.state === 'tamil-nadu')!.seats.find(s => s.name === 'Alangulam')!.lokSabhaSeat, 'tamil-nadu:33-38');
+});
+
+test('every city: its seats exist, and a search for it opens one of them', async () => {
+    const seats = new Set(india.legislatures.filter(l => l.state).flatMap(l => l.seats.map(s => s.id)));
+    for (const city of india.localBodies) {
+        assert.ok(city.seats.ids.length, city.name);
+        for (const id of city.seats.ids) assert.ok(seats.has(id) && id.startsWith(`${city.state}:`), `${city.name}: ${id}`);
+        assert.ok((await paths(city.name)).includes(pathOf(city.seats.ids[0], 'assembly')), `search for ${city.name}`);
+        assert.ok(!india.regions.some(r => r.slug === city.slug), `${city.slug} is also a state's slug`);
+    }
+});
+
+test('a city with an elected council names its mayor, and one without says who runs it', () => {
+    for (const { name, council } of india.localBodies) assert.match(council.runBy ?? '', council.status === 'elected' ? /^Mayor: / : /^Run by /, name);
 });

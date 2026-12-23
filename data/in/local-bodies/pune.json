@@ -1,0 +1,170 @@
+{
+ "id": "pune",
+ "slug": "pune",
+ "name": "Pune",
+ "state": "maharashtra",
+ "asOf": "2026-12-23",
+ "body": "Pune Municipal Corporation (PMC)",
+ "bodyShort": "City corporation",
+ "council": {
+  "status": "elected",
+  "label": "Elected council since January 2026",
+  "runBy": "Mayor: Manjusha Nagpure (BJP)",
+  "lastElection": "2026-01-15"
+ },
+ "does": {
+  "text": "City matters, such as roads, solid waste, building rules and parks.",
+  "sourceIds": [
+   "twelfth-schedule"
+  ]
+ },
+ "facts": [
+  {
+   "label": "Mayor",
+   "text": "Manjusha Nagpure (BJP) was elected mayor unopposed on 9 February 2026. The deputy mayor is Parshuram Wadekar (RPI, Athawale).",
+   "sourceIds": [
+    "bridge-2026-02-10",
+    "statesman-2026-02-09"
+   ]
+  },
+  {
+   "label": "Before the election",
+   "text": "Appointed administrators had run the city for 1,427 days, since 15 March 2022.",
+   "sourceIds": [
+    "bridge-2026-02-10"
+   ]
+  },
+  {
+   "label": "Last election",
+   "text": "Held on 15 January 2026, for 165 seats. The BJP won 119, the NCP 27, the Congress 15, the NCP (SP) 3 and the Shiv Sena (UBT) 1.",
+   "sourceIds": [
+    "fpj-2026-01-17",
+    "indiatv-2026-01-16"
+   ]
+  },
+  {
+   "label": "What a corporation does",
+   "text": "The Constitution lists 18 subjects that a state may hand to its cities. Among them are building rules, roads and bridges, water supply, solid waste, parks, burial grounds, street lighting, and the registration of births and deaths. The state decides which of them a city gets.",
+   "sourceIds": [
+    "twelfth-schedule"
+   ]
+  }
+ ],
+ "services": [
+  {
+   "service": "Electricity",
+   "body": "MSEDCL",
+   "bodyName": "Maharashtra State Electricity Distribution Company",
+   "sourceId": "msedcl-site"
+  },
+  {
+   "service": "City buses",
+   "body": "PMPML",
+   "bodyName": "Pune Mahanagar Parivahan Mahamandal",
+   "sourceId": "pmpml-site"
+  },
+  {
+   "service": "Metro",
+   "body": "Maha-Metro",
+   "bodyName": "Maharashtra Metro Rail Corporation, Pune Metro",
+   "sourceId": "punemetro-site"
+  }
+ ],
+ "seats": {
+  "ids": [
+   "maharashtra:212",
+   "maharashtra:215",
+   "maharashtra:208",
+   "maharashtra:209",
+   "maharashtra:210",
+   "maharashtra:211",
+   "maharashtra:213",
+   "maharashtra:214"
+  ],
+  "note": "Assembly seats with at least a twentieth of their land inside the city, by its mapped boundary.",
+  "sourceId": "sbm-towns"
+ },
+ "openQuestions": [
+  "The ward that covers each address, and who its councillor is: the ward map and the list of councillors are not here yet.",
+  "What the corporation raises and spends each year.",
+  "Which of the 18 subjects in the Constitution's list the state has handed to this city."
+ ],
+ "sources": [
+  {
+   "id": "bridge-2026-02-10",
+   "title": "Pune Gets Elected Mayor After 1,427 Days",
+   "publisher": "The Bridge Chronicle",
+   "type": "news",
+   "url": "https://www.thebridgechronicle.com/pune/pune-elected-mayor-after-1427-days-administrator-rule-ends-agn97",
+   "date": "2026-02-10",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "statesman-2026-02-09",
+   "title": "BJP corporator Manjusha Nagpure elected unopposed as the Mayor of Pune",
+   "publisher": "The Statesman",
+   "type": "news",
+   "url": "https://www.thestatesman.com/india/bjp-corporator-manjusha-nagpure-elected-unopposed-as-the-mayor-of-pune-1503554167.html",
+   "date": "2026-02-09",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "fpj-2026-01-17",
+   "title": "Pune Municipal Corporation Election Results: Raghvendra Mankar wins by biggest margin of 26,497 votes",
+   "publisher": "The Free Press Journal",
+   "type": "news",
+   "url": "https://www.freepressjournal.in/pune/pune-municipal-corporation-election-results-raghvendra-mankar-wins-by-biggest-margin-of-26497-votes-khandu-londhe-by-narrowest-margin-of-55-votes",
+   "date": "2026-01-17",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "indiatv-2026-01-16",
+   "title": "Pune Municipal Corporation Election Results 2026",
+   "publisher": "India TV",
+   "type": "news",
+   "url": "https://www.indiatvnews.com/maharashtra/pune-municipal-corporation-election-results-2026-live-bjp-vs-shinde-sena-vs-ncp-who-will-win-1025294",
+   "date": "2026-01-16",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "msedcl-site",
+   "title": "Maharashtra State Electricity Distribution Co. Ltd.",
+   "publisher": "MSEDCL, Government of Maharashtra",
+   "type": "government_portal",
+   "url": "https://www.mahadiscom.in/",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "pmpml-site",
+   "title": "Pune Mahanagar Parivahan Mahamandal Ltd",
+   "publisher": "PMPML",
+   "type": "government_portal",
+   "url": "https://pmpml.org/",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "punemetro-site",
+   "title": "Pune Metro: official site of Pune Metro Rail Project",
+   "publisher": "Maha-Metro",
+   "type": "government_portal",
+   "url": "https://www.punemetrorail.org/",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "twelfth-schedule",
+   "title": "Constitution of India, Twelfth Schedule (Article 243W)",
+   "publisher": "Centre for Law and Policy Research, constitutionofindia.net",
+   "type": "legislative_record",
+   "url": "https://www.constitutionofindia.net/schedules/twelfth-schedule/",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "sbm-towns",
+   "title": "Swachh Bharat Mission: boundaries of urban local bodies",
+   "publisher": "Ministry of Housing and Urban Affairs, collected by ramSeraph",
+   "type": "statistics",
+   "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+   "retrievedAt": "2026-12-23"
+  }
+ ]
+}

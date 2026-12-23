@@ -736,9 +736,7 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
         const ac = acKey ? seatById.get(acKey) : undefined;
         const pcKey = ac?.lokSabhaSeat ?? (seatGeo ? seatAt(seatGeo, at, k => !isAssemblySeat(k)) : undefined);
         const pc = pcKey ? seatById.get(pcKey) : undefined;
-        // In a city the map draws whole although it votes in several Lok Sabha seats, the shape does not say which.
-        const oneOf = !ac && pc?.sharedCity ? { area: pc.sharedCity.area, seats: pc.sharedCity.seats.map(id => seatById.get(id)).filter((s): s is Seat => !!s) } : undefined;
-        return { at, stateSlug: state?.slug, stateName: state?.name, districtCode: district?.census2011Code, districtName: district?.name, ac, pc: oneOf ? undefined : pc, oneOf };
+        return { at, stateSlug: state?.slug, stateName: state?.name, districtCode: district?.census2011Code, districtName: district?.name, ac, pc };
     }, [view, ready, seatGeo, seatById]);
 
     // Mark the spot, and outline the most local seat it lies in (the Lok Sabha seat when those lines show).
@@ -892,9 +890,8 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
             return {
                 key: `spot:${spot.at.join(',')}`,
                 body: <SpotView stateName={spot.stateName ?? placeName(spot.stateSlug)} districtName={spot.districtName}
-                    mp={spot.pc} mpOneOf={spot.oneOf} mpHouse={lokSabha ?? undefined} fund={spot.pc ? fundOf(spot.pc) : undefined}
+                    mp={spot.pc} mpHouse={lokSabha ?? undefined} fund={spot.pc ? fundOf(spot.pc) : undefined}
                     mla={spot.ac} mlaHouse={house} mlaElection={spot.ac ? electionOf(spot.ac).info : undefined} loading={!pcReady} mlaNote={assemblyNote(spot.stateSlug)} noAssembly={hasNoAssembly(spot.stateSlug)} mlaUndrawn={!!assemblies[spot.stateSlug] && !assemblies[spot.stateSlug].drawn}
-                    citySeats={house?.seats.filter(x => x.undrawnIn && x.undrawnIn.district === spot.districtCode)}
                     cities={spot.ac ? localBodies.filter(b => b.seats.ids.includes(spot.ac!.id)) : []}
                     country={countryCode} onSeat={id => openSeat(id)}
                     onDistrict={district ? () => openPlace(district) : undefined}
@@ -920,7 +917,6 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
                 key: `seat:${seat.id}`,
                 body: <SeatView seat={seat} house={house} stateName={placeName(seat.state)} country={countryCode}
                     districts={districts.map(d => ({ code: d.code!, name: d.name }))}
-                    cityWith={seat.sharedCity?.seats.filter(id => id !== seat.id).map(id => seatById.get(id)?.name ?? id)}
                     parent={parent} parentHouse={lokSabha ?? undefined} inside={inside} insideHouse={houses[seat.state]} insideNote={note} cities={cities}
                     mplads={ac ? undefined : fundOf(seat)} activity={ac ? undefined : activityOf(seat)} election={election.info} noElection={election.missing}
                     onPlace={c => { const d = districts.find(x => x.code === c); if (d) openPlace(d); }} onSeat={id => openSeat(id)} />,
@@ -946,7 +942,7 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
         const assembly = houses[pl.stateSlug] ?? null;
         const mlasHere = !assembly ? [] : pl.kind === 'state'
             ? assembly.seats
-            : assembly.seats.filter(x => seatGeo?.get(x.id)?.districts.includes(pl.code!) || x.undrawnIn?.district === pl.code);
+            : assembly.seats.filter(x => seatGeo?.get(x.id)?.districts.includes(pl.code!));
         return {
             key: `place:${pl.kind}:${pl.code ?? pl.stateSlug}`,
             body: <PlaceView place={pl} region={regions[pl.stateSlug]} roads={inPlace} people={here} seats={seatsHere} seatsLoading={pl.kind === 'district' && !pcReady} mlasNote={assemblyNote(pl.stateSlug)}
@@ -1123,7 +1119,7 @@ function MapCredit({ short }: { short?: boolean }) {
             {a('https://openfreemap.org', 'OpenFreeMap')} {a('https://www.openmaptiles.org/', '© OpenMapTiles')} Data from {a('https://www.openstreetmap.org/copyright', 'OpenStreetMap')}
             {short
                 ? <>{' · '}<Link href="/licences" className="underline">more</Link></>
-                : <>{' · '}boundaries {a('https://github.com/datameet/maps', 'DataMeet')}{' · '}<Link href="/licences" className="underline">licences</Link></>}
+                : <>{' · '}boundaries Survey of India, {a('https://github.com/datameet/maps', 'DataMeet')}{' · '}<Link href="/licences" className="underline">licences</Link></>}
         </>
     );
 }

@@ -1,11 +1,12 @@
 #!/usr/bin/env node
 /**
- * Assembly (Vidhan Sabha) seat boundaries for one state:  npm run geo:ac -- karnataka
+ * Assembly (Vidhan Sabha) seat boundaries for one state (or "all"):  npm run geo:ac -- karnataka
  *
  * Source: DataMeet's assembly-constituencies/India_AC.shp (CC BY 2.5 India), or for Jammu & Kashmir and Sikkim
  * 2024_maps_supplement (public domain); both are pinned in lib/assembly-seats.mjs. DataMeet's README
  * warns that some states are pre-delimitation and that there is "some shift in the data", so only
- * states checked here are built: each must have exactly the expected number of post-2008 seats.
+ * states checked here are built: each must have exactly the expected number of post-2008 seats. Where polling stations
+ * show a line to be wrong, it is corrected with them (lib/redraw-seats.mjs).
  *
  * As with Lok Sabha seats (build-constituencies.mjs), every seat is clipped to the state on OUR state
  * boundaries and lines are drawn only between seats, so nothing here can disagree with the official
@@ -17,6 +18,7 @@
  *
  * Writes public/geo/<country>/ac/<state>.geojson and ac/<state>-lines.geojson.
  */
+import { spawnSync } from 'node:child_process';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 import mapshaper from 'mapshaper';
@@ -26,6 +28,10 @@ const ROOT = resolve(import.meta.dirname, '..');
 const GEO = resolve(ROOT, 'public/geo/in');
 
 const state = process.argv[2];
+if (state === 'all') { // after the base map or the way seats are drawn has changed
+    for (const s of Object.keys(ASSEMBLY_STATES)) if (spawnSync(process.execPath, [import.meta.filename, s], { stdio: 'inherit' }).status) throw new Error(`${s} failed`);
+    process.exit();
+}
 const cfg = ASSEMBLY_STATES[state];
 if (!cfg) throw new Error(`Usage: npm run geo:ac -- <state>. Checked states: ${Object.keys(ASSEMBLY_STATES).join(', ')}`);
 

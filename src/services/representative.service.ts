@@ -29,6 +29,12 @@ const electionCaveats = (e: HouseElections, state: string) => [electionScope(e, 
 
 const stateName = (country: string, slug: string) => places[country]?.states[slug] ?? slug;
 
+/** The cities whose government is on record: "Ahmedabad, Bengaluru and Chennai". */
+export function citiesOnRecord(country: string): string {
+    const names = (getCountryData(country)?.localBodies ?? []).map(b => b.name).sort();
+    return names.length > 1 ? `${names.slice(0, -1).join(', ')} and ${names.at(-1)}` : names.join('');
+}
+
 /** Which assemblies are on record, in words: "25 of the 31 state assemblies (not yet: Goa and Kerala)". */
 export function assembliesOnRecord(country: string): string {
     const have = new Set((getCountryData(country)?.legislatures ?? []).flatMap(l => (l.state ? [l.state] : [])));
@@ -118,7 +124,6 @@ export async function getRepresentative(country: string, path: string) {
             caveats: electionCaveats(results, seat.state), sources: results.sources.filter(s => cited.has(s.id)),
         },
         lokSabhaSeat: parent && link(lokSabha, parent),
-        mapCaveat: seat.sharedCity && `Our map draws ${seat.sharedCity.area} whole, in one Lok Sabha seat, but its parts vote in ${seat.sharedCity.seats.map(id => house.seats.find(s => s.id === id)?.name ?? id).join(', ')}. A place in the city cannot be put in one of them from the map.`,
         assemblySeatsInside: inside.length ? inside.map(s => link(stateHouse, s)) : undefined,
         cities: d.localBodies.filter(b => seatIds.some(id => b.seats.ids.includes(id))).map(b => ({ name: b.name, slug: b.slug, council: b.council.label })),
         notOnRecord,

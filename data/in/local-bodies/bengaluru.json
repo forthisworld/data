@@ -99,12 +99,8 @@
  ],
  "seats": {
   "ids": [
-   "karnataka:150",
    "karnataka:151",
-   "karnataka:152",
-   "karnataka:153",
    "karnataka:154",
-   "karnataka:155",
    "karnataka:156",
    "karnataka:157",
    "karnataka:158",
@@ -123,8 +119,12 @@
    "karnataka:171",
    "karnataka:172",
    "karnataka:173",
-   "karnataka:174",
    "karnataka:175",
+   "karnataka:150",
+   "karnataka:152",
+   "karnataka:153",
+   "karnataka:155",
+   "karnataka:174",
    "karnataka:176"
   ],
   "note": "Assembly seats that held wards of the BBMP. On the city's edge, part of a seat lies outside the city.",

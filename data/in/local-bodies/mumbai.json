@@ -1,0 +1,183 @@
+{
+ "id": "mumbai",
+ "slug": "mumbai",
+ "name": "Mumbai",
+ "state": "maharashtra",
+ "asOf": "2026-12-23",
+ "body": "Brihanmumbai Municipal Corporation (BMC)",
+ "bodyShort": "City corporation",
+ "council": {
+  "status": "elected",
+  "label": "Elected council since January 2026",
+  "runBy": "Mayor: Ritu Tawde (BJP)",
+  "lastElection": "2026-01-15"
+ },
+ "does": {
+  "text": "City matters, such as roads, solid waste, building rules and parks.",
+  "sourceIds": [
+   "twelfth-schedule"
+  ]
+ },
+ "facts": [
+  {
+   "label": "Mayor",
+   "text": "Ritu Tawde (BJP) was elected mayor unopposed on 11 February 2026. The deputy mayor is Sanjay Ghadi (Shiv Sena).",
+   "sourceIds": [
+    "ani-2026-02-11",
+    "indiatv-2026-02-11"
+   ]
+  },
+  {
+   "label": "Last election",
+   "text": "Held on 15 January 2026, for 227 wards. The BJP won 89, the Shiv Sena (UBT) 65, the Shiv Sena 29, the Congress 24, the AIMIM 8, the MNS 6, the NCP 3, the Samajwadi Party 2 and the NCP (SP) 1.",
+   "sourceIds": [
+    "fpj-2026-01-17",
+    "indiatv-2026-02-11"
+   ]
+  },
+  {
+   "label": "Buses and electricity",
+   "text": "BEST, which runs city buses and supplies electricity, is an undertaking of the corporation itself.",
+   "sourceIds": [
+    "best-site"
+   ]
+  },
+  {
+   "label": "What a corporation does",
+   "text": "The Constitution lists 18 subjects that a state may hand to its cities. Among them are building rules, roads and bridges, water supply, solid waste, parks, burial grounds, street lighting, and the registration of births and deaths. The state decides which of them a city gets.",
+   "sourceIds": [
+    "twelfth-schedule"
+   ]
+  }
+ ],
+ "services": [
+  {
+   "service": "Metro, in part",
+   "body": "MMRCL",
+   "bodyName": "Mumbai Metro Rail Corporation",
+   "sourceId": "mmrcl-site"
+  },
+  {
+   "service": "Planning for the wider region",
+   "body": "MMRDA",
+   "bodyName": "Mumbai Metropolitan Region Development Authority",
+   "sourceId": "mmrda-site"
+  }
+ ],
+ "seats": {
+  "ids": [
+   "maharashtra:157",
+   "maharashtra:158",
+   "maharashtra:159",
+   "maharashtra:160",
+   "maharashtra:161",
+   "maharashtra:164",
+   "maharashtra:165",
+   "maharashtra:166",
+   "maharashtra:167",
+   "maharashtra:168",
+   "maharashtra:169",
+   "maharashtra:170",
+   "maharashtra:174",
+   "maharashtra:175",
+   "maharashtra:176",
+   "maharashtra:177",
+   "maharashtra:178",
+   "maharashtra:179",
+   "maharashtra:180",
+   "maharashtra:182",
+   "maharashtra:183",
+   "maharashtra:185",
+   "maharashtra:186",
+   "maharashtra:152",
+   "maharashtra:153",
+   "maharashtra:154",
+   "maharashtra:155",
+   "maharashtra:156",
+   "maharashtra:162",
+   "maharashtra:163",
+   "maharashtra:171",
+   "maharashtra:172",
+   "maharashtra:173",
+   "maharashtra:181",
+   "maharashtra:184",
+   "maharashtra:187"
+  ],
+  "note": "Assembly seats with at least a twentieth of their land inside the city, by its mapped boundary.",
+  "sourceId": "sbm-towns"
+ },
+ "openQuestions": [
+  "The ward that covers each address, and who its councillor is: the ward map and the list of councillors are not here yet.",
+  "What the corporation raises and spends each year.",
+  "Which of the 18 subjects in the Constitution's list the state has handed to this city."
+ ],
+ "sources": [
+  {
+   "id": "ani-2026-02-11",
+   "title": "Mumbai: Ritu Tawde elected as BMC Mayor unopposed",
+   "publisher": "ANI",
+   "type": "news",
+   "url": "https://aninews.in/news/national/general-news/mumbai-ritu-tawde-elected-as-bmc-mayor-unopposed20260211133332/",
+   "date": "2026-02-11",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "indiatv-2026-02-11",
+   "title": "Mumbai to get new mayor today; BJP's Ritu Tawde to take charge of BMC",
+   "publisher": "India TV",
+   "type": "news",
+   "url": "https://www.indiatvnews.com/maharashtra/mumbai-to-get-new-mayor-today-after-nearly-three-decades-bjp-ritu-tawde-take-charge-of-bmc-sanjay-ghadigaonkar-2026-02-11-1029743",
+   "date": "2026-02-11",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "fpj-2026-01-17",
+   "title": "Mumbai BMC Elections 2026 Results: final numbers of party-wise victories declared",
+   "publisher": "The Free Press Journal",
+   "type": "news",
+   "url": "https://www.freepressjournal.in/mumbai/mumbai-bmc-elections-2026-results-bjp-emerges-largest-party-with-89-wins-sena-ubt-follows-with-65-final-numbers-of-party-wise-victories-declared",
+   "date": "2026-01-17",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "best-site",
+   "title": "The Brihanmumbai Electric Supply & Transport Undertaking (BEST) of the Brihanmumbai Mahanagarpalika",
+   "publisher": "BEST",
+   "type": "government_portal",
+   "url": "https://www.bestundertaking.com/",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "mmrcl-site",
+   "title": "Mumbai Metro Rail Corporation Limited",
+   "publisher": "MMRCL, a joint venture of the Governments of India and Maharashtra",
+   "type": "government_portal",
+   "url": "https://mmrcl.com/",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "mmrda-site",
+   "title": "Mumbai Metropolitan Region Development Authority",
+   "publisher": "MMRDA, Government of Maharashtra",
+   "type": "government_portal",
+   "url": "https://mmrda.maharashtra.gov.in/en",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "twelfth-schedule",
+   "title": "Constitution of India, Twelfth Schedule (Article 243W)",
+   "publisher": "Centre for Law and Policy Research, constitutionofindia.net",
+   "type": "legislative_record",
+   "url": "https://www.constitutionofindia.net/schedules/twelfth-schedule/",
+   "retrievedAt": "2026-12-23"
+  },
+  {
+   "id": "sbm-towns",
+   "title": "Swachh Bharat Mission: boundaries of urban local bodies",
+   "publisher": "Ministry of Housing and Urban Affairs, collected by ramSeraph",
+   "type": "statistics",
+   "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+   "retrievedAt": "2026-12-23"
+  }
+ ]
+}
