@@ -18,7 +18,8 @@ The owner's plan is `PLAN.md`; it is personal, kept on their machines only, and 
 ## Data
 - Every fact needs a source someone has read. If a refresh changes something about a named person (a death, a resignation, a
   new party), confirm it in a second, independent source before publishing.
-- Refresh with the scripts, never by hand, in this order: `data:lok-sabha`, `data:karnataka-assembly`, `data:mplads`,
+- Refresh with the scripts, never by hand, in this order: `data:lok-sabha`, `data:karnataka-assembly`,
+  `data:tamil-nadu-assembly`, `data:mplads`,
   `data:activity` (about 1,300 requests; run it after a session of Parliament ends). Read the diff before committing.
 - `.github/workflows/refresh.yml` does this on a schedule (`scripts/refresh.mjs`): member lists every Monday, the rest on the
   2nd of each month. It opens an issue with what changed; a person opens and merges the pull request into `data`.

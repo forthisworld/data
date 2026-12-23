@@ -18,10 +18,13 @@ const BASE = `https://raw.githubusercontent.com/datameet/maps/${COMMIT}/assembly
 const CACHE = resolve(ROOT, 'temp/geo/ac/India_AC');
 const GEO = resolve(ROOT, 'public/geo/in');
 
-/** States we have checked: the file's state name, seat count, and Census 2011 state code (for Lok Sabha keys). */
+/**
+ * States we have checked: the file's state name, seat count, Census 2011 state code (for Lok Sabha keys), and how many
+ * assembly seats make up each Lok Sabha seat, which the 2008 delimitation made the same across a state.
+ */
 export const ASSEMBLY_STATES = {
     karnataka: {
-        file: 'KARNATAKA', seats: 224, stCode: 29,
+        file: 'KARNATAKA', seats: 224, stCode: 29, perLokSabhaSeat: 8,
         // Areas the file draws with no seat number: a point inside each, and the seat it belongs to.
         unnamed: [
             // Almost all of this shape is BBMP ward 114, Agaram (8.7 of its 9.7 km2; the rest is slivers
@@ -30,6 +33,18 @@ export const ASSEMBLY_STATES = {
             // Bangalore/BBMP_oldWards.geojson).
             { at: [77.641, 12.941], acNo: 163 },
         ],
+    },
+    'tamil-nadu': {
+        file: 'TAMIL NADU', seats: 234, stCode: 33, perLokSabhaSeat: 6,
+        // The file puts Alangulam in Tenkasi (37). It is in Tirunelveli (38): Chief Electoral Officer, Tamil Nadu,
+        // https://www.elections.tn.gov.in/PS26032019/dt29/English/AC223.pdf
+        lokSabha: { 223: 38 },
+        // Names the file cuts off at 20 letters or gets wrong, as the Assembly's member list has them.
+        names: {
+            11: 'Dr. Radhakrishnan Nagar', 19: 'Chepauk-Thiruvallikeni', 45: 'Kilvaithinankuppam',
+            70: 'Gingee', // the file calls seats 69 and 70 both Vandavasi; this one is drawn on Gingee
+            118: 'Coimbatore (North)', 120: 'Coimbatore (South)', 140: 'Tiruchirappalli (West)', 141: 'Tiruchirappalli (East)',
+        },
     },
 };
 
@@ -86,6 +101,10 @@ export async function assemblySeats(state, { quiet = false } = {}) {
         { 'state.json': JSON.stringify(own) },
     );
     const source = JSON.parse(clipped['ac.json']);
+    for (const { properties: p } of source.features) {
+        p.name = cfg.names?.[p.acNo] ?? p.name;
+        if (cfg.lokSabha?.[p.acNo]) p.pcKey = `${state}:${cfg.stCode}-${cfg.lokSabha[p.acNo]}`;
+    }
     for (const fix of cfg.unnamed ?? []) {
         const shape = source.features.find(f => f.properties.key.startsWith(UNNAMED) && contains(f.geometry, fix.at));
         const seat = source.features.find(f => f.properties.acNo === fix.acNo);
@@ -102,6 +121,9 @@ export async function assemblySeats(state, { quiet = false } = {}) {
     if (named.length !== cfg.seats || new Set(named.map(f => f.properties.acNo)).size !== cfg.seats) {
         throw new Error(`${state}: expected ${cfg.seats} seats, got ${named.length}`);
     }
+    const inside = Map.groupBy(named, f => f.properties.pcKey);
+    const odd = [...inside].filter(([, seats]) => seats.length !== cfg.perLokSabhaSeat).map(([key, seats]) => `${key} has ${seats.length}`);
+    if (odd.length) throw new Error(`${state}: every Lok Sabha seat should hold ${cfg.perLokSabhaSeat} assembly seats, but ${odd.join(', ')}`);
     say(`${state}: ${filled.filledKm2.toFixed(1)} km2 of gaps given to the neighbouring seat, ${leftKm2.toFixed(2)} km2 left empty`);
     return { source, seats: filled.seats };
 }

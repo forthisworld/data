@@ -597,6 +597,8 @@ export interface LegislatureSeat {
     lokSabhaTerms?: number[];
     /** For a by-election winner: when they took the seat (YYYY-MM-DD). */
     since?: string;
+    /** Where the by-election was read, when the house's own list does not mark it. */
+    sinceSourceId?: string;
     /** As the house lists it, e.g. "Un-attached member". */
     note?: string;
   };
