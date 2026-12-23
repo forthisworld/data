@@ -15,6 +15,7 @@ import mapshaper from 'mapshaper';
 import { fillGaps } from './fill-gaps.mjs';
 import { pollingPlaces } from './polling-stations.mjs';
 import { featureAt, kmFromSeat, redrawSeats } from './redraw-seats.mjs';
+import { villagesOf } from './villages.mjs';
 
 const ROOT = resolve(import.meta.dirname, '../..');
 const COMMIT = 'b3fbbde595310b397a55d718e0958ce249a4fa1f';
@@ -143,13 +144,13 @@ const contains = (g, pt) => (g.type === 'Polygon' ? [g.coordinates] : g.coordina
 
 /**
  * @param {string} state  our state slug; must be in ASSEMBLY_STATES
- * @param {{ quiet?: boolean }} [options]
+ * @param {{ quiet?: boolean, test?: object }} [options]  test: passed on to pollingPlaces, to test the map
  * @returns {Promise<{ source: GeoJSON.FeatureCollection, seats: GeoJSON.FeatureCollection }>}
  *   source: each seat as the file draws it, clipped to the state (district overlap is measured on this).
  *   seats: the same seats with every gap closed, so together they cover the state exactly. May include
  *   UNNAMED shapes. Properties: key, acNo, name, pcKey, stateSlug.
  */
-export async function assemblySeats(state, { quiet = false } = {}) {
+export async function assemblySeats(state, { quiet = false, test } = {}) {
     const cfg = ASSEMBLY_STATES[state];
     if (!cfg) throw new Error(`No checked assembly seats for ${state}. Checked states: ${Object.keys(ASSEMBLY_STATES).join(', ')}`);
     const { firstSeat = 0, firstLokSabha = 0, lastSeat = Infinity } = cfg;
@@ -232,13 +233,13 @@ export async function assemblySeats(state, { quiet = false } = {}) {
     const cityOf = n => cfg.drawnAsOne?.find(({ seats: [from, to] }) => n >= from && n <= to);
     const shapeOf = n => filled.seats.features.find(f => f.properties.asOne && cityOf(f.properties.asOne) === cityOf(n)).properties.asOne;
     const inSeat = (x, y, n) => { const p = at(x, y); return p?.acNo === n || !!(p?.asOne && cityOf(n) && cityOf(p.asOne) === cityOf(n)); };
-    const places = supplement ? undefined : await pollingPlaces(state, inSeat, (x, y, n) => km(x, y, cityOf(n) ? `city of ${shapeOf(n)}` : n), Array.from({ length: cfg.seats }, (_, i) => i + 1));
+    const places = supplement ? undefined : await pollingPlaces(state, inSeat, (x, y, n) => km(x, y, cityOf(n) ? `city of ${shapeOf(n)}` : n), Array.from({ length: cfg.seats }, (_, i) => i + 1), { ...test, inState: (x, y) => !!at(x, y) });
     if (places) {
         const known = new Map(filled.seats.features.filter(f => !hold(f.properties.key)).map(f => [f.properties.acNo, f.properties]));
         for (const { seats: [from, to], lokSabha } of cfg.drawnAsOne ?? []) for (let n = from; n <= to; n++) {
             known.set(n, { key: `${state}:${n}`, acNo: n, name: cfg.names[n], pcKey: `${state}:${cfg.stCode}-${listedUnder(lokSabha, n)}`, stateSlug: state });
         }
-        const drawn = await redrawSeats({ seats: filled.seats, own, places: places.places.filter(p => known.has(p.acNo)), thin: places.thin, propsOf: n => known.get(n) });
+        const drawn = await redrawSeats({ seats: filled.seats, own, places: places.places.filter(p => known.has(p.acNo)), thin: places.thin, propsOf: n => known.get(n), villages: villagesOf(state) });
         say(`polling stations: ${places.places.length} places used, ${places.dropped} not believed, ${places.misread} read as minutes; ${drawn.changed} at odds with the map, ${drawn.noise} scraps given to a neighbour`);
         if (places.thin.length) say(`too few polling stations, so left as the map has them: ${places.thin.map(n => known.get(n)?.name ?? n).join(', ')}`);
         const corrected = { ...drawn.seats, features: drawn.seats.features.filter(f => !f.properties.asOne) };
@@ -264,5 +265,5 @@ export async function assemblySeats(state, { quiet = false } = {}) {
         throw new Error(`${state}: assembly seats in each Lok Sabha seat should be ${JSON.stringify(should)}, but ${[...inside].map(([key, x]) => `${key} has ${x.length}`).join(', ')}`);
     }
     say(`${state}: ${filled.filledKm2.toFixed(1)} km2 of gaps given to the neighbouring seat, ${leftKm2.toFixed(2)} km2 left empty`);
-    return { source, seats: filled.seats };
+    return { source, seats: filled.seats, hidden: places?.hidden, places: places?.places };
 }
