@@ -50,7 +50,8 @@ There is no database. The site reads the published record in `data/` through a m
 database at request time. The site runs on Cloudflare Workers.
 
 To let the site open pull requests for contributions, set `GITHUB_CONTRIB_TOKEN` (contents and pull-request write
-access to the repository). Without it, contributions are still checked and the contributor is told how to open the
+access to the repository). At most 25 contributions wait for review at a time; after that new ones are turned away
+until some are reviewed. Without the token, contributions are still checked and the contributor is told how to open the
 pull request by hand.
 
 ## Licence
