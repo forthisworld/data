@@ -58,9 +58,78 @@ test('identity fields, and the document behind an existing source id, can not be
     assert.deepEqual(applyContribution(road, change({ patch: {}, sources: [{ ...old, retrievedAt: '2026-12-01' }] })).errors, []);
 });
 
-test('ten contributions an hour per address', () => {
-    for (let i = 0; i < 10; i++) assert.equal(contributionLimited('a', 1000 + i), false);
-    assert.equal(contributionLimited('a', 2000), true);
-    assert.equal(contributionLimited('b', 2000), false);
-    assert.equal(contributionLimited('a', 3600_000 + 5000), false);
+test('ten contributions an hour per address', async () => {
+    for (let i = 0; i < 10; i++) assert.equal(await contributionLimited('a', undefined, 1000 + i), false);
+    assert.equal(await contributionLimited('a', undefined, 2000), true);
+    assert.equal(await contributionLimited('b', undefined, 2000), false);
+    assert.equal(await contributionLimited('a', undefined, 3600_000 + 5000), false);
 });
+
+test('Cloudflare\'s limiter is asked first, by address', async () => {
+    const asked: string[] = [];
+    const limiter = (success: boolean) => ({ limit: async ({ key }: { key: string }) => { asked.push(key); return { success }; } });
+    assert.equal(await contributionLimited('c', limiter(false)), true);
+    assert.equal(await contributionLimited('c', limiter(true)), false);
+    assert.deepEqual(asked, ['c', 'c']);
+});
+
+/** Stands in for GitHub: the calls submitContribution makes, and what it sent. */
+async function withGitHub<T>(openPulls: string[], run: (sent: { method: string; path: string; body: Record<string, string> }[]) => Promise<T>): Promise<T> {
+    const real = globalThis.fetch;
+    const sent: { method: string; path: string; body: Record<string, string> }[] = [];
+    process.env.GITHUB_CONTRIB_TOKEN = 'test-token';
+    globalThis.fetch = (async (url: string, init: RequestInit) => {
+        const path = url.replace('https://api.github.com/repos/forthisworld/data', '');
+        const method = init.method!;
+        if (method !== 'GET') sent.push({ method, path, body: JSON.parse(init.body as string) });
+        const answer = method === 'POST' && path === '/pulls' ? { html_url: 'https://github.com/forthisworld/data/pull/99' }
+            : method !== 'GET' ? {}
+            : path === '/git/ref/heads/data' ? { object: { sha: 'base-sha' } }
+            : path.startsWith('/pulls?') ? openPulls.map(ref => ({ head: { ref } }))
+            : path === `/contents/data/in/toll-roads/${road.slug}.json?ref=data` ? { sha: 'file-sha', content: Buffer.from(JSON.stringify(road)).toString('base64') }
+            : undefined;
+        return answer ? Response.json(answer) : new Response('not found', { status: 404 });
+    }) as typeof fetch;
+    try {
+        return await run(sent);
+    } finally {
+        globalThis.fetch = real;
+        delete process.env.GITHUB_CONTRIB_TOKEN;
+    }
+}
+
+test('with a token, a sourced change becomes a branch, a commit and a pull request against data', () => withGitHub(['contrib/other', 'someone/else'], async sent => {
+    const r = await submit(change());
+    assert.deepEqual({ ...r, branch: undefined }, { status: 'pr_opened', url: 'https://github.com/forthisworld/data/pull/99', base: 'data', branch: undefined });
+    assert.deepEqual(sent.map(x => x.method), ['POST', 'PUT', 'POST']);
+    const [ref, file, pull] = sent.map(x => x.body);
+    assert.equal(ref.sha, 'base-sha');
+    assert.equal(ref.ref, `refs/heads/${file.branch}`);
+    assert.equal(file.sha, 'file-sha');
+    const saved = JSON.parse(Buffer.from(file.content, 'base64').toString());
+    assert.equal(saved.projectCost.sourceId, source.id);
+    assert.equal(saved.name, road.name);
+    assert.equal(pull.head, file.branch);
+    assert.equal(pull.base, 'data');
+}));
+
+test('an unsourced change never reaches GitHub as a branch', () => withGitHub([], async sent => {
+    assert.equal((await submit(change({ patch: { projectCost: { value: 5, currency: 'INR' } } }))).status, 'rejected');
+    assert.equal(sent.length, 0);
+}));
+
+test('too many contributions waiting: new ones are turned away', () => withGitHub(Array.from({ length: 25 }, (_, i) => `contrib/x-${i}`), async sent => {
+    assert.equal((await submit(change())).status, 'busy');
+    assert.equal(sent.length, 0);
+}));
+
+test('what a contributor writes can not mention people, close issues or add commit trailers', () => withGitHub([], async sent => {
+    await submit(change({ submitter: 'Eve @octocat\n\nCloses #1', note: '```\n@octocat fixes #2\n```', sources: [{ ...source, title: 'x](http://evil) @octocat' }] }));
+    const message = sent[1].body.message.split('\n');
+    assert.equal(message.length, 3);
+    assert.doesNotMatch(message.join(), /[@#]/);
+    // Outside the code blocks nothing of theirs is left but plain words.
+    const outside = sent[2].body.body.replace(/^(`{3,})text\n[\s\S]*?\n\1$/gm, '');
+    assert.doesNotMatch(outside, /[@#]|evil/);
+    assert.equal((await submit(change({ patch: { 'x @octocat': 1 } }))).status, 'rejected');
+}));

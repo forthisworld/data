@@ -20,6 +20,8 @@ export default defineConfig({
     },
     env: {
       ASSETS: bindings.assets(),
+      // Contributions per address (src/lib/contrib/limit.ts). The namespace is any number not used by another limiter in the account.
+      CONTRIB_LIMITER: bindings.rateLimit({ namespace: "20261", simple: { limit: 5, period: 60 } }),
     },
   }),
 });

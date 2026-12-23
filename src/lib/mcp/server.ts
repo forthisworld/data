@@ -14,7 +14,7 @@ import { searchAll } from '@/services/search.service';
 import { getDataGaps } from '@/services/toll-road-analytics';
 import { getRepresentative, getStateFinances, listRepresentatives } from '@/services/representative.service';
 import { ContributionSchema, bundledFile, submitContribution } from '@/lib/contrib/contribute';
-import { contributionLimited } from '@/lib/contrib/limit';
+import { contributionLimited, type Limiter } from '@/lib/contrib/limit';
 
 const text = (t: string) => ({ content: [{ type: 'text' as const, text: t }] });
 const json = (v: unknown) => text(JSON.stringify(v, null, 2));
@@ -24,8 +24,8 @@ Start with search: it finds people, seats, places and roads, and gives each one'
 Always cite the source given with a figure and the date it was read, and repeat its caveats where they matter. In records with a basis, court_finding, audit_finding, official_record and company_filing are established; reported and claim are not. Never present a claim as a fact.
 What is not on record is unknown, not zero and not evidence of wrongdoing. Say it is missing, and offer get_data_gaps or draft_rti (a Right to Information request). submit_contribution proposes a sourced change, which becomes a pull request for human review.`;
 
-/** @param address who is asking, to limit contributions per address */
-export function createMcpServer(address = 'local'): McpServer {
+/** @param address who is asking, and @param limiter what counts them, to limit contributions per address */
+export function createMcpServer(address = 'local', limiter?: Limiter): McpServer {
     const server = new McpServer({ name: 'data.ftw', version: '0.4.0' }, { instructions: MCP_INSTRUCTIONS });
 
     server.tool(
@@ -151,7 +151,7 @@ export function createMcpServer(address = 'local'): McpServer {
         async args => {
             const parsed = ContributionSchema.safeParse(args);
             if (!parsed.success) return json({ status: 'rejected', errors: parsed.error.issues.map(i => `${i.path.join('.')}: ${i.message}`) });
-            if (contributionLimited(address)) return text('Too many submissions from this address; try again in an hour.');
+            if (await contributionLimited(address, limiter)) return text('Too many submissions from this address; try again later.');
             const c = parsed.data;
             try {
                 return json(await submitContribution(c, bundledFile(c.country, c.entityType, c.entitySlug)));

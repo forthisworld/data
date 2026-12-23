@@ -8,6 +8,7 @@
  *   GITHUB_CONTRIB_TOKEN   (required to open PRs)
  *   GITHUB_CONTRIB_REPO    default "forthisworld/data"
  *   GITHUB_CONTRIB_BASE    default "data" (falls back to "main" if it doesn't exist)
+ * At most MAX_OPEN contributions wait for review at a time; more are turned away until some are reviewed.
  * Without a token, contributions are validated and the caller is told how to
  * open the PR by hand.
  */
@@ -33,10 +34,15 @@ export interface Contribution {
 
 export type ContributionResult =
     | { status: 'rejected'; errors: string[] }
+    | { status: 'busy'; message: string }
     | { status: 'pr_opened'; url: string; branch: string; base: string }
     | { status: 'validated_only'; path: string; message: string };
 
 const PROTECTED = new Set(['id', 'slug', 'type']);
+
+/** Open contribution pull requests at which new ones are turned away, so a flood cannot bury the reviewers. */
+const MAX_OPEN = 25;
+const BRANCH_PREFIX = 'contrib/';
 
 function filePath(c: Contribution): string {
     switch (c.entityType) {
@@ -52,6 +58,8 @@ export function applyContribution(fileJson: unknown, c: Contribution): { json: u
     const errors: string[] = [];
     const bad = Object.keys(c.patch).filter(k => PROTECTED.has(k));
     if (bad.length) errors.push(`Cannot change ${bad.join(', ')}`);
+    // Field names go into the pull request's title and commit, so they may hold nothing else.
+    if (Object.keys(c.patch).some(k => !/^[A-Za-z][A-Za-z0-9]{0,40}$/.test(k))) errors.push('Every field in patch must be a plain field name, such as "projectCost"');
     if (!c.sources.length) errors.push('At least one source is required');
     if (!c.submitter?.trim()) errors.push('submitter is required (name or handle, for attribution)');
 
@@ -87,6 +95,18 @@ function checked(validate: () => string[]): string[] {
     } catch (e) {
         return [`The change does not fit the shape of the record (${(e as Error).message}). Compare it with the record as get_entity returns it`];
     }
+}
+
+// --- What a stranger wrote, inside a pull request ---------------------------
+
+/** One line of letters, digits and simple punctuation: no mention, issue reference, link or commit trailer survives. */
+const plainName = (s: string) => s.replace(/[^\p{L}\p{M}\p{N} .'_-]+/gu, ' ').replace(/\s+/g, ' ').trim() || 'anonymous';
+
+/** Shown exactly as written: GitHub makes no mentions, references, links or formatting inside a code block. */
+function verbatim(s: string): string {
+    const longest = Math.max(2, ...[...s.matchAll(/`+/g)].map(m => m[0].length));
+    const fence = '`'.repeat(longest + 1);
+    return `${fence}text\n${s}\n${fence}`;
 }
 
 // --- GitHub ---------------------------------------------------------------
@@ -146,16 +166,21 @@ export async function submitContribution(c: Contribution, fallbackJson: unknown)
         baseSha = (await gh<{ object: { sha: string } }>(token, 'GET', `/repos/${repo}/git/ref/heads/${base}`)).object.sha;
     }
 
+    const open = await gh<{ head: { ref: string } }[]>(token, 'GET', `/repos/${repo}/pulls?state=open&base=${base}&per_page=100`);
+    if (open.length >= 100 || open.filter(p => p.head.ref.startsWith(BRANCH_PREFIX)).length >= MAX_OPEN) {
+        return { status: 'busy', message: `Too many contributions are waiting for review. Try again in a few days, or open a pull request yourself on https://github.com/${repo}` };
+    }
+
     // Apply to the file as it is on the base branch now, not the bundled copy.
     const file = await gh<{ content: string; sha: string }>(token, 'GET', `/repos/${repo}/contents/${path}?ref=${base}`);
     const { json, errors } = applyContribution(JSON.parse(b64.decode(file.content)), c);
     if (errors.length) return { status: 'rejected', errors };
 
-    const branch = `contrib/${c.entitySlug}-${Date.now().toString(36)}`;
+    const branch = `${BRANCH_PREFIX}${c.entitySlug}-${Date.now().toString(36)}`;
     await gh(token, 'POST', `/repos/${repo}/git/refs`, { ref: `refs/heads/${branch}`, sha: baseSha });
     const fields = Object.keys(c.patch).join(', ') || 'sources';
     await gh(token, 'PUT', `/repos/${repo}/contents/${path}`, {
-        message: `data(${c.entitySlug}): update ${fields}\n\nContributed by ${c.submitter} via data.ftw.`,
+        message: `data(${c.entitySlug}): update ${fields}\n\nContributed by ${plainName(c.submitter)} via data.ftw.`,
         content: b64.encode(JSON.stringify(json, null, 4) + '\n'),
         sha: file.sha,
         branch,
@@ -165,10 +190,10 @@ export async function submitContribution(c: Contribution, fallbackJson: unknown)
         head: branch,
         base,
         body: [
-            `Contributed by **${c.submitter}** through data.ftw.`,
-            c.note ? `\n> ${c.note}` : '',
+            `Contributed by **${plainName(c.submitter)}** through data.ftw.`,
+            c.note ? `\n**Note from the contributor**\n${verbatim(c.note)}` : '',
             '\n**Sources**',
-            ...c.sources.map(s => `- [${s.id}] ${s.title} (${s.publisher})${s.url ? ` ${s.url}` : ''}${s.retrievedAt ? `, read ${s.retrievedAt}` : ''}`),
+            verbatim(c.sources.map(s => `[${s.id}] ${s.title} (${s.publisher})\n${s.url}, read ${s.retrievedAt}`).join('\n\n')),
             '\nPassed the automated sourcing checks (data/SOURCING.md). A reviewer must confirm each fact against its source before merging.',
         ].join('\n'),
     });
