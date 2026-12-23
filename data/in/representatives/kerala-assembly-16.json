@@ -1,0 +1,2130 @@
+{
+ "id": "kerala-assembly-16",
+ "house": "Kerala Legislative Assembly",
+ "state": "kerala",
+ "term": 16,
+ "asOf": "2026-12-23",
+ "sources": [
+  {
+   "id": "kerala-members-16",
+   "title": "Kerala Legislative Assembly: members",
+   "publisher": "Kerala Legislative Assembly",
+   "type": "government_portal",
+   "url": "https://niyamasabha.org/codes/members.htm",
+   "retrievedAt": "2026-12-23",
+   "note": "A seat that the list leaves out, or marks vacant, is shown as vacant."
+  },
+  {
+   "id": "kerala-parties-16",
+   "title": "Sixteenth Kerala Legislative Assembly: Party Affiliation",
+   "publisher": "Kerala Legislature",
+   "type": "government_portal",
+   "publishedDate": "2026-07-09",
+   "url": "https://niyamasabha.org/codes/16kla/16th%20KLA%20Party%20Affiliation%20.pdf",
+   "retrievedAt": "2026-12-23"
+  }
+ ],
+ "seats": [
+  {
+   "id": "kerala:1",
+   "state": "kerala",
+   "name": "Manjeshwar",
+   "number": 1,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "A. K. M. Ashraf",
+    "party": "Indian Union Muslim League",
+    "partyShort": "IUML"
+   },
+   "lokSabhaSeat": "kerala:32-1",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:2",
+   "state": "kerala",
+   "name": "Kasaragod",
+   "number": 2,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kallatra Mahin",
+    "party": "Indian Union Muslim League",
+    "partyShort": "IUML"
+   },
+   "lokSabhaSeat": "kerala:32-1",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:3",
+   "state": "kerala",
+   "name": "Udma",
+   "number": 3,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Neelakandan",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-1",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:4",
+   "state": "kerala",
+   "name": "Kanhangad",
+   "number": 4,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Govindan Pallikappil",
+    "party": "Communist Party of India",
+    "partyShort": "CPI"
+   },
+   "lokSabhaSeat": "kerala:32-1",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:5",
+   "state": "kerala",
+   "name": "Trikaripur",
+   "number": 5,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sandeep Varier",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-1",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:6",
+   "state": "kerala",
+   "name": "Payyannur",
+   "number": 6,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "V. Kunhikrishnan",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "kerala:32-1",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:7",
+   "state": "kerala",
+   "name": "Kalliasseri",
+   "number": 7,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M. Vijin",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "kerala:32-1",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:8",
+   "state": "kerala",
+   "name": "Taliparamba",
+   "number": 8,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "T. K. Govindan Master",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "kerala:32-2",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:9",
+   "state": "kerala",
+   "name": "Irikkur",
+   "number": 9,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sajeev Joseph",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-2",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:10",
+   "state": "kerala",
+   "name": "Azhikode",
+   "number": 10,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. V. Sumesh",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "kerala:32-2",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:11",
+   "state": "kerala",
+   "name": "Kannur",
+   "number": 11,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "T. O. Mohanan",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-2",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:12",
+   "state": "kerala",
+   "name": "Dharmadam",
+   "number": 12,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pinarayi Vijayan",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "kerala:32-2",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:13",
+   "state": "kerala",
+   "name": "Thalassery",
+   "number": 13,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Karayi Rajan",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "kerala:32-3",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:14",
+   "state": "kerala",
+   "name": "Kuthuparamba",
+   "number": 14,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P. K. Praveen",
+    "party": "Rashtriya Janata Dal",
+    "partyShort": "RJD"
+   },
+   "lokSabhaSeat": "kerala:32-3",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:15",
+   "state": "kerala",
+   "name": "Mattannur",
+   "number": 15,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "V. K. Sanoj",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "kerala:32-2",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:16",
+   "state": "kerala",
+   "name": "Peravoor",
+   "number": 16,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sunny Joseph",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-2",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:17",
+   "state": "kerala",
+   "name": "Mananthavady",
+   "number": 17,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Usha Vijayan",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-4",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:18",
+   "state": "kerala",
+   "name": "Sulthan Bathery",
+   "number": 18,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "I. C. Balakrishnan",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-4",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:19",
+   "state": "kerala",
+   "name": "Kalpetta",
+   "number": 19,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "T. Siddique",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-4",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:20",
+   "state": "kerala",
+   "name": "Vadakara",
+   "number": 20,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. K. Rema",
+    "party": "Revolutionary Marxist Party of India",
+    "partyShort": "RMPI"
+   },
+   "lokSabhaSeat": "kerala:32-3",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:21",
+   "state": "kerala",
+   "name": "Kuttiadi",
+   "number": 21,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Parakkal Abdulla",
+    "party": "Indian Union Muslim League",
+    "partyShort": "IUML"
+   },
+   "lokSabhaSeat": "kerala:32-3",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:22",
+   "state": "kerala",
+   "name": "Nadapuram",
+   "number": 22,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. M. Abhijith",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-3",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:23",
+   "state": "kerala",
+   "name": "Quilandi",
+   "number": 23,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Praveen Kumar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-3",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:24",
+   "state": "kerala",
+   "name": "Perambra",
+   "number": 24,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Fathima Thahiliya",
+    "party": "Indian Union Muslim League",
+    "partyShort": "IUML"
+   },
+   "lokSabhaSeat": "kerala:32-3",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:25",
+   "state": "kerala",
+   "name": "Balusseri",
+   "number": 25,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "V. T. Sooraj",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-5",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:26",
+   "state": "kerala",
+   "name": "Elathur",
+   "number": 26,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vidya Balakrishnan",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-5",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:27",
+   "state": "kerala",
+   "name": "Kozhikode (North)",
+   "number": 27,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Jayanth",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-5",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:28",
+   "state": "kerala",
+   "name": "Kozhikode (South)",
+   "number": 28,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Fyzal Babu",
+    "party": "Indian Union Muslim League",
+    "partyShort": "IUML"
+   },
+   "lokSabhaSeat": "kerala:32-5",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:29",
+   "state": "kerala",
+   "name": "Beypore",
+   "number": 29,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P. A. Mohamed Riyas",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "kerala:32-5",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:30",
+   "state": "kerala",
+   "name": "Kunnamangalam",
+   "number": 30,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M. A. Razak Master",
+    "party": "Indian Union Muslim League",
+    "partyShort": "IUML"
+   },
+   "lokSabhaSeat": "kerala:32-5",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:31",
+   "state": "kerala",
+   "name": "Koduvally",
+   "number": 31,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P. K. Firos",
+    "party": "Indian Union Muslim League",
+    "partyShort": "IUML"
+   },
+   "lokSabhaSeat": "kerala:32-5",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:32",
+   "state": "kerala",
+   "name": "Thiruvambady",
+   "number": 32,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "C. K. Kasim",
+    "party": "Indian Union Muslim League",
+    "partyShort": "IUML"
+   },
+   "lokSabhaSeat": "kerala:32-4",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:33",
+   "state": "kerala",
+   "name": "Kondotty",
+   "number": 33,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "T. P. Ashrafali",
+    "party": "Indian Union Muslim League",
+    "partyShort": "IUML"
+   },
+   "lokSabhaSeat": "kerala:32-6",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:34",
+   "state": "kerala",
+   "name": "Eranad",
+   "number": 34,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P. K. Basheer",
+    "party": "Indian Union Muslim League",
+    "partyShort": "IUML"
+   },
+   "lokSabhaSeat": "kerala:32-4",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:35",
+   "state": "kerala",
+   "name": "Nilamboor",
+   "number": 35,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Aryadan Shoukath",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-4",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:36",
+   "state": "kerala",
+   "name": "Wandoor",
+   "number": 36,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "A. P. Anil Kumar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-4",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:37",
+   "state": "kerala",
+   "name": "Manjeri",
+   "number": 37,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M. Rahmathulla",
+    "party": "Indian Union Muslim League",
+    "partyShort": "IUML"
+   },
+   "lokSabhaSeat": "kerala:32-6",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:38",
+   "state": "kerala",
+   "name": "Perinthalmanna",
+   "number": 38,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Najeeb Kanthapuram",
+    "party": "Indian Union Muslim League",
+    "partyShort": "IUML"
+   },
+   "lokSabhaSeat": "kerala:32-6",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:39",
+   "state": "kerala",
+   "name": "Mankada",
+   "number": 39,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manjalamkuzhi Ali",
+    "party": "Indian Union Muslim League",
+    "partyShort": "IUML"
+   },
+   "lokSabhaSeat": "kerala:32-6",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:40",
+   "state": "kerala",
+   "name": "Malappuram",
+   "number": 40,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P. K. Kunhalikutty",
+    "party": "Indian Union Muslim League",
+    "partyShort": "IUML"
+   },
+   "lokSabhaSeat": "kerala:32-6",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:41",
+   "state": "kerala",
+   "name": "Vengara",
+   "number": 41,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. M. Shaji",
+    "party": "Indian Union Muslim League",
+    "partyShort": "IUML"
+   },
+   "lokSabhaSeat": "kerala:32-6",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:42",
+   "state": "kerala",
+   "name": "Vallikkunnu",
+   "number": 42,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "T. V. Ibrahim",
+    "party": "Indian Union Muslim League",
+    "partyShort": "IUML"
+   },
+   "lokSabhaSeat": "kerala:32-6",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:43",
+   "state": "kerala",
+   "name": "Tirurangadi",
+   "number": 43,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P. M. A. Sameer",
+    "party": "Indian Union Muslim League",
+    "partyShort": "IUML"
+   },
+   "lokSabhaSeat": "kerala:32-7",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:44",
+   "state": "kerala",
+   "name": "Tanur",
+   "number": 44,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P. K. Navas",
+    "party": "Indian Union Muslim League",
+    "partyShort": "IUML"
+   },
+   "lokSabhaSeat": "kerala:32-7",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:45",
+   "state": "kerala",
+   "name": "Tirur",
+   "number": 45,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kurukkoli Moideen",
+    "party": "Indian Union Muslim League",
+    "partyShort": "IUML"
+   },
+   "lokSabhaSeat": "kerala:32-7",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:46",
+   "state": "kerala",
+   "name": "Kottakkal",
+   "number": 46,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Abid Hussain Thangal",
+    "party": "Indian Union Muslim League",
+    "partyShort": "IUML"
+   },
+   "lokSabhaSeat": "kerala:32-7",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:47",
+   "state": "kerala",
+   "name": "Thavanur",
+   "number": 47,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "V. S. Joy",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-7",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:48",
+   "state": "kerala",
+   "name": "Ponnani",
+   "number": 48,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. P. Noushad Ali",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-7",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:49",
+   "state": "kerala",
+   "name": "Thrithala",
+   "number": 49,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "V. T. Balram",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-7",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:50",
+   "state": "kerala",
+   "name": "Pattambi",
+   "number": 50,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Muhammed Muhasin",
+    "party": "Communist Party of India",
+    "partyShort": "CPI"
+   },
+   "lokSabhaSeat": "kerala:32-8",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:51",
+   "state": "kerala",
+   "name": "Shornur",
+   "number": 51,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P. Mammikutty",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "kerala:32-8",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:52",
+   "state": "kerala",
+   "name": "Ottapalam",
+   "number": 52,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Premkumar",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "kerala:32-8",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:53",
+   "state": "kerala",
+   "name": "Kongad",
+   "number": 53,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. A. Thulasi",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-8",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:54",
+   "state": "kerala",
+   "name": "Mannarkad",
+   "number": 54,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "N. Samsudheen",
+    "party": "Indian Union Muslim League",
+    "partyShort": "IUML"
+   },
+   "lokSabhaSeat": "kerala:32-8",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:55",
+   "state": "kerala",
+   "name": "Malampuzha",
+   "number": 55,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "A. Prabhakaran",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "kerala:32-8",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:56",
+   "state": "kerala",
+   "name": "Palakkad",
+   "number": 56,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramesh Pisharody",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-8",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:57",
+   "state": "kerala",
+   "name": "Tarur",
+   "number": 57,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P. P. Sumod",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "kerala:32-9",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:58",
+   "state": "kerala",
+   "name": "Chittur",
+   "number": 58,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sumesh Achuthan",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-9",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:59",
+   "state": "kerala",
+   "name": "Nenmara",
+   "number": 59,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Preman",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "kerala:32-9",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:60",
+   "state": "kerala",
+   "name": "Alathur",
+   "number": 60,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "T. M. Sasi",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "kerala:32-9",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:61",
+   "state": "kerala",
+   "name": "Chelakkara",
+   "number": 61,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "U. R. Pradeep",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "kerala:32-9",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:62",
+   "state": "kerala",
+   "name": "Kunnamkulam",
+   "number": 62,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "A. C. Moideen",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "kerala:32-9",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:63",
+   "state": "kerala",
+   "name": "Guruvayoor",
+   "number": 63,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "N. K. Akbar",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "kerala:32-10",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:64",
+   "state": "kerala",
+   "name": "Manalur",
+   "number": 64,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "C. Ravindranath",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "kerala:32-10",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:65",
+   "state": "kerala",
+   "name": "Wadakkanchery",
+   "number": 65,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Xavier Chittilappilly",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "kerala:32-9",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:66",
+   "state": "kerala",
+   "name": "Ollur",
+   "number": 66,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Rajan",
+    "party": "Communist Party of India",
+    "partyShort": "CPI"
+   },
+   "lokSabhaSeat": "kerala:32-10",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:67",
+   "state": "kerala",
+   "name": "Thrissur",
+   "number": 67,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajan J. Pallan",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-10",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:68",
+   "state": "kerala",
+   "name": "Nattika",
+   "number": 68,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Geethagopi",
+    "party": "Communist Party of India",
+    "partyShort": "CPI"
+   },
+   "lokSabhaSeat": "kerala:32-10",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:69",
+   "state": "kerala",
+   "name": "Kaipamangalam",
+   "number": 69,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. K. Valsaraj",
+    "party": "Communist Party of India",
+    "partyShort": "CPI"
+   },
+   "lokSabhaSeat": "kerala:32-11",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:70",
+   "state": "kerala",
+   "name": "Irinjalakkuda",
+   "number": 70,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Thomas Unniyadan",
+    "party": "Kerala Congress",
+    "partyShort": "KEC"
+   },
+   "lokSabhaSeat": "kerala:32-10",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:71",
+   "state": "kerala",
+   "name": "Puthukkad",
+   "number": 71,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. K. Ramachandran",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "kerala:32-10",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:72",
+   "state": "kerala",
+   "name": "Chalakkudy",
+   "number": 72,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Saneeshkumar Joseph",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-11",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:73",
+   "state": "kerala",
+   "name": "Kodungallur",
+   "number": 73,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "O. J. Janeesh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-11",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:74",
+   "state": "kerala",
+   "name": "Perumbavoor",
+   "number": 74,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Manoj Moothedan",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-11",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:75",
+   "state": "kerala",
+   "name": "Angamaly",
+   "number": 75,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Roji M. John",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-11",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:76",
+   "state": "kerala",
+   "name": "Aluva",
+   "number": 76,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anwar Sadath",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-11",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:77",
+   "state": "kerala",
+   "name": "Kalamassery",
+   "number": 77,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "V. E. Abdul Gafoor",
+    "party": "Indian Union Muslim League",
+    "partyShort": "IUML"
+   },
+   "lokSabhaSeat": "kerala:32-12",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:78",
+   "state": "kerala",
+   "name": "Paravur",
+   "number": 78,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "V. D. Satheesan",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-12",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:79",
+   "state": "kerala",
+   "name": "Vypeen",
+   "number": 79,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Tony Chammany",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-12",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:80",
+   "state": "kerala",
+   "name": "Kochi",
+   "number": 80,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mohammed Shiyas",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-12",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:81",
+   "state": "kerala",
+   "name": "Thripunithura",
+   "number": 81,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Deepak Joy",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-12",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:82",
+   "state": "kerala",
+   "name": "Ernakulam",
+   "number": 82,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "T. J. Vinod",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-12",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:83",
+   "state": "kerala",
+   "name": "Thrikkakara",
+   "number": 83,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Uma Thomas",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-12",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:84",
+   "state": "kerala",
+   "name": "Kunnathunad",
+   "number": 84,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "V. P. Sajeendran",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-11",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:85",
+   "state": "kerala",
+   "name": "Piravom",
+   "number": 85,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Anoop Jacob",
+    "party": "Kerala Congress (Jacob)",
+    "partyShort": "KEC(J)"
+   },
+   "lokSabhaSeat": "kerala:32-14",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:86",
+   "state": "kerala",
+   "name": "Muvattupuzha",
+   "number": 86,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Mathew Kuzhalnadan",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-13",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:87",
+   "state": "kerala",
+   "name": "Kothamangalam",
+   "number": 87,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shibu Theckumpuram",
+    "party": "Kerala Congress",
+    "partyShort": "KEC"
+   },
+   "lokSabhaSeat": "kerala:32-13",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:88",
+   "state": "kerala",
+   "name": "Devikulam",
+   "number": 88,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "F. Raja",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-13",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:89",
+   "state": "kerala",
+   "name": "Udumbanchola",
+   "number": 89,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Senapathy Venu",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-13",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:90",
+   "state": "kerala",
+   "name": "Thodupuzha",
+   "number": 90,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Apu John Joseph",
+    "party": "Kerala Congress",
+    "partyShort": "KEC"
+   },
+   "lokSabhaSeat": "kerala:32-13",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:91",
+   "state": "kerala",
+   "name": "Idukki",
+   "number": 91,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Roy K. Paulose",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-13",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:92",
+   "state": "kerala",
+   "name": "Peerumade",
+   "number": 92,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Cyriac Thomas",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-13",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:93",
+   "state": "kerala",
+   "name": "Pala",
+   "number": 93,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mani C. Kappan",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "kerala:32-14",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:94",
+   "state": "kerala",
+   "name": "Kaduthuruthy",
+   "number": 94,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mons Joseph",
+    "party": "Kerala Congress",
+    "partyShort": "KEC"
+   },
+   "lokSabhaSeat": "kerala:32-14",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:95",
+   "state": "kerala",
+   "name": "Vaikom",
+   "number": 95,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Binimon",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-14",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:96",
+   "state": "kerala",
+   "name": "Ettumanoor",
+   "number": 96,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nattakom Suresh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-14",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:97",
+   "state": "kerala",
+   "name": "Kottayam",
+   "number": 97,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Thiruvanchoor Radhakrishnan",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-14",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:98",
+   "state": "kerala",
+   "name": "Puthuppally",
+   "number": 98,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Chandy Oommen",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-14",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:99",
+   "state": "kerala",
+   "name": "Changanassery",
+   "number": 99,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vinu Job Kuzhimannil",
+    "party": "Kerala Congress",
+    "partyShort": "KEC"
+   },
+   "lokSabhaSeat": "kerala:32-16",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:100",
+   "state": "kerala",
+   "name": "Kanjirappally",
+   "number": 100,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rony K. Baby",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-17",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:101",
+   "state": "kerala",
+   "name": "Poonjar",
+   "number": 101,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M. J. Sebastian",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-17",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:102",
+   "state": "kerala",
+   "name": "Aroor",
+   "number": 102,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shanimol Osman",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-15",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:103",
+   "state": "kerala",
+   "name": "Cherthala",
+   "number": 103,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P. Prasad",
+    "party": "Communist Party of India",
+    "partyShort": "CPI"
+   },
+   "lokSabhaSeat": "kerala:32-15",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:104",
+   "state": "kerala",
+   "name": "Alappuzha",
+   "number": 104,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "A. D. Thomas",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-15",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:105",
+   "state": "kerala",
+   "name": "Ambalapuzha",
+   "number": 105,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "G. Sudhakaran",
+    "party": "Independent",
+    "partyShort": "IND"
+   },
+   "lokSabhaSeat": "kerala:32-15",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:106",
+   "state": "kerala",
+   "name": "Kuttanad",
+   "number": 106,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Reji Cheriyan",
+    "party": "Kerala Congress",
+    "partyShort": "KEC"
+   },
+   "lokSabhaSeat": "kerala:32-16",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:107",
+   "state": "kerala",
+   "name": "Haripad",
+   "number": 107,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramesh Chennithala",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-15",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:108",
+   "state": "kerala",
+   "name": "Kayamkulam",
+   "number": 108,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M. Liju",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-15",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:109",
+   "state": "kerala",
+   "name": "Mavelikara",
+   "number": 109,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M. S. Arun Kumar",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "kerala:32-16",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:110",
+   "state": "kerala",
+   "name": "Chengannur",
+   "number": 110,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Saji Cherian",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "kerala:32-16",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:111",
+   "state": "kerala",
+   "name": "Thiruvalla",
+   "number": 111,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Varghese Mammen",
+    "party": "Kerala Congress",
+    "partyShort": "KEC"
+   },
+   "lokSabhaSeat": "kerala:32-17",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:112",
+   "state": "kerala",
+   "name": "Ranni",
+   "number": 112,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Pazhakulam Madhu",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-17",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:113",
+   "state": "kerala",
+   "name": "Aranmula",
+   "number": 113,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Abin Varkey Kodiyattu",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-17",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:114",
+   "state": "kerala",
+   "name": "Konni",
+   "number": 114,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. U. Jenish Kumar",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "kerala:32-17",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:115",
+   "state": "kerala",
+   "name": "Adoor",
+   "number": 115,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "C. V. Santhakumar",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-17",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:116",
+   "state": "kerala",
+   "name": "Karunagappally",
+   "number": 116,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "C. R. Mahesh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-15",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:117",
+   "state": "kerala",
+   "name": "Chavara",
+   "number": 117,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Shibu Baby John",
+    "party": "Revolutionary Socialist Party",
+    "partyShort": "RSP"
+   },
+   "lokSabhaSeat": "kerala:32-18",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:118",
+   "state": "kerala",
+   "name": "Kunnathur",
+   "number": 118,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ullas Kovur",
+    "party": "Revolutionary Socialist Party",
+    "partyShort": "RSP"
+   },
+   "lokSabhaSeat": "kerala:32-16",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:119",
+   "state": "kerala",
+   "name": "Kottarakkara",
+   "number": 119,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. N. Balagopal",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "kerala:32-16",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:120",
+   "state": "kerala",
+   "name": "Pathanapuram",
+   "number": 120,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jyothikumar Chamakkala",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-16",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:121",
+   "state": "kerala",
+   "name": "Punalur",
+   "number": 121,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ajayaprasad",
+    "party": "Communist Party of India",
+    "partyShort": "CPI"
+   },
+   "lokSabhaSeat": "kerala:32-18",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:122",
+   "state": "kerala",
+   "name": "Chadayamangalam",
+   "number": 122,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M. M. Naseer",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-18",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:123",
+   "state": "kerala",
+   "name": "Kundara",
+   "number": 123,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P. C. Vishnunadh",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-18",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:124",
+   "state": "kerala",
+   "name": "Kollam",
+   "number": 124,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Bindhu Krishna",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-18",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:125",
+   "state": "kerala",
+   "name": "Eravipuram",
+   "number": 125,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vishnu Mohan",
+    "party": "Revolutionary Socialist Party",
+    "partyShort": "RSP"
+   },
+   "lokSabhaSeat": "kerala:32-18",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:126",
+   "state": "kerala",
+   "name": "Chathannur",
+   "number": 126,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "B. B. Gopakumar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "kerala:32-18",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:127",
+   "state": "kerala",
+   "name": "Varkala",
+   "number": 127,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "V. Joy",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "kerala:32-19",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:128",
+   "state": "kerala",
+   "name": "Attingal",
+   "number": 128,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "O. S. Ambika",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "kerala:32-19",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:129",
+   "state": "kerala",
+   "name": "Chirayinkeezhu",
+   "number": 129,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Ramya Haridas",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-19",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:130",
+   "state": "kerala",
+   "name": "Nedumangad",
+   "number": 130,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "G. R. Anil",
+    "party": "Communist Party of India",
+    "partyShort": "CPI"
+   },
+   "lokSabhaSeat": "kerala:32-19",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:131",
+   "state": "kerala",
+   "name": "Vamanapuram",
+   "number": 131,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sudheersha Palode",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-19",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:132",
+   "state": "kerala",
+   "name": "Kazhakkoottam",
+   "number": 132,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "V. Muraleedharan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "kerala:32-20",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:133",
+   "state": "kerala",
+   "name": "Vattiyoorkavu",
+   "number": 133,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Muraleedharan",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-20",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:134",
+   "state": "kerala",
+   "name": "Thiruvananthapuram",
+   "number": 134,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "C. P. John",
+    "party": "Communist Marxist Party Kerala State Committee",
+    "partyShort": "CMP"
+   },
+   "lokSabhaSeat": "kerala:32-20",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:135",
+   "state": "kerala",
+   "name": "Nemom",
+   "number": 135,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajeev Chandrasekhar",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "kerala:32-20",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:136",
+   "state": "kerala",
+   "name": "Aruvikkara",
+   "number": 136,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "G. Steephen",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "kerala:32-19",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:137",
+   "state": "kerala",
+   "name": "Parassala",
+   "number": 137,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "C. K. Hareendran",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "kerala:32-20",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:138",
+   "state": "kerala",
+   "name": "Kattakkada",
+   "number": 138,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M. R. Baiju",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-19",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:139",
+   "state": "kerala",
+   "name": "Kovalam",
+   "number": 139,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M. Vincent",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-20",
+   "sourceId": "kerala-members-16"
+  },
+  {
+   "id": "kerala:140",
+   "state": "kerala",
+   "name": "Neyyattinkara",
+   "number": 140,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "N. Shakthan",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "kerala:32-20",
+   "sourceId": "kerala-members-16"
+  }
+ ],
+ "lastVerified": "2026-12-23"
+}

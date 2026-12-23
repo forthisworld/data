@@ -36,6 +36,7 @@ import { PLACE_ALIASES, seatSpellings } from '@/lib/place-aliases';
 import { activityStanding, financeStanding, fundStanding } from '@/lib/standing';
 import { atlasPath, parseAtlasPath, parseAtlasHash, type AtlasRoute } from '@/lib/atlas-route';
 import { geoUrl } from '@/lib/geo-url';
+import { hasNoAssembly } from '@/lib/no-assembly';
 
 type Geom = GeoJSON.Polygon | GeoJSON.MultiPolygon;
 type Bounds = [[number, number], [number, number]];
@@ -853,7 +854,8 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
     const panel = (() => {
         if (!view) return null;
         // While a state's assembly is on its way, or if it did not arrive, panels say so instead of "not on record".
-        const assemblyNote = (state: string) => !assemblies[state] || houseStatus[state] === 'ready' ? undefined
+        const assemblyNote = (state: string) => hasNoAssembly(state) ? `${placeName(state)} is a union territory without an assembly. It elects an MP but no MLAs.`
+            : !assemblies[state] || houseStatus[state] === 'ready' ? undefined
             : houseStatus[state] === 'failed' ? `The members of the ${assemblies[state].house} could not be loaded. Check your connection and open this again.`
             : `Loading the members of the ${assemblies[state].house}…`;
         if (view.kind === 'roads') {
@@ -867,7 +869,7 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
                 key: `spot:${spot.at.join(',')}`,
                 body: <SpotView stateName={spot.stateName ?? placeName(spot.stateSlug)} districtName={spot.districtName}
                     mp={spot.pc} mpHouse={lokSabha ?? undefined} fund={spot.pc ? fundOf(spot.pc) : undefined}
-                    mla={spot.ac} mlaHouse={house} mlaElection={spot.ac ? electionOf(spot.ac) : undefined} loading={!seatGeo} mlaNote={assemblyNote(spot.stateSlug)} mlaUndrawn={!!assemblies[spot.stateSlug] && !assemblies[spot.stateSlug].drawn}
+                    mla={spot.ac} mlaHouse={house} mlaElection={spot.ac ? electionOf(spot.ac) : undefined} loading={!seatGeo} mlaNote={assemblyNote(spot.stateSlug)} noAssembly={hasNoAssembly(spot.stateSlug)} mlaUndrawn={!!assemblies[spot.stateSlug] && !assemblies[spot.stateSlug].drawn}
                     cities={spot.ac ? localBodies.filter(b => b.seats.ids.includes(spot.ac!.id)) : []}
                     country={countryCode} onSeat={id => openSeat(id)}
                     onDistrict={district ? () => openPlace(district) : undefined}
@@ -973,7 +975,7 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
                         <div role="radiogroup" aria-label="Lines inside states" className="flex h-11 items-center rounded-full border border-ftw-line bg-ftw-surface/95 p-1 shadow-sm backdrop-blur">
                             {([['districts', 'Districts'], ['pc', 'MPs'], ...(Object.keys(assemblies).length ? [['ac', 'MLAs']] : [])] as ['districts' | SeatPrefix, string][]).map(([v, label]) => (
                                 <button key={v} role="radio" aria-checked={mode === v} onClick={() => setMode(v)}
-                                    title={v === 'pc' ? 'Lok Sabha seats and their MPs' : v === 'ac' ? `Assembly seats and their MLAs (${Object.keys(assemblies).map(placeName).join(', ')} so far)` : '2011 districts'}
+                                    title={v === 'pc' ? 'Lok Sabha seats and their MPs' : v === 'ac' ? 'Assembly seats and their MLAs' : '2011 districts'}
                                     className={`h-full rounded-full px-2.5 text-xs font-semibold sm:px-3.5 ${mode === v ? 'bg-ftw-text text-ftw-surface' : 'text-ftw-muted hover:text-ftw-text'}`}>
                                     {label}
                                 </button>

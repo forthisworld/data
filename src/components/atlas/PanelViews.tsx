@@ -635,7 +635,7 @@ export function RoadsView({ roads, placeName, onRoad }: { roads: TollRoad[]; pla
 
 export type Seat = Omit<LegislatureSeat, 'sourceId'>;
 /** A house, as the panel needs it. */
-export interface HouseInfo { house: string; term: number; asOf: string; source: SourceCitation; otherSources?: SourceCitation[] }
+export interface HouseInfo { house: string; term: number; asOf: string; fromElection?: boolean; source: SourceCitation; otherSources?: SourceCitation[] }
 export type LokSabhaInfo = HouseInfo;
 const isAssembly = (h: HouseInfo) => h.house !== 'Lok Sabha';
 
@@ -823,7 +823,8 @@ export function SeatView({ seat, house, stateName, districts, parent, parentHous
     const terms = m?.lokSabhaTerms ?? [];
     const bySource = m?.sinceSourceId ? house.otherSources?.find(s => s.id === m.sinceSourceId) : undefined;
     const leftSource = seat.vacatedBy?.sourceId ? house.otherSources?.find(s => s.id === seat.vacatedBy!.sourceId) : undefined;
-    const sources = [house.source, ...(bySource ? [bySource] : []), ...(leftSource ? [leftSource] : []), ...(parent && parentHouse ? [parentHouse.source] : []), ...(inside?.length && insideHouse ? [insideHouse.source] : []), ...(mplads ? [mplads.source] : []), ...(activity ? [activity.source, activity.questionsSource] : []), ...(election ? [election.source] : []), ...cities.flatMap(c => c.sources)];
+    const noteSource = m?.noteSourceId ? house.otherSources?.find(s => s.id === m.noteSourceId) : undefined;
+    const sources = [house.source, ...(bySource ? [bySource] : []), ...(noteSource ? [noteSource] : []), ...(leftSource ? [leftSource] : []), ...(parent && parentHouse ? [parentHouse.source] : []), ...(inside?.length && insideHouse ? [insideHouse.source] : []), ...(mplads ? [mplads.source] : []), ...(activity ? [activity.source, activity.questionsSource] : []), ...(election ? [election.source] : []), ...cities.flatMap(c => c.sources)];
     const cite = <Cite ids={[house.source.id]} sources={sources} />;
     // The holder of this seat, on its own rung of the ladder.
     const holder = m ? (
@@ -832,8 +833,9 @@ export function SeatView({ seat, house, stateName, districts, parent, parentHous
             <div className="min-w-0">
                 <p className="text-lg font-semibold leading-tight">{m.name}{cite}</p>
                 <p className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-[13px] text-ftw-muted">
-                    <PartyChip short={m.partyShort} title={m.party} /><span>{m.party}{m.note ? ` · ${m.note}` : ''}</span>
+                    <PartyChip short={m.partyShort} title={m.party} /><span>{m.party}{m.note && !noteSource ? ` · ${m.note}` : ''}</span>
                 </p>
+                {noteSource && <p className="mt-1 text-xs text-ftw-muted">{m.note}<Cite ids={[noteSource.id]} sources={sources} />.</p>}
                 <p className="mt-1 text-xs text-ftw-muted">
                     {assembly ? 'MLA' : 'MP'} for {seat.name}
                     {terms.length > 0 && <> · {terms.length === 1 ? 'first term' : `${terms.length} terms (${terms.map(ordinal).join(', ')} Lok Sabha)`}</>}
@@ -841,7 +843,7 @@ export function SeatView({ seat, house, stateName, districts, parent, parentHous
                 </p>
             </div>
         </div>
-    ) : <p className="p-1.5 text-[13px]">Vacant{vacancy(seat.vacatedBy)}{leftSource ? <>. The house&apos;s list still had {seat.vacatedBy!.name} when it was read<Cite ids={[leftSource.id]} sources={sources} />.</> : ', according to the member list.'}{cite}</p>;
+    ) : <p className="p-1.5 text-[13px]">Vacant{vacancy(seat.vacatedBy)}{leftSource && house.fromElection ? <Cite ids={[leftSource.id]} sources={sources} /> : leftSource ? <>. The house&apos;s list still had {seat.vacatedBy!.name} when it was read<Cite ids={[leftSource.id]} sources={sources} />.</> : ', according to the member list.'}{cite}</p>;
 
     return (
         <article>
@@ -903,7 +905,7 @@ export function SeatView({ seat, house, stateName, districts, parent, parentHous
                 ...cities.flatMap(c => c.openQuestions),
             ]} />
             <Sources fold sources={sources} lastVerified={house.asOf}
-                note="A by-election held since the member list was read may not be reflected yet." />
+                note={house.fromElection ? 'This house has no current member list we can read. Its members are shown as elected, with the changes since then that we found by the date above.' : 'A by-election held since the member list was read may not be reflected yet.'} />
         </article>
     );
 }
@@ -933,7 +935,7 @@ function FundLine({ info }: { info: MpladsInfo }) {
     return <><b className="font-semibold text-ftw-text">{pct(m.recommended.amount, m.allocated)}%</b> of this seat&apos;s local fund proposed as works so far. All seats together: {info.nationalProposedShare}%.</>;
 }
 
-export function SpotView({ stateName, districtName, mp, mpHouse, fund, mla, mlaHouse, mlaElection, loading, mlaNote, mlaUndrawn, cities, country, onSeat, onDistrict, onState }: {
+export function SpotView({ stateName, districtName, mp, mpHouse, fund, mla, mlaHouse, mlaElection, loading, mlaNote, noAssembly, mlaUndrawn, cities, country, onSeat, onDistrict, onState }: {
     stateName: string;
     districtName?: string;
     /** The Lok Sabha seat the spot lies in, if its boundary is drawn. */
@@ -948,6 +950,7 @@ export function SpotView({ stateName, districtName, mp, mpHouse, fund, mla, mlaH
     loading?: boolean;
     /** Set while the state's assembly is loading, or if it could not be loaded. */
     mlaNote?: string;
+    noAssembly?: boolean;
     /** We have the state's assembly but not its seat boundaries. */
     mlaUndrawn?: boolean;
     /** Cities with part of this spot's assembly seat in them. */
@@ -980,7 +983,7 @@ export function SpotView({ stateName, districtName, mp, mpHouse, fund, mla, mlaH
                         {mlaElection?.summary.last ? <WinLine e={mlaElection.summary} /> : <>For {mla.name}. Nothing measurable on record yet.</>}
                     </SpotCard>
                 ) : (
-                    <SpotCard tier="MLA · State assembly" avatar={blank} name={mlaNote ? 'Finding the seat…' : mlaUndrawn ? 'Not on the map yet' : 'Not on record yet'}>
+                    <SpotCard tier="MLA · State assembly" avatar={blank} name={noAssembly ? 'No assembly here' : mlaNote ? 'Finding the seat…' : mlaUndrawn ? 'Not on the map yet' : 'Not on record yet'}>
                         {mlaNote ?? (mlaUndrawn ? `We have the members of this assembly but not its current seat boundaries, so we cannot say which seat this spot is in.` : `The assembly seats of ${stateName} are not on record here yet.`)}
                     </SpotCard>
                 )}
@@ -991,7 +994,7 @@ export function SpotView({ stateName, districtName, mp, mpHouse, fund, mla, mlaH
                         {c.council.lastElection && <>; last election {fmtDate(c.council.lastElection)}</>}.
                     </SpotCard>
                 ))}
-                {!cities.length && !loading && !mlaNote && (
+                {!cities.length && !loading && (!mlaNote || noAssembly) && (
                     <SpotCard tier="Local body" avatar={blank} name="Not on record yet">The city, town or panchayat that governs this spot is not on record here yet.</SpotCard>
                 )}
             </div>

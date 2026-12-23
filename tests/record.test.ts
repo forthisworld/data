@@ -86,7 +86,7 @@ test('a member the figures do not apply to is never shown as zero', async () => 
 test('a seat can be named by its full URL; anything else is no seat', async () => {
     const path = pathOf(lokSabha.seats[0].id, 'lok-sabha');
     assert.ok(await getRepresentative('in', `${SITE_URL}${path}?x=1#y`));
-    for (const bad of ['', '/in', '/in/karnataka', '/in/karnataka/assembly/9999', '/in/kerala/assembly/1', 'nice-bmic', '/in/%E0%A4%A']) assert.equal(await getRepresentative('in', bad), null, bad);
+    for (const bad of ['', '/in', '/in/karnataka', '/in/karnataka/assembly/9999', '/in/ladakh/assembly/1', 'nice-bmic', '/in/%E0%A4%A']) assert.equal(await getRepresentative('in', bad), null, bad);
 });
 
 test('list_representatives: whole state, one party, and a plain answer when there is none', async () => {
@@ -97,7 +97,7 @@ test('list_representatives: whole state, one party, and a plain answer when ther
     assert.ok(short.count! > 0 && short.count! < all.count!);
     assert.equal(short.count, full.count);
     assert.match((await listRepresentatives('in', 'atlantis', 'lok_sabha')).error!, /Unknown state/);
-    assert.match((await listRepresentatives('in', 'kerala', 'assembly')).error!, /not on record/);
+    assert.match((await listRepresentatives('in', 'ladakh', 'assembly')).error!, /without a legislative assembly/);
 });
 
 test('state finances: every state has figures with sources, or a reason why not', async () => {

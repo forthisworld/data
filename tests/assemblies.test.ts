@@ -6,6 +6,7 @@ import { listedKey, memberName, readCards } from '../scripts/lib/neva.mjs';
 import { partyName, partyShort } from '../scripts/lib/party-names.mjs';
 import { peopleAlike, placesAlike } from '../scripts/lib/alike.mjs';
 import { readSecondList } from '../scripts/lib/second-list.mjs';
+import { readChhattisgarh, readGoa, readKerala } from '../scripts/lib/house-lists.mjs';
 import { ASSEMBLIES } from '../scripts/lib/assemblies.mjs';
 
 // Shapes of the lists as the sites send them; the people here are made up.
@@ -55,6 +56,36 @@ test('tables: a cell that spans rows is in each of them', () => {
     const second = readSecondList(`<table><tr><th>No.</th><th>Constituency</th><th>Name</th><th colspan="2">Party</th><th>Remarks</th></tr>${row(1, 'A', 'BJP')}${row(1, 'B', 'INC')}${row(2, 'C', 'INC')}${row(2, 'Vacant', 'Vacant')}</table>`, 2);
     assert.deepEqual(second.get(1)!.holders.map((h: { name: string; party?: string }) => `${h.name} ${h.party}`), ['A BJP', 'B INC']);
     assert.equal(second.get(2)!.vacant, true);
+});
+
+test('lists on the assemblies\' own sites: seat, name and party, and which seats are vacant', () => {
+    const kerala = readKerala(`<h1>MEMBERS- 16<sup>th</sup> KERALAM LEGISLATIVE ASSEMBLY</h1><table><tr><td>Name</td><td>Constituency (Constituency No.)</td></tr>
+        <tr><td><b>Shri&nbsp;Asha Kumar</b></td><td>Kasaragod\n (02)</td><td>9999999999</td></tr></table>`);
+    assert.equal(kerala.term, 16);
+    assert.deepEqual(kerala.cards, [{ number: 2, seat: 'Kasaragod (02)', name: 'Shri Asha Kumar', vacant: false }]);
+
+    const block = (name: string, seat: string) => `<h4>${name}</h4></a><div><p>${seat}</p><span>Aam Aadmi Party</span></div>`;
+    const goa = readGoa(`<h2>MEMBERs OF Eighth Legislative Assembly 2022</h2><p class="mla-head" id="A">MLA's</p>${block('Smt. Asha Naik', 'Velim')}${block('Shri. New Member', 'Ponda')}
+        <p class="mla-head" id="E">Expired</p>${block('Shri. Old Member', 'Ponda')}${block('Shri. Ravi Kumar', 'Taleigao')}`);
+    assert.equal(goa.term, 8);
+    assert.deepEqual(goa.cards.map((c: { seat: string; vacant: boolean }) => [c.seat, c.vacant]), [['Velim', false], ['Ponda', false], ['Taleigao', true]]);
+
+    const cg = readChhattisgarh('<p>षष्ठम् विधानसभा के माननीय सदस्य</p><table><tr><td>01</td><td>01- भरतपुर ( अ.ज.जा.)</td><td>श्रीमती आशा</td><td>भारतीय जनता पार्टी</td><td>मोबाइल</td></tr><tr><td>02</td><td>02- पाटन</td><td>निधन के फलस्वरूप रिक्त</td></tr></table>');
+    assert.equal(cg.term, 6);
+    assert.deepEqual(cg.cards.map((c: { number: number; party?: string; vacant: boolean }) => [c.number, c.party, c.vacant]), [[1, 'BJP', false], [2, undefined, true]]);
+});
+
+test('members entered from an election: every seat once, a known party, and a source for each change', () => {
+    for (const [state, cfg] of Object.entries(ASSEMBLIES) as [string, { elected?: boolean; changes?: Record<string, { source?: { url: string }; party?: string }> }][]) {
+        for (const [no, c] of Object.entries(cfg.changes ?? {})) {
+            assert.match(c.source?.url ?? '', /^https:/, `${state} ${no}`);
+            if (c.party) assert.equal(partyShort(c.party), c.party, `${state} ${no}`);
+        }
+        if (!cfg.elected) continue;
+        const { seats } = JSON.parse(readFileSync(`scripts/elected/${state}.json`, 'utf8')) as { seats: [number, string, string, string][] };
+        assert.deepEqual(seats.map(([no]) => no), seats.map((_, i) => i + 1), state);
+        for (const [no, , name, party] of seats) assert.ok(name && partyShort(party) === party, `${state} ${no}`);
+    }
 });
 
 test('every assembly read this way has its seats on file, numbered from 1', () => {

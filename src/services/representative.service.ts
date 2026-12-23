@@ -9,6 +9,7 @@ import { getAtlasData } from '@/services/country.service';
 import { activityStanding, financeStanding, fundStanding, pct } from '@/lib/standing';
 import { atlasPath, parseAtlasPath } from '@/lib/atlas-route';
 import { places } from '@/lib/data/places.generated';
+import { hasNoAssembly } from '@/lib/no-assembly';
 import { SITE_URL } from '@/lib/site';
 import type { Legislature, LegislatureSeat } from '@/types';
 
@@ -29,13 +30,10 @@ const ELECTION_CAVEATS = [
 
 const stateName = (country: string, slug: string) => places[country]?.states[slug] ?? slug;
 
-/** Union territories without a legislative assembly. */
-const NO_ASSEMBLY = ['andaman-and-nicobar', 'chandigarh', 'dadra-and-nagar-haveli-and-daman-and-diu', 'ladakh', 'lakshadweep'];
-
 /** Which assemblies are on record, in words: "25 of the 31 state assemblies (not yet: Goa and Kerala)". */
 export function assembliesOnRecord(country: string): string {
     const have = new Set((getCountryData(country)?.legislatures ?? []).flatMap(l => (l.state ? [l.state] : [])));
-    const all = Object.keys(places[country]?.states ?? {}).filter(s => !NO_ASSEMBLY.includes(s));
+    const all = Object.keys(places[country]?.states ?? {}).filter(s => !hasNoAssembly(s));
     const missing = all.filter(s => !have.has(s)).map(s => stateName(country, s)).sort();
     if (!missing.length) return `all ${all.length} state assemblies`;
     const names = missing.length > 1 ? `${missing.slice(0, -1).join(', ')} and ${missing[missing.length - 1]}` : missing[0];
@@ -93,6 +91,8 @@ export async function getRepresentative(country: string, path: string) {
         status: seat.status, member: seat.member ?? null, vacatedBy: seat.vacatedBy,
         memberList: { readOn: house.asOf, source: house.sources.find(s => s.id === seat.sourceId) },
         vacancySource: house.sources.find(s => s.id === seat.vacatedBy?.sourceId),
+        ...(house.fromElection ? { memberListCaveat: `This house has no current list we can read. Members are as elected, with the changes since then that were found by ${house.asOf}.` } : {}),
+        noteSource: house.sources.find(s => s.id === seat.member?.noteSourceId),
         byElectionSource: house.sources.find(s => s.id === seat.member?.sinceSourceId),
         localFund: fund && {
             scheme: 'MPLADS', currency: 'INR', asOf: fund.asOf,
@@ -129,6 +129,7 @@ export async function listRepresentatives(country: string, state: string, house:
     const d = getCountryData(country);
     if (!d || !places[country]?.states[state]) return { error: `Unknown state '${state}'. Use the slug from search, e.g. "karnataka".` };
     const h = d.legislatures.find(l => (house === 'assembly' ? l.state === state : !l.state));
+    if (!h && hasNoAssembly(state)) return { error: `${stateName(country, state)} is a union territory without a legislative assembly. Its Lok Sabha seat is on record (house: lok-sabha).` };
     if (!h) return { error: `The ${stateName(country, state)} assembly is not on record yet. On record: ${assembliesOnRecord(country)}.` };
     const data = await getAtlasData(country);
     const p = party?.trim().toLowerCase();

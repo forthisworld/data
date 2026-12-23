@@ -599,8 +599,10 @@ export interface LegislatureSeat {
     since?: string;
     /** Where the by-election was read, when the house's own list does not mark it. */
     sinceSourceId?: string;
-    /** As the house lists it, e.g. "Un-attached member". */
+    /** As the house lists it, e.g. "Un-attached member", or something a reader should know about the party given. */
     note?: string;
+    /** Where the note was read, when it is not the house's own list. */
+    noteSourceId?: string;
   };
   /** `sourceId`: where it was read, when the house's own list does not say so yet. */
   vacatedBy?: { name: string; reason: string; date?: string; sourceId?: string };
@@ -702,6 +704,8 @@ export interface Legislature {
   term: number;
   /** The date the member list was read. */
   asOf: string;
+  /** The house has no current list we can read: its members are those notified after the election, with the changes since that we found. */
+  fromElection?: boolean;
   sources: SourceCitation[];
   seats: LegislatureSeat[];
   lastVerified?: string;

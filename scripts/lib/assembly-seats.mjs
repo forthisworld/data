@@ -26,7 +26,7 @@ const GEO = resolve(ROOT, 'public/geo/in');
  * Every seat's Lok Sabha seat was compared with Wikipedia's list of the state's constituencies (23 December 2026).
  * `lokSabha` corrects the file where that list differs and the corrected numbers per Lok Sabha seat come out as the
  * delimitation made them; where only the list was uneven, the file was kept. `firstSeat` and `firstLokSabha` are
- * what the file's numbers start after: it has Andhra Pradesh as it was before Telangana.
+ * what the file's numbers start after, and `lastSeat` where they end: it has Andhra Pradesh as it was before Telangana.
  */
 export const ASSEMBLY_STATES = {
     karnataka: {
@@ -53,11 +53,16 @@ export const ASSEMBLY_STATES = {
         },
     },
     'andhra-pradesh': { file: 'ANDHRA PRADESH', seats: 175, stCode: 37, perLokSabhaSeat: 7, firstSeat: 119, firstLokSabha: 17 },
+    'arunachal-pradesh': { file: 'ARUNACHAL PRADESH', seats: 60, stCode: 12, perLokSabhaSeat: { 27: 1, 33: 1 } },
     bihar: { file: 'BIHAR', seats: 243, stCode: 10, perLokSabhaSeat: { 6: 37, 7: 3 } },
+    chhattisgarh: { file: 'CHHATTISGARH', seats: 90, stCode: 22, perLokSabhaSeat: { 8: 9, 9: 2 } },
     delhi: { file: 'DELHI', seats: 70, stCode: 7, perLokSabhaSeat: 10, lokSabha: { 36: 7, 37: 7 } }, // Bijwasan and Palam: South Delhi
+    goa: { file: 'GOA', seats: 40, stCode: 30, perLokSabhaSeat: 20 },
     haryana: { file: 'HARYANA', seats: 90, stCode: 6, perLokSabhaSeat: 9 },
     'himachal-pradesh': { file: 'HIMACHAL PRADESH', seats: 68, stCode: 2, perLokSabhaSeat: 17 },
     jharkhand: { file: 'JHARKHAND', seats: 81, stCode: 20, perLokSabhaSeat: { 5: 3, 6: 11 } },
+    kerala: { file: 'KERALA', seats: 140, stCode: 32, perLokSabhaSeat: 7 },
+    maharashtra: { file: 'MAHARASHTRA', seats: 288, stCode: 27, perLokSabhaSeat: 6 },
     manipur: { file: 'MANIPUR', seats: 60, stCode: 14, perLokSabhaSeat: { 28: 1, 32: 1 } },
     meghalaya: { file: 'MEGHALAYA', seats: 60, stCode: 17, perLokSabhaSeat: { 24: 1, 36: 1 } },
     mizoram: { file: 'MIZORAM', seats: 40, stCode: 15, perLokSabhaSeat: 40 },
@@ -66,6 +71,7 @@ export const ASSEMBLY_STATES = {
     puducherry: { file: 'PUDUCHERRY', seats: 30, stCode: 34, perLokSabhaSeat: 30 },
     punjab: { file: 'PUNJAB', seats: 117, stCode: 3, perLokSabhaSeat: 9, lokSabha: { 107: 12, 108: 12 } }, // Dhuri and Sangrur: Sangrur
     rajasthan: { file: 'RAJASTHAN', seats: 200, stCode: 8, perLokSabhaSeat: 8, lokSabha: { 65: 8, 66: 8, 67: 8, 68: 8 } }, // around Alwar: Alwar
+    telangana: { file: 'ANDHRA PRADESH', seats: 119, stCode: 36, perLokSabhaSeat: 7, lastSeat: 119 },
     tripura: { file: 'TRIPURA', seats: 60, stCode: 16, perLokSabhaSeat: 30, lokSabha: { 29: 2 } }, // Krishnapur: Tripura East
     'uttar-pradesh': { file: 'UTTAR PRADESH', seats: 403, stCode: 9, perLokSabhaSeat: { 5: 77, 6: 3 }, lokSabha: { 24: 5 } }, // Noorpur: Nagina
     uttarakhand: { file: 'UTTARKHAND', seats: 70, stCode: 5, perLokSabhaSeat: 14 },
@@ -101,7 +107,7 @@ const contains = (g, pt) => (g.type === 'Polygon' ? [g.coordinates] : g.coordina
 export async function assemblySeats(state, { quiet = false } = {}) {
     const cfg = ASSEMBLY_STATES[state];
     if (!cfg) throw new Error(`No checked assembly seats for ${state}. Checked states: ${Object.keys(ASSEMBLY_STATES).join(', ')}`);
-    const { firstSeat = 0, firstLokSabha = 0 } = cfg;
+    const { firstSeat = 0, firstLokSabha = 0, lastSeat = Infinity } = cfg;
     const say = quiet ? () => {} : console.log;
 
     mkdirSync(resolve(CACHE, '..'), { recursive: true });
@@ -119,7 +125,7 @@ export async function assemblySeats(state, { quiet = false } = {}) {
     const clipped = await mapshaper.applyCommands(
         [
             `-i ${CACHE}.shp name=ac`,
-            `-filter target=ac "ST_NAME == '${cfg.file}' && !(AC_NO > 0 && AC_NO <= ${firstSeat})"`,
+            `-filter target=ac "ST_NAME == '${cfg.file}' && !(AC_NO > 0 && AC_NO <= ${firstSeat})${lastSeat < Infinity ? ` && AC_NO <= ${lastSeat}` : ''}"`,
             '-clean target=ac',
             '-i state.json name=state',
             '-clip target=ac state',
