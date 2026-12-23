@@ -14,8 +14,9 @@
  * are drawn from them instead: a Lok Sabha seat is by law a set of whole assembly seats, so the two
  * layers then agree at every point. When a state is added there, run geo:ac for it and geo:pc again.
  *
- * Left out: Assam and Jammu & Kashmir (except Ladakh). Their seats were redrawn by the 2023 and 2022
- * delimitations, after this file was made.
+ * Assam and Jammu & Kashmir (except Ladakh) were redrawn by the 2023 and 2022 delimitations, after this file was made.
+ * Jammu & Kashmir's seats are drawn from its assembly seats; Assam's come from 2024_maps_supplement (public domain, by
+ * Shijith Kunhitty), traced from the Election Commission's map. Its lines are approximate.
  *
  * Writes public/geo/in/pc.geojson (one polygon per seat: key "<stateSlug>:<pcNo>", name, stateSlug)
  * and public/geo/in/pc-lines.geojson (lines between seats in the same state).
@@ -32,9 +33,21 @@ const URL = `https://raw.githubusercontent.com/datameet/maps/${COMMIT}/parliamen
 const CACHE = resolve(ROOT, 'temp/geo/india_pc_2019_simplified.geojson');
 const OUT = resolve(ROOT, 'public/geo/in');
 
-/** Redrawn after 2019; not drawn until current boundaries are available. */
+/** Redrawn after 2019; drawn from other maps. */
 const REDRAWN = (p) => p.st_name === 'Assam' || (p.st_name === 'Jammu & Kashmir' && p.pc_name !== 'Ladakh');
 
+const ASSAM = 'https://raw.githubusercontent.com/shijithpk/2024_maps_supplement/ea7b72fc761815bfd2392b19793d5af2deb52455/assam_ls_new_borders.geojson';
+const ASSAM_CACHE = resolve(ROOT, 'temp/geo/assam_ls_new_borders.geojson');
+/** The file's names, as the Lok Sabha's member list has them; the old name is in brackets there. */
+const assamName = p => (p.ls_seat_name === 'Gauhati' ? 'Guwahati' : p.ls_seat_name.replace(/ \(ex .*\)$/, ''));
+
+if (!existsSync(ASSAM_CACHE)) {
+    mkdirSync(resolve(ASSAM_CACHE, '..'), { recursive: true });
+    const res = await fetch(ASSAM);
+    if (!res.ok) throw new Error(`${ASSAM}: ${res.status}`);
+    writeFileSync(ASSAM_CACHE, await res.text());
+}
+const assam = await mapshaper.applyCommands('-i assam.json -simplify interval=40 keep-shapes -o out.json format=geojson', { 'assam.json': readFileSync(ASSAM_CACHE) });
 if (!existsSync(CACHE)) {
     mkdirSync(resolve(CACHE, '..'), { recursive: true });
     const res = await fetch(URL);
@@ -61,6 +74,15 @@ for (const f of kept.features) {
     if (!ourStates.has(p.slug)) throw new Error(`No state "${p.slug}" for ${p.pc_name} (${p.st_name})`);
     // Unique even where two old territories merged (Daman & Diu and Dadra & Nagar Haveli are both seat 1).
     p.key = `${p.slug}:${p.st_code}-${p.pc_no}`;
+}
+
+// A redrawn seat has no census number: its key is its name, as in the member list.
+const nameKey = name => name.toLowerCase().replace(/[^a-z]/g, '');
+/** Seats drawn only from their assembly seats, in the order of the delimitation. */
+const REDRAWN_NAMES = { 'jammu-and-kashmir': ['Baramulla', 'Srinagar', 'Anantnag-Rajouri', 'Udhampur', 'Jammu'] };
+for (const f of JSON.parse(assam['out.json']).features) {
+    const name = assamName(f.properties);
+    kept.features.push({ ...f, properties: { slug: 'assam', key: `assam:${nameKey(name)}`, pc_no: Number(f.properties.ls_seat_code), pc_name: name } });
 }
 
 const clipped = await mapshaper.applyCommands(
@@ -110,9 +132,21 @@ const measured = JSON.parse(clipped['clipped.json']);
 for (const slug of Object.keys(ASSEMBLY_STATES)) {
     // Unrounded shapes: they end exactly on the state line, as the Lok Sabha seats of the next state do.
     const { seats: acSeats } = await assemblySeats(slug, { quiet: true });
-    const joined = await mapshaper.applyCommands(`-i ac.json -filter "key.charAt(0) != '${UNNAMED}'" -dissolve pcKey -o pc.json`, { 'ac.json': JSON.stringify(acSeats) });
-    const built = new Map(JSON.parse(joined['pc.json']).features.map(f => [f.properties.pcKey, f.geometry]));
     const ours = filled.seats.features.filter(f => f.properties.stateSlug === slug);
+    // Land in no assembly seat of ours (a city drawn as one, a salt marsh) stays in the Lok Sabha seat it was in.
+    const noSeat = acSeats.features.filter(f => f.properties.key.startsWith(UNNAMED));
+    const rest = ours.length && noSeat.length ? '-i rest.json name=rest -i old.json name=old -union target=rest,old fields=key name=rest2 -each target=rest2 "pcKey = key_2 || null" -filter target=rest2 "key_1 != null && pcKey != null" -filter-fields target=rest2 pcKey -merge-layers target=ac,rest2 force name=ac' : '';
+    const joined = await mapshaper.applyCommands(`-i ac.json name=ac -filter "key.charAt(0) != '${UNNAMED}'" -filter-fields pcKey ${rest} ${rest ? '-dissolve2' : '-dissolve'} target=ac pcKey -o target=ac pc.json`, {
+        'ac.json': JSON.stringify(acSeats), 'rest.json': JSON.stringify({ type: 'FeatureCollection', features: noSeat }), 'old.json': JSON.stringify({ type: 'FeatureCollection', features: ours }),
+    });
+    const built = new Map(JSON.parse(joined['pc.json']).features.map(f => [f.properties.pcKey, f.geometry]));
+    if (!ours.length) for (const [i, name] of REDRAWN_NAMES[slug].entries()) {
+        const key = `${slug}:${nameKey(name)}`;
+        const f = { type: 'Feature', properties: { key, name, stateSlug: slug, pcNo: i + 1 }, geometry: built.get(key) };
+        ours.push(f);
+        filled.seats.features.push(f);
+        measured.features.push(structuredClone(f));
+    }
     const unmatched = [...ours.filter(f => !built.has(f.properties.key)).map(f => f.properties.key), ...[...built.keys()].filter(k => !ours.some(f => f.properties.key === k))];
     if (unmatched.length) throw new Error(`${slug}: assembly seats and Lok Sabha seats do not pair up: ${unmatched.join(', ')}`);
     for (const f of ours) f.geometry = built.get(f.properties.key);
@@ -165,5 +199,5 @@ if (missing.length > 3) throw new Error(`Seats lost in clipping: ${missing.map(f
 writeFileSync(resolve(OUT, 'pc.geojson'), JSON.stringify(seats));
 writeFileSync(resolve(OUT, 'pc-lines.geojson'), JSON.stringify(lines));
 console.log(`gaps: ${filled.filledKm2.toFixed(0)} km2 given to the neighbouring seat, ${leftKm2.toFixed(1)} km2 left empty in states with seats`);
-console.log(`pc.geojson: ${seats.features.length} seats (${pc.features.length - kept.features.length} left out as redrawn); pc-lines.geojson: ${lines.features.length} lines`);
+console.log(`pc.geojson: ${seats.features.length} seats; pc-lines.geojson: ${lines.features.length} lines`);
 if (missing.length) console.log('not placed:', missing.map(f => f.properties.pc_name).join(', '));

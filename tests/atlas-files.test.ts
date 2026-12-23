@@ -31,3 +31,14 @@ test('every assembly seat can be found from the search file', () => {
         assert.equal(search.parties[party]?.[1], s.member?.party);
     }
 });
+
+test('every seat is on the map, or the record can say why not', () => {
+    const seats = [...data.lokSabha!.seats, ...states.flatMap(s => data.assemblies[s].seats)];
+    const without = seats.filter(s => !s.drawn && !s.undrawnIn && !s.noArea);
+    assert.deepEqual([...new Set(without.map(s => s.state))], ['assam']); // its assembly was redrawn in 2023
+    assert.ok(without.every(s => isAssemblySeat(s.id)));
+    // Lists of a Lok Sabha seat's MLAs are complete, also where a city's seats are not drawn.
+    for (const [seat, n] of [['gujarat:24-7', 7], ['gujarat:24-24', 7], ['madhya-pradesh:23-26', 8], ['jammu-and-kashmir:baramulla', 18]] as const) {
+        assert.equal(data.assemblies[stateOfSeat(seat)].seats.filter(s => s.lokSabhaSeat === seat).length, n, seat);
+    }
+});

@@ -31,13 +31,14 @@
    "state": "jammu-and-kashmir",
    "name": "Karnah",
    "number": 1,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Javaid Ahmad Mirchal",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:baramulla",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -45,13 +46,14 @@
    "state": "jammu-and-kashmir",
    "name": "Trehgam",
    "number": 2,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Mir Saifullah",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:baramulla",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -59,13 +61,14 @@
    "state": "jammu-and-kashmir",
    "name": "Kupwara",
    "number": 3,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Mir Mohammad Fayaz",
     "party": "Jammu and Kashmir People's Democratic Party",
     "partyShort": "JKPDP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:baramulla",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -73,13 +76,14 @@
    "state": "jammu-and-kashmir",
    "name": "Lolab",
    "number": 4,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Qaysar Jamshaid Lone",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:baramulla",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -87,13 +91,14 @@
    "state": "jammu-and-kashmir",
    "name": "Handwara",
    "number": 5,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Sajad Gani Lone",
     "party": "Jammu and Kashmir People's Conference",
     "partyShort": "JKPC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:baramulla",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -101,13 +106,14 @@
    "state": "jammu-and-kashmir",
    "name": "Langate",
    "number": 6,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Khurshed Ahmad Shiekh",
     "party": "Independent",
     "partyShort": "IND"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:baramulla",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -115,13 +121,14 @@
    "state": "jammu-and-kashmir",
    "name": "Sopore",
    "number": 7,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Irshad Rasool Kar",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:baramulla",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -129,13 +136,14 @@
    "state": "jammu-and-kashmir",
    "name": "Rafiabad",
    "number": 8,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Javid Ahmad Dar",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:baramulla",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -143,13 +151,14 @@
    "state": "jammu-and-kashmir",
    "name": "Uri",
    "number": 9,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Dr. Sajjad Shafi",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:baramulla",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -157,13 +166,14 @@
    "state": "jammu-and-kashmir",
    "name": "Baramulla",
    "number": 10,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Javid Hassan Baig",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:baramulla",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -171,13 +181,14 @@
    "state": "jammu-and-kashmir",
    "name": "Gulmarg",
    "number": 11,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Pirzada Farooq Ahmad Shah",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:baramulla",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -185,13 +196,14 @@
    "state": "jammu-and-kashmir",
    "name": "Wagoora-Kreeri",
    "number": 12,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Irfan Hafiz Lone",
     "party": "Indian National Congress",
     "partyShort": "INC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:baramulla",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -199,13 +211,14 @@
    "state": "jammu-and-kashmir",
    "name": "Pattan",
    "number": 13,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Javaid Riyaz",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:baramulla",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -213,13 +226,14 @@
    "state": "jammu-and-kashmir",
    "name": "Sonawari",
    "number": 14,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Hilal Akbar Lone",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:baramulla",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -227,13 +241,14 @@
    "state": "jammu-and-kashmir",
    "name": "Bandipora",
    "number": 15,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Nizam-Ud-Din Bhat",
     "party": "Indian National Congress",
     "partyShort": "INC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:baramulla",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -241,13 +256,14 @@
    "state": "jammu-and-kashmir",
    "name": "Gurez",
    "number": 16,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Nazir Ahmed Khan",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:baramulla",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -255,13 +271,14 @@
    "state": "jammu-and-kashmir",
    "name": "Kangan",
    "number": 17,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Mian Mehar Ali",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:srinagar",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -269,13 +286,14 @@
    "state": "jammu-and-kashmir",
    "name": "Ganderbal",
    "number": 18,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Omar Abdullah",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:srinagar",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -283,13 +301,14 @@
    "state": "jammu-and-kashmir",
    "name": "Hazratbal",
    "number": 19,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Salman Ali Sagar",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:srinagar",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -297,13 +316,14 @@
    "state": "jammu-and-kashmir",
    "name": "Khanyar",
    "number": 20,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Ali Mohammad Sagar",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:srinagar",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -311,13 +331,14 @@
    "state": "jammu-and-kashmir",
    "name": "Habbakadal",
    "number": 21,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Shamim Firdous",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:srinagar",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -325,13 +346,14 @@
    "state": "jammu-and-kashmir",
    "name": "Lal Chowk",
    "number": 22,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Sheikh Ahsan Ahmed Pardesi",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:srinagar",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -339,13 +361,14 @@
    "state": "jammu-and-kashmir",
    "name": "Channapora",
    "number": 23,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Mushtaq Guroo",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:srinagar",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -353,13 +376,14 @@
    "state": "jammu-and-kashmir",
    "name": "Zadibal",
    "number": 24,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Tanvir Sadiq",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:srinagar",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -367,13 +391,14 @@
    "state": "jammu-and-kashmir",
    "name": "Eidgah",
    "number": 25,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Mubarik Gul",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:srinagar",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -381,13 +406,14 @@
    "state": "jammu-and-kashmir",
    "name": "Central Shalteng",
    "number": 26,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Tariq Hamed Karra",
     "party": "Indian National Congress",
     "partyShort": "INC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:srinagar",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -395,13 +421,14 @@
    "state": "jammu-and-kashmir",
    "name": "Budgam",
    "number": 27,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Aga Syed Muntazir Mehdi",
     "party": "Jammu and Kashmir People's Democratic Party",
     "partyShort": "JKPDP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:baramulla",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -409,13 +436,14 @@
    "state": "jammu-and-kashmir",
    "name": "Beerwah",
    "number": 28,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Dr. Shafi Ahmad Wani",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:baramulla",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -423,13 +451,14 @@
    "state": "jammu-and-kashmir",
    "name": "Khansahib",
    "number": 29,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Saif-Ud-Din Bhat",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:srinagar",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -437,13 +466,14 @@
    "state": "jammu-and-kashmir",
    "name": "Chrar-i-Sharief",
    "number": 30,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Abdul Rahim Rather",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:srinagar",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -451,13 +481,14 @@
    "state": "jammu-and-kashmir",
    "name": "Chadoora",
    "number": 31,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Ali Mohammad Dar",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:srinagar",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -465,13 +496,14 @@
    "state": "jammu-and-kashmir",
    "name": "Pampore",
    "number": 32,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Hasnain Masoodi",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:srinagar",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -479,13 +511,14 @@
    "state": "jammu-and-kashmir",
    "name": "Tral",
    "number": 33,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Rafiq Ahmad Naik",
     "party": "Jammu and Kashmir People's Democratic Party",
     "partyShort": "JKPDP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:srinagar",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -493,13 +526,14 @@
    "state": "jammu-and-kashmir",
    "name": "Pulwama",
    "number": 34,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Waheed Ur Rehman Para",
     "party": "Jammu and Kashmir People's Democratic Party",
     "partyShort": "JKPDP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:srinagar",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -507,13 +541,14 @@
    "state": "jammu-and-kashmir",
    "name": "Rajpora",
    "number": 35,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Ghulam Mohi-Ud-Din Mir",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:srinagar",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -521,13 +556,14 @@
    "state": "jammu-and-kashmir",
    "name": "Zainapora",
    "number": 36,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Showkat Hussain Ganie",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:anantnagrajouri",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -535,13 +571,14 @@
    "state": "jammu-and-kashmir",
    "name": "Shopian",
    "number": 37,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Shabir Ahmad Kullay",
     "party": "Independent",
     "partyShort": "IND"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:srinagar",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -549,13 +586,14 @@
    "state": "jammu-and-kashmir",
    "name": "D.H. Pora",
    "number": 38,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Sakina Itoo",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:anantnagrajouri",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -563,13 +601,14 @@
    "state": "jammu-and-kashmir",
    "name": "Kulgam",
    "number": 39,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Mohammad Yousuf Rather (Tarigami)",
     "party": "Communist Party of India (Marxist)",
     "partyShort": "CPI(M)"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:anantnagrajouri",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -577,13 +616,14 @@
    "state": "jammu-and-kashmir",
    "name": "Devsar",
    "number": 40,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Peerzada Feroze Ahmad",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:anantnagrajouri",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -591,13 +631,14 @@
    "state": "jammu-and-kashmir",
    "name": "Dooru",
    "number": 41,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Gulam Ahmad Mir",
     "party": "Indian National Congress",
     "partyShort": "INC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:anantnagrajouri",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -605,13 +646,14 @@
    "state": "jammu-and-kashmir",
    "name": "Kokernag",
    "number": 42,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Zafar Ali Khatana",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:anantnagrajouri",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -619,13 +661,14 @@
    "state": "jammu-and-kashmir",
    "name": "Anantnag West",
    "number": 43,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Abdul Majid Bhat (Larmi)",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:anantnagrajouri",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -633,7 +676,7 @@
    "state": "jammu-and-kashmir",
    "name": "Anantnag",
    "number": 44,
-   "drawn": false,
+   "drawn": true,
    "status": "vacant",
    "vacatedBy": {
     "name": "Peerzada Mohammad Syed",
@@ -641,6 +684,7 @@
     "date": "2026-11-26",
     "sourceId": "statesman-2026-11-27"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:anantnagrajouri",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -648,13 +692,14 @@
    "state": "jammu-and-kashmir",
    "name": "Srigufwara Bijbehara",
    "number": 45,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Dr. S Bashir Ahmed Shah Veeri",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:anantnagrajouri",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -662,13 +707,14 @@
    "state": "jammu-and-kashmir",
    "name": "Shangus Anantnag East",
    "number": 46,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Reyaz Ahmad Khan",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:anantnagrajouri",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -676,13 +722,14 @@
    "state": "jammu-and-kashmir",
    "name": "Pahalgam",
    "number": 47,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Altaf Ahmad Wani",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:anantnagrajouri",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -690,13 +737,14 @@
    "state": "jammu-and-kashmir",
    "name": "Inderwal",
    "number": 48,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Payare Lal Sharma",
     "party": "Independent",
     "partyShort": "IND"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:udhampur",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -704,13 +752,14 @@
    "state": "jammu-and-kashmir",
    "name": "Kishtwar",
    "number": 49,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Shagun Parihar",
     "party": "Bharatiya Janata Party",
     "partyShort": "BJP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:udhampur",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -718,13 +767,14 @@
    "state": "jammu-and-kashmir",
    "name": "Padder-Nagseni",
    "number": 50,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Sunil Kumar Sharma",
     "party": "Bharatiya Janata Party",
     "partyShort": "BJP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:udhampur",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -732,13 +782,14 @@
    "state": "jammu-and-kashmir",
    "name": "Bhaderwah",
    "number": 51,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Daleep Singh Parihar",
     "party": "Bharatiya Janata Party",
     "partyShort": "BJP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:udhampur",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -746,13 +797,14 @@
    "state": "jammu-and-kashmir",
    "name": "Doda",
    "number": 52,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Mehraj Malik",
     "party": "Aam Aadmi Party",
     "partyShort": "AAP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:udhampur",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -760,13 +812,14 @@
    "state": "jammu-and-kashmir",
    "name": "Doda West",
    "number": 53,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Shakti Raj Parihar",
     "party": "Bharatiya Janata Party",
     "partyShort": "BJP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:udhampur",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -774,13 +827,14 @@
    "state": "jammu-and-kashmir",
    "name": "Ramban",
    "number": 54,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Arjun Singh Raju",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:udhampur",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -788,13 +842,14 @@
    "state": "jammu-and-kashmir",
    "name": "Banihal",
    "number": 55,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Sajjad Shaheen",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:udhampur",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -802,13 +857,14 @@
    "state": "jammu-and-kashmir",
    "name": "Gulabgarh",
    "number": 56,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Khurshied Ahmed",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:jammu",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -816,13 +872,14 @@
    "state": "jammu-and-kashmir",
    "name": "Reasi",
    "number": 57,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Kuldeep Raj Dubey",
     "party": "Bharatiya Janata Party",
     "partyShort": "BJP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:jammu",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -830,13 +887,14 @@
    "state": "jammu-and-kashmir",
    "name": "Shri Mata Vaishno Devi",
    "number": 58,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Baldev Raj Sharma",
     "party": "Bharatiya Janata Party",
     "partyShort": "BJP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:jammu",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -844,13 +902,14 @@
    "state": "jammu-and-kashmir",
    "name": "Udhampur West",
    "number": 59,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Pawan Kumar Gupta",
     "party": "Bharatiya Janata Party",
     "partyShort": "BJP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:udhampur",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -858,13 +917,14 @@
    "state": "jammu-and-kashmir",
    "name": "Udhampur East",
    "number": 60,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Ranbir Singh Pathania",
     "party": "Bharatiya Janata Party",
     "partyShort": "BJP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:udhampur",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -872,13 +932,14 @@
    "state": "jammu-and-kashmir",
    "name": "Chenani",
    "number": 61,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Balwant Singh Mankotia",
     "party": "Bharatiya Janata Party",
     "partyShort": "BJP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:udhampur",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -886,13 +947,14 @@
    "state": "jammu-and-kashmir",
    "name": "Ramnagar",
    "number": 62,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Dr. Sunil Bhardwaj",
     "party": "Bharatiya Janata Party",
     "partyShort": "BJP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:udhampur",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -900,13 +962,14 @@
    "state": "jammu-and-kashmir",
    "name": "Bani",
    "number": 63,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Dr. Rameshwar Singh",
     "party": "Independent",
     "partyShort": "IND"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:udhampur",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -914,13 +977,14 @@
    "state": "jammu-and-kashmir",
    "name": "Billawar",
    "number": 64,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Satish Kumar Sharma",
     "party": "Bharatiya Janata Party",
     "partyShort": "BJP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:udhampur",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -928,13 +992,14 @@
    "state": "jammu-and-kashmir",
    "name": "Basohli",
    "number": 65,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Darshan Kumar",
     "party": "Bharatiya Janata Party",
     "partyShort": "BJP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:udhampur",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -942,13 +1007,14 @@
    "state": "jammu-and-kashmir",
    "name": "Jasrota",
    "number": 66,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Rajiv Jasrotia",
     "party": "Bharatiya Janata Party",
     "partyShort": "BJP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:udhampur",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -956,13 +1022,14 @@
    "state": "jammu-and-kashmir",
    "name": "Kathua",
    "number": 67,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Dr. Bharat Bhushan",
     "party": "Bharatiya Janata Party",
     "partyShort": "BJP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:udhampur",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -970,13 +1037,14 @@
    "state": "jammu-and-kashmir",
    "name": "Hiranagar",
    "number": 68,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Vijay Kumar",
     "party": "Bharatiya Janata Party",
     "partyShort": "BJP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:udhampur",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -984,13 +1052,14 @@
    "state": "jammu-and-kashmir",
    "name": "Ramgarh",
    "number": 69,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Dr. Devinder Kumar Manyal",
     "party": "Bharatiya Janata Party",
     "partyShort": "BJP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:jammu",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -998,13 +1067,14 @@
    "state": "jammu-and-kashmir",
    "name": "Samba",
    "number": 70,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Surjit Singh Slathia",
     "party": "Bharatiya Janata Party",
     "partyShort": "BJP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:jammu",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -1012,13 +1082,14 @@
    "state": "jammu-and-kashmir",
    "name": "Vijaypur",
    "number": 71,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Chander Parkash Ganga",
     "party": "Bharatiya Janata Party",
     "partyShort": "BJP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:jammu",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -1026,13 +1097,14 @@
    "state": "jammu-and-kashmir",
    "name": "Bishnah",
    "number": 72,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Dr. Rajeev Kumar Bhagat",
     "party": "Bharatiya Janata Party",
     "partyShort": "BJP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:jammu",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -1040,13 +1112,14 @@
    "state": "jammu-and-kashmir",
    "name": "Suchetgarh",
    "number": 73,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Prof. Gharu Ram Bhagat",
     "party": "Bharatiya Janata Party",
     "partyShort": "BJP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:jammu",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -1054,13 +1127,14 @@
    "state": "jammu-and-kashmir",
    "name": "R.S. Pura-Jammu South",
    "number": 74,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Dr. Narinder Singh Raina",
     "party": "Bharatiya Janata Party",
     "partyShort": "BJP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:jammu",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -1068,13 +1142,14 @@
    "state": "jammu-and-kashmir",
    "name": "Bahu",
    "number": 75,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Ch. Vikram Randhawa",
     "party": "Bharatiya Janata Party",
     "partyShort": "BJP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:jammu",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -1082,13 +1157,14 @@
    "state": "jammu-and-kashmir",
    "name": "Jammu East",
    "number": 76,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Yudhvir Sethi",
     "party": "Bharatiya Janata Party",
     "partyShort": "BJP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:jammu",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -1096,13 +1172,14 @@
    "state": "jammu-and-kashmir",
    "name": "Nagrota",
    "number": 77,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Devyani Rana",
     "party": "Bharatiya Janata Party",
     "partyShort": "BJP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:jammu",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -1110,13 +1187,14 @@
    "state": "jammu-and-kashmir",
    "name": "Jammu West",
    "number": 78,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Arvind Gupta",
     "party": "Bharatiya Janata Party",
     "partyShort": "BJP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:jammu",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -1124,13 +1202,14 @@
    "state": "jammu-and-kashmir",
    "name": "Jammu North",
    "number": 79,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Sham Lal Sharma",
     "party": "Bharatiya Janata Party",
     "partyShort": "BJP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:jammu",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -1138,13 +1217,14 @@
    "state": "jammu-and-kashmir",
    "name": "Marh",
    "number": 80,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Surinder Kumar",
     "party": "Bharatiya Janata Party",
     "partyShort": "BJP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:jammu",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -1152,13 +1232,14 @@
    "state": "jammu-and-kashmir",
    "name": "Akhnoor",
    "number": 81,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Mohan Lal Bhagat",
     "party": "Bharatiya Janata Party",
     "partyShort": "BJP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:jammu",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -1166,13 +1247,14 @@
    "state": "jammu-and-kashmir",
    "name": "Chhamb",
    "number": 82,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Satish Sharma",
     "party": "Independent",
     "partyShort": "IND"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:jammu",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -1180,13 +1262,14 @@
    "state": "jammu-and-kashmir",
    "name": "Kalakote-Sunderbani",
    "number": 83,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Th. Randhir Singh",
     "party": "Bharatiya Janata Party",
     "partyShort": "BJP"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:jammu",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -1194,13 +1277,14 @@
    "state": "jammu-and-kashmir",
    "name": "Nowshera",
    "number": 84,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Surinder Choudhary",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:anantnagrajouri",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -1208,13 +1292,14 @@
    "state": "jammu-and-kashmir",
    "name": "Rajouri",
    "number": 85,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Iftkar Ahmed",
     "party": "Indian National Congress",
     "partyShort": "INC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:anantnagrajouri",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -1222,13 +1307,14 @@
    "state": "jammu-and-kashmir",
    "name": "Budhal",
    "number": 86,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Javaid Iqbal",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:anantnagrajouri",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -1236,13 +1322,14 @@
    "state": "jammu-and-kashmir",
    "name": "Thannamandi",
    "number": 87,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Muzaffar Iqbal Khan",
     "party": "Independent",
     "partyShort": "IND"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:anantnagrajouri",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -1250,13 +1337,14 @@
    "state": "jammu-and-kashmir",
    "name": "Surankote",
    "number": 88,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Choudhary Mohammed Akram",
     "party": "Independent",
     "partyShort": "IND"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:anantnagrajouri",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -1264,13 +1352,14 @@
    "state": "jammu-and-kashmir",
    "name": "Poonch Haveli",
    "number": 89,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Ajaz Ahmad Jan",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:anantnagrajouri",
    "sourceId": "neva-jkla-1"
   },
   {
@@ -1278,13 +1367,14 @@
    "state": "jammu-and-kashmir",
    "name": "Mendhar",
    "number": 90,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Javed Ahmad Rana",
     "party": "Jammu and Kashmir National Conference",
     "partyShort": "J&KNC"
    },
+   "lokSabhaSeat": "jammu-and-kashmir:anantnagrajouri",
    "sourceId": "neva-jkla-1"
   }
  ],

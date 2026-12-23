@@ -2,7 +2,8 @@
 /**
  * Assembly (Vidhan Sabha) seat boundaries for one state:  npm run geo:ac -- karnataka
  *
- * Source: DataMeet's assembly-constituencies/India_AC.shp (CC BY 2.5 India), pinned in lib/assembly-seats.mjs. Its README
+ * Source: DataMeet's assembly-constituencies/India_AC.shp (CC BY 2.5 India), or for Jammu & Kashmir and Sikkim
+ * 2024_maps_supplement (public domain); both are pinned in lib/assembly-seats.mjs. DataMeet's README
  * warns that some states are pre-delimitation and that there is "some shift in the data", so only
  * states checked here are built: each must have exactly the expected number of post-2008 seats.
  *

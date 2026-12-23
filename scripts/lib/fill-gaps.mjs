@@ -12,7 +12,8 @@
  * and the seat's key. Each entry must match exactly one uncovered piece, so a stale entry fails the build.
  *
  * `hold(key)` marks shapes that take part (so no neighbour grows into them) but never grow themselves:
- * areas the source draws without saying which seat they are.
+ * areas the source draws without saying which seat they are. A gap that touches such a shape and no seat becomes
+ * part of it: whose land it is, is as unknown.
  */
 import mapshaper from 'mapshaper';
 
@@ -104,6 +105,16 @@ export async function fillGaps({ seats, states, hold = () => false, assign = [] 
             pieces[i].properties.key = key;
             pieces[i].properties.st = pieces[i].properties.slug;
             filledKm2 += pieces[i].properties.km2;
+            changed = true;
+        }
+        open = open.filter(i => isGap(pieces[i]));
+    }
+    for (let changed = true; changed;) {
+        changed = false;
+        for (const i of open) {
+            const next = arcsOf[i].flatMap(a => users[a]).find(j => { const n = pieces[j].properties; return j !== i && n.key != null && n.st === pieces[i].properties.slug && hold(n.key); });
+            if (next === undefined) continue;
+            Object.assign(pieces[i].properties, { key: pieces[next].properties.key, st: pieces[i].properties.slug });
             changed = true;
         }
         open = open.filter(i => isGap(pieces[i]));
