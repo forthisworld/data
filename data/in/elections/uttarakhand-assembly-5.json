@@ -1,0 +1,2360 @@
+{
+ "id": "elections-uttarakhand-assembly-5",
+ "house": "Uttarakhand Legislative Assembly",
+ "state": "uttarakhand",
+ "asOf": "2026-12-23",
+ "generalElections": [
+  2022,
+  2017
+ ],
+ "byElectionsSince": "2022-01",
+ "note": "The Commission compiles these reports from the index cards filled in for each seat, and says the returning officers' statutory forms are final.",
+ "sources": [
+  {
+   "id": "eci-by-uttarakhand-33-2024-07",
+   "title": "Manglaur (assembly), by-election of July 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/31",
+   "retrievedAt": "2026-12-23",
+   "sha256": "b3b0f2cb547a2f28111c39d7cb0fde3eae6826f96fdb4e2c13b258cd53bee9ab"
+  },
+  {
+   "id": "eci-by-uttarakhand-4-2024-07",
+   "title": "Badrinath (assembly), by-election of July 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/31",
+   "retrievedAt": "2026-12-23",
+   "sha256": "6566dc7e1a9b562eaf48036a90310395e7be08ba11774d6864698dc8a5c49347"
+  },
+  {
+   "id": "eci-by-uttarakhand-47-2023-09",
+   "title": "Bageshwar (assembly), by-election of September 2023: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2023/29",
+   "retrievedAt": "2026-12-23",
+   "sha256": "eee2f0c66a8c05bf4802dcc2e02fbbf598725efac0ed41030f714be1310241fd"
+  },
+  {
+   "id": "eci-by-uttarakhand-55-2022-06",
+   "title": "Champawat (assembly), by-election of May 2022: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2022/doc/14395",
+   "retrievedAt": "2026-12-23",
+   "sha256": "9d219ebaa56f32ad2ec2c2f38f0c658c9ba61232159b244f3e6379fb7215b7f8"
+  },
+  {
+   "id": "eci-by-uttarakhand-7-2024-11",
+   "title": "Kedarnath (assembly), by-election of November 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/31",
+   "retrievedAt": "2026-12-23",
+   "sha256": "067fe1ec051ea9cdea79ebc272b4d5f718e96c87d121f694e940ddc1835be486"
+  },
+  {
+   "id": "eci-uttarakhand-2017",
+   "title": "Uttarakhand Legislative Assembly, general election 2017: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2017/doc/3470",
+   "retrievedAt": "2026-12-23",
+   "sha256": "518030e1c035b0847499a3de35fc59ac1dac22e21b8bce819ab1f2d2fb1cbc99"
+  },
+  {
+   "id": "eci-uttarakhand-2022",
+   "title": "Uttarakhand Legislative Assembly, general election 2022: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2022/doc/14169",
+   "retrievedAt": "2026-12-23",
+   "sha256": "1b3ac881d789e54957ca7f958765d456163b2310098236ba9ca9e027697fb3f5"
+  }
+ ],
+ "seats": [
+  {
+   "seat": "uttarakhand:1",
+   "member": "Durgeshwar Lal",
+   "listedAs": "Durgeshwar Lal",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 27856,
+    "voteShare": 53.95,
+    "margin": 6296,
+    "marginPct": 12.19,
+    "runnerUp": {
+     "name": "Malchand",
+     "party": "INC"
+    },
+    "turnout": 69.26
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "IND",
+     "position": 3,
+     "candidates": 4,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 13508,
+     "voteShare": 27.27,
+     "turnout": 73.39
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:2",
+   "member": "Sanjay Dobhal",
+   "listedAs": "Sanjay Dobhal",
+   "last": {
+    "year": 2022,
+    "party": "IND",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 22952,
+    "voteShare": 44.01,
+    "margin": 6639,
+    "marginPct": 12.73,
+    "runnerUp": {
+     "name": "Deepak Bijalwan",
+     "party": "INC"
+    },
+    "turnout": 67.75
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 2,
+     "candidates": 8,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 13840,
+     "voteShare": 29.38,
+     "turnout": 66.92
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:3",
+   "member": "Suresh Singh Chauhan",
+   "listedAs": "Suresh Singh Chauhan",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 29619,
+    "voteShare": 49.66,
+    "margin": 8029,
+    "marginPct": 13.46,
+    "runnerUp": {
+     "name": "Vijaypal Singh Sajwan",
+     "party": "INC"
+    },
+    "turnout": 67.47
+   },
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:4",
+   "member": "Lakhpat Singh Butola",
+   "listedAs": "Lakhapat Singh Butola",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-07-13",
+    "party": "INC",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-by-uttarakhand-4-2024-07",
+    "votes": 28161,
+    "voteShare": 51.93,
+    "margin": 5224,
+    "marginPct": 9.63,
+    "runnerUp": {
+     "name": "Rajendra Singh Bhandari",
+     "party": "BJP"
+    },
+    "turnout": 51.86
+   },
+   "sourceId": "eci-by-uttarakhand-4-2024-07"
+  },
+  {
+   "seat": "uttarakhand:5",
+   "member": "Bhupal Ram Tamta",
+   "listedAs": "Bhupal Ram Tamta",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 32852,
+    "voteShare": 51.66,
+    "margin": 8302,
+    "marginPct": 13.06,
+    "runnerUp": {
+     "name": "Dr. Jeet Ram",
+     "party": "INC"
+    },
+    "turnout": 59.65
+   },
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:6",
+   "member": "Anil Nautiyal",
+   "listedAs": "Anil Nautiyal",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 28911,
+    "voteShare": 49.01,
+    "margin": 6715,
+    "marginPct": 11.38,
+    "runnerUp": {
+     "name": "Mukesh Negi",
+     "party": "INC"
+    },
+    "turnout": 60.17
+   },
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:7",
+   "member": "Asha Nautiyal",
+   "listedAs": "Asha Nautiyal",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-11-23",
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-by-uttarakhand-7-2024-11",
+    "votes": 23814,
+    "voteShare": 43.74,
+    "margin": 5622,
+    "marginPct": 10.33,
+    "runnerUp": {
+     "name": "Manoj Rawat",
+     "party": "INC"
+    },
+    "turnout": 58.3
+   },
+   "sourceId": "eci-by-uttarakhand-7-2024-11"
+  },
+  {
+   "seat": "uttarakhand:8",
+   "member": "Bharat Singh Chaudhary",
+   "listedAs": "Bharat Singh Chaudhary",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 29660,
+    "voteShare": 46.78,
+    "margin": 9802,
+    "marginPct": 15.46,
+    "runnerUp": {
+     "name": "Pradeep Prasad Thapliyal",
+     "party": "INC"
+    },
+    "turnout": 59.89
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 29333,
+     "voteShare": 50.42,
+     "margin": 14632,
+     "marginPct": 25.15,
+     "runnerUp": {
+      "name": "Laxmi Singh Rana",
+      "party": "INC"
+     },
+     "turnout": 58.97
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:9",
+   "member": "Shakti Lal Shah",
+   "listedAs": "Shakti Lal Shah",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 20949,
+    "voteShare": 42.09,
+    "margin": 10285,
+    "marginPct": 20.67,
+    "runnerUp": {
+     "name": "Dhani Lal Shah",
+     "party": "INC"
+    },
+    "turnout": 50.18
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 22103,
+     "voteShare": 49.34,
+     "margin": 11653,
+     "marginPct": 26.01,
+     "runnerUp": {
+      "name": "Dhanilal Shah",
+      "party": "IND"
+     },
+     "turnout": 49.03
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:10",
+   "member": "Vinod Kandari",
+   "listedAs": "Vinod Kandari",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 17330,
+    "voteShare": 36.11,
+    "margin": 2588,
+    "marginPct": 5.39,
+    "runnerUp": {
+     "name": "Diwakar Bhatt",
+     "party": "UKD"
+    },
+    "turnout": 54.71
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 13824,
+     "voteShare": 31.75,
+     "margin": 3499,
+     "marginPct": 8.04,
+     "runnerUp": {
+      "name": "Diwakar Bhatt",
+      "party": "IND"
+     },
+     "turnout": 53.03
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:11",
+   "member": "Subodh Uniyal",
+   "listedAs": "Subodh Uniyal",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 27430,
+    "voteShare": 47.83,
+    "margin": 1798,
+    "marginPct": 3.14,
+    "runnerUp": {
+     "name": "Om Gopal",
+     "party": "INC"
+    },
+    "turnout": 61.99
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 24104,
+     "voteShare": 45.87,
+     "margin": 4972,
+     "marginPct": 9.46,
+     "runnerUp": {
+      "name": "Om Gopal Rawat",
+      "party": "IND"
+     },
+     "turnout": 62.23
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:12",
+   "member": "Vikram Singh Negi",
+   "listedAs": "Vikram Singh Negi",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 19131,
+    "voteShare": 44.67,
+    "margin": 2341,
+    "marginPct": 5.47,
+    "runnerUp": {
+     "name": "Vijay Singh Panwar",
+     "party": "BJP"
+    },
+    "turnout": 49.81
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 2,
+     "candidates": 9,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 13119,
+     "voteShare": 31.74,
+     "turnout": 51.23
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:13",
+   "member": "Kishore Upadhyay",
+   "listedAs": "Kishore Upadhyay",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 19802,
+    "voteShare": 42.31,
+    "margin": 951,
+    "marginPct": 2.03,
+    "runnerUp": {
+     "name": "Dinesh Dhanai",
+     "party": "Uttarakhand Janekta Party"
+    },
+    "turnout": 54.93
+   },
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:14",
+   "member": "Pritam Singh Panwar",
+   "listedAs": "Pritam Singh Panwar",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 22827,
+    "voteShare": 40.22,
+    "margin": 4684,
+    "marginPct": 8.25,
+    "runnerUp": {
+     "name": "Jot Singh Bisht",
+     "party": "INC"
+    },
+    "turnout": 65.48
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "IND",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 17811,
+     "voteShare": 35.98,
+     "margin": 1615,
+     "marginPct": 3.26,
+     "runnerUp": {
+      "name": "Narayan Singh Rana",
+      "party": "BJP"
+     },
+     "turnout": 64.42
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:15",
+   "member": "Pritam Singh",
+   "listedAs": "Pritam Singh",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 36853,
+    "voteShare": 50.64,
+    "margin": 9436,
+    "marginPct": 12.97,
+    "runnerUp": {
+     "name": "Ram Sharan Nautiyal",
+     "party": "BJP"
+    },
+    "turnout": 68.57
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 34968,
+     "voteShare": 48.65,
+     "margin": 1543,
+     "marginPct": 2.15,
+     "runnerUp": {
+      "name": "Madhu Chauhan",
+      "party": "BJP"
+     },
+     "turnout": 72.2
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:16",
+   "member": "Munna Singh Chauhan",
+   "listedAs": "Munna Singh Chauhan",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 40819,
+    "voteShare": 50.04,
+    "margin": 5193,
+    "marginPct": 6.37,
+    "runnerUp": {
+     "name": "Nav Prabhat",
+     "party": "INC"
+    },
+    "turnout": 75.46
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 38895,
+     "voteShare": 50.46,
+     "margin": 6418,
+     "marginPct": 8.33,
+     "runnerUp": {
+      "name": "Navprabhat",
+      "party": "INC"
+     },
+     "turnout": 70.58
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:17",
+   "member": "Sahdev Singh Pundir",
+   "listedAs": "Sahdev Singh Pundir",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 64008,
+    "voteShare": 50.86,
+    "margin": 8355,
+    "marginPct": 6.64,
+    "runnerUp": {
+     "name": "Aryendra Sharma",
+     "party": "INC"
+    },
+    "turnout": 72.7
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 44055,
+     "voteShare": 40.5,
+     "margin": 18863,
+     "marginPct": 17.34,
+     "runnerUp": {
+      "name": "Kishore Upadhaya",
+      "party": "INC"
+     },
+     "turnout": 72.8
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:18",
+   "member": "Vinod Chamoli",
+   "listedAs": "Vinod Chamoli",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 19,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 58538,
+    "voteShare": 49.25,
+    "margin": 10090,
+    "marginPct": 8.49,
+    "runnerUp": {
+     "name": "Dinesh Agarwal",
+     "party": "INC"
+    },
+    "turnout": 57.22
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 19,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 53828,
+     "voteShare": 50.78,
+     "margin": 10953,
+     "marginPct": 10.33,
+     "runnerUp": {
+      "name": "Dinesh Agarwal",
+      "party": "INC"
+     },
+     "turnout": 57.43
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:19",
+   "member": "Umesh Sharma (Kau)",
+   "listedAs": "Umesh Sharma Kau",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 65756,
+    "voteShare": 60.15,
+    "margin": 30052,
+    "marginPct": 27.49,
+    "runnerUp": {
+     "name": "Hira Singh Bisht",
+     "party": "INC"
+    },
+    "turnout": 61.36
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 19,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 59764,
+     "voteShare": 60.74,
+     "margin": 36771,
+     "marginPct": 37.37,
+     "runnerUp": {
+      "name": "Prabhu Lal",
+      "party": "INC"
+     },
+     "turnout": 59.64
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:20",
+   "member": "Khajan Das",
+   "listedAs": "Khajan Dass",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 37027,
+    "voteShare": 53.62,
+    "margin": 11163,
+    "marginPct": 16.17,
+    "runnerUp": {
+     "name": "Rajkumar",
+     "party": "INC"
+    },
+    "turnout": 57.73
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 36601,
+     "voteShare": 52.69,
+     "margin": 8632,
+     "marginPct": 12.43,
+     "runnerUp": {
+      "name": "Raj Kumar",
+      "party": "INC"
+     },
+     "turnout": 57.98
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:21",
+   "member": "Savita Kapoor",
+   "listedAs": "Savita Kapoor",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 45492,
+    "voteShare": 59.16,
+    "margin": 20938,
+    "marginPct": 27.23,
+    "runnerUp": {
+     "name": "Suryakant Dhasmana",
+     "party": "INC"
+    },
+    "turnout": 56.72
+   },
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:22",
+   "member": "Ganesh Joshi",
+   "listedAs": "Ganesh Joshi",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 44847,
+    "voteShare": 56.49,
+    "margin": 15325,
+    "marginPct": 19.3,
+    "runnerUp": {
+     "name": "Godavari Thapli",
+     "party": "INC"
+    },
+    "turnout": 59.66
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 41322,
+     "voteShare": 54.68,
+     "margin": 12077,
+     "marginPct": 15.98,
+     "runnerUp": {
+      "name": "Godawari Thapli",
+      "party": "INC"
+     },
+     "turnout": 57.91
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:23",
+   "member": "Brij Bhushan Gairola",
+   "listedAs": "Brij Bhushan Gairola",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 64946,
+    "voteShare": 57.22,
+    "margin": 29021,
+    "marginPct": 25.57,
+    "runnerUp": {
+     "name": "Gaurav (Ginni)",
+     "party": "INC"
+    },
+    "turnout": 67.85
+   },
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:24",
+   "member": "Prem Chand Aggarwal",
+   "listedAs": "Prem Chand Aggarwal",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 52460,
+    "voteShare": 50.04,
+    "margin": 19057,
+    "marginPct": 18.18,
+    "runnerUp": {
+     "name": "Jayendra Chand Ramola",
+     "party": "INC"
+    },
+    "turnout": 62.09
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 45082,
+     "voteShare": 45.84,
+     "margin": 14801,
+     "marginPct": 15.05,
+     "runnerUp": {
+      "name": "Rajpal Singh Kharola",
+      "party": "INC"
+     },
+     "turnout": 64.7
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:25",
+   "member": "Madan Kaushik",
+   "listedAs": "Madan Kaushik",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 53147,
+    "voteShare": 55.45,
+    "margin": 15237,
+    "marginPct": 15.9,
+    "runnerUp": {
+     "name": "Satpal Brahamchari",
+     "party": "INC"
+    },
+    "turnout": 64.23
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 61742,
+     "voteShare": 66,
+     "margin": 35927,
+     "marginPct": 38.4,
+     "runnerUp": {
+      "name": "Brahmswroop Brahmchari",
+      "party": "INC"
+     },
+     "turnout": 65.18
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:26",
+   "member": "Adesh Chauhan",
+   "listedAs": "Adesh Chauhan",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 57544,
+    "voteShare": 50.61,
+    "margin": 13862,
+    "marginPct": 12.19,
+    "runnerUp": {
+     "name": "Rajbir Singh Chauhan",
+     "party": "INC"
+    },
+    "turnout": 69.32
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 56644,
+     "voteShare": 54.56,
+     "margin": 22240,
+     "marginPct": 21.42,
+     "runnerUp": {
+      "name": "Ambrish Kumar",
+      "party": "INC"
+     },
+     "turnout": 70.65
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:27",
+   "member": "Ravi Bahadur",
+   "listedAs": "Er. Ravi Bahadur",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 42372,
+    "voteShare": 45.68,
+    "margin": 13343,
+    "marginPct": 14.38,
+    "runnerUp": {
+     "name": "Suresh Rathore",
+     "party": "BJP"
+    },
+    "turnout": 79.3
+   },
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:28",
+   "member": "Mamta Rakesh",
+   "listedAs": "Mamta Rakesh",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 44808,
+    "voteShare": 45.36,
+    "margin": 4811,
+    "marginPct": 4.87,
+    "runnerUp": {
+     "name": "Subodh Rakesh",
+     "party": "BSP"
+    },
+    "turnout": 79.91
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 44882,
+     "voteShare": 48.18,
+     "margin": 2513,
+     "marginPct": 2.7,
+     "runnerUp": {
+      "name": "Subodh Rakesh",
+      "party": "BJP"
+     },
+     "turnout": 80.02
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:29",
+   "member": "Virendra Kumar",
+   "listedAs": "Virendra Kumar",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 39652,
+    "voteShare": 41.55,
+    "margin": 8216,
+    "marginPct": 8.61,
+    "runnerUp": {
+     "name": "Rajpal Singh",
+     "party": "BJP"
+    },
+    "turnout": 78.4
+   },
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:30",
+   "member": "Furkan Ahmad",
+   "listedAs": "Furkan Ahmad",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 43539,
+    "voteShare": 44.16,
+    "margin": 15743,
+    "marginPct": 15.97,
+    "runnerUp": {
+     "name": "Munish Kumar Saini",
+     "party": "BJP"
+    },
+    "turnout": 77.47
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 29243,
+     "voteShare": 32.3,
+     "margin": 1349,
+     "marginPct": 1.49,
+     "runnerUp": {
+      "name": "Jaibhagwan",
+      "party": "BJP"
+     },
+     "turnout": 81.52
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:31",
+   "member": "Pradeep Batra",
+   "listedAs": "Pradeep Batra",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 36986,
+    "voteShare": 48.21,
+    "margin": 2277,
+    "marginPct": 2.97,
+    "runnerUp": {
+     "name": "Yashpal Rana",
+     "party": "INC"
+    },
+    "turnout": 63.05
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 40000,
+     "voteShare": 55.35,
+     "margin": 12542,
+     "marginPct": 17.36,
+     "runnerUp": {
+      "name": "Suresh Chand Jain",
+      "party": "INC"
+     },
+     "turnout": 63.84
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:32",
+   "member": "Umesh Kumar Patrakar",
+   "listedAs": "Umesh Kumar Patrkar",
+   "last": {
+    "year": 2022,
+    "party": "IND",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 38767,
+    "voteShare": 34.18,
+    "margin": 6852,
+    "marginPct": 6.04,
+    "runnerUp": {
+     "name": "Ravindra Singh Paniyala",
+     "party": "BSP"
+    },
+    "turnout": 76.65
+   },
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:33",
+   "member": "Qazi Mohd. Nijamuddin",
+   "listedAs": "Qazi Mohammad Nizamuddin",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-07-13",
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-by-uttarakhand-33-2024-07",
+    "votes": 31727,
+    "voteShare": 37.91,
+    "margin": 422,
+    "marginPct": 0.5,
+    "runnerUp": {
+     "name": "Kartar Singh Bhadana",
+     "party": "BJP"
+    },
+    "turnout": 69.66
+   },
+   "earlier": [
+    {
+     "year": 2022,
+     "party": "INC",
+     "position": 2,
+     "candidates": 11,
+     "sourceId": "eci-uttarakhand-2022",
+     "votes": 32062,
+     "voteShare": 36.5,
+     "turnout": 75.58
+    },
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 31352,
+     "voteShare": 38.62,
+     "margin": 2668,
+     "marginPct": 3.29,
+     "runnerUp": {
+      "name": "Sarwat Kareem Ansari",
+      "party": "BSP"
+     },
+     "turnout": 78.22
+    }
+   ],
+   "sourceId": "eci-by-uttarakhand-33-2024-07"
+  },
+  {
+   "seat": "uttarakhand:34",
+   "member": "Shahzad",
+   "listedAs": "Shahzad",
+   "last": {
+    "year": 2022,
+    "party": "BSP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 34899,
+    "voteShare": 42.77,
+    "margin": 10440,
+    "marginPct": 12.8,
+    "runnerUp": {
+     "name": "Sanjay Gupta",
+     "party": "BJP"
+    },
+    "turnout": 79.51
+   },
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:35",
+   "member": "Anupama Rawat",
+   "listedAs": "Anupama Rawat",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 50028,
+    "voteShare": 46.59,
+    "margin": 4472,
+    "marginPct": 4.16,
+    "runnerUp": {
+     "name": "Yatishwaranand",
+     "party": "BJP"
+    },
+    "turnout": 81.95
+   },
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:36",
+   "member": "Renu Bisht",
+   "listedAs": "Renu Bisht",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 28390,
+    "voteShare": 58.98,
+    "margin": 10410,
+    "marginPct": 21.63,
+    "runnerUp": {
+     "name": "Shailendra Singh Rawat",
+     "party": "INC"
+    },
+    "turnout": 52.99
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "IND",
+     "position": 2,
+     "candidates": 8,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 10689,
+     "voteShare": 23.37,
+     "turnout": 52.7
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:37",
+   "member": "Rajkumar Pori",
+   "listedAs": "Rajkumar Pori",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 25865,
+    "voteShare": 52.6,
+    "margin": 5738,
+    "marginPct": 11.67,
+    "runnerUp": {
+     "name": "Naval Kishor",
+     "party": "INC"
+    },
+    "turnout": 51.44
+   },
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:38",
+   "member": "Dr. Dhan Singh Rawat",
+   "listedAs": "(Dr) Dhan Singh Rawat",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 29618,
+    "voteShare": 45.55,
+    "margin": 587,
+    "marginPct": 0.9,
+    "runnerUp": {
+     "name": "Ganesh Godiyal",
+     "party": "INC"
+    },
+    "turnout": 59.4
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 30816,
+     "voteShare": 51.24,
+     "margin": 8698,
+     "marginPct": 14.46,
+     "runnerUp": {
+      "name": "Ganesh Godiyal",
+      "party": "INC"
+     },
+     "turnout": 57.12
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:39",
+   "member": "Satpal Maharaj",
+   "listedAs": "Satpal Maharaj",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 24927,
+    "voteShare": 58.72,
+    "margin": 11430,
+    "marginPct": 26.93,
+    "runnerUp": {
+     "name": "Keshar Singh",
+     "party": "INC"
+    },
+    "turnout": 44.86
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 20921,
+     "voteShare": 48.82,
+     "margin": 7354,
+     "marginPct": 17.16,
+     "runnerUp": {
+      "name": "Rajpal Singh Bisht",
+      "party": "INC"
+     },
+     "turnout": 46.27
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:40",
+   "member": "Dalip Singh Rawat",
+   "listedAs": "Daleep Singh Rawat",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 24504,
+    "voteShare": 59.18,
+    "margin": 9868,
+    "marginPct": 23.83,
+    "runnerUp": {
+     "name": "Anukriti Gusain Rawat",
+     "party": "INC"
+    },
+    "turnout": 47.38
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 22246,
+     "voteShare": 55.93,
+     "margin": 6475,
+     "marginPct": 16.28,
+     "runnerUp": {
+      "name": "Lt. Gen(Retd) Tejpal Singh Rawat, P.V.S.M, V.S.M",
+      "party": "INC"
+     },
+     "turnout": 46.89
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:41",
+   "member": "Ritu Khanduri Bhushan",
+   "listedAs": "Ritu Khanduri Bhushan",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 32103,
+    "voteShare": 41.58,
+    "margin": 3687,
+    "marginPct": 4.78,
+    "runnerUp": {
+     "name": "Surendra Singh Negi",
+     "party": "INC"
+    },
+    "turnout": 65.46
+   },
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:42",
+   "member": "Harish Singh Dhami",
+   "listedAs": "Harish Singh Dhami",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 27007,
+    "voteShare": 47.95,
+    "margin": 1118,
+    "marginPct": 1.98,
+    "runnerUp": {
+     "name": "Dhan Singh Dhami (Dhan Da)",
+     "party": "BJP"
+    },
+    "turnout": 62.03
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 25597,
+     "voteShare": 47.56,
+     "margin": 3085,
+     "marginPct": 5.73,
+     "runnerUp": {
+      "name": "Virendra Singh Pal",
+      "party": "BJP"
+     },
+     "turnout": 62.27
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:43",
+   "member": "Vishan Singh",
+   "listedAs": "Vishan Singh",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 20594,
+    "voteShare": 37.69,
+    "margin": 3226,
+    "marginPct": 5.9,
+    "runnerUp": {
+     "name": "Kishan Bhandari",
+     "party": "IND"
+    },
+    "turnout": 62.58
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 17392,
+     "voteShare": 33.66,
+     "margin": 2368,
+     "marginPct": 4.58,
+     "runnerUp": {
+      "name": "Kishan Bhandari",
+      "party": "IND"
+     },
+     "turnout": 61.03
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:44",
+   "member": "Mayukh Singh Mahar",
+   "listedAs": "Mayukh Mahar",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 33269,
+    "voteShare": 47.48,
+    "margin": 6054,
+    "marginPct": 8.64,
+    "runnerUp": {
+     "name": "Chandra Pant",
+     "party": "BJP"
+    },
+    "turnout": 61.49
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 2,
+     "candidates": 10,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 30257,
+     "voteShare": 45.39,
+     "turnout": 62.08
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:45",
+   "member": "Fakir Ram",
+   "listedAs": "Fakeer Ram",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 32296,
+    "voteShare": 55.65,
+    "margin": 10053,
+    "marginPct": 17.32,
+    "runnerUp": {
+     "name": "Khajan Chandra Guddu",
+     "party": "INC"
+    },
+    "turnout": 54.88
+   },
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:46",
+   "member": "Suresh Gariya",
+   "listedAs": "Suresh Gariya",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 31275,
+    "voteShare": 48.83,
+    "margin": 4046,
+    "marginPct": 6.32,
+    "runnerUp": {
+     "name": "Lalit Farswan",
+     "party": "INC"
+    },
+    "turnout": 62.94
+   },
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:47",
+   "member": "Parvati Das",
+   "listedAs": "Parwati Dass",
+   "last": {
+    "year": 2023,
+    "byElection": true,
+    "date": "2023-09-08",
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-by-uttarakhand-47-2023-09",
+    "votes": 33247,
+    "voteShare": 49.54,
+    "margin": 2405,
+    "marginPct": 3.58,
+    "runnerUp": {
+     "name": "Basant Kumar",
+     "party": "INC"
+    },
+    "turnout": 55.85
+   },
+   "sourceId": "eci-by-uttarakhand-47-2023-09"
+  },
+  {
+   "seat": "uttarakhand:48",
+   "member": "Madan Singh Bisht",
+   "listedAs": "Madan Singh Bisht",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 17766,
+    "voteShare": 36.19,
+    "margin": 182,
+    "marginPct": 0.37,
+    "runnerUp": {
+     "name": "Anil Singh Shahi",
+     "party": "BJP"
+    },
+    "turnout": 52.2
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 2,
+     "candidates": 9,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 13628,
+     "voteShare": 29.12,
+     "turnout": 51.64
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:49",
+   "member": "Mahesh Jeena",
+   "listedAs": "Mahesh Jeena",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 22393,
+    "voteShare": 49.65,
+    "margin": 3688,
+    "marginPct": 8.18,
+    "runnerUp": {
+     "name": "Ranjeet Singh Rawat",
+     "party": "INC"
+    },
+    "turnout": 46.05
+   },
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:50",
+   "member": "Pramod Nainwal",
+   "listedAs": "Pramod Nainwal",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 21047,
+    "voteShare": 50.05,
+    "margin": 2584,
+    "marginPct": 6.14,
+    "runnerUp": {
+     "name": "Karan Mahara",
+     "party": "INC"
+    },
+    "turnout": 51.9
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "IND",
+     "position": 3,
+     "candidates": 5,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 5701,
+     "voteShare": 13.9,
+     "turnout": 51.56
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:51",
+   "member": "Rekha Arya",
+   "listedAs": "Rekha Arya",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 26161,
+    "voteShare": 52.09,
+    "margin": 5293,
+    "marginPct": 10.54,
+    "runnerUp": {
+     "name": "Rajendra Barakoti",
+     "party": "INC"
+    },
+    "turnout": 56.63
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 21780,
+     "voteShare": 47.47,
+     "margin": 710,
+     "marginPct": 1.55,
+     "runnerUp": {
+      "name": "Rajendra Barakoti",
+      "party": "INC"
+     },
+     "turnout": 53.6
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:52",
+   "member": "Manoj Tiwari",
+   "listedAs": "Manoj Tewari",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 24439,
+    "voteShare": 44.9,
+    "margin": 127,
+    "marginPct": 0.23,
+    "runnerUp": {
+     "name": "Kailash Sharma",
+     "party": "BJP"
+    },
+    "turnout": 59.42
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 2,
+     "candidates": 11,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 21085,
+     "voteShare": 40.57,
+     "turnout": 58.47
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:53",
+   "member": "Mohan Singh",
+   "listedAs": "Mohan Singh",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 27530,
+    "voteShare": 52.04,
+    "margin": 5883,
+    "marginPct": 11.12,
+    "runnerUp": {
+     "name": "Govind Singh Kunjwal",
+     "party": "INC"
+    },
+    "turnout": 55.91
+   },
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:54",
+   "member": "Khushal Singh Adhikari",
+   "listedAs": "Khushal Singh Adhikari",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 32950,
+    "voteShare": 51.65,
+    "margin": 6038,
+    "marginPct": 9.46,
+    "runnerUp": {
+     "name": "Puran Singh Fartyal",
+     "party": "BJP"
+    },
+    "turnout": 58.56
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 2,
+     "candidates": 6,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 26851,
+     "voteShare": 46.03,
+     "turnout": 56.98
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:55",
+   "member": "Pushkar Singh Dhami",
+   "listedAs": "Pushkar Singh Dhami",
+   "last": {
+    "year": 2022,
+    "byElection": true,
+    "date": "2022-06-03",
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-by-uttarakhand-55-2022-06",
+    "votes": 58258,
+    "voteShare": 92.94,
+    "margin": 55025,
+    "marginPct": 87.78,
+    "runnerUp": {
+     "name": "Nirmala Gahtori",
+     "party": "INC"
+    },
+    "turnout": 64.43
+   },
+   "sourceId": "eci-by-uttarakhand-55-2022-06"
+  },
+  {
+   "seat": "uttarakhand:56",
+   "member": "Dr. Mohan Singh Bisht",
+   "listedAs": "Dr. Mohan Singh Bisht",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 46307,
+    "voteShare": 53.23,
+    "margin": 17527,
+    "marginPct": 20.15,
+    "runnerUp": {
+     "name": "Harish Rawat",
+     "party": "INC"
+    },
+    "turnout": 71.61
+   },
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:57",
+   "member": "Ram Singh Kaira",
+   "listedAs": "Ram Singh Kaira",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 25632,
+    "voteShare": 38.69,
+    "margin": 9844,
+    "marginPct": 14.86,
+    "runnerUp": {
+     "name": "Dan Singh Bhandari",
+     "party": "INC"
+    },
+    "turnout": 65.29
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "IND",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 18878,
+     "voteShare": 30.83,
+     "margin": 3446,
+     "marginPct": 5.63,
+     "runnerUp": {
+      "name": "Govind Singh Bisht",
+      "party": "BJP"
+     },
+     "turnout": 63.33
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:58",
+   "member": "Sarita Arya",
+   "listedAs": "Sarita Arya",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 31770,
+    "voteShare": 52.19,
+    "margin": 7881,
+    "marginPct": 12.95,
+    "runnerUp": {
+     "name": "Sanjeev Arya",
+     "party": "INC"
+    },
+    "turnout": 54.98
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 2,
+     "candidates": 5,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 22789,
+     "voteShare": 37.2,
+     "turnout": 56.69
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:59",
+   "member": "Sumit Hridayesh",
+   "listedAs": "Sumit Hridayesh",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 50116,
+    "voteShare": 50.18,
+    "margin": 7814,
+    "marginPct": 7.82,
+    "runnerUp": {
+     "name": "Dr. Jogender Pal Singh Rautela",
+     "party": "BJP"
+    },
+    "turnout": 65.71
+   },
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:60",
+   "member": "Banshidhar Bhagat",
+   "listedAs": "Banshidhar Bhagat",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 67847,
+    "voteShare": 57.34,
+    "margin": 23931,
+    "marginPct": 20.23,
+    "runnerUp": {
+     "name": "Mahesh Chandra",
+     "party": "INC"
+    },
+    "turnout": 68.31
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 45704,
+     "voteShare": 44.9,
+     "margin": 20597,
+     "marginPct": 20.23,
+     "runnerUp": {
+      "name": "Prakash Joshi",
+      "party": "INC"
+     },
+     "turnout": 68.58
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:61",
+   "member": "Diwan Singh Bisht",
+   "listedAs": "Diwan Singh Bisht",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 31094,
+    "voteShare": 37.44,
+    "margin": 4745,
+    "marginPct": 5.71,
+    "runnerUp": {
+     "name": "Mahendra Singh Pal",
+     "party": "INC"
+    },
+    "turnout": 67.8
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 35839,
+     "voteShare": 46.31,
+     "margin": 8611,
+     "marginPct": 11.13,
+     "runnerUp": {
+      "name": "Ranjeet Rawat",
+      "party": "INC"
+     },
+     "turnout": 71.07
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:62",
+   "member": "Adesh Singh Chauhan",
+   "listedAs": "Adesh Singh Chauhan",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 42886,
+    "voteShare": 43.81,
+    "margin": 4172,
+    "marginPct": 4.26,
+    "runnerUp": {
+     "name": "Dr. Shailendra Mohan Singhal",
+     "party": "BJP"
+    },
+    "turnout": 73.53
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 42551,
+     "voteShare": 46.35,
+     "margin": 4204,
+     "marginPct": 4.58,
+     "runnerUp": {
+      "name": "Dr. Shailendra Mohan Singhal",
+      "party": "BJP"
+     },
+     "turnout": 79.3
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:63",
+   "member": "Trilok Singh Cheema",
+   "listedAs": "Trilok Singh Cheema",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 48508,
+    "voteShare": 42.79,
+    "margin": 16335,
+    "marginPct": 14.41,
+    "runnerUp": {
+     "name": "Narendra Chand Singh",
+     "party": "INC"
+    },
+    "turnout": 63.95
+   },
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:64",
+   "member": "Yashpal Arya",
+   "listedAs": "Yashpal Arya",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 40252,
+    "voteShare": 36.76,
+    "margin": 1611,
+    "marginPct": 1.47,
+    "runnerUp": {
+     "name": "Rajesh Kumar",
+     "party": "BJP"
+    },
+    "turnout": 71.96
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 54965,
+     "voteShare": 52.75,
+     "margin": 12636,
+     "marginPct": 12.13,
+     "runnerUp": {
+      "name": "Suneeta Tamta",
+      "party": "INC"
+     },
+     "turnout": 76.5
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:65",
+   "member": "Arvind Pandey",
+   "listedAs": "Arvind Pandey",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 52841,
+    "voteShare": 48.49,
+    "margin": 1120,
+    "marginPct": 1.03,
+    "runnerUp": {
+     "name": "Premanand Mahajan",
+     "party": "INC"
+    },
+    "turnout": 75.59
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 41530,
+     "voteShare": 42.35,
+     "margin": 14106,
+     "marginPct": 14.39,
+     "runnerUp": {
+      "name": "Rajendra Pal Singh",
+      "party": "INC"
+     },
+     "turnout": 80.82
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:66",
+   "member": "Shiv Arora",
+   "listedAs": "Shiv Arora",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 60602,
+    "voteShare": 45.69,
+    "margin": 19750,
+    "marginPct": 14.89,
+    "runnerUp": {
+     "name": "Meena Sharma",
+     "party": "INC"
+    },
+    "turnout": 68.83
+   },
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:67",
+   "member": "Tilak Raj Behad",
+   "listedAs": "Tilak Raj Behar",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 49552,
+    "voteShare": 49.51,
+    "margin": 10077,
+    "marginPct": 10.07,
+    "runnerUp": {
+     "name": "Rajesh Shukla",
+     "party": "BJP"
+    },
+    "turnout": 71.57
+   },
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:68",
+   "member": "Saurabh Bahuguna",
+   "listedAs": "Saurabh Bahuguna",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 43354,
+    "voteShare": 44.81,
+    "margin": 10938,
+    "marginPct": 11.3,
+    "runnerUp": {
+     "name": "Navtej Pal Singh",
+     "party": "INC"
+    },
+    "turnout": 78.56
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 50597,
+     "voteShare": 57.85,
+     "margin": 28450,
+     "marginPct": 32.53,
+     "runnerUp": {
+      "name": "Malti Biswas",
+      "party": "INC"
+     },
+     "turnout": 81.31
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:69",
+   "member": "Gopal Singh Rana",
+   "listedAs": "Gopal Singh Rana",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 48746,
+    "voteShare": 52.94,
+    "margin": 13020,
+    "marginPct": 14.14,
+    "runnerUp": {
+     "name": "Prem Singh Rana",
+     "party": "BJP"
+    },
+    "turnout": 74.15
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 2,
+     "candidates": 7,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 33254,
+     "voteShare": 40.14,
+     "turnout": 76.34
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  },
+  {
+   "seat": "uttarakhand:70",
+   "member": "Bhuwan Chandra Kapri",
+   "listedAs": "Bhuwan Chandra Kapri",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-uttarakhand-2022",
+    "votes": 48177,
+    "voteShare": 51.89,
+    "margin": 6579,
+    "marginPct": 7.09,
+    "runnerUp": {
+     "name": "Pushkar Singh Dhami",
+     "party": "BJP"
+    },
+    "turnout": 75.57
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 2,
+     "candidates": 10,
+     "sourceId": "eci-uttarakhand-2017",
+     "votes": 26830,
+     "voteShare": 33.16,
+     "turnout": 76.18
+    }
+   ],
+   "sourceId": "eci-uttarakhand-2022"
+  }
+ ],
+ "unmatched": []
+}

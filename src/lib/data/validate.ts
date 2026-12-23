@@ -139,19 +139,47 @@ export function validateLocalBody(b: LocalBody, today = new Date()): string[] {
     return errors;
 }
 
-/** Election records: every seat cites the source, and the counts are consistent. */
+/** One party has one name and one short name in every house, or a reader takes it for two. */
+export function validateParties(houses: Legislature[]): string[] {
+    const errors: string[] = [];
+    const seen = { short: new Map<string, string>(), full: new Map<string, string>() };
+    for (const h of houses) for (const s of h.seats) {
+        if (!s.member) continue;
+        const { party, partyShort: short = '' } = s.member;
+        if (seen.short.has(short) && seen.short.get(short) !== party) errors.push(`${s.id}: ${short} is "${party}" here and "${seen.short.get(short)}" elsewhere`);
+        if (seen.full.has(party) && seen.full.get(party) !== short) errors.push(`${s.id}: "${party}" is ${short || 'without a short name'} here and ${seen.full.get(party) || 'without a short name'} elsewhere`);
+        if (!seen.short.has(short)) seen.short.set(short, party);
+        if (!seen.full.has(party)) seen.full.set(party, short);
+    }
+    return errors;
+}
+
+/** Election records: every contest cites its result, the last one is a win, and the figures fit each other. */
 export function validateElections(e: ElectionHistoryRecord): string[] {
     const errors: string[] = [];
     const ids = checkSources(e.sources, e.id, errors);
     const seen = new Set<string>();
+    for (const s of [...e.seats, ...e.unmatched]) {
+        if (seen.has(s.seat)) errors.push(`${e.id} / ${s.seat}: listed twice`);
+        seen.add(s.seat);
+    }
+    for (const u of e.unmatched) if (!u.why) errors.push(`${e.id} / ${u.seat}: no result and no reason`);
     for (const s of e.seats) {
         const where = `${e.id} / ${s.seat}`;
-        if (seen.has(s.seat)) errors.push(`${where}: duplicate seat`);
-        seen.add(s.seat);
-        checkRef(s.sourceId, where, ids, errors);
-        if (!s.pid || !s.basis) errors.push(`${where}: no person id or no basis for the match`);
-        if (s.wins > s.contests) errors.push(`${where}: more wins than contests`);
-        if (s.last && s.last.position !== 1) errors.push(`${where}: the last win is not a win`);
+        if (!s.member || !s.listedAs) errors.push(`${where}: no member, or no name from the results`);
+        if (s.last.position !== 1) errors.push(`${where}: the last win is not a win`);
+        for (const c of [s.last, ...(s.earlier ?? [])]) {
+            const at = `${where}, ${c.year}`;
+            checkRef(c.sourceId, at, ids, errors);
+            if (c.year > s.last.year) errors.push(`${at}: later than the win that made them the member`);
+            if (!c.byElection && !e.generalElections.includes(c.year)) errors.push(`${at}: not one of the general elections listed`);
+            if (c.unopposed) { if (c.votes || c.margin) errors.push(`${at}: elected unopposed, but with votes`); continue; }
+            if (!Number.isInteger(c.votes) || c.votes! < 0) errors.push(`${at}: votes are not a whole number`);
+            for (const [k, v] of [['voteShare', c.voteShare], ['marginPct', c.marginPct], ['turnout', c.turnout]] as const) {
+                if (v != null && !(v >= 0 && v <= 100)) errors.push(`${at}: ${k} ${v} is not a percentage`);
+            }
+            if (c.position === 1 && (c.margin == null || c.margin > c.votes!)) errors.push(`${at}: a win without a margin, or with more than the votes`);
+        }
     }
     return errors;
 }

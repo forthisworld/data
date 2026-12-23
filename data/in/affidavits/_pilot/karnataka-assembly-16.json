@@ -21,18 +21,17 @@
       "publisher": "Karnataka Legislative Assembly Secretariat (kla.kar.nic.in)",
       "type": "government_portal",
       "url": "https://kla.kar.nic.in/assembly/member/16assemblymemberslist.htm",
-      "retrievedAt": "2026-11-17",
+      "retrievedAt": "2026-12-22",
       "note": "Linked from https://kla.kar.nic.in/assembly/member/members.htm. By-election winners and members who left are marked in the list itself."
     },
     {
-      "id": "tcpd-lok-dhaba-2023-06",
-      "title": "Lok Dhaba: Indian election results, data archive as on June 2023",
-      "publisher": "Trivedi Centre for Political Data, Ashoka University",
+      "id": "eci-karnataka-2023",
+      "title": "Karnataka Legislative Assembly, general election 2023: detailed results",
+      "publisher": "Election Commission of India",
       "type": "statistics",
-      "url": "https://github.com/tcpd/tcpd-ld-data-archive",
-      "date": "2023-06-30",
-      "retrievedAt": "2026-11-18",
-      "note": "Commit a194c06816. Compiled by the Centre from the Election Commission of India's statistical reports. Ends in June 2023, so the 2024 Lok Sabha election and later by-elections are not in it. Which contests belong to one person is the Centre's own linking, and can be wrong."
+      "url": "https://www.eci.gov.in/statistical-report/ae/2023/doc/15163",
+      "retrievedAt": "2026-12-23",
+      "sha256": "d7ec7fe1b570f5491133e19bd0fc2e971977944077bc485bd00f9202450caf40"
     },
     {
       "id": "eci-affidavit-karnataka-assembly-16-150-1785",
@@ -130,10 +129,10 @@
       "seat": "karnataka:150",
       "member": "S R Vishwanath",
       "matchedBy": {
-        "rule": "Winner of seat 150 at the 2023 general election: the member is listed in this seat and not as a by-election entrant, the archive names S R VISHWANATH (BJP) as the winner, and this is the only candidate of seat 150 on the portal with that party and name.",
+        "rule": "Winner of seat 150 at the 2023 general election: the member is listed in this seat and not as a by-election entrant, the Election Commission's results name S R Vishwanath as the winner, and this is the only candidate of seat 150 on the portal with that party and name.",
         "sourceIds": [
           "kla-members-16",
-          "tcpd-lok-dhaba-2023-06",
+          "eci-karnataka-2023",
           "eci-affidavit-portal"
         ]
       },
@@ -460,10 +459,10 @@
       "seat": "karnataka:156",
       "member": "K Gopalaiah",
       "matchedBy": {
-        "rule": "Winner of seat 156 at the 2023 general election: the member is listed in this seat and not as a by-election entrant, the archive names K. GOPALAIAH (BJP) as the winner, and this is the only candidate of seat 156 on the portal with that party and name.",
+        "rule": "Winner of seat 156 at the 2023 general election: the member is listed in this seat and not as a by-election entrant, the Election Commission's results name K. Gopalaiah as the winner, and this is the only candidate of seat 156 on the portal with that party and name.",
         "sourceIds": [
           "kla-members-16",
-          "tcpd-lok-dhaba-2023-06",
+          "eci-karnataka-2023",
           "eci-affidavit-portal"
         ]
       },
@@ -816,10 +815,10 @@
       "seat": "karnataka:159",
       "member": "A C Srinivasa",
       "matchedBy": {
-        "rule": "Winner of seat 159 at the 2023 general election: the member is listed in this seat and not as a by-election entrant, the archive names A C SRINIVASA (INC) as the winner, and this is the only candidate of seat 159 on the portal with that party and name.",
+        "rule": "Winner of seat 159 at the 2023 general election: the member is listed in this seat and not as a by-election entrant, the Election Commission's results name A C Srinivasa as the winner, and this is the only candidate of seat 159 on the portal with that party and name.",
         "sourceIds": [
           "kla-members-16",
-          "tcpd-lok-dhaba-2023-06",
+          "eci-karnataka-2023",
           "eci-affidavit-portal"
         ]
       },
@@ -1229,10 +1228,10 @@
       "seat": "karnataka:161",
       "member": "S Raghu",
       "matchedBy": {
-        "rule": "Winner of seat 161 at the 2023 general election: the member is listed in this seat and not as a by-election entrant, the archive names S. RAGHU (BJP) as the winner, and this is the only candidate of seat 161 on the portal with that party and name.",
+        "rule": "Winner of seat 161 at the 2023 general election: the member is listed in this seat and not as a by-election entrant, the Election Commission's results name S. Raghu as the winner, and this is the only candidate of seat 161 on the portal with that party and name.",
         "sourceIds": [
           "kla-members-16",
-          "tcpd-lok-dhaba-2023-06",
+          "eci-karnataka-2023",
           "eci-affidavit-portal"
         ]
       },
@@ -1703,10 +1702,10 @@
       "seat": "karnataka:164",
       "member": "Dinesh Gundurao",
       "matchedBy": {
-        "rule": "Winner of seat 164 at the 2023 general election: the member is listed in this seat and not as a by-election entrant, the archive names DINESH GUNDU RAO (INC) as the winner, and this is the only candidate of seat 164 on the portal with that party and name.",
+        "rule": "Winner of seat 164 at the 2023 general election: the member is listed in this seat and not as a by-election entrant, the Election Commission's results name Dinesh Gundu Rao as the winner, and this is the only candidate of seat 164 on the portal with that party and name.",
         "sourceIds": [
           "kla-members-16",
-          "tcpd-lok-dhaba-2023-06",
+          "eci-karnataka-2023",
           "eci-affidavit-portal"
         ]
       },
@@ -2103,10 +2102,10 @@
       "seat": "karnataka:165",
       "member": "S Suresh Kumar",
       "matchedBy": {
-        "rule": "Winner of seat 165 at the 2023 general election: the member is listed in this seat and not as a by-election entrant, the archive names S.SURESH KUMAR (BJP) as the winner, and this is the only candidate of seat 165 on the portal with that party and name.",
+        "rule": "Winner of seat 165 at the 2023 general election: the member is listed in this seat and not as a by-election entrant, the Election Commission's results name S.Suresh Kumar as the winner, and this is the only candidate of seat 165 on the portal with that party and name.",
         "sourceIds": [
           "kla-members-16",
-          "tcpd-lok-dhaba-2023-06",
+          "eci-karnataka-2023",
           "eci-affidavit-portal"
         ]
       },
@@ -2406,10 +2405,10 @@
       "seat": "karnataka:174",
       "member": "Manjula S",
       "matchedBy": {
-        "rule": "Winner of seat 174 at the 2023 general election: the member is listed in this seat and not as a by-election entrant, the archive names MANJULA S (BJP) as the winner, and this is the only candidate of seat 174 on the portal with that party and name.",
+        "rule": "Winner of seat 174 at the 2023 general election: the member is listed in this seat and not as a by-election entrant, the Election Commission's results name Manjula S as the winner, and this is the only candidate of seat 174 on the portal with that party and name.",
         "sourceIds": [
           "kla-members-16",
-          "tcpd-lok-dhaba-2023-06",
+          "eci-karnataka-2023",
           "eci-affidavit-portal"
         ]
       },
@@ -2917,10 +2916,10 @@
       "seat": "karnataka:175",
       "member": "M Satish Reddy",
       "matchedBy": {
-        "rule": "Winner of seat 175 at the 2023 general election: the member is listed in this seat and not as a by-election entrant, the archive names SATHISH REDDY .M (BJP) as the winner, and this is the only candidate of seat 175 on the portal with that party and name.",
+        "rule": "Winner of seat 175 at the 2023 general election: the member is listed in this seat and not as a by-election entrant, the Election Commission's results name Sathish Reddy .M as the winner, and this is the only candidate of seat 175 on the portal with that party and name.",
         "sourceIds": [
           "kla-members-16",
-          "tcpd-lok-dhaba-2023-06",
+          "eci-karnataka-2023",
           "eci-affidavit-portal"
         ]
       },

@@ -1,0 +1,1957 @@
+{
+ "id": "elections-tripura-assembly-13",
+ "house": "Tripura Legislative Assembly",
+ "state": "tripura",
+ "asOf": "2026-12-23",
+ "generalElections": [
+  2023,
+  2018
+ ],
+ "byElectionsSince": "2022-01",
+ "note": "The Commission compiles these reports from the index cards filled in for each seat, and says the returning officers' statutory forms are final.",
+ "sources": [
+  {
+   "id": "eci-by-tripura-20-2023-09",
+   "title": "Boxanagar (assembly), by-election of September 2023: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2023/29",
+   "retrievedAt": "2026-12-23",
+   "sha256": "660f4ab4af8ea7737d900c3eb7d64d5d2ff04e67aa9e137f12d79d1e8dff01cf"
+  },
+  {
+   "id": "eci-by-tripura-23-2023-09",
+   "title": "Dhanpur (assembly), by-election of September 2023: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2023/29",
+   "retrievedAt": "2026-12-23",
+   "sha256": "c9a6a3bdcfdd7e98b55708a84de5527d6f93ac137bfdd0f5f7cb3bd628719e70"
+  },
+  {
+   "id": "eci-by-tripura-46-2022-06",
+   "title": "Surma (assembly), by-election of June 2022: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2022/doc/14395",
+   "retrievedAt": "2026-12-23",
+   "sha256": "7b8fe45965799d8ec5698355385b98ff0e6475ad414afe309e2e59f07ffd449c"
+  },
+  {
+   "id": "eci-by-tripura-56-2026-05",
+   "title": "Dharmanagar (assembly), by-election of April 2026: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2026/17",
+   "retrievedAt": "2026-12-23",
+   "sha256": "7b3008a5ea9ff97467358aaf207f9123970ade0544af187929d38eac7bb10062"
+  },
+  {
+   "id": "eci-by-tripura-57-2022-06",
+   "title": "Jubarajnagar (assembly), by-election of June 2022: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2022/doc/14395",
+   "retrievedAt": "2026-12-23",
+   "sha256": "cfe00714806550333473c67013651fca8d303cb0439755c11211c6f52f13b9b2"
+  },
+  {
+   "id": "eci-by-tripura-6-2022-06",
+   "title": "Agartala (assembly), by-election of June 2022: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2022/doc/14395",
+   "retrievedAt": "2026-12-23",
+   "sha256": "a0d84f7f8c69d4bedc5192efad6d95774005982558ae8aaa5e20be35cee174f8"
+  },
+  {
+   "id": "eci-by-tripura-7-2024-06",
+   "title": "Ramnagar (assembly), by-election of April 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/30",
+   "retrievedAt": "2026-12-23",
+   "sha256": "9d88f975a39df6c0f9425374bf21e6cecbd01b2b4b04bc8d7a63fff2871e3193"
+  },
+  {
+   "id": "eci-by-tripura-8-2022-06",
+   "title": "Town Bardowali (assembly), by-election of June 2022: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2022/doc/14395",
+   "retrievedAt": "2026-12-23",
+   "sha256": "24317930b8a83fff5f856e8eedf53e848390bc6088d1768f05d640c5c22f2b93"
+  },
+  {
+   "id": "eci-tripura-2018",
+   "title": "Tripura Legislative Assembly, general election 2018: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2018/doc/3472",
+   "retrievedAt": "2026-12-23",
+   "sha256": "5b75a491c4f7b0dcd91114ac8dca245da1d6d26e986010accaf8236a49624b41"
+  },
+  {
+   "id": "eci-tripura-2023",
+   "title": "Tripura Legislative Assembly, general election 2023: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2023/doc/14875",
+   "retrievedAt": "2026-12-23",
+   "sha256": "d3630e6f4fde5cdfbc33a2a7018b923212478dc6c2c5cbb5402730bd0deee4da"
+  }
+ ],
+ "seats": [
+  {
+   "seat": "tripura:1",
+   "member": "Brishaketu Debbarma",
+   "listedAs": "Brishaketu Debbarma",
+   "last": {
+    "year": 2023,
+    "party": "TMP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-tripura-2023",
+    "votes": 22757,
+    "voteShare": 64.89,
+    "margin": 16946,
+    "marginPct": 48.32,
+    "runnerUp": {
+     "name": "Kumodh Debbarma",
+     "party": "CPI(M)"
+    },
+    "turnout": 91.01
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "IPFT",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-tripura-2018",
+     "votes": 15977,
+     "voteShare": 48.37,
+     "margin": 1963,
+     "marginPct": 5.94,
+     "runnerUp": {
+      "name": "Pranab Debbarma",
+      "party": "CPI(M)"
+     },
+     "turnout": 91.83
+    }
+   ],
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:2",
+   "member": "Ratan Lal Nath",
+   "listedAs": "Ratan Lal Nath",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-tripura-2023",
+    "votes": 19663,
+    "voteShare": 45.34,
+    "margin": 7385,
+    "marginPct": 17.03,
+    "runnerUp": {
+     "name": "Tapas Dey",
+     "party": "TMP"
+    },
+    "turnout": 92.52
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-tripura-2018",
+     "votes": 22516,
+     "voteShare": 55.11,
+     "margin": 5176,
+     "marginPct": 12.67,
+     "runnerUp": {
+      "name": "Subhas Chandra Debnath",
+      "party": "CPI(M)"
+     },
+     "turnout": 93.45
+    }
+   ],
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:3",
+   "member": "Nayan Sarkar",
+   "listedAs": "Nayan Sarkar",
+   "last": {
+    "year": 2023,
+    "party": "CPI(M)",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-tripura-2023",
+    "votes": 20119,
+    "voteShare": 46.39,
+    "margin": 2026,
+    "marginPct": 4.67,
+    "runnerUp": {
+     "name": "Krishnadhan Das",
+     "party": "BJP"
+    },
+    "turnout": 92.37
+   },
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:4",
+   "member": "Sudip Sarkar",
+   "listedAs": "Sudip Sarkar",
+   "last": {
+    "year": 2023,
+    "party": "CPI(M)",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-tripura-2023",
+    "votes": 21486,
+    "voteShare": 50.93,
+    "margin": 1789,
+    "marginPct": 4.24,
+    "runnerUp": {
+     "name": "Dr. Dilip Kumar Das",
+     "party": "BJP"
+    },
+    "turnout": 89.48
+   },
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:5",
+   "member": "Ratan Chakraborty",
+   "listedAs": "Ratan Chakraborty",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-tripura-2023",
+    "votes": 22453,
+    "voteShare": 47.48,
+    "margin": 4110,
+    "marginPct": 8.69,
+    "runnerUp": {
+     "name": "Pabitra Kar",
+     "party": "CPI(M)"
+    },
+    "turnout": 92.23
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-tripura-2018",
+     "votes": 25496,
+     "voteShare": 56.64,
+     "margin": 7039,
+     "marginPct": 15.64,
+     "runnerUp": {
+      "name": "Pabitra Kar",
+      "party": "CPI(M)"
+     },
+     "turnout": 94.31
+    }
+   ],
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:6",
+   "member": "Sudip Roy Barman",
+   "listedAs": "Sudip Roy Barman",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-tripura-2023",
+    "votes": 26435,
+    "voteShare": 57.35,
+    "margin": 8162,
+    "marginPct": 17.71,
+    "runnerUp": {
+     "name": "Papia Dutta",
+     "party": "BJP"
+    },
+    "turnout": 87.21
+   },
+   "earlier": [
+    {
+     "year": 2022,
+     "byElection": true,
+     "date": "2022-06-26",
+     "party": "INC",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-by-tripura-6-2022-06",
+     "votes": 17431,
+     "voteShare": 43.46,
+     "margin": 3163,
+     "marginPct": 7.89,
+     "runnerUp": {
+      "name": "Ashok Sinha",
+      "party": "BJP"
+     },
+     "turnout": 77.29
+    },
+    {
+     "year": 2018,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-tripura-2018",
+     "votes": 25234,
+     "voteShare": 56.59,
+     "margin": 7382,
+     "marginPct": 16.55,
+     "runnerUp": {
+      "name": "Krishna Majumder",
+      "party": "CPI(M)"
+     },
+     "turnout": 90.58
+    }
+   ],
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:7",
+   "member": "Dipak Majumder",
+   "listedAs": "Dipak Majumder",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-06-04",
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-by-tripura-7-2024-06",
+    "votes": 25380,
+    "voteShare": 75.46,
+    "margin": 18014,
+    "marginPct": 53.56,
+    "runnerUp": {
+     "name": "Ratan Das",
+     "party": "CPI(M)"
+    },
+    "turnout": 73.52
+   },
+   "sourceId": "eci-by-tripura-7-2024-06"
+  },
+  {
+   "seat": "tripura:8",
+   "member": "Prof. (Dr.) Manik Saha",
+   "listedAs": "Manik Saha",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-tripura-2023",
+    "votes": 19586,
+    "voteShare": 49.77,
+    "margin": 1257,
+    "marginPct": 3.19,
+    "runnerUp": {
+     "name": "Asish Kumar Saha",
+     "party": "INC"
+    },
+    "turnout": 83.44
+   },
+   "earlier": [
+    {
+     "year": 2022,
+     "byElection": true,
+     "date": "2022-06-26",
+     "party": "BJP",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-by-tripura-8-2022-06",
+     "votes": 17181,
+     "voteShare": 51.63,
+     "margin": 6104,
+     "marginPct": 18.34,
+     "runnerUp": {
+      "name": "Asish Kumar Saha",
+      "party": "INC"
+     },
+     "turnout": 71.36
+    }
+   ],
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:9",
+   "member": "Gopal Chandra Roy",
+   "listedAs": "Gopal Chandra Roy",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-tripura-2023",
+    "votes": 17128,
+    "voteShare": 49.58,
+    "margin": 1369,
+    "marginPct": 3.96,
+    "runnerUp": {
+     "name": "Rajib Bhattacharjee",
+     "party": "BJP"
+    },
+    "turnout": 83.32
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "INC",
+     "position": 3,
+     "candidates": 8,
+     "sourceId": "eci-tripura-2018",
+     "votes": 832,
+     "voteShare": 2.35,
+     "turnout": 87.29
+    }
+   ],
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:10",
+   "member": "Sushanta Chowdhury",
+   "listedAs": "Sushanta Chowdhury",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-tripura-2023",
+    "votes": 21349,
+    "voteShare": 46.8,
+    "margin": 5172,
+    "marginPct": 11.34,
+    "runnerUp": {
+     "name": "Sanjoy Das",
+     "party": "CPI(M)"
+    },
+    "turnout": 93.02
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-tripura-2018",
+     "votes": 23249,
+     "voteShare": 53.4,
+     "margin": 3890,
+     "marginPct": 8.94,
+     "runnerUp": {
+      "name": "Manik Dey",
+      "party": "CPI(M)"
+     },
+     "turnout": 94.65
+    }
+   ],
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:11",
+   "member": "Swapna Debbarma",
+   "listedAs": "Swapna Debbarma",
+   "last": {
+    "year": 2023,
+    "party": "TMP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-tripura-2023",
+    "votes": 28726,
+    "voteShare": 66.35,
+    "margin": 21649,
+    "marginPct": 50.01,
+    "runnerUp": {
+     "name": "Radhacharan Debbarma",
+     "party": "CPI(M)"
+    },
+    "turnout": 90.87
+   },
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:12",
+   "member": "Biswajit Kalai",
+   "listedAs": "Biswajit Kalai",
+   "last": {
+    "year": 2023,
+    "party": "TMP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-tripura-2023",
+    "votes": 34717,
+    "voteShare": 86.81,
+    "margin": 32455,
+    "marginPct": 81.15,
+    "runnerUp": {
+     "name": "Bidhan Debbarma",
+     "party": "IPFT"
+    },
+    "turnout": 89.85
+   },
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:13",
+   "member": "Ramu Das",
+   "listedAs": "Ramu Das",
+   "last": {
+    "year": 2023,
+    "party": "CPI(M)",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-tripura-2023",
+    "votes": 26422,
+    "voteShare": 49.61,
+    "margin": 2086,
+    "marginPct": 3.92,
+    "runnerUp": {
+     "name": "Rebati Mohan Das",
+     "party": "BJP"
+    },
+    "turnout": 92.13
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "CPI(M)",
+     "position": 2,
+     "candidates": 5,
+     "sourceId": "eci-tripura-2018",
+     "votes": 22686,
+     "voteShare": 45.25,
+     "turnout": 94.8
+    }
+   ],
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:14",
+   "member": "Mina Rani Sarkar",
+   "listedAs": "Mina Rani Sarkar",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-tripura-2023",
+    "votes": 27427,
+    "voteShare": 48.94,
+    "margin": 1289,
+    "marginPct": 2.3,
+    "runnerUp": {
+     "name": "Partha Ranjan Sarkar",
+     "party": "AIFB"
+    },
+    "turnout": 90.09
+   },
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:15",
+   "member": "Antara Sarkar Deb",
+   "listedAs": "Antara Sarkar Deb",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-tripura-2023",
+    "votes": 19052,
+    "voteShare": 47.39,
+    "margin": 1744,
+    "marginPct": 4.34,
+    "runnerUp": {
+     "name": "Hiranmay Narayan Debnath",
+     "party": "CPI(M)"
+    },
+    "turnout": 92.13
+   },
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:16",
+   "member": "Sushanta Deb",
+   "listedAs": "Sushanta Deb",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-tripura-2023",
+    "votes": 22314,
+    "voteShare": 48.52,
+    "margin": 1326,
+    "marginPct": 2.88,
+    "runnerUp": {
+     "name": "Partha Pratim Majumder",
+     "party": "CPI(M)"
+    },
+    "turnout": 92.16
+   },
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:17",
+   "member": "Manab Debbarma",
+   "listedAs": "Manab Debbarma",
+   "last": {
+    "year": 2023,
+    "party": "TMP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-tripura-2023",
+    "votes": 19800,
+    "voteShare": 50.79,
+    "margin": 9198,
+    "marginPct": 23.6,
+    "runnerUp": {
+     "name": "Himani Debbarma",
+     "party": "BJP"
+    },
+    "turnout": 91.65
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "Indigenous Nationalist Party of Twipra",
+     "position": 4,
+     "candidates": 4,
+     "sourceId": "eci-tripura-2018",
+     "votes": 426,
+     "voteShare": 1.17,
+     "turnout": 92.96
+    }
+   ],
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:18",
+   "member": "Ram Prasad Paul",
+   "listedAs": "Ram Prasad Paul",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-tripura-2023",
+    "votes": 24991,
+    "voteShare": 49.92,
+    "margin": 1908,
+    "marginPct": 3.81,
+    "runnerUp": {
+     "name": "Susanta Chakraborty",
+     "party": "INC"
+    },
+    "turnout": 92.35
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-tripura-2018",
+     "votes": 24874,
+     "voteShare": 53.42,
+     "margin": 4567,
+     "marginPct": 9.81,
+     "runnerUp": {
+      "name": "Rajkumar Choudhury",
+      "party": "CPI(M)"
+     },
+     "turnout": 94.4
+    }
+   ],
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:19",
+   "member": "Subodh Deb Barma",
+   "listedAs": "Subodh Deb Barma",
+   "last": {
+    "year": 2023,
+    "party": "TMP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-tripura-2023",
+    "votes": 13657,
+    "voteShare": 37.34,
+    "margin": 858,
+    "marginPct": 2.35,
+    "runnerUp": {
+     "name": "Jishnu Dev Varma",
+     "party": "BJP"
+    },
+    "turnout": 91.45
+   },
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:20",
+   "member": "Tafajjal Hossain",
+   "listedAs": "Tafajjal Hossain",
+   "last": {
+    "year": 2023,
+    "byElection": true,
+    "date": "2023-09-08",
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-by-tripura-20-2023-09",
+    "votes": 34146,
+    "voteShare": 87.97,
+    "margin": 30237,
+    "marginPct": 77.9,
+    "runnerUp": {
+     "name": "Mizan Hossain",
+     "party": "CPI(M)"
+    },
+    "turnout": 89.86
+   },
+   "earlier": [
+    {
+     "year": 2023,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 5,
+     "sourceId": "eci-tripura-2023",
+     "votes": 14555,
+     "voteShare": 37.76,
+     "turnout": 89.33
+    }
+   ],
+   "sourceId": "eci-by-tripura-20-2023-09"
+  },
+  {
+   "seat": "tripura:21",
+   "member": "Kishor Barman",
+   "listedAs": "Kishor Barman",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-tripura-2023",
+    "votes": 20836,
+    "voteShare": 49.95,
+    "margin": 2384,
+    "marginPct": 5.72,
+    "runnerUp": {
+     "name": "Tapan Ch. Das",
+     "party": "CPI(M)"
+    },
+    "turnout": 93.08
+   },
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:22",
+   "member": "Shyamal Chakraborty",
+   "listedAs": "Shyamal Chakraborty",
+   "last": {
+    "year": 2023,
+    "party": "CPI(M)",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-tripura-2023",
+    "votes": 20039,
+    "voteShare": 50.47,
+    "margin": 2415,
+    "marginPct": 6.08,
+    "runnerUp": {
+     "name": "Debabrata Bhattacharjee",
+     "party": "BJP"
+    },
+    "turnout": 89.14
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "CPI(M)",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-tripura-2018",
+     "votes": 19275,
+     "voteShare": 52.44,
+     "margin": 3432,
+     "marginPct": 9.34,
+     "runnerUp": {
+      "name": "Subal Bhowmik",
+      "party": "BJP"
+     },
+     "turnout": 90.87
+    }
+   ],
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:23",
+   "member": "Bindu Debnath",
+   "listedAs": "Bindu Debnath",
+   "last": {
+    "year": 2023,
+    "byElection": true,
+    "date": "2023-09-08",
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-by-tripura-23-2023-09",
+    "votes": 30017,
+    "voteShare": 70.35,
+    "margin": 18871,
+    "marginPct": 44.23,
+    "runnerUp": {
+     "name": "Kaushik Chanda",
+     "party": "CPI(M)"
+    },
+    "turnout": 84.64
+   },
+   "sourceId": "eci-by-tripura-23-2023-09"
+  },
+  {
+   "seat": "tripura:24",
+   "member": "Ranjit Debbarma",
+   "listedAs": "Ranjit Debbarma",
+   "last": {
+    "year": 2023,
+    "party": "TMP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-tripura-2023",
+    "votes": 23143,
+    "voteShare": 60.87,
+    "margin": 16202,
+    "marginPct": 42.62,
+    "runnerUp": {
+     "name": "Ranjit Debbarma",
+     "party": "CPI(M)"
+    },
+    "turnout": 91.37
+   },
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:25",
+   "member": "Nirmal Biswas",
+   "listedAs": "Nirmal Biswas",
+   "last": {
+    "year": 2023,
+    "party": "CPI(M)",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-tripura-2023",
+    "votes": 19696,
+    "voteShare": 49.73,
+    "margin": 1040,
+    "marginPct": 2.63,
+    "runnerUp": {
+     "name": "Subrata Majumdar",
+     "party": "BJP"
+    },
+    "turnout": 92.22
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "CPI(M)",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-tripura-2018",
+     "votes": 20629,
+     "voteShare": 52.61,
+     "margin": 2736,
+     "marginPct": 6.98,
+     "runnerUp": {
+      "name": "Amit Rakshit",
+      "party": "BJP"
+     },
+     "turnout": 95.5
+    }
+   ],
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:26",
+   "member": "Animesh Debbarma",
+   "listedAs": "Animesh Debbarma",
+   "last": {
+    "year": 2023,
+    "party": "TMP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-tripura-2023",
+    "votes": 23838,
+    "voteShare": 66.56,
+    "margin": 18328,
+    "marginPct": 51.17,
+    "runnerUp": {
+     "name": "Jayanti Deb Barma",
+     "party": "IPFT"
+    },
+    "turnout": 89.76
+   },
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:27",
+   "member": "Pinaki Das Chowdhury",
+   "listedAs": "Pinaki Das Chowdhury",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-tripura-2023",
+    "votes": 17903,
+    "voteShare": 43.59,
+    "margin": 6613,
+    "marginPct": 16.1,
+    "runnerUp": {
+     "name": "Manihar Debbarma",
+     "party": "TMP"
+    },
+    "turnout": 91.74
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-tripura-2018",
+     "votes": 20293,
+     "voteShare": 52.53,
+     "margin": 3141,
+     "marginPct": 8.13,
+     "runnerUp": {
+      "name": "Manindra Chandra Das",
+      "party": "CPI(M)"
+     },
+     "turnout": 91.56
+    }
+   ],
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:28",
+   "member": "Kalyani Saha Roy",
+   "listedAs": "Kalyani Saha Roy",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-tripura-2023",
+    "votes": 16755,
+    "voteShare": 42.1,
+    "margin": 4152,
+    "marginPct": 10.43,
+    "runnerUp": {
+     "name": "Ashok Kr. Baidya",
+     "party": "INC"
+    },
+    "turnout": 88
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-tripura-2018",
+     "votes": 22077,
+     "voteShare": 57.3,
+     "margin": 7179,
+     "marginPct": 18.63,
+     "runnerUp": {
+      "name": "Gouri Das",
+      "party": "CPI(M)"
+     },
+     "turnout": 89.8
+    }
+   ],
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:29",
+   "member": "Bikash Debbarma",
+   "listedAs": "Bikash Debbarma",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-tripura-2023",
+    "votes": 13800,
+    "voteShare": 39.97,
+    "margin": 2638,
+    "marginPct": 7.64,
+    "runnerUp": {
+     "name": "Mahendra Debbarma",
+     "party": "TMP"
+    },
+    "turnout": 91.03
+   },
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:30",
+   "member": "Ram Pada Jamatia",
+   "listedAs": "Ram Pada Jamatia",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-tripura-2023",
+    "votes": 19482,
+    "voteShare": 38.74,
+    "margin": 2083,
+    "marginPct": 4.14,
+    "runnerUp": {
+     "name": "Purna Ch. Jamatia",
+     "party": "TMP"
+    },
+    "turnout": 88.58
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-tripura-2018",
+     "votes": 24074,
+     "voteShare": 51.38,
+     "margin": 2833,
+     "marginPct": 6.05,
+     "runnerUp": {
+      "name": "Naresh Chandra Jamatia",
+      "party": "CPI(M)"
+     },
+     "turnout": 91.26
+    }
+   ],
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:31",
+   "member": "Pranajit Singha Roy",
+   "listedAs": "Pranajit Singha Roy",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-tripura-2023",
+    "votes": 24421,
+    "voteShare": 56.07,
+    "margin": 7414,
+    "marginPct": 17.02,
+    "runnerUp": {
+     "name": "Srikanta Datta",
+     "party": "RSP"
+    },
+    "turnout": 89.74
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-tripura-2018",
+     "votes": 22414,
+     "voteShare": 53.18,
+     "margin": 4846,
+     "marginPct": 11.5,
+     "runnerUp": {
+      "name": "Srikanta Datta",
+      "party": "RSP"
+     },
+     "turnout": 92.33
+    }
+   ],
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:32",
+   "member": "Abhishek Debroy",
+   "listedAs": "Abhishek Debroy",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-tripura-2023",
+    "votes": 25494,
+    "voteShare": 51.06,
+    "margin": 9041,
+    "marginPct": 18.11,
+    "runnerUp": {
+     "name": "Pranajit Roy",
+     "party": "INC"
+    },
+    "turnout": 90.75
+   },
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:33",
+   "member": "Jitendra Majumder",
+   "listedAs": "Jitendra Majumder",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-tripura-2023",
+    "votes": 23625,
+    "voteShare": 48.17,
+    "margin": 5051,
+    "marginPct": 10.3,
+    "runnerUp": {
+     "name": "Ratan Kr. Bhowmik",
+     "party": "CPI(M)"
+    },
+    "turnout": 90.23
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 2,
+     "sourceId": "eci-tripura-2018",
+     "votes": 21068,
+     "voteShare": 45.15,
+     "turnout": 92.5
+    }
+   ],
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:34",
+   "member": "Swapna Majumder",
+   "listedAs": "Swapna Majumder",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-tripura-2023",
+    "votes": 20849,
+    "voteShare": 48.07,
+    "margin": 1335,
+    "marginPct": 3.08,
+    "runnerUp": {
+     "name": "Sudhan Das",
+     "party": "CPI(M)"
+    },
+    "turnout": 90.33
+   },
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:35",
+   "member": "Dipankar Sen",
+   "listedAs": "Dipankar Sen",
+   "last": {
+    "year": 2023,
+    "party": "CPI(M)",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-tripura-2023",
+    "votes": 20016,
+    "voteShare": 48.27,
+    "margin": 403,
+    "marginPct": 0.97,
+    "runnerUp": {
+     "name": "Goutam Sarkar",
+     "party": "BJP"
+    },
+    "turnout": 92.68
+   },
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:36",
+   "member": "Pramod Reang",
+   "listedAs": "Pramod Reang",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-tripura-2023",
+    "votes": 18709,
+    "voteShare": 40.04,
+    "margin": 4094,
+    "marginPct": 8.76,
+    "runnerUp": {
+     "name": "Harendra Reang",
+     "party": "TMP"
+    },
+    "turnout": 92.45
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-tripura-2018",
+     "votes": 21701,
+     "voteShare": 51.24,
+     "margin": 2349,
+     "marginPct": 5.55,
+     "runnerUp": {
+      "name": "Manindra Reang",
+      "party": "CPI"
+     },
+     "turnout": 92.82
+    }
+   ],
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:37",
+   "member": "Asoke Chandra Mitra",
+   "listedAs": "Asoke Ch. Mitra",
+   "last": {
+    "year": 2023,
+    "party": "CPI(M)",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-tripura-2023",
+    "votes": 19986,
+    "voteShare": 46.37,
+    "margin": 1418,
+    "marginPct": 3.29,
+    "runnerUp": {
+     "name": "Dipayan Choudhury",
+     "party": "BJP"
+    },
+    "turnout": 91.7
+   },
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:38",
+   "member": "Sukla Charan Noatia",
+   "listedAs": "Sukla Charan Noatia",
+   "last": {
+    "year": 2023,
+    "party": "IPFT",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-tripura-2023",
+    "votes": 17621,
+    "voteShare": 38.54,
+    "margin": 375,
+    "marginPct": 0.82,
+    "runnerUp": {
+     "name": "Debendra Tripura",
+     "party": "CPI(M)"
+    },
+    "turnout": 93.26
+   },
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:39",
+   "member": "Mailafru Mog",
+   "listedAs": "Mailafru Mog",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-tripura-2023",
+    "votes": 15469,
+    "voteShare": 34.5,
+    "margin": 547,
+    "marginPct": 1.22,
+    "runnerUp": {
+     "name": "Pravat Chowdhury",
+     "party": "CPI(M)"
+    },
+    "turnout": 93.91
+   },
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:40",
+   "member": "Jitendra Chaudhury",
+   "listedAs": "Jitendra Chaudhury",
+   "last": {
+    "year": 2023,
+    "party": "CPI(M)",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-tripura-2023",
+    "votes": 21801,
+    "voteShare": 49.02,
+    "margin": 396,
+    "marginPct": 0.89,
+    "runnerUp": {
+     "name": "Sankar Roy",
+     "party": "BJP"
+    },
+    "turnout": 92.52
+   },
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:41",
+   "member": "Pathan Lal Jamatia",
+   "listedAs": "Pathan Lal Jamatia",
+   "last": {
+    "year": 2023,
+    "party": "TMP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-tripura-2023",
+    "votes": 21525,
+    "voteShare": 57.03,
+    "margin": 12186,
+    "marginPct": 32.29,
+    "runnerUp": {
+     "name": "Patal Kanya Jamatia",
+     "party": "BJP"
+    },
+    "turnout": 89.58
+   },
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:42",
+   "member": "Ranjit Das",
+   "listedAs": "Ranjit Das",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-tripura-2023",
+    "votes": 17989,
+    "voteShare": 44.21,
+    "margin": 4594,
+    "marginPct": 11.29,
+    "runnerUp": {
+     "name": "Parimal Debnath",
+     "party": "CPI(M)"
+    },
+    "turnout": 93.15
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-tripura-2018",
+     "votes": 18970,
+     "voteShare": 49.68,
+     "margin": 1016,
+     "marginPct": 2.66,
+     "runnerUp": {
+      "name": "Parimal Debnath",
+      "party": "CPI(M)"
+     },
+     "turnout": 93.98
+    }
+   ],
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:43",
+   "member": "Sanjoy Manik Tripura",
+   "listedAs": "Sanjoy Manik Tripura",
+   "last": {
+    "year": 2023,
+    "party": "TMP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-tripura-2023",
+    "votes": 16647,
+    "voteShare": 44.88,
+    "margin": 4447,
+    "marginPct": 11.99,
+    "runnerUp": {
+     "name": "Ashim Kumar Tripura",
+     "party": "BJP"
+    },
+    "turnout": 91.23
+   },
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:44",
+   "member": "Nandita Debbarma (Reang)",
+   "listedAs": "Nandita Debbarma(Reang)",
+   "last": {
+    "year": 2023,
+    "party": "TMP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-tripura-2023",
+    "votes": 19269,
+    "voteShare": 40.66,
+    "margin": 3442,
+    "marginPct": 7.26,
+    "runnerUp": {
+     "name": "Bikash Chakma",
+     "party": "BJP"
+    },
+    "turnout": 88.72
+   },
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:45",
+   "member": "Manoj Kanti Deb",
+   "listedAs": "Manoj Kanti Deb",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-tripura-2023",
+    "votes": 18287,
+    "voteShare": 45.16,
+    "margin": 5260,
+    "marginPct": 12.99,
+    "runnerUp": {
+     "name": "Rubi Ghosh",
+     "party": "INC"
+    },
+    "turnout": 88.17
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-tripura-2018",
+     "votes": 20165,
+     "voteShare": 52.14,
+     "margin": 2959,
+     "marginPct": 7.65,
+     "runnerUp": {
+      "name": "Bijoy Laxmi Singha",
+      "party": "CPI(M)"
+     },
+     "turnout": 89.41
+    }
+   ],
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:46",
+   "member": "Swapna Das Paul",
+   "listedAs": "Swapna Das Paul",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-tripura-2023",
+    "votes": 17313,
+    "voteShare": 40.3,
+    "margin": 4838,
+    "marginPct": 11.26,
+    "runnerUp": {
+     "name": "Anjan Das",
+     "party": "CPI(M)"
+    },
+    "turnout": 88.78
+   },
+   "earlier": [
+    {
+     "year": 2022,
+     "byElection": true,
+     "date": "2022-06-26",
+     "party": "BJP",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-by-tripura-46-2022-06",
+     "votes": 16677,
+     "voteShare": 42.34,
+     "margin": 4583,
+     "marginPct": 11.64,
+     "runnerUp": {
+      "name": "Baburam Satnami",
+      "party": "IND"
+     },
+     "turnout": 82.78
+    }
+   ],
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:47",
+   "member": "Chitta Ranjan Debbarma",
+   "listedAs": "Chitta Ranjan Debbarma",
+   "last": {
+    "year": 2023,
+    "party": "TMP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-tripura-2023",
+    "votes": 15317,
+    "voteShare": 33.27,
+    "margin": 493,
+    "marginPct": 1.07,
+    "runnerUp": {
+     "name": "Suchitra Debbarma",
+     "party": "BJP"
+    },
+    "turnout": 89.76
+   },
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:48",
+   "member": "Paul Dangshu",
+   "listedAs": "Paul Dangshu",
+   "last": {
+    "year": 2023,
+    "party": "TMP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-tripura-2023",
+    "votes": 20496,
+    "voteShare": 52.73,
+    "margin": 10595,
+    "marginPct": 27.26,
+    "runnerUp": {
+     "name": "Braja Lal Tripura",
+     "party": "BJP"
+    },
+    "turnout": 88.66
+   },
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:49",
+   "member": "Sambhu Lal Chakma",
+   "listedAs": "Sambhu Lal Chakma",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-tripura-2023",
+    "votes": 16644,
+    "voteShare": 41.85,
+    "margin": 2899,
+    "marginPct": 7.29,
+    "runnerUp": {
+     "name": "Hangsa Kumar Tripura",
+     "party": "TMP"
+    },
+    "turnout": 88.71
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-tripura-2018",
+     "votes": 18290,
+     "voteShare": 52.32,
+     "margin": 3755,
+     "marginPct": 10.74,
+     "runnerUp": {
+      "name": "Nirajoy Tripura",
+      "party": "CPI(M)"
+     },
+     "turnout": 88.84
+    }
+   ],
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:50",
+   "member": "Bhagaban Ch. Das",
+   "listedAs": "Bhagaban Chandra Das",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-tripura-2023",
+    "votes": 19542,
+    "voteShare": 44.46,
+    "margin": 408,
+    "marginPct": 0.93,
+    "runnerUp": {
+     "name": "Satyaban Das",
+     "party": "INC"
+    },
+    "turnout": 89.22
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-tripura-2018",
+     "votes": 22815,
+     "voteShare": 55.11,
+     "margin": 5827,
+     "marginPct": 14.08,
+     "runnerUp": {
+      "name": "Samiran Malakar",
+      "party": "CPI(M)"
+     },
+     "turnout": 91.04
+    }
+   ],
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:51",
+   "member": "Sudhangshu Das",
+   "listedAs": "Sudhangshu Das",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-tripura-2023",
+    "votes": 19570,
+    "voteShare": 49.96,
+    "margin": 5112,
+    "marginPct": 13.05,
+    "runnerUp": {
+     "name": "Subrata Das",
+     "party": "CPI(M)"
+    },
+    "turnout": 87.15
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-tripura-2018",
+     "votes": 19512,
+     "voteShare": 51.84,
+     "margin": 2829,
+     "marginPct": 7.52,
+     "runnerUp": {
+      "name": "Tunubala Malakar",
+      "party": "CPI(M)"
+     },
+     "turnout": 89.58
+    }
+   ],
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:52",
+   "member": "Tinku Roy",
+   "listedAs": "Tinku Roy",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-tripura-2023",
+    "votes": 17395,
+    "voteShare": 42.68,
+    "margin": 577,
+    "marginPct": 1.42,
+    "runnerUp": {
+     "name": "Krishnendu Choudhury",
+     "party": "CPI(M)"
+    },
+    "turnout": 87.27
+   },
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:53",
+   "member": "Birajit Sinha",
+   "listedAs": "Birajit Sinha",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-tripura-2023",
+    "votes": 25300,
+    "voteShare": 59.62,
+    "margin": 9686,
+    "marginPct": 22.83,
+    "runnerUp": {
+     "name": "Moboshar Ali",
+     "party": "BJP"
+    },
+    "turnout": 83.2
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "INC",
+     "position": 3,
+     "candidates": 4,
+     "sourceId": "eci-tripura-2018",
+     "votes": 7787,
+     "voteShare": 19.57,
+     "turnout": 86.34
+    }
+   ],
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:54",
+   "member": "Islam Uddin",
+   "listedAs": "Islam Uddin",
+   "last": {
+    "year": 2023,
+    "party": "CPI(M)",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-tripura-2023",
+    "votes": 20012,
+    "voteShare": 49.65,
+    "margin": 1892,
+    "marginPct": 4.69,
+    "runnerUp": {
+     "name": "Dilip Tanti",
+     "party": "BJP"
+    },
+    "turnout": 85.48
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "CPI(M)",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-tripura-2018",
+     "votes": 20721,
+     "voteShare": 56.69,
+     "margin": 6882,
+     "marginPct": 18.83,
+     "runnerUp": {
+      "name": "Tinku Roy",
+      "party": "BJP"
+     },
+     "turnout": 88.26
+    }
+   ],
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:55",
+   "member": "Jadab Lal Debnath",
+   "listedAs": "Jadab Lal Debnath",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-tripura-2023",
+    "votes": 18905,
+    "voteShare": 47.41,
+    "margin": 1461,
+    "marginPct": 3.66,
+    "runnerUp": {
+     "name": "Bijita Nath",
+     "party": "CPI(M)"
+    },
+    "turnout": 84.32
+   },
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:56",
+   "member": "Jahar Chakraborti",
+   "listedAs": "Jahar Chakraborti",
+   "last": {
+    "year": 2026,
+    "byElection": true,
+    "date": "2026-05-04",
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-by-tripura-56-2026-05",
+    "votes": 24291,
+    "voteShare": 65.13,
+    "margin": 18290,
+    "marginPct": 49.04,
+    "runnerUp": {
+     "name": "Amitabha Datta",
+     "party": "CPI(M)"
+    },
+    "turnout": 80.71
+   },
+   "sourceId": "eci-by-tripura-56-2026-05"
+  },
+  {
+   "seat": "tripura:57",
+   "member": "Sailendra Chandra Nath",
+   "listedAs": "Sailendra Chandra Nath",
+   "last": {
+    "year": 2023,
+    "party": "CPI(M)",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-tripura-2023",
+    "votes": 19386,
+    "voteShare": 49.29,
+    "margin": 296,
+    "marginPct": 0.75,
+    "runnerUp": {
+     "name": "Malina Debnath",
+     "party": "BJP"
+    },
+    "turnout": 88.29
+   },
+   "earlier": [
+    {
+     "year": 2022,
+     "byElection": true,
+     "date": "2022-06-26",
+     "party": "CPI(M)",
+     "position": 2,
+     "candidates": 5,
+     "sourceId": "eci-by-tripura-57-2022-06",
+     "votes": 14197,
+     "voteShare": 39.2,
+     "turnout": 83.22
+    }
+   ],
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:58",
+   "member": "Binay Bhushan Das",
+   "listedAs": "Binay Bhushan Das",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-tripura-2023",
+    "votes": 15745,
+    "voteShare": 41.61,
+    "margin": 2498,
+    "marginPct": 6.6,
+    "runnerUp": {
+     "name": "Sital Das",
+     "party": "CPI(M)"
+    },
+    "turnout": 84.85
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-tripura-2018",
+     "votes": 15892,
+     "voteShare": 48.96,
+     "margin": 561,
+     "marginPct": 1.73,
+     "runnerUp": {
+      "name": "Ajit Kumar Das",
+      "party": "CPI(M)"
+     },
+     "turnout": 89.36
+    }
+   ],
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:59",
+   "member": "Santana Chakma",
+   "listedAs": "Santana Chakma",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-tripura-2023",
+    "votes": 17781,
+    "voteShare": 45.5,
+    "margin": 7973,
+    "marginPct": 20.4,
+    "runnerUp": {
+     "name": "Sadhan Kumar Chakma",
+     "party": "CPI(M)"
+    },
+    "turnout": 85.57
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-tripura-2018",
+     "votes": 17743,
+     "voteShare": 49.58,
+     "margin": 1373,
+     "marginPct": 3.84,
+     "runnerUp": {
+      "name": "Anil Chakma",
+      "party": "CPI(M)"
+     },
+     "turnout": 88.95
+    }
+   ],
+   "sourceId": "eci-tripura-2023"
+  },
+  {
+   "seat": "tripura:60",
+   "member": "Philip Kumar Reang",
+   "listedAs": "Philip Kumar Reang",
+   "last": {
+    "year": 2023,
+    "party": "TMP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-tripura-2023",
+    "votes": 15413,
+    "voteShare": 36.44,
+    "margin": 4891,
+    "marginPct": 11.56,
+    "runnerUp": {
+     "name": "Rajendra Reang",
+     "party": "CPI(M)"
+    },
+    "turnout": 83.34
+   },
+   "sourceId": "eci-tripura-2023"
+  }
+ ],
+ "unmatched": []
+}

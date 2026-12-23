@@ -64,7 +64,13 @@ export const ASSEMBLIES = {
     },
     jharkhand: { house: 'jhla', name: 'Jharkhand Legislative Assembly', article: '6th Jharkhand Assembly' },
     kerala: { list: { url: 'https://niyamasabha.org/codes/members.htm', read: readKerala }, name: 'Kerala Legislative Assembly', article: '16th Kerala Assembly' },
-    'madhya-pradesh': { house: 'mpla', name: 'Madhya Pradesh Legislative Assembly', article: '16th Madhya Pradesh Assembly' },
+    'madhya-pradesh': {
+        house: 'mpla', name: 'Madhya Pradesh Legislative Assembly', article: '16th Madhya Pradesh Assembly',
+        changes: {
+            // Also read: Free Press Journal, 9 December 2026, and Dainik Jagran, 12 December 2026 (the oath).
+            2: { for: 'Ramniwas Rawat', note: 'Declared elected by the High Court, which set aside the 2024 by-election result; upheld by the Supreme Court in December 2026', source: news('pioneer-vijaypur-2026-12', 'The Pioneer', '2026-12-10', "SC backs MP HC order, BJP's Rawat declared Vijaypur MLA", 'https://dailypioneer.com/india/sc-backs-mp-hc-order-bjps-rawat-declared-vijaypur-mla') },
+        },
+    },
     maharashtra: {
         elected: true, term: 15, checked: '2026-12-23', name: 'Maharashtra Legislative Assembly', article: '15th Maharashtra Assembly',
         changes: {

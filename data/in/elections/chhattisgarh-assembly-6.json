@@ -1,0 +1,1994 @@
+{
+ "id": "elections-chhattisgarh-assembly-6",
+ "house": "Chhattisgarh Legislative Assembly",
+ "state": "chhattisgarh",
+ "asOf": "2026-12-23",
+ "generalElections": [
+  2023
+ ],
+ "byElectionsSince": "2022-01",
+ "note": "The Commission compiles these reports from the index cards filled in for each seat, and says the returning officers' statutory forms are final.",
+ "sources": [
+  {
+   "id": "eci-by-chhattisgarh-51-2024-11",
+   "title": "Raipur City South (assembly), by-election of November 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/31",
+   "retrievedAt": "2026-12-23",
+   "sha256": "b539470cb45911eb0e4c59b5fb822bb9702a5d2fcc97b53161e1ed01f30c9a9e"
+  },
+  {
+   "id": "eci-chhattisgarh-2023",
+   "title": "Chhattisgarh Legislative Assembly, general election 2023: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/chhattisgarh-legislative-election-2023-statistical-report",
+   "retrievedAt": "2026-12-23",
+   "sha256": "0a5e8276d4dad3fa13c7f2a5d9a0354de065122009eb532e69a21f9ee6481746"
+  }
+ ],
+ "seats": [
+  {
+   "seat": "chhattisgarh:1",
+   "member": "Renuka Singh Saruta",
+   "listedAs": "Renuka Singh Saruta",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 55809,
+    "voteShare": 37.54,
+    "margin": 4919,
+    "marginPct": 3.31,
+    "runnerUp": {
+     "name": "Gulab Kamro",
+     "party": "INC"
+    },
+    "turnout": 84.14
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:2",
+   "member": "Shyam Bihari Jaiswal",
+   "listedAs": "Shyam Bihari Jaiswal",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 48503,
+    "voteShare": 48.19,
+    "margin": 11880,
+    "marginPct": 11.8,
+    "runnerUp": {
+     "name": "Ramesh Singh Vakil",
+     "party": "INC"
+    },
+    "turnout": 74.59
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:3",
+   "member": "Bhaiya Lal Rajwade",
+   "listedAs": "Bhaiya Lal Rajwade",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 66866,
+    "voteShare": 48.21,
+    "margin": 25413,
+    "marginPct": 18.32,
+    "runnerUp": {
+     "name": "Ambica Singhdeo",
+     "party": "INC"
+    },
+    "turnout": 82.47
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:4",
+   "member": "Bhulan Singh Marabi",
+   "listedAs": "Bhulan Singh Marabi",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 99957,
+    "voteShare": 51.87,
+    "margin": 33290,
+    "marginPct": 17.27,
+    "runnerUp": {
+     "name": "Khel Sai Singh",
+     "party": "INC"
+    },
+    "turnout": 81.27
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:5",
+   "member": "Laxmi Rajwade",
+   "listedAs": "Laxmi Rajwade",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 105162,
+    "voteShare": 54.06,
+    "margin": 43962,
+    "marginPct": 22.6,
+    "runnerUp": {
+     "name": "Parasnath Rajwade",
+     "party": "INC"
+    },
+    "turnout": 82.15
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:6",
+   "member": "Shakuntala Singh Portey",
+   "listedAs": "Shakuntala Singh Portey",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 83796,
+    "voteShare": 43.59,
+    "margin": 11708,
+    "marginPct": 6.09,
+    "runnerUp": {
+     "name": "Rajkumari Shivbhajan Marabi",
+     "party": "INC"
+    },
+    "turnout": 82.97
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:7",
+   "member": "Ram Vichar Netam",
+   "listedAs": "Ram Vichar Netam",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 99574,
+    "voteShare": 54.58,
+    "margin": 29663,
+    "marginPct": 16.26,
+    "runnerUp": {
+     "name": "Dr. Ajay Kumar Tirkey",
+     "party": "INC"
+    },
+    "turnout": 83.48
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:8",
+   "member": "Udhheshwari Paikra",
+   "listedAs": "Udhheshwari Paikra",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 83483,
+    "voteShare": 45.53,
+    "margin": 13943,
+    "marginPct": 7.6,
+    "runnerUp": {
+     "name": "Vijay Paikra",
+     "party": "INC"
+    },
+    "turnout": 83.89
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:9",
+   "member": "Prabodh Minz",
+   "listedAs": "Prabodh Minz",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 87463,
+    "voteShare": 52.82,
+    "margin": 24128,
+    "marginPct": 14.57,
+    "runnerUp": {
+     "name": "Dr. Pritam Ram",
+     "party": "INC"
+    },
+    "turnout": 85.39
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:10",
+   "member": "Rajesh Agrawal",
+   "listedAs": "Rajesh Agrawal",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 90780,
+    "voteShare": 46.34,
+    "margin": 94,
+    "marginPct": 0.05,
+    "runnerUp": {
+     "name": "T. S. Baba",
+     "party": "INC"
+    },
+    "turnout": 76.32
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:11",
+   "member": "Ramkumar Toppo",
+   "listedAs": "Poorv Sainik Ramkumar Toppo",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 16,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 83088,
+    "voteShare": 50.36,
+    "margin": 17160,
+    "marginPct": 10.4,
+    "runnerUp": {
+     "name": "Amarjeet Bhagat",
+     "party": "INC"
+    },
+    "turnout": 81.81
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:12",
+   "member": "Raymuni Bhagat",
+   "listedAs": "Raymuni Bhagat",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 89103,
+    "voteShare": 49.21,
+    "margin": 17645,
+    "marginPct": 9.75,
+    "runnerUp": {
+     "name": "Vinay Bhagat",
+     "party": "INC"
+    },
+    "turnout": 76.14
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:13",
+   "member": "Vishnu Deo Sai",
+   "listedAs": "Vishnu Deo Sai",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 87604,
+    "voteShare": 54.9,
+    "margin": 25541,
+    "marginPct": 16.01,
+    "runnerUp": {
+     "name": "U.D. Minj",
+     "party": "INC"
+    },
+    "turnout": 77.6
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:14",
+   "member": "Gomati Sai",
+   "listedAs": "Gomati Sai",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 82320,
+    "voteShare": 45.87,
+    "margin": 255,
+    "marginPct": 0.14,
+    "runnerUp": {
+     "name": "Rampukar Singh Thakur",
+     "party": "INC"
+    },
+    "turnout": 79.12
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:15",
+   "member": "Vidyawati Sidar",
+   "listedAs": "Vidyawati Sidar",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 84666,
+    "voteShare": 48.2,
+    "margin": 4176,
+    "marginPct": 2.38,
+    "runnerUp": {
+     "name": "Suniti Satyanand Rathiya",
+     "party": "BJP"
+    },
+    "turnout": 85.89
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:16",
+   "member": "O. P. Choudhary",
+   "listedAs": "Omprakash Choudhary(O.P.Choudhary)",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 19,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 129134,
+    "voteShare": 63.21,
+    "margin": 64443,
+    "marginPct": 31.54,
+    "runnerUp": {
+     "name": "Prakash Shakrajeet Naik",
+     "party": "INC"
+    },
+    "turnout": 79.36
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:17",
+   "member": "Uttari Ganpat Jangde",
+   "listedAs": "Uttari Ganpat Jangde",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 109484,
+    "voteShare": 52.15,
+    "margin": 29695,
+    "marginPct": 14.15,
+    "runnerUp": {
+     "name": "Shivkumari Saradhan Chouhan",
+     "party": "BJP"
+    },
+    "turnout": 79.66
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:18",
+   "member": "Umesh Patel",
+   "listedAs": "Umesh Patel",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 100988,
+    "voteShare": 53.74,
+    "margin": 21656,
+    "marginPct": 11.52,
+    "runnerUp": {
+     "name": "Mahesh Sahu",
+     "party": "BJP"
+    },
+    "turnout": 87.18
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:19",
+   "member": "Laljeet Singh Rathia",
+   "listedAs": "Laljeet Singh Rathia",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 90493,
+    "voteShare": 49.18,
+    "margin": 9637,
+    "marginPct": 5.24,
+    "runnerUp": {
+     "name": "Harishchandra Rathia",
+     "party": "BJP"
+    },
+    "turnout": 86.45
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:20",
+   "member": "Phoolsingh Rathiya",
+   "listedAs": "Phoolsingh Rathiya",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 93647,
+    "voteShare": 53.11,
+    "margin": 22859,
+    "marginPct": 12.96,
+    "runnerUp": {
+     "name": "Nanki Ram Kanwar",
+     "party": "BJP"
+    },
+    "turnout": 79.71
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:21",
+   "member": "Lakhanlal Devangan",
+   "listedAs": "Lakhanlal Devangan",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 19,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 92029,
+    "voteShare": 53.74,
+    "margin": 25629,
+    "marginPct": 14.97,
+    "runnerUp": {
+     "name": "Jaisingh Agrawal (Jaisingh Bhaiya)",
+     "party": "INC"
+    },
+    "turnout": 66.88
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:22",
+   "member": "Premchand Patel",
+   "listedAs": "Premchand Patel",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 73680,
+    "voteShare": 45.19,
+    "margin": 16900,
+    "marginPct": 10.37,
+    "runnerUp": {
+     "name": "Purushottam Kanwar",
+     "party": "INC"
+    },
+    "turnout": 75.87
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:23",
+   "member": "Tuleshwar Hira Singh Markam",
+   "listedAs": "Tuleshwar Hira Singh Markam",
+   "last": {
+    "year": 2023,
+    "party": "GGP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 60862,
+    "voteShare": 32.87,
+    "margin": 714,
+    "marginPct": 0.39,
+    "runnerUp": {
+     "name": "Duleshwari Sidar",
+     "party": "INC"
+    },
+    "turnout": 81.05
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:24",
+   "member": "Pranav Kumar Marpachi",
+   "listedAs": "Pranav Kumar Marpachi",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 51960,
+    "voteShare": 33.35,
+    "margin": 12078,
+    "marginPct": 7.75,
+    "runnerUp": {
+     "name": "Gulab Raj",
+     "party": "Janta Congress Chhattisgarh (j)"
+    },
+    "turnout": 78.7
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:25",
+   "member": "Atal Shrivastava",
+   "listedAs": "Atal Shrivastava",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 73479,
+    "voteShare": 44.95,
+    "margin": 7957,
+    "marginPct": 4.87,
+    "runnerUp": {
+     "name": "Prabal Pratap Singh Judev",
+     "party": "BJP"
+    },
+    "turnout": 74.62
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:26",
+   "member": "Arun Sao",
+   "listedAs": "Arun Sao",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 75070,
+    "voteShare": 47.8,
+    "margin": 45891,
+    "marginPct": 29.22,
+    "runnerUp": {
+     "name": "Thaneshvar Sahu",
+     "party": "INC"
+    },
+    "turnout": 68.74
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:27",
+   "member": "Punnulal Mohle",
+   "listedAs": "Punnulal Mohle",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 85429,
+    "voteShare": 49.72,
+    "margin": 11781,
+    "marginPct": 6.86,
+    "runnerUp": {
+     "name": "Sanjeet Banarjee",
+     "party": "INC"
+    },
+    "turnout": 67.71
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:28",
+   "member": "Dharmjeet Singh",
+   "listedAs": "Dharmjeet Singh",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 90978,
+    "voteShare": 50.58,
+    "margin": 14892,
+    "marginPct": 8.28,
+    "runnerUp": {
+     "name": "Rashmi Ashish Singh",
+     "party": "INC"
+    },
+    "turnout": 73.78
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:29",
+   "member": "Dharam Lal Kaushik",
+   "listedAs": "Dharam Lal Kaushik",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 23,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 100346,
+    "voteShare": 46.93,
+    "margin": 8957,
+    "marginPct": 4.19,
+    "runnerUp": {
+     "name": "Siyaram Kaushik",
+     "party": "INC"
+    },
+    "turnout": 69.77
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:30",
+   "member": "Amar Agrawal",
+   "listedAs": "Amar Agrawal",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 21,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 83022,
+    "voteShare": 57.94,
+    "margin": 28959,
+    "marginPct": 20.21,
+    "runnerUp": {
+     "name": "Shailesh Pandey",
+     "party": "INC"
+    },
+    "turnout": 57.04
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:31",
+   "member": "Sushant Shukla",
+   "listedAs": "Sushant Shukla",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 22,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 79528,
+    "voteShare": 48.28,
+    "margin": 16963,
+    "marginPct": 10.3,
+    "runnerUp": {
+     "name": "Vijay Kesharwani",
+     "party": "INC"
+    },
+    "turnout": 66.22
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:32",
+   "member": "Dilip Lahariya",
+   "listedAs": "Dilip Lahariya",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 95497,
+    "voteShare": 46.79,
+    "margin": 20141,
+    "marginPct": 9.87,
+    "runnerUp": {
+     "name": "Dr. Krishna Murti Bandhi",
+     "party": "BJP"
+    },
+    "turnout": 66.78
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:33",
+   "member": "Raghavendra Kumar Singh",
+   "listedAs": "Raghavendra Kumar Singh",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 80043,
+    "voteShare": 47.05,
+    "margin": 22758,
+    "marginPct": 13.38,
+    "runnerUp": {
+     "name": "Saurabh Singh",
+     "party": "BJP"
+    },
+    "turnout": 76.53
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:34",
+   "member": "Byas Kashyap",
+   "listedAs": "Byas Kashyap",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 20,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 72900,
+    "voteShare": 45.62,
+    "margin": 6971,
+    "marginPct": 4.36,
+    "runnerUp": {
+     "name": "Narayan Chandel",
+     "party": "BJP"
+    },
+    "turnout": 75.16
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:35",
+   "member": "Charan Das Mahant",
+   "listedAs": "Charan Das Mahant",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 81519,
+    "voteShare": 50.56,
+    "margin": 12395,
+    "marginPct": 7.69,
+    "runnerUp": {
+     "name": "Dr. Khilawan Sahu",
+     "party": "BJP"
+    },
+    "turnout": 75.2
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:36",
+   "member": "Ramkumar Yadav",
+   "listedAs": "Ramkumar Yadav",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 85525,
+    "voteShare": 48.48,
+    "margin": 15976,
+    "marginPct": 9.06,
+    "runnerUp": {
+     "name": "Sanyogita Yudhvir Singh Judev",
+     "party": "BJP"
+    },
+    "turnout": 75.37
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:37",
+   "member": "Baleshwar Sahu",
+   "listedAs": "Baleshwar Sahu",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 76747,
+    "voteShare": 44.04,
+    "margin": 25922,
+    "marginPct": 14.87,
+    "runnerUp": {
+     "name": "Krishna Kant Chandra",
+     "party": "BJP"
+    },
+    "turnout": 69.93
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:38",
+   "member": "Sheshraj Harvansh",
+   "listedAs": "Sheshraj Harvansh",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 63963,
+    "voteShare": 42.8,
+    "margin": 16174,
+    "marginPct": 10.82,
+    "runnerUp": {
+     "name": "Santosh Kumar Lahare",
+     "party": "BJP"
+    },
+    "turnout": 67.78
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:39",
+   "member": "Chaturi Nand",
+   "listedAs": "Chaturi Nand",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 100503,
+    "voteShare": 59.57,
+    "margin": 41888,
+    "marginPct": 24.83,
+    "runnerUp": {
+     "name": "Sarla Kosariya",
+     "party": "BJP"
+    },
+    "turnout": 82.25
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:40",
+   "member": "Sampat Agrawal",
+   "listedAs": "Sampat Agrawal",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 108871,
+    "voteShare": 57.8,
+    "margin": 36793,
+    "marginPct": 19.54,
+    "runnerUp": {
+     "name": "Devendra Bahadur Singh",
+     "party": "INC"
+    },
+    "turnout": 83.86
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:41",
+   "member": "Dwarikadhish Yadav",
+   "listedAs": "Dwarikadhish Yadav",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 104052,
+    "voteShare": 57.86,
+    "margin": 37119,
+    "marginPct": 20.64,
+    "runnerUp": {
+     "name": "Alka Chandrakar",
+     "party": "BJP"
+    },
+    "turnout": 82.72
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:42",
+   "member": "Yogeshwar Raju Sinha",
+   "listedAs": "Yogeshwar Raju Sinha",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 20,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 84594,
+    "voteShare": 51.41,
+    "margin": 16152,
+    "marginPct": 9.82,
+    "runnerUp": {
+     "name": "Dr. Rashmi Chandrakar",
+     "party": "INC"
+    },
+    "turnout": 78.8
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:43",
+   "member": "Kavita Pran Lahrey",
+   "listedAs": "Kavita Pran Lahrey",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 81647,
+    "voteShare": 37.92,
+    "margin": 17939,
+    "marginPct": 8.33,
+    "runnerUp": {
+     "name": "Dr. Dinesh Lal Jangdey",
+     "party": "BJP"
+    },
+    "turnout": 71.33
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:44",
+   "member": "Sandeep Sahu",
+   "listedAs": "Sandeep Sahu",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 20,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 136362,
+    "voteShare": 50.21,
+    "margin": 33765,
+    "marginPct": 12.43,
+    "runnerUp": {
+     "name": "Dhani Ram Dhiwar",
+     "party": "BJP"
+    },
+    "turnout": 75.07
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:45",
+   "member": "Tank Ram Verma",
+   "listedAs": "Tank Ram Verma",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 108381,
+    "voteShare": 49.34,
+    "margin": 14746,
+    "marginPct": 6.71,
+    "runnerUp": {
+     "name": "Shailesh Nitin Trivedi",
+     "party": "INC"
+    },
+    "turnout": 78.23
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:46",
+   "member": "Indra Sao",
+   "listedAs": "Indra Sao",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 23,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 94066,
+    "voteShare": 49.01,
+    "margin": 11316,
+    "marginPct": 5.9,
+    "runnerUp": {
+     "name": "Shivratan Sharma",
+     "party": "BJP"
+    },
+    "turnout": 75.92
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:47",
+   "member": "Anuj Sharma",
+   "listedAs": "Anuj Sharma",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 107283,
+    "voteShare": 58.65,
+    "margin": 44343,
+    "marginPct": 24.24,
+    "runnerUp": {
+     "name": "Chhaya Verma",
+     "party": "INC"
+    },
+    "turnout": 77.93
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:48",
+   "member": "Motilal Sahu",
+   "listedAs": "Motilal Sahu",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 113032,
+    "voteShare": 54.98,
+    "margin": 35750,
+    "marginPct": 17.39,
+    "runnerUp": {
+     "name": "Pankaj Sharma",
+     "party": "INC"
+    },
+    "turnout": 58.85
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:49",
+   "member": "Rajesh Munat",
+   "listedAs": "Rajesh Munat",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 26,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 98938,
+    "voteShare": 60.35,
+    "margin": 41229,
+    "marginPct": 25.15,
+    "runnerUp": {
+     "name": "Vikas Upadhyay",
+     "party": "INC"
+    },
+    "turnout": 56.22
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:50",
+   "member": "Purandar Mishra",
+   "listedAs": "Purandar Mishra",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 54279,
+    "voteShare": 48.26,
+    "margin": 23054,
+    "marginPct": 20.5,
+    "runnerUp": {
+     "name": "Kuldeep Singh Juneja",
+     "party": "INC"
+    },
+    "turnout": 55.63
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:51",
+   "member": "Sunil Kumar Soni",
+   "listedAs": "Sunil Kumar Soni",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-11-23",
+    "party": "BJP",
+    "position": 1,
+    "candidates": 30,
+    "sourceId": "eci-by-chhattisgarh-51-2024-11",
+    "votes": 89220,
+    "voteShare": 65.03,
+    "margin": 46167,
+    "marginPct": 33.65,
+    "runnerUp": {
+     "name": "Akash Sharma",
+     "party": "INC"
+    },
+    "turnout": 50.59
+   },
+   "sourceId": "eci-by-chhattisgarh-51-2024-11"
+  },
+  {
+   "seat": "chhattisgarh:52",
+   "member": "Guru Khushwant Saheb",
+   "listedAs": "Guru Khushwant Saheb",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 94039,
+    "voteShare": 52.59,
+    "margin": 16538,
+    "marginPct": 9.25,
+    "runnerUp": {
+     "name": "Dr. Shivkumar Dahariya",
+     "party": "INC"
+    },
+    "turnout": 77.29
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:53",
+   "member": "Indra Kumar Sahu",
+   "listedAs": "Indra Kumar Sahu",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 93295,
+    "voteShare": 52,
+    "margin": 15553,
+    "marginPct": 8.67,
+    "runnerUp": {
+     "name": "Dhanendra Sahu",
+     "party": "INC"
+    },
+    "turnout": 83.84
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:54",
+   "member": "Rohit Sahu",
+   "listedAs": "Rohit Sahu",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 96423,
+    "voteShare": 50.16,
+    "margin": 11911,
+    "marginPct": 6.2,
+    "runnerUp": {
+     "name": "Amitesh Shukla",
+     "party": "INC"
+    },
+    "turnout": 84.14
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:55",
+   "member": "Janak Dhruw",
+   "listedAs": "Janak Dhruw",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 92639,
+    "voteShare": 47.48,
+    "margin": 816,
+    "marginPct": 0.42,
+    "runnerUp": {
+     "name": "Gowardhan Singh Manjhi",
+     "party": "BJP"
+    },
+    "turnout": 86.11
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:56",
+   "member": "Ambika Markam",
+   "listedAs": "Ambika Markam",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 84891,
+    "voteShare": 49.81,
+    "margin": 13166,
+    "marginPct": 7.72,
+    "runnerUp": {
+     "name": "Shrawan Markam",
+     "party": "BJP"
+    },
+    "turnout": 87.98
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:57",
+   "member": "Ajay Chandrakar",
+   "listedAs": "Ajay Chandrakar",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 94712,
+    "voteShare": 50.07,
+    "margin": 8090,
+    "marginPct": 4.28,
+    "runnerUp": {
+     "name": "Tarni Neelam Chandrakar",
+     "party": "INC"
+    },
+    "turnout": 90.55
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:58",
+   "member": "Onkar Sahu",
+   "listedAs": "Onkar Sahu",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 88544,
+    "voteShare": 48.44,
+    "margin": 2606,
+    "marginPct": 1.43,
+    "runnerUp": {
+     "name": "Ranjna Dipendra Sahu",
+     "party": "BJP"
+    },
+    "turnout": 82.93
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:59",
+   "member": "Sangeeta Sinha",
+   "listedAs": "Sangeeta Sinha",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 84649,
+    "voteShare": 44.2,
+    "margin": 17046,
+    "marginPct": 8.9,
+    "runnerUp": {
+     "name": "Rakesh Kumar Yadav",
+     "party": "BJP"
+    },
+    "turnout": 85.07
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:60",
+   "member": "Anila Bhendia",
+   "listedAs": "Anila Bhendia",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 102762,
+    "voteShare": 56.43,
+    "margin": 35579,
+    "marginPct": 19.54,
+    "runnerUp": {
+     "name": "Devlal Thakur",
+     "party": "BJP"
+    },
+    "turnout": 82.09
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:61",
+   "member": "Kunwer Singh Nishad",
+   "listedAs": "Kunwer Singh Nishad",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 103191,
+    "voteShare": 50.35,
+    "margin": 14863,
+    "marginPct": 7.25,
+    "runnerUp": {
+     "name": "Virendra Sahu",
+     "party": "BJP"
+    },
+    "turnout": 83.76
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:62",
+   "member": "Bhupesh Baghel",
+   "listedAs": "Bhupesh Baghel",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 16,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 95438,
+    "voteShare": 51.91,
+    "margin": 19723,
+    "marginPct": 10.73,
+    "runnerUp": {
+     "name": "Vijay Baghel (Sansad)",
+     "party": "BJP"
+    },
+    "turnout": 84.61
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:63",
+   "member": "Lalit Chandrakar",
+   "listedAs": "Lalit Chandrakar",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 87175,
+    "voteShare": 52.52,
+    "margin": 16642,
+    "marginPct": 10.03,
+    "runnerUp": {
+     "name": "Tamradhwaj Sahu",
+     "party": "INC"
+    },
+    "turnout": 75.2
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:64",
+   "member": "Gajendra Yadav",
+   "listedAs": "Gajendra Yadav",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 24,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 97906,
+    "voteShare": 63.89,
+    "margin": 48697,
+    "marginPct": 31.78,
+    "runnerUp": {
+     "name": "Arun Vora",
+     "party": "INC"
+    },
+    "turnout": 67.26
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:65",
+   "member": "Devendra Yadav",
+   "listedAs": "Devendra Yadav",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 54405,
+    "voteShare": 48.47,
+    "margin": 1264,
+    "marginPct": 1.13,
+    "runnerUp": {
+     "name": "Prem Prakash Pandey",
+     "party": "BJP"
+    },
+    "turnout": 66.41
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:66",
+   "member": "Rikesh Sen",
+   "listedAs": "Rikesh Sen",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 16,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 98272,
+    "voteShare": 59.45,
+    "margin": 40074,
+    "marginPct": 24.24,
+    "runnerUp": {
+     "name": "Mukesh Chandrakar",
+     "party": "INC"
+    },
+    "turnout": 65.78
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:68",
+   "member": "Ishwar Sahu",
+   "listedAs": "Ishwar Sahu",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 101789,
+    "voteShare": 48.55,
+    "margin": 5196,
+    "marginPct": 2.48,
+    "runnerUp": {
+     "name": "Ravindra Choubey",
+     "party": "INC"
+    },
+    "turnout": 83.59
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:69",
+   "member": "Dipesh Sahu",
+   "listedAs": "Dipesh Sahu",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 97731,
+    "voteShare": 49.6,
+    "margin": 9134,
+    "marginPct": 4.64,
+    "runnerUp": {
+     "name": "Ashish Chhabda",
+     "party": "INC"
+    },
+    "turnout": 79.7
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:70",
+   "member": "Dayaldas Baghel",
+   "listedAs": "Dayaldas Baghel",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 101631,
+    "voteShare": 50.01,
+    "margin": 15177,
+    "marginPct": 7.47,
+    "runnerUp": {
+     "name": "Guru Rudra Kumar",
+     "party": "INC"
+    },
+    "turnout": 76.18
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:71",
+   "member": "Bhawna Bohra",
+   "listedAs": "Bhawna Bohra",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 120847,
+    "voteShare": 50.66,
+    "margin": 26398,
+    "marginPct": 11.07,
+    "runnerUp": {
+     "name": "Neelu Chandravanshi",
+     "party": "INC"
+    },
+    "turnout": 75.41
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:72",
+   "member": "Vijay Sharma",
+   "listedAs": "Vijay Sharma",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 16,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 144257,
+    "voteShare": 53.22,
+    "margin": 39592,
+    "marginPct": 14.61,
+    "runnerUp": {
+     "name": "Akbar Bhai",
+     "party": "INC"
+    },
+    "turnout": 81.72
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:73",
+   "member": "Yashoda Nilamber Verma",
+   "listedAs": "Yashoda Nilamber Verma",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 89704,
+    "voteShare": 49.26,
+    "margin": 5634,
+    "marginPct": 3.09,
+    "runnerUp": {
+     "name": "Vikrant Singh \"chinku Bhaiya\"",
+     "party": "BJP"
+    },
+    "turnout": 82.84
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:74",
+   "member": "Harshita Swami Baghel",
+   "listedAs": "Harshita Swami Baghel",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 89145,
+    "voteShare": 51.59,
+    "margin": 14367,
+    "marginPct": 8.31,
+    "runnerUp": {
+     "name": "Vinod Khandekar",
+     "party": "BJP"
+    },
+    "turnout": 82.31
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:75",
+   "member": "Dr. Raman Singh",
+   "listedAs": "Dr. Raman Singh",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 29,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 102499,
+    "voteShare": 61.21,
+    "margin": 45084,
+    "marginPct": 26.92,
+    "runnerUp": {
+     "name": "Girish Dewangan",
+     "party": "INC"
+    },
+    "turnout": 79.1
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:76",
+   "member": "Daleshwar Sahu",
+   "listedAs": "Daleshwar Sahu",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 81479,
+    "voteShare": 47.49,
+    "margin": 2789,
+    "marginPct": 1.63,
+    "runnerUp": {
+     "name": "Bharat Lal Varma",
+     "party": "BJP"
+    },
+    "turnout": 84.51
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:77",
+   "member": "Bholaram Sahu",
+   "listedAs": "Bholaram Sahu",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 80465,
+    "voteShare": 50.64,
+    "margin": 25944,
+    "marginPct": 16.33,
+    "runnerUp": {
+     "name": "Geeta Ghasi Sahu",
+     "party": "BJP"
+    },
+    "turnout": 82.93
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:78",
+   "member": "Indrashah Mandavi",
+   "listedAs": "Indrashah Mandavi",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 77454,
+    "voteShare": 57.79,
+    "margin": 31741,
+    "marginPct": 23.68,
+    "runnerUp": {
+     "name": "Sanjeev Shah",
+     "party": "BJP"
+    },
+    "turnout": 79.77
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:79",
+   "member": "Vikram Usendi",
+   "listedAs": "Vikram Usendi",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 59547,
+    "voteShare": 42.21,
+    "margin": 23710,
+    "marginPct": 16.81,
+    "runnerUp": {
+     "name": "Roopsingh Potai 'moddu'",
+     "party": "INC"
+    },
+    "turnout": 80.04
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:80",
+   "member": "Savitri Manoj Mandavi",
+   "listedAs": "Savitri Manoj Mandavi",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 83931,
+    "voteShare": 50.63,
+    "margin": 30932,
+    "marginPct": 18.66,
+    "runnerUp": {
+     "name": "Gautam Uike",
+     "party": "BJP"
+    },
+    "turnout": 81.48
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:81",
+   "member": "Asha Ram Netam",
+   "listedAs": "Asha Ram Netam",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 67980,
+    "voteShare": 45.57,
+    "margin": 16,
+    "marginPct": 0.01,
+    "runnerUp": {
+     "name": "Shankar Dhruwa",
+     "party": "INC"
+    },
+    "turnout": 81.55
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:82",
+   "member": "Neelkanth Tekam",
+   "listedAs": "Neelkanth Tekam",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 77438,
+    "voteShare": 45.39,
+    "margin": 5560,
+    "marginPct": 3.26,
+    "runnerUp": {
+     "name": "Sant Ram Netam",
+     "party": "INC"
+    },
+    "turnout": 82.39
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:83",
+   "member": "Lata Usendi",
+   "listedAs": "Lata Usendi",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 80465,
+    "voteShare": 51.32,
+    "margin": 18572,
+    "marginPct": 11.85,
+    "runnerUp": {
+     "name": "Mohan Markam",
+     "party": "INC"
+    },
+    "turnout": 82.9
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:84",
+   "member": "Kedar Kashyap",
+   "listedAs": "Kedar Kashyap",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 69110,
+    "voteShare": 48.2,
+    "margin": 19188,
+    "marginPct": 13.38,
+    "runnerUp": {
+     "name": "Chandan Kashyap",
+     "party": "INC"
+    },
+    "turnout": 74.95
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:85",
+   "member": "Baghel Lakheshwar",
+   "listedAs": "Baghel Lakheshwar",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 68401,
+    "voteShare": 47.92,
+    "margin": 6434,
+    "marginPct": 4.51,
+    "runnerUp": {
+     "name": "Maniram Kashyap",
+     "party": "BJP"
+    },
+    "turnout": 85.01
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:86",
+   "member": "Kiran Deo",
+   "listedAs": "Kiran Deo",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 90336,
+    "voteShare": 55.46,
+    "margin": 29834,
+    "marginPct": 18.32,
+    "runnerUp": {
+     "name": "Jateen Jaiswal",
+     "party": "INC"
+    },
+    "turnout": 78.98
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:87",
+   "member": "Vinayak Goyal",
+   "listedAs": "Vinayak Goyal",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 63954,
+    "voteShare": 43.73,
+    "margin": 8370,
+    "marginPct": 5.72,
+    "runnerUp": {
+     "name": "Deepak Kumar Baij",
+     "party": "INC"
+    },
+    "turnout": 82.34
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:88",
+   "member": "Chaitram Atami",
+   "listedAs": "Chaitram Atami",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 57739,
+    "voteShare": 42.92,
+    "margin": 16803,
+    "marginPct": 12.49,
+    "runnerUp": {
+     "name": "Chhavindra Karma",
+     "party": "INC"
+    },
+    "turnout": 69.78
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:89",
+   "member": "Vikram Mandavi",
+   "listedAs": "Vikram Mandavi",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 35739,
+    "voteShare": 43.84,
+    "margin": 2706,
+    "marginPct": 3.32,
+    "runnerUp": {
+     "name": "Mahesh Gagda",
+     "party": "BJP"
+    },
+    "turnout": 48.1
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  },
+  {
+   "seat": "chhattisgarh:90",
+   "member": "Kawasi Lakhma",
+   "listedAs": "Kawasi Lakhma",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-chhattisgarh-2023",
+    "votes": 32776,
+    "voteShare": 31.24,
+    "margin": 1981,
+    "marginPct": 1.89,
+    "runnerUp": {
+     "name": "Soyam Muka",
+     "party": "BJP"
+    },
+    "turnout": 62.86
+   },
+   "sourceId": "eci-chhattisgarh-2023"
+  }
+ ],
+ "unmatched": []
+}

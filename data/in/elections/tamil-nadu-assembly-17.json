@@ -1,0 +1,6791 @@
+{
+ "id": "elections-tamil-nadu-assembly-17",
+ "house": "Tamil Nadu Legislative Assembly",
+ "state": "tamil-nadu",
+ "asOf": "2026-12-23",
+ "generalElections": [
+  2026,
+  2021,
+  2016
+ ],
+ "byElectionsSince": "2022-01",
+ "note": "The Commission compiles these reports from the index cards filled in for each seat, and says the returning officers' statutory forms are final.",
+ "sources": [
+  {
+   "id": "eci-by-tamil-nadu-101-2026-10",
+   "title": "Dharapuram (assembly), by-election of October 2026: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2026/38",
+   "retrievedAt": "2026-12-23",
+   "sha256": "f3f204bc1f174a8b63f71053eb1ea4ec0cc6f6989ec66991c769fe8505f87564"
+  },
+  {
+   "id": "eci-by-tamil-nadu-35-2026-10",
+   "title": "Madurantakam (assembly), by-election of October 2026: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2026/38",
+   "retrievedAt": "2026-12-23",
+   "sha256": "ab38f4b9321a2072a13562c9c07992dbc72c03dc1f4855395de4f564d2a2045c"
+  },
+  {
+   "id": "eci-tamil-nadu-2016",
+   "title": "Tamil Nadu Legislative Assembly, general election 2016: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2016/doc/3473",
+   "retrievedAt": "2026-12-23",
+   "sha256": "0b27845f452892bc0c703bcd6cff3184a61122c840c00ac91ca5844ff47e9b2c"
+  },
+  {
+   "id": "eci-tamil-nadu-2021",
+   "title": "Tamil Nadu Legislative Assembly, general election 2021: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2021/doc/13680",
+   "retrievedAt": "2026-12-23",
+   "sha256": "35c67fb54664fc00b23e4c425c96b4e5f94cca4039b1bfc503bef7c6ebac0606"
+  },
+  {
+   "id": "eci-tamil-nadu-2026",
+   "title": "Tamil Nadu Legislative Assembly, general election 2026: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2026/26",
+   "retrievedAt": "2026-12-23",
+   "sha256": "e579a9944e64e2ab983a961c2145add2d643fc9d41283a98feaca6d22f6231b1"
+  }
+ ],
+ "seats": [
+  {
+   "seat": "tamil-nadu:1",
+   "member": "S. Vijayakumar",
+   "listedAs": "S.Vijayakumar",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 94320,
+    "voteShare": 40.56,
+    "margin": 27945,
+    "marginPct": 12.02,
+    "runnerUp": {
+     "name": "Sudhakar.V",
+     "party": "AIADMK"
+    },
+    "turnout": 91.48
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:2",
+   "member": "Dr. M.S. Ravi",
+   "listedAs": "Dr.Ravi.M.S",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 110439,
+    "voteShare": 48.69,
+    "margin": 55768,
+    "marginPct": 24.59,
+    "runnerUp": {
+     "name": "Durai Chandrasekar",
+     "party": "INC"
+    },
+    "turnout": 90.21
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:3",
+   "member": "G. Hari",
+   "listedAs": "G.Hari",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 89169,
+    "voteShare": 37.34,
+    "margin": 5793,
+    "marginPct": 2.43,
+    "runnerUp": {
+     "name": "M.Sathya Kumar",
+     "party": "TVK"
+    },
+    "turnout": 90.97
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "AIADMK",
+     "position": 2,
+     "candidates": 14,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 91061,
+     "voteShare": 39.15,
+     "turnout": 79.85
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:4",
+   "member": "Dr. T. Arunkumar",
+   "listedAs": "Dr. T. Arunkumar",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 92190,
+    "voteShare": 40.71,
+    "margin": 24760,
+    "marginPct": 10.94,
+    "runnerUp": {
+     "name": "V.G. Raajendran",
+     "party": "DMK"
+    },
+    "turnout": 90.17
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:5",
+   "member": "R. Prakasam",
+   "listedAs": "Prakasam.R",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 161309,
+    "voteShare": 52.22,
+    "margin": 72740,
+    "marginPct": 23.55,
+    "runnerUp": {
+     "name": "Krishnaswamy.A",
+     "party": "DMK"
+    },
+    "turnout": 83.78
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:6",
+   "member": "R. Ramesh Kumar",
+   "listedAs": "R.Ramesh Kumar",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 20,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 180384,
+    "voteShare": 52.13,
+    "margin": 76311,
+    "marginPct": 22.05,
+    "runnerUp": {
+     "name": "S.M.Nasar",
+     "party": "DMK"
+    },
+    "turnout": 79.26
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:7",
+   "member": "P. Rhevanth Charan",
+   "listedAs": "Rhevanth Charan",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 21,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 141725,
+    "voteShare": 48.26,
+    "margin": 61509,
+    "marginPct": 20.94,
+    "runnerUp": {
+     "name": "Ganapathy. K",
+     "party": "DMK"
+    },
+    "turnout": 78.67
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:8",
+   "member": "G. Balamurugan",
+   "listedAs": "Balamurugan.G",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 23,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 133339,
+    "voteShare": 51.29,
+    "margin": 58781,
+    "marginPct": 22.61,
+    "runnerUp": {
+     "name": "Dr A.P. Poornima",
+     "party": "DMK"
+    },
+    "turnout": 77.13
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:9",
+   "member": "M.L. Vijayprabhu",
+   "listedAs": "M.L.Vijayprabhu",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 190462,
+    "voteShare": 52.61,
+    "margin": 94985,
+    "marginPct": 26.24,
+    "runnerUp": {
+     "name": "S.Sudharsanam",
+     "party": "DMK"
+    },
+    "turnout": 83.82
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:10",
+   "member": "N. Senthil Kumar",
+   "listedAs": "Senthil Kumar. N",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 110067,
+    "voteShare": 53.15,
+    "margin": 53564,
+    "marginPct": 25.87,
+    "runnerUp": {
+     "name": "Sundararaj. L",
+     "party": "CPI(M)"
+    },
+    "turnout": 84.55
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:11",
+   "member": "Dr. N. Marie Wilson",
+   "listedAs": "N. Marie Wilson",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 38,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 97800,
+    "voteShare": 53.97,
+    "margin": 49668,
+    "marginPct": 27.41,
+    "runnerUp": {
+     "name": "J. John Ebenezer",
+     "party": "DMK"
+    },
+    "turnout": 90.88
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:12",
+   "member": "C. Joseph Vijay",
+   "listedAs": "C. Joseph Vijay",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 47,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 120365,
+    "voteShare": 58.89,
+    "margin": 53715,
+    "marginPct": 26.28,
+    "runnerUp": {
+     "name": "R.D. Shekar",
+     "party": "DMK"
+    },
+    "turnout": 90.3
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:14",
+   "member": "Aadhav Arjuna",
+   "listedAs": "Aadhav Arjuna",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 28,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 66445,
+    "voteShare": 46.97,
+    "margin": 17302,
+    "marginPct": 12.23,
+    "runnerUp": {
+     "name": "Karthik Mohan",
+     "party": "DMK"
+    },
+    "turnout": 86.56
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:15",
+   "member": "M.R. Pallavi",
+   "listedAs": "M. R. Pallavi",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 23,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 69125,
+    "voteShare": 48.04,
+    "margin": 22333,
+    "marginPct": 15.52,
+    "runnerUp": {
+     "name": "K. S. Ravichandran",
+     "party": "DMK"
+    },
+    "turnout": 79.22
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:16",
+   "member": "Rajmohan",
+   "listedAs": "Rajmohan",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 53901,
+    "voteShare": 45.02,
+    "margin": 10804,
+    "marginPct": 9.02,
+    "runnerUp": {
+     "name": "Tamilan Prasanna",
+     "party": "DMK"
+    },
+    "turnout": 86.27
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:17",
+   "member": "K.V. Vijaydhamu",
+   "listedAs": "K.V. Vijay Damu",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 28,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 59091,
+    "voteShare": 46.4,
+    "margin": 14249,
+    "marginPct": 11.19,
+    "runnerUp": {
+     "name": "Dr. A. Subair Khan",
+     "party": "DMK"
+    },
+    "turnout": 79.76
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:18",
+   "member": "P.K. Sekarbabu",
+   "listedAs": "P K Sekarbabu",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 23,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 45254,
+    "voteShare": 45.43,
+    "margin": 11750,
+    "marginPct": 11.79,
+    "runnerUp": {
+     "name": "Sinora P S Ashok",
+     "party": "TVK"
+    },
+    "turnout": 82.92
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 28,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 59317,
+     "voteShare": 58.35,
+     "margin": 27274,
+     "marginPct": 26.83,
+     "runnerUp": {
+      "name": "Vinoj. P. Selvam",
+      "party": "BJP"
+     },
+     "turnout": 57.83
+    },
+    {
+     "year": 2016,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 25,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 42071,
+     "voteShare": 40.36,
+     "margin": 4836,
+     "marginPct": 4.64,
+     "runnerUp": {
+      "name": "Sreenivasan K S",
+      "party": "AIADMK"
+     },
+     "turnout": 55.4
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:19",
+   "member": "Udhayanidhi Stalin",
+   "listedAs": "Udhayanidhi Stalin",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 26,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 62992,
+    "voteShare": 44.76,
+    "margin": 7140,
+    "marginPct": 5.07,
+    "runnerUp": {
+     "name": "Selvam. D",
+     "party": "TVK"
+    },
+    "turnout": 84.76
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 26,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 93285,
+     "voteShare": 67.89,
+     "margin": 69355,
+     "marginPct": 50.47,
+     "runnerUp": {
+      "name": "Kassali A.V.A",
+      "party": "PMK"
+     },
+     "turnout": 58.7
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:20",
+   "member": "J.C.D. Prabhakar",
+   "listedAs": "Prabhakar.J.C.D",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 58965,
+    "voteShare": 44.73,
+    "margin": 15141,
+    "marginPct": 11.49,
+    "runnerUp": {
+     "name": "Ezhilan Naganathan",
+     "party": "DMK"
+    },
+    "turnout": 83.67
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:21",
+   "member": "V.K. Ramkumar",
+   "listedAs": "V.K.Ramkumar",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 24,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 71375,
+    "voteShare": 43.7,
+    "margin": 21363,
+    "marginPct": 13.08,
+    "runnerUp": {
+     "name": "N.Chitrarasu",
+     "party": "DMK"
+    },
+    "turnout": 86.46
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:22",
+   "member": "R. Sabarinathan",
+   "listedAs": "Sabarinathan.R",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 24,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 76092,
+    "voteShare": 44.03,
+    "margin": 27086,
+    "marginPct": 15.67,
+    "runnerUp": {
+     "name": "Prabhakara Raja.A.M.V",
+     "party": "DMK"
+    },
+    "turnout": 86.15
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:23",
+   "member": "M. Arul Prakasam",
+   "listedAs": "Arul Prakasam. M",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 81205,
+    "voteShare": 50.63,
+    "margin": 28514,
+    "marginPct": 17.78,
+    "runnerUp": {
+     "name": "Subramanian. Ma",
+     "party": "DMK"
+    },
+    "turnout": 78.56
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:24",
+   "member": "N. Anand",
+   "listedAs": "Anand N",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 26,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 51632,
+    "voteShare": 38.55,
+    "margin": 13027,
+    "marginPct": 9.73,
+    "runnerUp": {
+     "name": "Sathiyanarayanan B",
+     "party": "AIADMK"
+    },
+    "turnout": 84.34
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:25",
+   "member": "P. Venkataramanan",
+   "listedAs": "Venkataramanan. P",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 19,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 70070,
+    "voteShare": 46.53,
+    "margin": 28972,
+    "marginPct": 19.24,
+    "runnerUp": {
+     "name": "Velu. Dha",
+     "party": "DMK"
+    },
+    "turnout": 75.49
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:26",
+   "member": "Dr. R. Kumar",
+   "listedAs": "Kumar. R",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 27,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 80430,
+    "voteShare": 43.52,
+    "margin": 33305,
+    "marginPct": 18.02,
+    "runnerUp": {
+     "name": "Ashok. M.K",
+     "party": "AIADMK"
+    },
+    "turnout": 85.09
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:27",
+   "member": "ECR.P. Saravanan",
+   "listedAs": "Ecr P Saravanan",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 27,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 220382,
+    "voteShare": 49.27,
+    "margin": 96780,
+    "marginPct": 21.64,
+    "runnerUp": {
+     "name": "S. Aravind Ramesh",
+     "party": "DMK"
+    },
+    "turnout": 80.74
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:28",
+   "member": "M. Harish",
+   "listedAs": "M.Harish",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 23,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 112205,
+    "voteShare": 42.9,
+    "margin": 29609,
+    "marginPct": 11.32,
+    "runnerUp": {
+     "name": "T.M.Anbarasan",
+     "party": "DMK"
+    },
+    "turnout": 86.86
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:29",
+   "member": "K. Thennarasu",
+   "listedAs": "Thennarasu.K",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 147611,
+    "voteShare": 44.58,
+    "margin": 54246,
+    "marginPct": 16.38,
+    "runnerUp": {
+     "name": "K. Selvaperunthagai",
+     "party": "INC"
+    },
+    "turnout": 86.72
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:30",
+   "member": "J. Kamatchi",
+   "listedAs": "J.Kamatchi",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 23,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 133611,
+    "voteShare": 47.1,
+    "margin": 54693,
+    "marginPct": 19.28,
+    "runnerUp": {
+     "name": "D.Murugesan",
+     "party": "DMDK"
+    },
+    "turnout": 84.17
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:31",
+   "member": "D. Sarathkumar",
+   "listedAs": "D.Sarathkumar",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 118967,
+    "voteShare": 42.67,
+    "margin": 35621,
+    "marginPct": 12.78,
+    "runnerUp": {
+     "name": "R.S.Kiruthika Devi",
+     "party": "DMK"
+    },
+    "turnout": 84.44
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:32",
+   "member": "S. Thiyagarajan",
+   "listedAs": "S. Thiyagarajan",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 137136,
+    "voteShare": 42.32,
+    "margin": 35641,
+    "marginPct": 11,
+    "runnerUp": {
+     "name": "Karthik Dhandapani",
+     "party": "DMK"
+    },
+    "turnout": 86.89
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:33",
+   "member": "B. Vijayaraj",
+   "listedAs": "B.Vijayaraj",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 110095,
+    "voteShare": 41.96,
+    "margin": 39351,
+    "marginPct": 15,
+    "runnerUp": {
+     "name": "R. Panneerdoss",
+     "party": "VCK"
+    },
+    "turnout": 89.12
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:34",
+   "member": "E. Rajasekar",
+   "listedAs": "Rajasekar. E",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 63809,
+    "voteShare": 34.02,
+    "margin": 5668,
+    "marginPct": 3.02,
+    "runnerUp": {
+     "name": "Mohan Raja.M.G.K",
+     "party": "TVK"
+    },
+    "turnout": 91.93
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:35",
+   "member": "K. Maragatham Kumaravel",
+   "listedAs": "K.Maragatham Kumaravel",
+   "last": {
+    "year": 2026,
+    "byElection": true,
+    "date": "2026-10-09",
+    "party": "TVK",
+    "position": 1,
+    "candidates": 27,
+    "sourceId": "eci-by-tamil-nadu-35-2026-10",
+    "votes": 74048,
+    "voteShare": 39.96,
+    "margin": 20040,
+    "marginPct": 10.82,
+    "runnerUp": {
+     "name": "I.Paranthamen",
+     "party": "DMK"
+    },
+    "turnout": 86.68
+   },
+   "earlier": [
+    {
+     "year": 2026,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-tamil-nadu-2026",
+     "votes": 69284,
+     "voteShare": 34.95,
+     "margin": 7194,
+     "marginPct": 3.63,
+     "runnerUp": {
+      "name": "Ezhil Katharine Ezhilmalai",
+      "party": "TVK"
+     },
+     "turnout": 93.22
+    },
+    {
+     "year": 2021,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 86646,
+     "voteShare": 46.62,
+     "margin": 3570,
+     "marginPct": 1.92,
+     "runnerUp": {
+      "name": "Sathya. C.E",
+      "party": "DMK"
+     },
+     "turnout": 81.97
+    }
+   ],
+   "sourceId": "eci-by-tamil-nadu-35-2026-10"
+  },
+  {
+   "seat": "tamil-nadu:36",
+   "member": "J. Munirathinam",
+   "listedAs": "Munirathinam.J",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 84917,
+    "voteShare": 37.28,
+    "margin": 14223,
+    "marginPct": 6.24,
+    "runnerUp": {
+     "name": "Sundar.K",
+     "party": "DMK"
+    },
+    "turnout": 92.49
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:37",
+   "member": "R.V. Ranjith Kumar",
+   "listedAs": "R.V. Ranjithkumar",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 91350,
+    "voteShare": 37.09,
+    "margin": 15488,
+    "marginPct": 6.29,
+    "runnerUp": {
+     "name": "V. Somasundaram",
+     "party": "AIADMK"
+    },
+    "turnout": 88.34
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:38",
+   "member": "V. Gandhiraj",
+   "listedAs": "V. Gandhiraj",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 73776,
+    "voteShare": 40.46,
+    "margin": 23121,
+    "marginPct": 12.68,
+    "runnerUp": {
+     "name": "Ezhil Caroline",
+     "party": "VCK"
+    },
+    "turnout": 90.72
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:39",
+   "member": "Dr. G. Kapil",
+   "listedAs": "G.Kapil",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 23,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 84506,
+    "voteShare": 36.16,
+    "margin": 5686,
+    "marginPct": 2.43,
+    "runnerUp": {
+     "name": "K.Saravanan",
+     "party": "PMK"
+    },
+    "turnout": 90.55
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:40",
+   "member": "Dr. M. Sudhakar",
+   "listedAs": "Dr M Sudhakar",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 69868,
+    "voteShare": 34.33,
+    "margin": 5870,
+    "marginPct": 2.88,
+    "runnerUp": {
+     "name": "V. Ramu",
+     "party": "AIADMK"
+    },
+    "turnout": 88.42
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:41",
+   "member": "Thahira",
+   "listedAs": "Thahira",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 91149,
+    "voteShare": 41.24,
+    "margin": 5787,
+    "marginPct": 2.62,
+    "runnerUp": {
+     "name": "R. Gandhi",
+     "party": "DMK"
+    },
+    "turnout": 88.78
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:42",
+   "member": "S.M. Sukumar",
+   "listedAs": "S.M.Sukumar",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 105608,
+    "voteShare": 46.77,
+    "margin": 42720,
+    "marginPct": 18.92,
+    "runnerUp": {
+     "name": "G.Vijay Mohan",
+     "party": "TVK"
+    },
+    "turnout": 91.49
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:43",
+   "member": "M.M. Vinoth Kannan",
+   "listedAs": "M.M.Vinoth Kannan",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 73032,
+    "voteShare": 38.33,
+    "margin": 6777,
+    "marginPct": 3.56,
+    "runnerUp": {
+     "name": "P.Karthikeyan",
+     "party": "DMK"
+    },
+    "turnout": 88.64
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:44",
+   "member": "D. Velazhagan",
+   "listedAs": "D.Velazhagan",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 76302,
+    "voteShare": 35.27,
+    "margin": 7081,
+    "marginPct": 3.27,
+    "runnerUp": {
+     "name": "A.P.Nandakumar",
+     "party": "DMK"
+    },
+    "turnout": 89.89
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "AIADMK",
+     "position": 2,
+     "candidates": 13,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 88799,
+     "voteShare": 44.89,
+     "turnout": 77.05
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:45",
+   "member": "E. Thenral Kumar",
+   "listedAs": "Thenral Kumar. E",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 74305,
+    "voteShare": 39.13,
+    "margin": 20255,
+    "marginPct": 10.67,
+    "runnerUp": {
+     "name": "Jegan Moorthy. M",
+     "party": "AIADMK"
+    },
+    "turnout": 87.5
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:46",
+   "member": "K. Sindu",
+   "listedAs": "K.Sindu",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 82858,
+    "voteShare": 36.17,
+    "margin": 10097,
+    "marginPct": 4.41,
+    "runnerUp": {
+     "name": "K.B.Pradap",
+     "party": "DMDK"
+    },
+    "turnout": 90.88
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:47",
+   "member": "SSB. Syed Farooq Basha",
+   "listedAs": "Syed Farooq Basha Ssb",
+   "last": {
+    "year": 2026,
+    "party": "IUML",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 73181,
+    "voteShare": 34.43,
+    "margin": 2982,
+    "marginPct": 1.4,
+    "runnerUp": {
+     "name": "Syed Bhurhanudeen",
+     "party": "TVK"
+    },
+    "turnout": 87.35
+   },
+   "earlier": [
+    {
+     "year": 2016,
+     "party": "IUML",
+     "position": 2,
+     "candidates": 14,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 55062,
+     "voteShare": 31.89,
+     "turnout": 77.26
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:48",
+   "member": "A.C. Vilwanathan",
+   "listedAs": "Vilwanathan. A.C.",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 16,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 74102,
+    "voteShare": 37.89,
+    "margin": 7131,
+    "marginPct": 3.65,
+    "runnerUp": {
+     "name": "Imthiyaz Pandarattudu Abdu",
+     "party": "TVK"
+    },
+    "turnout": 91.01
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 90476,
+     "voteShare": 50.86,
+     "margin": 20232,
+     "marginPct": 11.37,
+     "runnerUp": {
+      "name": "Nazar Mohamed.K",
+      "party": "AIADMK"
+     },
+     "turnout": 74.59
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:49",
+   "member": "K.C. Veeramani",
+   "listedAs": "Veeramani K.C.",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 19,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 78633,
+    "voteShare": 36.91,
+    "margin": 16083,
+    "marginPct": 7.55,
+    "runnerUp": {
+     "name": "Munisamy C",
+     "party": "TVK"
+    },
+    "turnout": 89.72
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "AIADMK",
+     "position": 2,
+     "candidates": 13,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 88399,
+     "voteShare": 45.02,
+     "turnout": 81.52
+    },
+    {
+     "year": 2016,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 82525,
+     "voteShare": 45.57,
+     "margin": 10991,
+     "marginPct": 6.07,
+     "runnerUp": {
+      "name": "Kavitha.C",
+      "party": "DMK"
+     },
+     "turnout": 81.03
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:50",
+   "member": "Dr. N. Thirupathi",
+   "listedAs": "Dr.Thirupathi. N",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 24,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 105098,
+    "voteShare": 51.79,
+    "margin": 48263,
+    "marginPct": 23.78,
+    "runnerUp": {
+     "name": "Nallathambi. A",
+     "party": "DMK"
+    },
+    "turnout": 89.26
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:51",
+   "member": "Dr. N. Elaiyaraja",
+   "listedAs": "N Elaiyaraja",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 70201,
+    "voteShare": 34.16,
+    "margin": 5198,
+    "marginPct": 2.53,
+    "runnerUp": {
+     "name": "T M Tamilselvam",
+     "party": "AIADMK"
+    },
+    "turnout": 87.12
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:52",
+   "member": "E.C. Govindarasan",
+   "listedAs": "E.C. Govindarasan",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 71240,
+    "voteShare": 33.3,
+    "margin": 4241,
+    "marginPct": 1.98,
+    "runnerUp": {
+     "name": "E. Muralidharan",
+     "party": "TVK"
+    },
+    "turnout": 88.97
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:53",
+   "member": "P. Mukundhan",
+   "listedAs": "Mukundhan.P",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 89374,
+    "voteShare": 38.83,
+    "margin": 18844,
+    "marginPct": 8.19,
+    "runnerUp": {
+     "name": "Ashokkumar.K",
+     "party": "AIADMK"
+    },
+    "turnout": 85.44
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:54",
+   "member": "P.S. Srinivasan",
+   "listedAs": "Srinivasan.P.S",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 74691,
+    "voteShare": 33.55,
+    "margin": 138,
+    "marginPct": 0.06,
+    "runnerUp": {
+     "name": "Munusamy.K.P",
+     "party": "AIADMK"
+    },
+    "turnout": 90.22
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:55",
+   "member": "P. Balakrishnareddy",
+   "listedAs": "Balakrishnareddy. P",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 109867,
+    "voteShare": 39.55,
+    "margin": 27803,
+    "marginPct": 10.01,
+    "runnerUp": {
+     "name": "Vendarkarasan.S",
+     "party": "TVK"
+    },
+    "turnout": 80.97
+   },
+   "earlier": [
+    {
+     "year": 2016,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 20,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 89510,
+     "voteShare": 41.59,
+     "margin": 22964,
+     "marginPct": 10.67,
+     "runnerUp": {
+      "name": "Gopinath K",
+      "party": "INC"
+     },
+     "turnout": 71.17
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:56",
+   "member": "T. Ramachandran",
+   "listedAs": "Ramachandran. T",
+   "last": {
+    "year": 2026,
+    "party": "CPI",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 78283,
+    "voteShare": 38.02,
+    "margin": 5240,
+    "marginPct": 2.55,
+    "runnerUp": {
+     "name": "Dr.Nagesh Kumar. C",
+     "party": "BJP"
+    },
+    "turnout": 86.52
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "CPI",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 120641,
+     "voteShare": 62.18,
+     "margin": 56226,
+     "marginPct": 28.98,
+     "runnerUp": {
+      "name": "Dr.Nagesh Kumar.C",
+      "party": "BJP"
+     },
+     "turnout": 77.23
+    },
+    {
+     "year": 2016,
+     "party": "CPI",
+     "position": 2,
+     "candidates": 11,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 68184,
+     "voteShare": 36.01,
+     "turnout": 82.42
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:57",
+   "member": "K.P. Anbalagan",
+   "listedAs": "Anbalagan. K.P.",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 102807,
+    "voteShare": 45.64,
+    "margin": 39042,
+    "marginPct": 17.33,
+    "runnerUp": {
+     "name": "Gopi. R.",
+     "party": "TVK"
+    },
+    "turnout": 93.52
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 110070,
+     "voteShare": 53.28,
+     "margin": 28100,
+     "marginPct": 13.6,
+     "runnerUp": {
+      "name": "Murugan.P.K.",
+      "party": "DMK"
+     },
+     "turnout": 87.03
+    },
+    {
+     "year": 2016,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 76143,
+     "voteShare": 40.34,
+     "margin": 5983,
+     "marginPct": 3.17,
+     "runnerUp": {
+      "name": "Murugan. P.K.",
+      "party": "DMK"
+     },
+     "turnout": 88.57
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:58",
+   "member": "S. Gajendran",
+   "listedAs": "Gajendran. S.",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 22,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 81240,
+    "voteShare": 35.53,
+    "margin": 3165,
+    "marginPct": 1.38,
+    "runnerUp": {
+     "name": "Selvam. V.",
+     "party": "PMK"
+    },
+    "turnout": 91.9
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:59",
+   "member": "Dr. Sowmiya Anbumani",
+   "listedAs": "Sowmiya Anbumani",
+   "last": {
+    "year": 2026,
+    "party": "PMK",
+    "position": 1,
+    "candidates": 19,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 93713,
+    "voteShare": 39.28,
+    "margin": 20896,
+    "marginPct": 8.76,
+    "runnerUp": {
+     "name": "Sivan. M.",
+     "party": "TVK"
+    },
+    "turnout": 91.42
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:60",
+   "member": "Maragatham Vetrivel",
+   "listedAs": "Maragatham Vetrivel",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 101829,
+    "voteShare": 43.03,
+    "margin": 33114,
+    "marginPct": 13.99,
+    "runnerUp": {
+     "name": "Palaniappan. P",
+     "party": "DMK"
+    },
+    "turnout": 92.06
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:61",
+   "member": "V. Sampathkumar",
+   "listedAs": "Sampathkumar. V",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 75523,
+    "voteShare": 34.32,
+    "margin": 3329,
+    "marginPct": 1.51,
+    "runnerUp": {
+     "name": "Shanmugam. A",
+     "party": "DMK"
+    },
+    "turnout": 89.46
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 99061,
+     "voteShare": 49.89,
+     "margin": 30362,
+     "marginPct": 15.29,
+     "runnerUp": {
+      "name": "Kumar.A",
+      "party": "CPI(M)"
+     },
+     "turnout": 79.39
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:62",
+   "member": "S. Velu",
+   "listedAs": "S.Velu",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 87802,
+    "voteShare": 36.15,
+    "margin": 13278,
+    "marginPct": 5.47,
+    "runnerUp": {
+     "name": "K Bharathidhasan",
+     "party": "TVK"
+    },
+    "turnout": 90.15
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:63",
+   "member": "E.V. Velu",
+   "listedAs": "Velu. E.V",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 30,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 88273,
+    "voteShare": 40.11,
+    "margin": 2455,
+    "marginPct": 1.12,
+    "runnerUp": {
+     "name": "Arul Arumugam",
+     "party": "TVK"
+    },
+    "turnout": 88.02
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 137876,
+     "voteShare": 66.02,
+     "margin": 94673,
+     "marginPct": 45.33,
+     "runnerUp": {
+      "name": "S Thanigaivel",
+      "party": "BJP"
+     },
+     "turnout": 72.87
+    },
+    {
+     "year": 2016,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 21,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 116484,
+     "voteShare": 57.15,
+     "margin": 50348,
+     "marginPct": 24.7,
+     "runnerUp": {
+      "name": "Rajan,k",
+      "party": "AIADMK"
+     },
+     "turnout": 79.87
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:64",
+   "member": "S. Ramachandran",
+   "listedAs": "Ramachandran.S",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 23,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 90503,
+    "voteShare": 41.18,
+    "margin": 30465,
+    "marginPct": 13.86,
+    "runnerUp": {
+     "name": "Pitchandi.K",
+     "party": "DMK"
+    },
+    "turnout": 91.12
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:65",
+   "member": "S.S. Agri Krishnamurthy",
+   "listedAs": "Agri Krishnamurthy. S S",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 21,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 89629,
+    "voteShare": 41.86,
+    "margin": 26740,
+    "marginPct": 12.49,
+    "runnerUp": {
+     "name": "Saravanan. P.S.T",
+     "party": "DMK"
+    },
+    "turnout": 91.67
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:66",
+   "member": "R. Abishek",
+   "listedAs": "Abishek. R",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 67961,
+    "voteShare": 32.1,
+    "margin": 227,
+    "marginPct": 0.11,
+    "runnerUp": {
+     "name": "Saravanan. P",
+     "party": "DMDK"
+    },
+    "turnout": 90.07
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:67",
+   "member": "L. Jayasudha Lakshmikanthan",
+   "listedAs": "Jayasudha. L",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 24,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 76735,
+    "voteShare": 33.34,
+    "margin": 5631,
+    "marginPct": 2.45,
+    "runnerUp": {
+     "name": "Mahalakshmi Govarthanan",
+     "party": "DMK"
+    },
+    "turnout": 89.74
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:68",
+   "member": "Mukkur N. Subramanian",
+   "listedAs": "Mukkur N. Subramanian",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 86680,
+    "voteShare": 38.95,
+    "margin": 21081,
+    "marginPct": 9.47,
+    "runnerUp": {
+     "name": "Dusi K Mohan",
+     "party": "TVK"
+    },
+    "turnout": 92.73
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:69",
+   "member": "S. Ambethkumar",
+   "listedAs": "Ambethkumar. S",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 63805,
+    "voteShare": 33.37,
+    "margin": 3333,
+    "marginPct": 1.74,
+    "runnerUp": {
+     "name": "Rani. P",
+     "party": "AIADMK"
+    },
+    "turnout": 89.53
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 102064,
+     "voteShare": 54.88,
+     "margin": 35953,
+     "marginPct": 19.33,
+     "runnerUp": {
+      "name": "Murali S",
+      "party": "PMK"
+     },
+     "turnout": 77.28
+    },
+    {
+     "year": 2016,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 80206,
+     "voteShare": 44.2,
+     "margin": 18068,
+     "marginPct": 9.96,
+     "runnerUp": {
+      "name": "Meganathan, V",
+      "party": "AIADMK"
+     },
+     "turnout": 81.58
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:70",
+   "member": "A. Ganeshkumar",
+   "listedAs": "Ganeshkumar A",
+   "last": {
+    "year": 2026,
+    "party": "PMK",
+    "position": 1,
+    "candidates": 19,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 78201,
+    "voteShare": 36.1,
+    "margin": 12645,
+    "marginPct": 5.84,
+    "runnerUp": {
+     "name": "Gingee Masthan K S",
+     "party": "DMK"
+    },
+    "turnout": 89.16
+   },
+   "earlier": [
+    {
+     "year": 2016,
+     "party": "PMK",
+     "position": 3,
+     "candidates": 14,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 28515,
+     "voteShare": 14.18,
+     "turnout": 79.96
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:71",
+   "member": "C.Ve. Shanmugam",
+   "listedAs": "Shanmugam C Ve",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 21,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 82353,
+    "voteShare": 43.52,
+    "margin": 30041,
+    "marginPct": 15.88,
+    "runnerUp": {
+     "name": "Vijay Niranjan A",
+     "party": "TVK"
+    },
+    "turnout": 90.49
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:72",
+   "member": "Vanni Arasu",
+   "listedAs": "Vanni Arasu",
+   "last": {
+    "year": 2026,
+    "party": "VCK",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 63833,
+    "voteShare": 32.56,
+    "margin": 734,
+    "marginPct": 0.37,
+    "runnerUp": {
+     "name": "Arjunan. P",
+     "party": "AIADMK"
+    },
+    "turnout": 89.39
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:73",
+   "member": "D. Gowtham",
+   "listedAs": "Gowtham D",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 68873,
+    "voteShare": 35.85,
+    "margin": 7034,
+    "marginPct": 3.66,
+    "runnerUp": {
+     "name": "Suresh P",
+     "party": "TVK"
+    },
+    "turnout": 91.54
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:74",
+   "member": "R. Lakshmanan",
+   "listedAs": "Lakshmanan R",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 24,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 72982,
+    "voteShare": 33.88,
+    "margin": 4119,
+    "marginPct": 1.91,
+    "runnerUp": {
+     "name": "Mohanraj N",
+     "party": "TVK"
+    },
+    "turnout": 87.57
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 25,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 102271,
+     "voteShare": 49.92,
+     "margin": 14868,
+     "marginPct": 7.26,
+     "runnerUp": {
+      "name": "Shanmugam C Ve",
+      "party": "AIADMK"
+     },
+     "turnout": 78.14
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:75",
+   "member": "C. Sivakumar",
+   "listedAs": "Sivakumar C",
+   "last": {
+    "year": 2026,
+    "party": "PMK",
+    "position": 1,
+    "candidates": 24,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 69727,
+    "voteShare": 33.33,
+    "margin": 910,
+    "marginPct": 0.43,
+    "runnerUp": {
+     "name": "Vijai Vadivel A",
+     "party": "TVK"
+    },
+    "turnout": 91.29
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:76",
+   "member": "S. Palanisamy",
+   "listedAs": "Palanisamy S",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 73033,
+    "voteShare": 33.61,
+    "margin": 285,
+    "marginPct": 0.13,
+    "runnerUp": {
+     "name": "Vijay R Baranibalaaji",
+     "party": "TVK"
+    },
+    "turnout": 89.28
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:77",
+   "member": "G.R. Vasanthavel",
+   "listedAs": "Vasanthavel G R",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 98471,
+    "voteShare": 36.34,
+    "margin": 2277,
+    "marginPct": 0.84,
+    "runnerUp": {
+     "name": "Kumaraguru R",
+     "party": "AIADMK"
+    },
+    "turnout": 90.1
+   },
+   "earlier": [
+    {
+     "year": 2016,
+     "party": "DMK",
+     "position": 2,
+     "candidates": 25,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 77809,
+     "voteShare": 34.21,
+     "turnout": 82.89
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:78",
+   "member": "K. Karthikeyan",
+   "listedAs": "Karthikeyan K",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 25,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 89711,
+    "voteShare": 36.65,
+    "margin": 4862,
+    "marginPct": 1.99,
+    "runnerUp": {
+     "name": "Ashok Kumar G",
+     "party": "TVK"
+    },
+    "turnout": 89.46
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 113912,
+     "voteShare": 52.96,
+     "margin": 41728,
+     "marginPct": 19.4,
+     "runnerUp": {
+      "name": "Santhosh S A",
+      "party": "AIADMK"
+     },
+     "turnout": 80.17
+    },
+    {
+     "year": 2016,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 19,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 92607,
+     "voteShare": 47.08,
+     "margin": 20503,
+     "marginPct": 10.42,
+     "runnerUp": {
+      "name": "Dhandapani.K",
+      "party": "AIADMK"
+     },
+     "turnout": 80.47
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:79",
+   "member": "R. Rakesh",
+   "listedAs": "Rakesh R",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 22,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 80250,
+    "voteShare": 34.07,
+    "margin": 3440,
+    "marginPct": 1.46,
+    "runnerUp": {
+     "name": "Udhayasuriyan T",
+     "party": "DMK"
+    },
+    "turnout": 88.54
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:80",
+   "member": "C. Arul Vignesh",
+   "listedAs": "Arul Vignesh C",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 81132,
+    "voteShare": 32.5,
+    "margin": 798,
+    "marginPct": 0.32,
+    "runnerUp": {
+     "name": "Rajeevgandhi S",
+     "party": "AIADMK"
+    },
+    "turnout": 88.64
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:81",
+   "member": "A. Nallathambi",
+   "listedAs": "Nallathambi. A",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 73167,
+    "voteShare": 37.2,
+    "margin": 14404,
+    "marginPct": 7.32,
+    "runnerUp": {
+     "name": "Chinnadurai. K",
+     "party": "DMK"
+    },
+    "turnout": 90.06
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 89568,
+     "voteShare": 48.02,
+     "margin": 7361,
+     "marginPct": 3.95,
+     "runnerUp": {
+      "name": "Rekha Priyadharshini,j.",
+      "party": "DMK"
+     },
+     "turnout": 78.03
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:82",
+   "member": "A.P. Jayasankaran",
+   "listedAs": "Jayasankaran. A.P.",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 80843,
+    "voteShare": 38.81,
+    "margin": 15318,
+    "marginPct": 7.35,
+    "runnerUp": {
+     "name": "Selvabharathi. R.",
+     "party": "TVK"
+    },
+    "turnout": 91.27
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 95308,
+     "voteShare": 47.72,
+     "margin": 8257,
+     "marginPct": 4.13,
+     "runnerUp": {
+      "name": "Chinnadurai, K.",
+      "party": "DMK"
+     },
+     "turnout": 78.42
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:83",
+   "member": "P. Usharani",
+   "listedAs": "Usharani. P",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 87772,
+    "voteShare": 34.61,
+    "margin": 2189,
+    "marginPct": 0.86,
+    "runnerUp": {
+     "name": "Lakshmi Janarthanan. J",
+     "party": "TVK"
+    },
+    "turnout": 92.91
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:84",
+   "member": "R. Mani",
+   "listedAs": "Mani. R",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 112246,
+    "voteShare": 41.4,
+    "margin": 14539,
+    "marginPct": 5.36,
+    "runnerUp": {
+     "name": "Adhiyamaan. R.V",
+     "party": "TVK"
+    },
+    "turnout": 91.95
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 142488,
+     "voteShare": 57.22,
+     "margin": 55294,
+     "marginPct": 22.2,
+     "runnerUp": {
+      "name": "Rangarajan Mohan Kumaramangalam",
+      "party": "INC"
+     },
+     "turnout": 84.08
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:85",
+   "member": "G. Venkatachalam",
+   "listedAs": "Venkatachalam. G",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 86498,
+    "voteShare": 37.43,
+    "margin": 19105,
+    "marginPct": 8.27,
+    "runnerUp": {
+     "name": "Midhun Chakravarthy. M",
+     "party": "DMK"
+    },
+    "turnout": 90.32
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:86",
+   "member": "K. Edappadi Palaniswami",
+   "listedAs": "Edappadi Palaniswami. K",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 148933,
+    "voteShare": 57.67,
+    "margin": 98110,
+    "marginPct": 37.99,
+    "runnerUp": {
+     "name": "Premkumar. K",
+     "party": "IND"
+    },
+    "turnout": 93.41
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 28,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 163154,
+     "voteShare": 65.97,
+     "margin": 93802,
+     "marginPct": 37.93,
+     "runnerUp": {
+      "name": "Sambathkumar. T",
+      "party": "DMK"
+     },
+     "turnout": 86.68
+    },
+    {
+     "year": 2016,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 98703,
+     "voteShare": 43.74,
+     "margin": 42022,
+     "marginPct": 18.62,
+     "runnerUp": {
+      "name": "Annadurai. N",
+      "party": "PMK"
+     },
+     "turnout": 86.35
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:87",
+   "member": "S. Vetrivel",
+   "listedAs": "Vetrivel. S",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 20,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 87342,
+    "voteShare": 35.83,
+    "margin": 9517,
+    "marginPct": 3.9,
+    "runnerUp": {
+     "name": "Senthilkumar. K",
+     "party": "TVK"
+    },
+    "turnout": 93.55
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:88",
+   "member": "S. Lakshmanan",
+   "listedAs": "Lakshmanan.S",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 31,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 120407,
+    "voteShare": 51.37,
+    "margin": 74867,
+    "marginPct": 31.94,
+    "runnerUp": {
+     "name": "Karthe.M",
+     "party": "PMK"
+    },
+    "turnout": 90.84
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:89",
+   "member": "K. Sivakumar",
+   "listedAs": "Sivakumar. K",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 85710,
+    "voteShare": 40.68,
+    "margin": 14034,
+    "marginPct": 6.66,
+    "runnerUp": {
+     "name": "Rajendran. R",
+     "party": "DMK"
+    },
+    "turnout": 88.28
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:90",
+   "member": "A. Vijay Tamilan Parthiban",
+   "listedAs": "Vijay Tamilan Parthiban. A",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 19,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 91371,
+    "voteShare": 43.95,
+    "margin": 33369,
+    "marginPct": 16.05,
+    "runnerUp": {
+     "name": "Loganathan. M",
+     "party": "DMK"
+    },
+    "turnout": 91.64
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:91",
+   "member": "M.S. Palanivel",
+   "listedAs": "Palanivel. M.S",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 20,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 79907,
+    "voteShare": 33.88,
+    "margin": 4071,
+    "marginPct": 1.73,
+    "runnerUp": {
+     "name": "Sri Balaji Sugumar. S",
+     "party": "AIADMK"
+    },
+    "turnout": 94.16
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:92",
+   "member": "D. Logesh Tamilselvan",
+   "listedAs": "Logesh Tamilselvan D",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 74808,
+    "voteShare": 36.55,
+    "margin": 14511,
+    "marginPct": 7.09,
+    "runnerUp": {
+     "name": "Premkumar S D",
+     "party": "BJP"
+    },
+    "turnout": 92.07
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:93",
+   "member": "P. Chandrasekar",
+   "listedAs": "P Chandrasekar",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 68815,
+    "voteShare": 32.82,
+    "margin": 2655,
+    "marginPct": 1.27,
+    "runnerUp": {
+     "name": "C Chandrasekaran",
+     "party": "AIADMK"
+    },
+    "turnout": 91.37
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:94",
+   "member": "C.S. Dilip",
+   "listedAs": "Dilip C S",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 27,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 79744,
+    "voteShare": 37.56,
+    "margin": 11008,
+    "marginPct": 5.19,
+    "runnerUp": {
+     "name": "Sridevi Mohan P S",
+     "party": "AIADMK"
+    },
+    "turnout": 89.23
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:95",
+   "member": "S. Sekar",
+   "listedAs": "Sekar S",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 31,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 61349,
+    "voteShare": 32.49,
+    "margin": 308,
+    "marginPct": 0.16,
+    "runnerUp": {
+     "name": "Moorthiy K S",
+     "party": "DMK"
+    },
+    "turnout": 92.02
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 27,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 86034,
+     "voteShare": 46.83,
+     "margin": 7662,
+     "marginPct": 4.17,
+     "runnerUp": {
+      "name": "Moorthiy K S",
+      "party": "DMK"
+     },
+     "turnout": 82.87
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:96",
+   "member": "Dr. K.G. Arunraj",
+   "listedAs": "Arunraj K G",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 23,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 79500,
+    "voteShare": 41.6,
+    "margin": 28172,
+    "marginPct": 14.74,
+    "runnerUp": {
+     "name": "Srmt Sekar (A) Chandrasekar R",
+     "party": "AIADMK"
+    },
+    "turnout": 91.4
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:97",
+   "member": "C. Vijayalakshmi",
+   "listedAs": "C.Vijayalakshmi",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 21,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 81179,
+    "voteShare": 39.54,
+    "margin": 7696,
+    "marginPct": 3.75,
+    "runnerUp": {
+     "name": "P.Thangamani",
+     "party": "AIADMK"
+    },
+    "turnout": 93.3
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:98",
+   "member": "M. Vijay Balaji",
+   "listedAs": "M.Vijay Balaji",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 20,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 69747,
+    "voteShare": 42.93,
+    "margin": 23966,
+    "marginPct": 14.75,
+    "runnerUp": {
+     "name": "Gopinath Palaniyappan",
+     "party": "INC"
+    },
+    "turnout": 90.46
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:99",
+   "member": "K.K. Ananth Moghan",
+   "listedAs": "Ananth Moghan K.K.",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 96836,
+    "voteShare": 43.74,
+    "margin": 22250,
+    "marginPct": 10.05,
+    "runnerUp": {
+     "name": "S. Muthusamy",
+     "party": "DMK"
+    },
+    "turnout": 88.48
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:100",
+   "member": "D. Shanmugan",
+   "listedAs": "D.Shanmugan",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 60715,
+    "voteShare": 31.83,
+    "margin": 2430,
+    "marginPct": 1.27,
+    "runnerUp": {
+     "name": "S.Kirthika",
+     "party": "BJP"
+    },
+    "turnout": 91.84
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:101",
+   "member": "P. Sathyabama",
+   "listedAs": "Sathyabama.P",
+   "last": {
+    "year": 2026,
+    "byElection": true,
+    "date": "2026-10-09",
+    "party": "TVK",
+    "position": 1,
+    "candidates": 22,
+    "sourceId": "eci-by-tamil-nadu-101-2026-10",
+    "votes": 66841,
+    "voteShare": 37.02,
+    "margin": 9471,
+    "marginPct": 5.25,
+    "runnerUp": {
+     "name": "Suganya.S",
+     "party": "DMK"
+    },
+    "turnout": 80.87
+   },
+   "earlier": [
+    {
+     "year": 2026,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-tamil-nadu-2026",
+     "votes": 81100,
+     "voteShare": 40.56,
+     "margin": 16727,
+     "marginPct": 8.37,
+     "runnerUp": {
+      "name": "Indirani.T",
+      "party": "DMK"
+     },
+     "turnout": 89.89
+    }
+   ],
+   "sourceId": "eci-by-tamil-nadu-101-2026-10"
+  },
+  {
+   "seat": "tamil-nadu:102",
+   "member": "NSN. Nataraj",
+   "listedAs": "Nsn Nataraj",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 71122,
+    "voteShare": 34.94,
+    "margin": 8133,
+    "marginPct": 4,
+    "runnerUp": {
+     "name": "Mani Gounder",
+     "party": "TVK"
+    },
+    "turnout": 92.69
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:104",
+   "member": "K.C. Karuppanan",
+   "listedAs": "Karuppanan. K.C",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 75577,
+    "voteShare": 36.28,
+    "margin": 7396,
+    "marginPct": 3.55,
+    "runnerUp": {
+     "name": "Balakrishnan",
+     "party": "TVK"
+    },
+    "turnout": 93.33
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 100915,
+     "voteShare": 50.11,
+     "margin": 22523,
+     "marginPct": 11.18,
+     "runnerUp": {
+      "name": "Durairaj.K.P",
+      "party": "DMK"
+     },
+     "turnout": 84.36
+    },
+    {
+     "year": 2016,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 85748,
+     "voteShare": 45.38,
+     "margin": 24887,
+     "marginPct": 13.17,
+     "runnerUp": {
+      "name": "Sivakumar N",
+      "party": "DMK"
+     },
+     "turnout": 82.85
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:105",
+   "member": "P. Haribaskar",
+   "listedAs": "Haribaskar.P",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 60042,
+    "voteShare": 32.32,
+    "margin": 1260,
+    "marginPct": 0.68,
+    "runnerUp": {
+     "name": "Sivabalan.M",
+     "party": "DMK"
+    },
+    "turnout": 89.57
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:106",
+   "member": "K.A. Sengottaiyan",
+   "listedAs": "Sengottaiyan.K.A",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 82612,
+    "voteShare": 37.6,
+    "margin": 16620,
+    "marginPct": 7.56,
+    "runnerUp": {
+     "name": "Nallasivam.N",
+     "party": "DMK"
+    },
+    "turnout": 91.86
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 19,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 108608,
+     "voteShare": 50.68,
+     "margin": 28563,
+     "marginPct": 13.33,
+     "runnerUp": {
+      "name": "Manimaran G.V",
+      "party": "DMK"
+     },
+     "turnout": 83.58
+    },
+    {
+     "year": 2016,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 96177,
+     "voteShare": 47,
+     "margin": 11223,
+     "marginPct": 5.48,
+     "runnerUp": {
+      "name": "Saravanan S.V",
+      "party": "INC"
+     },
+     "turnout": 84.32
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:107",
+   "member": "V.P. Tamilselvi",
+   "listedAs": "V.P.Tamilselvi",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 72391,
+    "voteShare": 33.73,
+    "margin": 4569,
+    "marginPct": 2.13,
+    "runnerUp": {
+     "name": "A.Bannari",
+     "party": "AIADMK"
+    },
+    "turnout": 90.31
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:108",
+   "member": "M. Bhojarajan",
+   "listedAs": "Bhojarajan.M",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 48488,
+    "voteShare": 32.61,
+    "margin": 976,
+    "marginPct": 0.66,
+    "runnerUp": {
+     "name": "Ibrahim.R",
+     "party": "TVK"
+    },
+    "turnout": 78.69
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 9,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 60182,
+     "voteShare": 42.65,
+     "turnout": 68.48
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:109",
+   "member": "M. Dhravidamani",
+   "listedAs": "Dhravidamani.M",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 65590,
+    "voteShare": 43.37,
+    "margin": 22833,
+    "marginPct": 15.1,
+    "runnerUp": {
+     "name": "Pon.Jayaseelan",
+     "party": "AIADMK"
+    },
+    "turnout": 81.55
+   },
+   "earlier": [
+    {
+     "year": 2016,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 62128,
+     "voteShare": 47.39,
+     "margin": 13379,
+     "marginPct": 10.21,
+     "runnerUp": {
+      "name": "Kalaiselvan, S.",
+      "party": "AIADMK"
+     },
+     "turnout": 72.78
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:110",
+   "member": "M. Raju",
+   "listedAs": "M. Raju",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 50470,
+    "voteShare": 35.69,
+    "margin": 8099,
+    "marginPct": 5.73,
+    "runnerUp": {
+     "name": "A. Ramu",
+     "party": "AIADMK"
+    },
+    "turnout": 79.44
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:111",
+   "member": "Sunilanand",
+   "listedAs": "Sunilanand",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 22,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 75664,
+    "voteShare": 30.97,
+    "margin": 7768,
+    "marginPct": 3.18,
+    "runnerUp": {
+     "name": "Smt.Kavitha Kalyanasundaram",
+     "party": "DMK"
+    },
+    "turnout": 86.57
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:112",
+   "member": "S. Kamali",
+   "listedAs": "Kamali.S",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 84209,
+    "voteShare": 36.36,
+    "margin": 15373,
+    "marginPct": 6.64,
+    "runnerUp": {
+     "name": "Dr. L. Murugan",
+     "party": "BJP"
+    },
+    "turnout": 91.41
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:113",
+   "member": "V. Sathyabama",
+   "listedAs": "V.Sathyabama",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 131401,
+    "voteShare": 49.88,
+    "margin": 69992,
+    "marginPct": 26.57,
+    "runnerUp": {
+     "name": "M.S.M.Anandan",
+     "party": "AIADMK"
+    },
+    "turnout": 83.41
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:114",
+   "member": "S. Balamurugan",
+   "listedAs": "Balamurugan. S",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 24,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 73793,
+    "voteShare": 41.04,
+    "margin": 12901,
+    "marginPct": 7.17,
+    "runnerUp": {
+     "name": "Dineshkumar. N",
+     "party": "DMK"
+    },
+    "turnout": 91.23
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:115",
+   "member": "K. Ramkumar",
+   "listedAs": "K.Ramkumar",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 121297,
+    "voteShare": 40.3,
+    "margin": 37897,
+    "marginPct": 12.59,
+    "runnerUp": {
+     "name": "K.P.Paramasivam",
+     "party": "AIADMK"
+    },
+    "turnout": 91.25
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:116",
+   "member": "NM. Sukumar",
+   "listedAs": "Nm.Sukumar",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 90531,
+    "voteShare": 33.1,
+    "margin": 4790,
+    "marginPct": 1.75,
+    "runnerUp": {
+     "name": "V.P.Kandasamy",
+     "party": "AIADMK"
+    },
+    "turnout": 88.9
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:117",
+   "member": "Kanimozhi Santhosh",
+   "listedAs": "Kanimozhi Santhosh",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 146466,
+    "voteShare": 40.24,
+    "margin": 42140,
+    "marginPct": 11.58,
+    "runnerUp": {
+     "name": "Arunkumar Prg",
+     "party": "AIADMK"
+    },
+    "turnout": 86.2
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:118",
+   "member": "V. Sampathkumar",
+   "listedAs": "V. Sampathkumar",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 28,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 92500,
+    "voteShare": 40.91,
+    "margin": 21992,
+    "marginPct": 9.73,
+    "runnerUp": {
+     "name": "Durai. Senthamil Selvan B.E",
+     "party": "DMK"
+    },
+    "turnout": 76.13
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:119",
+   "member": "S.P. Velumani",
+   "listedAs": "S.P.Velumani",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 21,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 93316,
+    "voteShare": 36.09,
+    "margin": 14725,
+    "marginPct": 5.7,
+    "runnerUp": {
+     "name": "Sathish Raju (Alias) K.P.R. Sathish",
+     "party": "TVK"
+    },
+    "turnout": 88.13
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 124225,
+     "voteShare": 53.89,
+     "margin": 41630,
+     "marginPct": 18.06,
+     "runnerUp": {
+      "name": "Karthikeya",
+      "party": "DMK"
+     },
+     "turnout": 70.54
+    },
+    {
+     "year": 2016,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 17,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 109519,
+     "voteShare": 55.01,
+     "margin": 64041,
+     "marginPct": 32.17,
+     "runnerUp": {
+      "name": "Kovai Syed @ Syed Mohammed,m.A.",
+      "party": "Manithaneya Makkal Katchi"
+     },
+     "turnout": 66.96
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:120",
+   "member": "V. Senthilbalaji",
+   "listedAs": "V Senthilbalaji",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 31,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 59724,
+    "voteShare": 38.16,
+    "margin": 2271,
+    "marginPct": 1.45,
+    "runnerUp": {
+     "name": "V. Senthilkumar",
+     "party": "TVK"
+    },
+    "turnout": 82.84
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:121",
+   "member": "K.S. Sri Giri Prasath",
+   "listedAs": "K.S.Sri Giri Prasath",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 28,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 84163,
+    "voteShare": 38.08,
+    "margin": 19139,
+    "marginPct": 8.66,
+    "runnerUp": {
+     "name": "V.Srinidhi",
+     "party": "INC"
+    },
+    "turnout": 81.86
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:122",
+   "member": "K. Vignesh",
+   "listedAs": "Vignesh K",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 99950,
+    "voteShare": 37.31,
+    "margin": 11710,
+    "marginPct": 4.37,
+    "runnerUp": {
+     "name": "Sabari Karthikeyan K.V.K.S",
+     "party": "DMK"
+    },
+    "turnout": 87.58
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:123",
+   "member": "K. Nithyanandhan",
+   "listedAs": "K. Nithyanandhan",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 62013,
+    "voteShare": 34.22,
+    "margin": 4627,
+    "marginPct": 2.55,
+    "runnerUp": {
+     "name": "Pollachi V. Jayaraman",
+     "party": "AIADMK"
+    },
+    "turnout": 88.82
+   },
+   "earlier": [
+    {
+     "year": 2016,
+     "party": "Kongunadu Makkal Desia Katchi",
+     "position": 3,
+     "candidates": 15,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 7722,
+     "voteShare": 4.58,
+     "turnout": 77.7
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:124",
+   "member": "A. Kutty alias Sudhakar",
+   "listedAs": "Kutty (Alias) Sudhakar. A",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 54671,
+    "voteShare": 36.34,
+    "margin": 9371,
+    "marginPct": 6.23,
+    "runnerUp": {
+     "name": "Dr. Sridharan. A",
+     "party": "TVK"
+    },
+    "turnout": 86.62
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:125",
+   "member": "M. Jayakumar",
+   "listedAs": "Jayakumar M.",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 68549,
+    "voteShare": 33.67,
+    "margin": 2882,
+    "marginPct": 1.42,
+    "runnerUp": {
+     "name": "Radhakrishnan K.",
+     "party": "AIADMK"
+    },
+    "turnout": 88.12
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:126",
+   "member": "Jayaramakrishnan",
+   "listedAs": "R Jayaramakrishnan",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 70458,
+    "voteShare": 37.43,
+    "margin": 15968,
+    "marginPct": 8.48,
+    "runnerUp": {
+     "name": "C Shanmugavelu",
+     "party": "AMMK"
+    },
+    "turnout": 87.62
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 2,
+     "candidates": 15,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 77875,
+     "voteShare": 42.81,
+     "turnout": 73.2
+    },
+    {
+     "year": 2016,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 76619,
+     "voteShare": 44.66,
+     "margin": 1667,
+     "marginPct": 0.97,
+     "runnerUp": {
+      "name": "Manoharan K",
+      "party": "AIADMK"
+     },
+     "turnout": 76.09
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:127",
+   "member": "K. Ravi Manoharan",
+   "listedAs": "Ravimanoharan. K",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 66986,
+    "voteShare": 32.11,
+    "margin": 693,
+    "marginPct": 0.33,
+    "runnerUp": {
+     "name": "Dr. Praveen Kumar. M",
+     "party": "TVK"
+    },
+    "turnout": 86.97
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "AIADMK",
+     "position": 2,
+     "candidates": 24,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 78510,
+     "voteShare": 38.23,
+     "turnout": 74.07
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:128",
+   "member": "R. Sakkarapani",
+   "listedAs": "Sakkarapani. R",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 93099,
+    "voteShare": 46.17,
+    "margin": 43249,
+    "marginPct": 21.45,
+    "runnerUp": {
+     "name": "Vidiyal S. Sekar",
+     "party": "BJP"
+    },
+    "turnout": 91.54
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 109970,
+     "voteShare": 54.51,
+     "margin": 28742,
+     "marginPct": 14.25,
+     "runnerUp": {
+      "name": "Nataraj N.P",
+      "party": "AIADMK"
+     },
+     "turnout": 83.63
+    },
+    {
+     "year": 2016,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 121715,
+     "voteShare": 64.26,
+     "margin": 65727,
+     "marginPct": 34.7,
+     "runnerUp": {
+      "name": "Kittusamy K",
+      "party": "AIADMK"
+     },
+     "turnout": 84.91
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:129",
+   "member": "I. Periasamy",
+   "listedAs": "I. Periasamy",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 106240,
+    "voteShare": 44.79,
+    "margin": 22368,
+    "marginPct": 9.43,
+    "runnerUp": {
+     "name": "N. Kalaiselvi",
+     "party": "TVK"
+    },
+    "turnout": 90.41
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 20,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 165809,
+     "voteShare": 72.11,
+     "margin": 135571,
+     "marginPct": 58.96,
+     "runnerUp": {
+      "name": "Thilagabama M",
+      "party": "PMK"
+     },
+     "turnout": 78.76
+    },
+    {
+     "year": 2016,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 19,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 121738,
+     "voteShare": 53.1,
+     "margin": 27147,
+     "marginPct": 11.84,
+     "runnerUp": {
+      "name": "Viswanathan R Natham",
+      "party": "AIADMK"
+     },
+     "turnout": 85.26
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:130",
+   "member": "R. Ayyanar",
+   "listedAs": "Ayyanar.R",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 68580,
+    "voteShare": 34.71,
+    "margin": 2925,
+    "marginPct": 1.48,
+    "runnerUp": {
+     "name": "Nagajothi.S",
+     "party": "DMK"
+    },
+    "turnout": 89.18
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:131",
+   "member": "R. Natham Viswanathan",
+   "listedAs": "Natham Viswanathan R",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 21,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 85708,
+    "voteShare": 35.84,
+    "margin": 11869,
+    "marginPct": 4.96,
+    "runnerUp": {
+     "name": "Selvakumar K",
+     "party": "DMK"
+    },
+    "turnout": 91.49
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 107762,
+     "voteShare": 47.84,
+     "margin": 11932,
+     "marginPct": 5.3,
+     "runnerUp": {
+      "name": "M.A.Andi Ambalam",
+      "party": "DMK"
+     },
+     "turnout": 79.44
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:132",
+   "member": "I.P. Senthilkumar",
+   "listedAs": "Senthilkumar. I.P",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 20,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 74489,
+    "voteShare": 35.13,
+    "margin": 1131,
+    "marginPct": 0.53,
+    "runnerUp": {
+     "name": "Nazeer Raja. G",
+     "party": "TVK"
+    },
+    "turnout": 87.57
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:133",
+   "member": "T. Saminathan",
+   "listedAs": "Saminathan. T",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 84948,
+    "voteShare": 37.5,
+    "margin": 10063,
+    "marginPct": 4.44,
+    "runnerUp": {
+     "name": "Paramasivam. V.P.B.",
+     "party": "AIADMK"
+    },
+    "turnout": 92.85
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:134",
+   "member": "R. Elango",
+   "listedAs": "Elango. R",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 30,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 70827,
+    "voteShare": 39.11,
+    "margin": 19382,
+    "marginPct": 10.7,
+    "runnerUp": {
+     "name": "Karthikeyan. P",
+     "party": "TVK"
+    },
+    "turnout": 92.61
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 40,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 93369,
+     "voteShare": 52.72,
+     "margin": 24816,
+     "marginPct": 14.01,
+     "runnerUp": {
+      "name": "Annamalai. K",
+      "party": "BJP"
+     },
+     "turnout": 82.78
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:136",
+   "member": "M. Sathya",
+   "listedAs": "Sathya. M",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 28,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 62378,
+    "voteShare": 32.94,
+    "margin": 3503,
+    "marginPct": 1.85,
+    "runnerUp": {
+     "name": "Dr. Dhivya. S",
+     "party": "AIADMK"
+    },
+    "turnout": 93.24
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:137",
+   "member": "A. Suriyanur Chandran",
+   "listedAs": "Suriyanur. A. Chandran",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 29,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 68138,
+    "voteShare": 32.59,
+    "margin": 579,
+    "marginPct": 0.28,
+    "runnerUp": {
+     "name": "G.Balasubramani",
+     "party": "TVK"
+    },
+    "turnout": 93.6
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:138",
+   "member": "R. Kathiravan",
+   "listedAs": "R. Kathiravan",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 83041,
+    "voteShare": 34.43,
+    "margin": 1426,
+    "marginPct": 0.59,
+    "runnerUp": {
+     "name": "Dr. Pl. Vijayakumar",
+     "party": "AIADMK"
+    },
+    "turnout": 89.95
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:139",
+   "member": "S. Ramesh",
+   "listedAs": "Ramesh",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 21,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 103235,
+    "voteShare": 40.49,
+    "margin": 33590,
+    "marginPct": 13.17,
+    "runnerUp": {
+     "name": "S. Durairaj",
+     "party": "DMK"
+    },
+    "turnout": 88.78
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:140",
+   "member": "K.N. Nehru",
+   "listedAs": "K.N.Nehru",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 88235,
+    "voteShare": 44.94,
+    "margin": 4786,
+    "marginPct": 2.44,
+    "runnerUp": {
+     "name": "G.Ramamoorthi",
+     "party": "TVK"
+    },
+    "turnout": 82.16
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 118133,
+     "voteShare": 64.52,
+     "margin": 85109,
+     "marginPct": 46.48,
+     "runnerUp": {
+      "name": "Padmanathan, V.",
+      "party": "AIADMK"
+     },
+     "turnout": 68.02
+    },
+    {
+     "year": 2016,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 92049,
+     "voteShare": 51.3,
+     "margin": 28415,
+     "marginPct": 15.84,
+     "runnerUp": {
+      "name": "Manoharan.R",
+      "party": "AIADMK"
+     },
+     "turnout": 70.43
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:142",
+   "member": "Vijayakumar alias Navalpattu S. Viji",
+   "listedAs": "Vijayakumar (A) Navalpattu S. Viji",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 26,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 89837,
+    "voteShare": 42.06,
+    "margin": 8705,
+    "marginPct": 4.08,
+    "runnerUp": {
+     "name": "Anbil Mahesh Poyyamozhi",
+     "party": "DMK"
+    },
+    "turnout": 82.24
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:143",
+   "member": "Leemarose Martin",
+   "listedAs": "Leemarose Martin",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 24,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 60795,
+    "voteShare": 32.82,
+    "margin": 2739,
+    "marginPct": 1.48,
+    "runnerUp": {
+     "name": "Ku Pa Krishnan",
+     "party": "TVK"
+    },
+    "turnout": 87.2
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:144",
+   "member": "S. Kathiravan",
+   "listedAs": "Kathiravan. S",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 22,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 81447,
+    "voteShare": 38.82,
+    "margin": 12364,
+    "marginPct": 5.89,
+    "runnerUp": {
+     "name": "V.Saravanan",
+     "party": "TVK"
+    },
+    "turnout": 88.65
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 29,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 116334,
+     "voteShare": 59.14,
+     "margin": 59618,
+     "marginPct": 30.31,
+     "runnerUp": {
+      "name": "M. Paranjothi",
+      "party": "AIADMK"
+     },
+     "turnout": 80.56
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:145",
+   "member": "M. Vignesh",
+   "listedAs": "M.Vignesh",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 71281,
+    "voteShare": 37.69,
+    "margin": 17442,
+    "marginPct": 9.22,
+    "runnerUp": {
+     "name": "N.S.Karunairaaja",
+     "party": "DMK"
+    },
+    "turnout": 88.32
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:146",
+   "member": "M. Ravisankar",
+   "listedAs": "Ravisankar.M",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 66263,
+    "voteShare": 35.93,
+    "margin": 9614,
+    "marginPct": 5.21,
+    "runnerUp": {
+     "name": "E.Saroja",
+     "party": "AIADMK"
+    },
+    "turnout": 87.51
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:147",
+   "member": "K. Sivakumar",
+   "listedAs": "Sivakumar. K",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 90882,
+    "voteShare": 35.83,
+    "margin": 14393,
+    "marginPct": 5.67,
+    "runnerUp": {
+     "name": "Dr. Jayalakshmi. S.T",
+     "party": "DMK"
+    },
+    "turnout": 87.25
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:148",
+   "member": "S.S. Sivasankar",
+   "listedAs": "Sivasankar. S.S",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 19,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 87237,
+    "voteShare": 37.84,
+    "margin": 15557,
+    "marginPct": 6.75,
+    "runnerUp": {
+     "name": "Saranya. A",
+     "party": "AIADMK"
+    },
+    "turnout": 85.98
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 22,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 103922,
+     "voteShare": 47.26,
+     "margin": 6329,
+     "marginPct": 2.88,
+     "runnerUp": {
+      "name": "Ramachandran, R.T.",
+      "party": "AIADMK"
+     },
+     "turnout": 80.39
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:149",
+   "member": "S. Rajendran",
+   "listedAs": "Rajendran S",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 95219,
+    "voteShare": 40.37,
+    "margin": 24498,
+    "marginPct": 10.39,
+    "runnerUp": {
+     "name": "Latha Balu",
+     "party": "DMK"
+    },
+    "turnout": 89.63
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "AIADMK",
+     "position": 2,
+     "candidates": 13,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 100741,
+     "voteShare": 44.73,
+     "turnout": 85
+    },
+    {
+     "year": 2016,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 88523,
+     "voteShare": 41.94,
+     "margin": 2043,
+     "marginPct": 0.97,
+     "runnerUp": {
+      "name": "Sivasankar. S.S",
+      "party": "DMK"
+     },
+     "turnout": 84.93
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:150",
+   "member": "G. Vaithilingam",
+   "listedAs": "Vaithilingam G.",
+   "last": {
+    "year": 2026,
+    "party": "PMK",
+    "position": 1,
+    "candidates": 19,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 88992,
+    "voteShare": 38.94,
+    "margin": 18490,
+    "marginPct": 8.09,
+    "runnerUp": {
+     "name": "Kannan Ka.So.Ka.",
+     "party": "DMK"
+    },
+    "turnout": 86.62
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:151",
+   "member": "C.V. Ganesan",
+   "listedAs": "Ganesan C.V",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 63106,
+    "voteShare": 35.91,
+    "margin": 2629,
+    "marginPct": 1.5,
+    "runnerUp": {
+     "name": "Rajasekar A",
+     "party": "TVK"
+    },
+    "turnout": 84.09
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 83726,
+     "voteShare": 49.78,
+     "margin": 21563,
+     "marginPct": 12.82,
+     "runnerUp": {
+      "name": "Periyasamy, D.",
+      "party": "BJP"
+     },
+     "turnout": 76.65
+    },
+    {
+     "year": 2016,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 65139,
+     "voteShare": 40.67,
+     "margin": 2212,
+     "marginPct": 1.38,
+     "runnerUp": {
+      "name": "Ayyasamy P",
+      "party": "AIADMK"
+     },
+     "turnout": 77.72
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:152",
+   "member": "Premallatha Vijayakant",
+   "listedAs": "Premallatha Vijayakant",
+   "last": {
+    "year": 2026,
+    "party": "DMDK",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 69351,
+    "voteShare": 33.15,
+    "margin": 2387,
+    "marginPct": 1.14,
+    "runnerUp": {
+     "name": "Vijay.S",
+     "party": "TVK"
+    },
+    "turnout": 86.86
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMDK",
+     "position": 3,
+     "candidates": 29,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 25908,
+     "voteShare": 13.17,
+     "turnout": 77.79
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:153",
+   "member": "R. Rajendran",
+   "listedAs": "Rajendran.R",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 63731,
+    "voteShare": 37.76,
+    "margin": 10962,
+    "marginPct": 6.49,
+    "runnerUp": {
+     "name": "Saba.Rajendran",
+     "party": "DMK"
+    },
+    "turnout": 88.21
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:154",
+   "member": "K. Mohan",
+   "listedAs": "Mohan. K",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 78398,
+    "voteShare": 37.2,
+    "margin": 10663,
+    "marginPct": 5.06,
+    "runnerUp": {
+     "name": "Abdur Rahman. A.R",
+     "party": "VCK"
+    },
+    "turnout": 87.15
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:155",
+   "member": "B. Rajkumar",
+   "listedAs": "B.Rajkumar",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 70856,
+    "voteShare": 37.22,
+    "margin": 15519,
+    "marginPct": 8.15,
+    "runnerUp": {
+     "name": "A.S.Chandarasekaran",
+     "party": "INC"
+    },
+    "turnout": 85.28
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:156",
+   "member": "M.R.K. Panneerselvam",
+   "listedAs": "M.R.K.Panneerselvam",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 76695,
+    "voteShare": 35.84,
+    "margin": 7589,
+    "marginPct": 3.55,
+    "runnerUp": {
+     "name": "A Bhuvanenthiran",
+     "party": "AIADMK"
+    },
+    "turnout": 89.79
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 101456,
+     "voteShare": 51.04,
+     "margin": 17527,
+     "marginPct": 8.82,
+     "runnerUp": {
+      "name": "Selvi Ramajayam",
+      "party": "AIADMK"
+     },
+     "turnout": 81.71
+    },
+    {
+     "year": 2016,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 82864,
+     "voteShare": 44.03,
+     "margin": 28108,
+     "marginPct": 14.93,
+     "runnerUp": {
+      "name": "Rajendran R",
+      "party": "AIADMK"
+     },
+     "turnout": 84.18
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:157",
+   "member": "A. Arunmozhithevan",
+   "listedAs": "Arunmozhithevan . A",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 75707,
+    "voteShare": 36.52,
+    "margin": 2487,
+    "marginPct": 1.2,
+    "runnerUp": {
+     "name": "Saravanan. Durai . K",
+     "party": "DMK"
+    },
+    "turnout": 88.84
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 96453,
+     "voteShare": 48.92,
+     "margin": 8259,
+     "marginPct": 4.19,
+     "runnerUp": {
+      "name": "Saravanan. Durai.K",
+      "party": "DMK"
+     },
+     "turnout": 79.3
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:158",
+   "member": "M. Thamimun Ansari",
+   "listedAs": "Thamimun Ansari. M",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 69739,
+    "voteShare": 35.48,
+    "margin": 5747,
+    "marginPct": 2.92,
+    "runnerUp": {
+     "name": "Pandian. K.A",
+     "party": "AIADMK"
+    },
+    "turnout": 84.98
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:159",
+   "member": "L.E. Jothimani",
+   "listedAs": "L.E. Jothimani",
+   "last": {
+    "year": 2026,
+    "party": "VCK",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 85179,
+    "voteShare": 45.33,
+    "margin": 33063,
+    "marginPct": 17.6,
+    "runnerUp": {
+     "name": "A. Sozhan",
+     "party": "PMK"
+    },
+    "turnout": 82.96
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:160",
+   "member": "R. Senthil Selvan",
+   "listedAs": "Senthilselvan.R",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 71449,
+    "voteShare": 35.64,
+    "margin": 11417,
+    "marginPct": 5.7,
+    "runnerUp": {
+     "name": "Sakthi.M",
+     "party": "AIADMK"
+    },
+    "turnout": 83.02
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:161",
+   "member": "Y.N. Jamal Mohamed Younoos",
+   "listedAs": "Jamal Mohamed Younoos. Y.N",
+   "last": {
+    "year": 2026,
+    "party": "INC",
+    "position": 1,
+    "candidates": 20,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 68011,
+    "voteShare": 36.09,
+    "margin": 10845,
+    "marginPct": 5.75,
+    "runnerUp": {
+     "name": "Palanisamy. A M.Com.",
+     "party": "PMK"
+    },
+    "turnout": 80.33
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:162",
+   "member": "Nivedha M. Murugan",
+   "listedAs": "Nivedha M Murugan",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 81096,
+    "voteShare": 36.98,
+    "margin": 8260,
+    "marginPct": 3.77,
+    "runnerUp": {
+     "name": "Pavunraj. S",
+     "party": "AIADMK"
+    },
+    "turnout": 84.57
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 96102,
+     "voteShare": 46.24,
+     "margin": 3299,
+     "marginPct": 1.59,
+     "runnerUp": {
+      "name": "S.Pavunraj",
+      "party": "AIADMK"
+     },
+     "turnout": 75.33
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:163",
+   "member": "Dr. M.H. Jawahirullah",
+   "listedAs": "M.H.Jawahirullah",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 56305,
+    "voteShare": 37.21,
+    "margin": 9781,
+    "marginPct": 6.46,
+    "runnerUp": {
+     "name": "M.Sugumar",
+     "party": "TVK"
+    },
+    "turnout": 86.6
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:164",
+   "member": "T. Latha",
+   "listedAs": "Latha. T",
+   "last": {
+    "year": 2026,
+    "party": "CPI(M)",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 56108,
+    "voteShare": 37,
+    "margin": 2278,
+    "marginPct": 1.5,
+    "runnerUp": {
+     "name": "Senthil Pandian. P",
+     "party": "TVK"
+    },
+    "turnout": 88.87
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:165",
+   "member": "O.S. Manian",
+   "listedAs": "Manian. O.S",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 59172,
+    "voteShare": 36.48,
+    "margin": 7331,
+    "marginPct": 4.52,
+    "runnerUp": {
+     "name": "Pugazhendi. M",
+     "party": "DMK"
+    },
+    "turnout": 86.5
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 78719,
+     "voteShare": 49.8,
+     "margin": 12329,
+     "marginPct": 7.8,
+     "runnerUp": {
+      "name": "S.K.Vetharathinam",
+      "party": "DMK"
+     },
+     "turnout": 81.99
+    },
+    {
+     "year": 2016,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 60836,
+     "voteShare": 41.44,
+     "margin": 22998,
+     "marginPct": 15.67,
+     "runnerUp": {
+      "name": "Rajendiran.P.V",
+      "party": "INC"
+     },
+     "turnout": 81.42
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:166",
+   "member": "K. Marimuthu",
+   "listedAs": "Marimuthu.K",
+   "last": {
+    "year": 2026,
+    "party": "CPI",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 74062,
+    "voteShare": 38.77,
+    "margin": 12922,
+    "marginPct": 6.76,
+    "runnerUp": {
+     "name": "Pandiyan.S",
+     "party": "TVK"
+    },
+    "turnout": 84.18
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "CPI",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 97092,
+     "voteShare": 52.23,
+     "margin": 30068,
+     "marginPct": 16.18,
+     "runnerUp": {
+      "name": "Suresh Kumar C",
+      "party": "AIADMK"
+     },
+     "turnout": 77.43
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:167",
+   "member": "S. Kamaraj",
+   "listedAs": "Kamaraj. S",
+   "last": {
+    "year": 2026,
+    "party": "AMMK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 68416,
+    "voteShare": 35.25,
+    "margin": 1566,
+    "marginPct": 0.81,
+    "runnerUp": {
+     "name": "Rajaa.T.R.B",
+     "party": "DMK"
+    },
+    "turnout": 82.75
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "AMMK",
+     "position": 3,
+     "candidates": 10,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 40481,
+     "voteShare": 20.95,
+     "turnout": 74.31
+    },
+    {
+     "year": 2016,
+     "party": "AIADMK",
+     "position": 2,
+     "candidates": 12,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 81200,
+     "voteShare": 43.4,
+     "turnout": 77.49
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:168",
+   "member": "K. Poondi Kalaivanan",
+   "listedAs": "Kalaivanan Poondi K",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 93408,
+    "voteShare": 42.87,
+    "margin": 18148,
+    "marginPct": 8.33,
+    "runnerUp": {
+     "name": "Veeramani V",
+     "party": "TVK"
+    },
+    "turnout": 83.75
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 108906,
+     "voteShare": 52.29,
+     "margin": 51174,
+     "marginPct": 24.57,
+     "runnerUp": {
+      "name": "Pannerselvam A.N.R.",
+      "party": "AIADMK"
+     },
+     "turnout": 73.68
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:169",
+   "member": "R. Kamaraj",
+   "listedAs": "Kamaraj. R",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 103462,
+    "voteShare": 44.7,
+    "margin": 41724,
+    "marginPct": 18.03,
+    "runnerUp": {
+     "name": "Mohamed Mubarak",
+     "party": "DMK"
+    },
+    "turnout": 86.5
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 103637,
+     "voteShare": 46.7,
+     "margin": 4424,
+     "marginPct": 1.99,
+     "runnerUp": {
+      "name": "Jothiraman S",
+      "party": "DMK"
+     },
+     "turnout": 81.51
+    },
+    {
+     "year": 2016,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 100918,
+     "voteShare": 49.43,
+     "margin": 21276,
+     "marginPct": 10.42,
+     "runnerUp": {
+      "name": "Duraivelan. S.M.B",
+      "party": "INC"
+     },
+     "turnout": 80.5
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:170",
+   "member": "Govi. Chezhiaan",
+   "listedAs": "Govi.Chezhiaan",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 79951,
+    "voteShare": 38.26,
+    "margin": 14116,
+    "marginPct": 6.76,
+    "runnerUp": {
+     "name": "S.Prabakaran",
+     "party": "TVK"
+    },
+    "turnout": 81.3
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 95763,
+     "voteShare": 48.26,
+     "margin": 10680,
+     "marginPct": 5.38,
+     "runnerUp": {
+      "name": "Union Veeramani, S.",
+      "party": "AIADMK"
+     },
+     "turnout": 76.47
+    },
+    {
+     "year": 2016,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 77538,
+     "voteShare": 41.93,
+     "margin": 532,
+     "marginPct": 0.29,
+     "runnerUp": {
+      "name": "Settu.U",
+      "party": "AIADMK"
+     },
+     "turnout": 78.99
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:171",
+   "member": "R. Vinoth",
+   "listedAs": "Vinoth",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 78650,
+    "voteShare": 37.76,
+    "margin": 679,
+    "marginPct": 0.33,
+    "runnerUp": {
+     "name": "Anbalagan G",
+     "party": "DMK"
+    },
+    "turnout": 81.88
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:172",
+   "member": "A.M. Shahjahan",
+   "listedAs": "A.M. Shahjahan",
+   "last": {
+    "year": 2026,
+    "party": "IUML",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 69284,
+    "voteShare": 33.35,
+    "margin": 1065,
+    "marginPct": 0.51,
+    "runnerUp": {
+     "name": "Azarudeen Uduman Ali",
+     "party": "TVK"
+    },
+    "turnout": 80.95
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:173",
+   "member": "Durai. Chandrasekaran",
+   "listedAs": "Durai. Chandrasekaran",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 80425,
+    "voteShare": 36.21,
+    "margin": 8555,
+    "marginPct": 3.85,
+    "runnerUp": {
+     "name": "Mathi. Manikandan",
+     "party": "TVK"
+    },
+    "turnout": 85.89
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 103210,
+     "voteShare": 48.82,
+     "margin": 53650,
+     "marginPct": 25.37,
+     "runnerUp": {
+      "name": "Venkatesan, S.",
+      "party": "BJP"
+     },
+     "turnout": 78.72
+    },
+    {
+     "year": 2016,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 100043,
+     "voteShare": 49.27,
+     "margin": 14343,
+     "marginPct": 7.06,
+     "runnerUp": {
+      "name": "M.G.M.Subramanian",
+      "party": "AIADMK"
+     },
+     "turnout": 81.84
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:174",
+   "member": "R. Vijaysaravanan",
+   "listedAs": "R. Vijaysaravanan",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 87705,
+    "voteShare": 44.12,
+    "margin": 16955,
+    "marginPct": 8.53,
+    "runnerUp": {
+     "name": "Shan. Ramanathan",
+     "party": "DMK"
+    },
+    "turnout": 78.63
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:175",
+   "member": "R. Vaithilingam",
+   "listedAs": "R. Vaithilingam",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 86759,
+    "voteShare": 44.42,
+    "margin": 35028,
+    "marginPct": 17.94,
+    "runnerUp": {
+     "name": "Dr. K. Arvind",
+     "party": "TVK"
+    },
+    "turnout": 83.55
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 90063,
+     "voteShare": 46.95,
+     "margin": 28835,
+     "marginPct": 15.03,
+     "runnerUp": {
+      "name": "Ramchandran, M.",
+      "party": "DMK"
+     },
+     "turnout": 78.7
+    },
+    {
+     "year": 2016,
+     "party": "AIADMK",
+     "position": 2,
+     "candidates": 12,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 80733,
+     "voteShare": 44.85,
+     "turnout": 79.88
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:176",
+   "member": "K. Annadurai",
+   "listedAs": "Annadurai K",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 65963,
+    "voteShare": 35.9,
+    "margin": 13754,
+    "marginPct": 7.49,
+    "runnerUp": {
+     "name": "Mathan C",
+     "party": "TVK"
+    },
+    "turnout": 75.79
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 79065,
+     "voteShare": 44.62,
+     "margin": 25269,
+     "marginPct": 14.26,
+     "runnerUp": {
+      "name": "Rengarajan, N.R.",
+      "party": "AIADMK"
+     },
+     "turnout": 72.07
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:177",
+   "member": "N. Ashokkumar",
+   "listedAs": "Ashokkumar. N",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 60919,
+    "voteShare": 34.56,
+    "margin": 3162,
+    "marginPct": 1.79,
+    "runnerUp": {
+     "name": "Govi.Elango",
+     "party": "AIADMK"
+    },
+    "turnout": 82.38
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 89130,
+     "voteShare": 52.17,
+     "margin": 23503,
+     "marginPct": 13.76,
+     "runnerUp": {
+      "name": "Thirugnanasambandam, S.V.",
+      "party": "AIADMK"
+     },
+     "turnout": 77.6
+    },
+    {
+     "year": 2016,
+     "party": "DMK",
+     "position": 2,
+     "candidates": 9,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 72913,
+     "voteShare": 45.04,
+     "turnout": 78.83
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:178",
+   "member": "N. Subramanian",
+   "listedAs": "N. Subramanian",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 58795,
+    "voteShare": 35.08,
+    "margin": 11039,
+    "marginPct": 6.59,
+    "runnerUp": {
+     "name": "C. Uthayakumar",
+     "party": "BJP"
+    },
+    "turnout": 85.47
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:180",
+   "member": "Dr. V. Muthuraja",
+   "listedAs": "V. Muthuraja",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 30,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 66825,
+    "voteShare": 35.1,
+    "margin": 1867,
+    "marginPct": 0.98,
+    "runnerUp": {
+     "name": "K.M. Shariff",
+     "party": "TVK"
+    },
+    "turnout": 84.23
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 21,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 85802,
+     "voteShare": 47.7,
+     "margin": 13001,
+     "marginPct": 7.23,
+     "runnerUp": {
+      "name": "Karthik Thondaiman",
+      "party": "AIADMK"
+     },
+     "turnout": 73.72
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:181",
+   "member": "S. Regupathy",
+   "listedAs": "Regupathy.S",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 58201,
+    "voteShare": 31.87,
+    "margin": 1492,
+    "marginPct": 0.82,
+    "runnerUp": {
+     "name": "Chinthamani.C",
+     "party": "TVK"
+    },
+    "turnout": 82.77
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 22,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 71349,
+     "voteShare": 41,
+     "margin": 1382,
+     "marginPct": 0.79,
+     "runnerUp": {
+      "name": "P.K.Vairamuthu",
+      "party": "AIADMK"
+     },
+     "turnout": 76.37
+    },
+    {
+     "year": 2016,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 72373,
+     "voteShare": 45.58,
+     "margin": 766,
+     "marginPct": 0.48,
+     "runnerUp": {
+      "name": "Vairamuthu Pk",
+      "party": "AIADMK"
+     },
+     "turnout": 76.22
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:182",
+   "member": "Siva.V. Meyyanathan",
+   "listedAs": "Siva.V.Meyyanathan",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 64929,
+    "voteShare": 35.98,
+    "margin": 12977,
+    "marginPct": 7.19,
+    "runnerUp": {
+     "name": "Kandasamy",
+     "party": "TVK"
+    },
+    "turnout": 85.08
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 87935,
+     "voteShare": 51.17,
+     "margin": 25847,
+     "marginPct": 15.04,
+     "runnerUp": {
+      "name": "Dharma Thangavel",
+      "party": "AIADMK"
+     },
+     "turnout": 79.06
+    },
+    {
+     "year": 2016,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 72992,
+     "voteShare": 46.17,
+     "margin": 9941,
+     "marginPct": 6.29,
+     "runnerUp": {
+      "name": "Gnana Kalaiselvan",
+      "party": "AIADMK"
+     },
+     "turnout": 79.45
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:183",
+   "member": "J. Mohamed Farvas",
+   "listedAs": "Mohamed Farvas. J",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 73244,
+    "voteShare": 40.08,
+    "margin": 10062,
+    "marginPct": 5.51,
+    "runnerUp": {
+     "name": "Ramachandran . T",
+     "party": "INC"
+    },
+    "turnout": 79.51
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:184",
+   "member": "Dr. TK. Prabhu",
+   "listedAs": "Dr.Prabhu. Tk",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 25,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 101358,
+    "voteShare": 44.21,
+    "margin": 46074,
+    "marginPct": 20.1,
+    "runnerUp": {
+     "name": "Mangudi. S",
+     "party": "INC"
+    },
+    "turnout": 74.89
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:185",
+   "member": "R. Seenivasa Sethupathy",
+   "listedAs": "Seenivasa Sethupathy. R",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 83375,
+    "voteShare": 38.65,
+    "margin": 1,
+    "marginPct": 0,
+    "runnerUp": {
+     "name": "Periakaruppan. Kr",
+     "party": "DMK"
+    },
+    "turnout": 78.16
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:186",
+   "member": "A. Kulanthai Rani Nachiyar",
+   "listedAs": "Kulanthai Rani A",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 73737,
+    "voteShare": 34.45,
+    "margin": 15081,
+    "marginPct": 7.04,
+    "runnerUp": {
+     "name": "Senthilnathan Pr",
+     "party": "AIADMK"
+    },
+    "turnout": 76.83
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:187",
+   "member": "D. Elangovan",
+   "listedAs": "Elangovan.D",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 69971,
+    "voteShare": 33.54,
+    "margin": 1208,
+    "marginPct": 0.58,
+    "runnerUp": {
+     "name": "Tamilarasi.A",
+     "party": "DMK"
+    },
+    "turnout": 80.18
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:188",
+   "member": "P. Viswanathan",
+   "listedAs": "P.Viswanathan",
+   "last": {
+    "year": 2026,
+    "party": "INC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 60080,
+    "voteShare": 31.5,
+    "margin": 2724,
+    "marginPct": 1.43,
+    "runnerUp": {
+     "name": "A.Maduraiveeran",
+     "party": "TVK"
+    },
+    "turnout": 82.9
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:189",
+   "member": "S. Karthikeyan",
+   "listedAs": "Karthikeyan S",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 118777,
+    "voteShare": 43.74,
+    "margin": 16547,
+    "marginPct": 6.09,
+    "runnerUp": {
+     "name": "Moorthy P",
+     "party": "DMK"
+    },
+    "turnout": 80.65
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:190",
+   "member": "M.V. Karuppiah",
+   "listedAs": "Karuppaiah.M.V",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 63907,
+    "voteShare": 33.8,
+    "margin": 2678,
+    "marginPct": 1.42,
+    "runnerUp": {
+     "name": "Venkatesan.A",
+     "party": "DMK"
+    },
+    "turnout": 87.8
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:191",
+   "member": "A. Kallanai",
+   "listedAs": "A.Kallanai",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 72853,
+    "voteShare": 45.03,
+    "margin": 18038,
+    "marginPct": 11.15,
+    "runnerUp": {
+     "name": "G.Thalapathi",
+     "party": "DMK"
+    },
+    "turnout": 73.11
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:192",
+   "member": "M.M. Gopison",
+   "listedAs": "M.M.Gopison",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 62415,
+    "voteShare": 44.11,
+    "margin": 21529,
+    "marginPct": 15.21,
+    "runnerUp": {
+     "name": "M.Boominathan",
+     "party": "DMK"
+    },
+    "turnout": 78.61
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:193",
+   "member": "Madhar Badhurudeen",
+   "listedAs": "Madhar Badhurudeen",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 63414,
+    "voteShare": 42.68,
+    "margin": 19128,
+    "marginPct": 12.87,
+    "runnerUp": {
+     "name": "Palanivel Thiaga Rajan",
+     "party": "DMK"
+    },
+    "turnout": 74.4
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:194",
+   "member": "S.R. Thangapandi",
+   "listedAs": "Thangapandi Sr",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 88250,
+    "voteShare": 40.78,
+    "margin": 11931,
+    "marginPct": 5.51,
+    "runnerUp": {
+     "name": "Balaji R",
+     "party": "DMK"
+    },
+    "turnout": 78.5
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:195",
+   "member": "R. Nirmalkumar",
+   "listedAs": "Nirmalkumar. R.",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 114316,
+    "voteShare": 44.75,
+    "margin": 41553,
+    "marginPct": 16.27,
+    "runnerUp": {
+     "name": "Kiruthiga Thangapandi",
+     "party": "DMK"
+    },
+    "turnout": 81.96
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:196",
+   "member": "M. Manimaran",
+   "listedAs": "Manimaran.M",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 88291,
+    "voteShare": 38.22,
+    "margin": 23807,
+    "marginPct": 10.31,
+    "runnerUp": {
+     "name": "Udhayakumar.R.B",
+     "party": "AIADMK"
+    },
+    "turnout": 87.84
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 2,
+     "candidates": 24,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 86251,
+     "voteShare": 39.12,
+     "turnout": 78.86
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:197",
+   "member": "M. Vijay",
+   "listedAs": "Vijay. M",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 65743,
+    "voteShare": 29.34,
+    "margin": 1805,
+    "marginPct": 0.81,
+    "runnerUp": {
+     "name": "Mahendran. I",
+     "party": "AIADMK"
+    },
+    "turnout": 83.61
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:198",
+   "member": "A. Maharajan",
+   "listedAs": "Maharajan.A",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 74324,
+    "voteShare": 34.2,
+    "margin": 9554,
+    "marginPct": 4.4,
+    "runnerUp": {
+     "name": "Pandi.V",
+     "party": "TVK"
+    },
+    "turnout": 84.24
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 20,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 93541,
+     "voteShare": 44.64,
+     "margin": 8538,
+     "marginPct": 4.07,
+     "runnerUp": {
+      "name": "A.Logirajan",
+      "party": "AIADMK"
+     },
+     "turnout": 75.28
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:199",
+   "member": "G. Sabari Iyngaran",
+   "listedAs": "Sabari Iyngaran G.",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 85656,
+    "voteShare": 40.56,
+    "margin": 19321,
+    "marginPct": 9.15,
+    "runnerUp": {
+     "name": "Sakthivel P.",
+     "party": "VCK"
+    },
+    "turnout": 79.23
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:200",
+   "member": "O. Panneerselvam",
+   "listedAs": "Panneerselvam.O",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 85206,
+    "voteShare": 38.62,
+    "margin": 6805,
+    "marginPct": 3.08,
+    "runnerUp": {
+     "name": "Prakash.S",
+     "party": "TVK"
+    },
+    "turnout": 83.45
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 24,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 100050,
+     "voteShare": 46.58,
+     "margin": 11021,
+     "marginPct": 5.13,
+     "runnerUp": {
+      "name": "Thangatamilselvan",
+      "party": "DMK"
+     },
+     "turnout": 77.04
+    },
+    {
+     "year": 2016,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 23,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 99531,
+     "voteShare": 49.38,
+     "margin": 15608,
+     "marginPct": 7.74,
+     "runnerUp": {
+      "name": "S. Lakshmanan",
+      "party": "DMK"
+     },
+     "turnout": 78.28
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:201",
+   "member": "PLA. Jeganathmishra",
+   "listedAs": "Jeganathmishra Pla",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 19,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 85394,
+    "voteShare": 40.55,
+    "margin": 751,
+    "marginPct": 0.36,
+    "runnerUp": {
+     "name": "Eramakrishnan N",
+     "party": "DMK"
+    },
+    "turnout": 81.83
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:202",
+   "member": "K. Jagadeshwari",
+   "listedAs": "Jegadeshwari. K",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 22,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 65548,
+    "voteShare": 35.81,
+    "margin": 10605,
+    "marginPct": 5.79,
+    "runnerUp": {
+     "name": "Thangapandian. S",
+     "party": "DMK"
+    },
+    "turnout": 85.27
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:203",
+   "member": "A. Karthik",
+   "listedAs": "Karthik.A",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 65653,
+    "voteShare": 33.93,
+    "margin": 8581,
+    "marginPct": 4.44,
+    "runnerUp": {
+     "name": "Mahalingam.P",
+     "party": "CPI"
+    },
+    "turnout": 86.02
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:204",
+   "member": "A. Kadarkarairaj",
+   "listedAs": "Kadarkarairaj. A",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 22,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 62060,
+    "voteShare": 31.23,
+    "margin": 5989,
+    "marginPct": 3.01,
+    "runnerUp": {
+     "name": "Nainar Nagenthran",
+     "party": "BJP"
+    },
+    "turnout": 86.35
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:205",
+   "member": "S. Keerthana",
+   "listedAs": "Keerthana S",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 68709,
+    "voteShare": 35.51,
+    "margin": 11670,
+    "marginPct": 6.03,
+    "runnerUp": {
+     "name": "Ashokan G",
+     "party": "INC"
+    },
+    "turnout": 84.7
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:206",
+   "member": "P. Selvam",
+   "listedAs": "Selvam P",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 63653,
+    "voteShare": 37.93,
+    "margin": 9391,
+    "marginPct": 5.6,
+    "runnerUp": {
+     "name": "Vijayaprabhakar",
+     "party": "DMDK"
+    },
+    "turnout": 83.52
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:207",
+   "member": "K.K.S.S.R. Ramachandran",
+   "listedAs": "Ramachandran. K.K.S.S.R",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 25,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 65104,
+    "voteShare": 36.49,
+    "margin": 4943,
+    "marginPct": 2.77,
+    "runnerUp": {
+     "name": "Karthik Kumar. K",
+     "party": "TVK"
+    },
+    "turnout": 85.71
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 29,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 91040,
+     "voteShare": 53.18,
+     "margin": 39034,
+     "marginPct": 22.8,
+     "runnerUp": {
+      "name": "Vaigaichelvan",
+      "party": "AIADMK"
+     },
+     "turnout": 76.49
+    },
+    {
+     "year": 2016,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 81485,
+     "voteShare": 49.41,
+     "margin": 18054,
+     "marginPct": 10.95,
+     "runnerUp": {
+      "name": "Vaigaichelvan.Dr",
+      "party": "AIADMK"
+     },
+     "turnout": 79.17
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:208",
+   "member": "Thangam Thenarasu",
+   "listedAs": "Thangam Thenarasu",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 23,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 75085,
+    "voteShare": 41.43,
+    "margin": 13485,
+    "marginPct": 7.44,
+    "runnerUp": {
+     "name": "Samayan.S",
+     "party": "TVK"
+    },
+    "turnout": 88.12
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 20,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 102225,
+     "voteShare": 59.15,
+     "margin": 60992,
+     "marginPct": 35.29,
+     "runnerUp": {
+      "name": "Rajasekar S",
+      "party": "AIADMK"
+     },
+     "turnout": 78.05
+    },
+    {
+     "year": 2016,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 18,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 89927,
+     "voteShare": 53.61,
+     "margin": 26577,
+     "marginPct": 15.84,
+     "runnerUp": {
+      "name": "Dinesh Babu, K.",
+      "party": "AIADMK"
+     },
+     "turnout": 80.98
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:209",
+   "member": "K.K. Kathiravan",
+   "listedAs": "Advocate. Kathiravan. K.K",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 59161,
+    "voteShare": 31.18,
+    "margin": 3548,
+    "marginPct": 1.87,
+    "runnerUp": {
+     "name": "Gopirajan. G",
+     "party": "TVK"
+    },
+    "turnout": 80.71
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:210",
+   "member": "Dr. V.K. Rajeev",
+   "listedAs": "Rajeev",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 21,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 69551,
+    "voteShare": 31.57,
+    "margin": 2513,
+    "marginPct": 1.14,
+    "runnerUp": {
+     "name": "Rm. Karumanickam",
+     "party": "INC"
+    },
+    "turnout": 77.53
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:211",
+   "member": "Katharbatcha Muthuramalingam",
+   "listedAs": "Katharbatcha Muthuramalingam",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 89137,
+    "voteShare": 37.52,
+    "margin": 12459,
+    "marginPct": 5.24,
+    "runnerUp": {
+     "name": "Shahul Hameed",
+     "party": "TVK"
+    },
+    "turnout": 76.03
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 19,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 111075,
+     "voteShare": 51.88,
+     "margin": 50312,
+     "marginPct": 23.5,
+     "runnerUp": {
+      "name": "D.Kuppuramu",
+      "party": "BJP"
+     },
+     "turnout": 69.41
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:212",
+   "member": "R.S. Rajakannappan",
+   "listedAs": "R.S.Rajakannappan",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 20,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 68003,
+    "voteShare": 29.39,
+    "margin": 16598,
+    "marginPct": 7.17,
+    "runnerUp": {
+     "name": "Malarvizhi. B",
+     "party": "TVK"
+    },
+    "turnout": 77.2
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 23,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 101901,
+     "voteShare": 46.07,
+     "margin": 20721,
+     "marginPct": 9.37,
+     "runnerUp": {
+      "name": "Keerthika Muniyasamy",
+      "party": "AIADMK"
+     },
+     "turnout": 71.13
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:213",
+   "member": "G.V. Markandayan",
+   "listedAs": "Markandayan G V",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 58395,
+    "voteShare": 33.4,
+    "margin": 8228,
+    "marginPct": 4.71,
+    "runnerUp": {
+     "name": "P. Kasiram",
+     "party": "TVK"
+    },
+    "turnout": 85.08
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 90348,
+     "voteShare": 54.05,
+     "margin": 38549,
+     "marginPct": 23.06,
+     "runnerUp": {
+      "name": "Chinnappan P",
+      "party": "AIADMK"
+     },
+     "turnout": 77.06
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:214",
+   "member": "A. Srinath",
+   "listedAs": "Srinath",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 100536,
+    "voteShare": 49.11,
+    "margin": 37731,
+    "marginPct": 18.43,
+    "runnerUp": {
+     "name": "P. Geetha Jeevan",
+     "party": "DMK"
+    },
+    "turnout": 81.62
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:215",
+   "member": "R. Anitha Radhakrishnan",
+   "listedAs": "Anitha R. Radhakrishnan",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 72723,
+    "voteShare": 39.09,
+    "margin": 5872,
+    "marginPct": 3.16,
+    "runnerUp": {
+     "name": "J. Murugan",
+     "party": "TVK"
+    },
+    "turnout": 79.83
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 88274,
+     "voteShare": 50.58,
+     "margin": 25263,
+     "marginPct": 14.47,
+     "runnerUp": {
+      "name": "Radhakrishnan M",
+      "party": "AIADMK"
+     },
+     "turnout": 71.2
+    },
+    {
+     "year": 2016,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 88357,
+     "voteShare": 52.97,
+     "margin": 26001,
+     "marginPct": 15.59,
+     "runnerUp": {
+      "name": "Sarathkumar.R",
+      "party": "AIADMK"
+     },
+     "turnout": 73.46
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:216",
+   "member": "G. Saravanan",
+   "listedAs": "Saravanan. G",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 58814,
+    "voteShare": 33.34,
+    "margin": 1186,
+    "marginPct": 0.67,
+    "runnerUp": {
+     "name": "Shanmuganathan. S. P",
+     "party": "AIADMK"
+    },
+    "turnout": 82.2
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:217",
+   "member": "P. Mathan Raja",
+   "listedAs": "P .Mathanraja",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 81625,
+    "voteShare": 41.62,
+    "margin": 29083,
+    "marginPct": 14.83,
+    "runnerUp": {
+     "name": "P.M.Ramajeyam",
+     "party": "DMK"
+    },
+    "turnout": 80.15
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:218",
+   "member": "K. Karunanithi",
+   "listedAs": "Karunanithi.K",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 21,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 61643,
+    "voteShare": 31.74,
+    "margin": 843,
+    "marginPct": 0.43,
+    "runnerUp": {
+     "name": "Balasubramanian.S",
+     "party": "TVK"
+    },
+    "turnout": 80.14
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:219",
+   "member": "Dr. J. Dhilipan Jaishankar",
+   "listedAs": "Dr. Dhilipan Jaishankar",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 20,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 64865,
+    "voteShare": 33.01,
+    "margin": 6489,
+    "marginPct": 3.3,
+    "runnerUp": {
+     "name": "C. Ramarajan",
+     "party": "TVK"
+    },
+    "turnout": 82.2
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:220",
+   "member": "E. Raja",
+   "listedAs": "E. Raja",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 63045,
+    "voteShare": 33.22,
+    "margin": 6583,
+    "marginPct": 3.47,
+    "runnerUp": {
+     "name": "Ananthan Ayyasamy",
+     "party": "BJP"
+    },
+    "turnout": 82.82
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:221",
+   "member": "T.M. Rajendran",
+   "listedAs": "Rajendran. T. M",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 22,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 79832,
+    "voteShare": 35.97,
+    "margin": 6253,
+    "marginPct": 2.82,
+    "runnerUp": {
+     "name": "C. Krishnamurali",
+     "party": "AIADMK"
+    },
+    "turnout": 82.29
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:222",
+   "member": "Dr. Kalai Kathiravan",
+   "listedAs": "Dr.Kalai Kathiravan",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 22,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 79699,
+    "voteShare": 33.92,
+    "margin": 10299,
+    "marginPct": 4.38,
+    "runnerUp": {
+     "name": "S.Selva Mohandas Pandian",
+     "party": "AIADMK"
+    },
+    "turnout": 83.33
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:223",
+   "member": "Dr. Paul Manoj Pandian",
+   "listedAs": "Paul Manoj Pandian",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 69170,
+    "voteShare": 31.32,
+    "margin": 7798,
+    "marginPct": 3.53,
+    "runnerUp": {
+     "name": "K R P Prabakaran",
+     "party": "AIADMK"
+    },
+    "turnout": 86.36
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 74153,
+     "voteShare": 36.44,
+     "margin": 3539,
+     "marginPct": 1.74,
+     "runnerUp": {
+      "name": "Dr.Poongothai Aladi Aruna",
+      "party": "DMK"
+     },
+     "turnout": 78.05
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:224",
+   "member": "R.S. Murughan",
+   "listedAs": "Murughan.R.S.",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 20,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 75840,
+    "voteShare": 34.72,
+    "margin": 11414,
+    "marginPct": 5.23,
+    "runnerUp": {
+     "name": "Subramanian.S",
+     "party": "DMK"
+    },
+    "turnout": 79.05
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:226",
+   "member": "M. Abdul Wahab",
+   "listedAs": "M.Abdul Wahab",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 79744,
+    "voteShare": 44.15,
+    "margin": 13805,
+    "marginPct": 7.64,
+    "runnerUp": {
+     "name": "Maria John",
+     "party": "TVK"
+    },
+    "turnout": 70.14
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "DMK",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 89117,
+     "voteShare": 55.32,
+     "margin": 52141,
+     "marginPct": 32.37,
+     "runnerUp": {
+      "name": "Jerald .K.J.C",
+      "party": "AIADMK"
+     },
+     "turnout": 58.89
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:227",
+   "member": "V. Reddiarpatti Narayanan",
+   "listedAs": "Reddiarpatti V. Narayanan",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 25,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 74952,
+    "voteShare": 35.79,
+    "margin": 16419,
+    "marginPct": 7.84,
+    "runnerUp": {
+     "name": "Ruby.R.Manoharan",
+     "party": "INC"
+    },
+    "turnout": 81.33
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:228",
+   "member": "Dr. Sathish Christopher",
+   "listedAs": "Dr.Sathish Christopher",
+   "last": {
+    "year": 2026,
+    "party": "TVK",
+    "position": 1,
+    "candidates": 23,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 69947,
+    "voteShare": 34.99,
+    "margin": 12313,
+    "marginPct": 6.16,
+    "runnerUp": {
+     "name": "Appavu.M",
+     "party": "DMK"
+    },
+    "turnout": 80.84
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:229",
+   "member": "N. Thalavai Sundaram",
+   "listedAs": "Thalavai Sundaram. N",
+   "last": {
+    "year": 2026,
+    "party": "AIADMK",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 75045,
+    "voteShare": 31.38,
+    "margin": 214,
+    "marginPct": 0.09,
+    "runnerUp": {
+     "name": "Mahesh.R",
+     "party": "DMK"
+    },
+    "turnout": 82.59
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "AIADMK",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 109828,
+     "voteShare": 48.79,
+     "margin": 16210,
+     "marginPct": 7.2,
+     "runnerUp": {
+      "name": "Austin S.",
+      "party": "DMK"
+     },
+     "turnout": 76.66
+    },
+    {
+     "year": 2016,
+     "party": "AIADMK",
+     "position": 2,
+     "candidates": 15,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 83111,
+     "voteShare": 39.59,
+     "turnout": 75.07
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:230",
+   "member": "S. Austin",
+   "listedAs": "Austin",
+   "last": {
+    "year": 2026,
+    "party": "DMK",
+    "position": 1,
+    "candidates": 20,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 69880,
+    "voteShare": 35.6,
+    "margin": 7570,
+    "marginPct": 3.86,
+    "runnerUp": {
+     "name": "Bervin Kings G",
+     "party": "TVK"
+    },
+    "turnout": 75.68
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:231",
+   "member": "Dr. Tharahai Cuthbert",
+   "listedAs": "Tharahai Cuthbert",
+   "last": {
+    "year": 2026,
+    "party": "INC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 66207,
+    "voteShare": 33.27,
+    "margin": 2833,
+    "marginPct": 1.42,
+    "runnerUp": {
+     "name": "Prem Alex Lawrence",
+     "party": "TVK"
+    },
+    "turnout": 74.8
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:232",
+   "member": "R. Chellaswamy",
+   "listedAs": "Chellaswamy. R",
+   "last": {
+    "year": 2026,
+    "party": "CPI(M)",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 68938,
+    "voteShare": 38.18,
+    "margin": 15569,
+    "marginPct": 8.62,
+    "runnerUp": {
+     "name": "Krishna Kumar. S",
+     "party": "TVK"
+    },
+    "turnout": 76.13
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:233",
+   "member": "T.T. Praveen",
+   "listedAs": "Praveen T.T",
+   "last": {
+    "year": 2026,
+    "party": "INC",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 70755,
+    "voteShare": 40.45,
+    "margin": 20970,
+    "marginPct": 11.99,
+    "runnerUp": {
+     "name": "Michael Kumar K",
+     "party": "TVK"
+    },
+    "turnout": 76.49
+   },
+   "sourceId": "eci-tamil-nadu-2026"
+  },
+  {
+   "seat": "tamil-nadu:234",
+   "member": "S. Rajesh Kumar",
+   "listedAs": "Rajesh Kumar. S",
+   "last": {
+    "year": 2026,
+    "party": "INC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-tamil-nadu-2026",
+    "votes": 66434,
+    "voteShare": 37.42,
+    "margin": 1311,
+    "marginPct": 0.74,
+    "runnerUp": {
+     "name": "Sabin. S",
+     "party": "TVK"
+    },
+    "turnout": 71.79
+   },
+   "earlier": [
+    {
+     "year": 2021,
+     "party": "INC",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-tamil-nadu-2021",
+     "votes": 101541,
+     "voteShare": 59.76,
+     "margin": 55400,
+     "marginPct": 32.6,
+     "runnerUp": {
+      "name": "Jude Dev K.V",
+      "party": "AIADMK"
+     },
+     "turnout": 66.54
+    },
+    {
+     "year": 2016,
+     "party": "INC",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-tamil-nadu-2016",
+     "votes": 77356,
+     "voteShare": 50.47,
+     "margin": 46295,
+     "marginPct": 30.2,
+     "runnerUp": {
+      "name": "Pon. Vijayaragavan",
+      "party": "BJP"
+     },
+     "turnout": 60.66
+    }
+   ],
+   "sourceId": "eci-tamil-nadu-2026"
+  }
+ ],
+ "unmatched": []
+}

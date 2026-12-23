@@ -6,7 +6,7 @@
  */
 
 import { getCountryData, findEntity } from '@/lib/data/store';
-import { CountryConfig, ElectionSummary, FinanceMeasure, LegislatureSeat, LocalBody, MpladsRecord, MpladsSeat, Overview, Person, SourceCitation, TollRoad } from '@/types';
+import { CountryConfig, ElectionHistoryRecord, ElectionSummary, FinanceMeasure, LegislatureSeat, LocalBody, MpladsRecord, MpladsSeat, Overview, Person, SourceCitation, TollRoad } from '@/types';
 
 export async function getCountryConfig(countryCode: string): Promise<CountryConfig> {
     const d = getCountryData(countryCode);
@@ -105,8 +105,8 @@ export interface AtlasData {
     assemblies: Record<string, HouseData>;
     /** Cities and other local bodies on record (data/in/local-bodies). */
     localBodies: LocalBody[];
-    /** Sitting members' election records in brief, by seat id (both houses; ids do not clash). */
-    elections: { bySeat: Record<string, Omit<ElectionSummary, 'seat' | 'sourceId'>>; source: SourceCitation; asOf: string } | null;
+    /** How the sitting members were elected: one state's assembly under its slug, the Lok Sabha under LOK_SABHA. */
+    elections: Record<string, HouseElections>;
     /** MPLADS for the current Lok Sabha, by seat id. */
     mplads: { term: number; asOf: string; source: SourceCitation; totals: MpladsRecord['totals']; bySeat: Record<string, Omit<MpladsSeat, 'seat' | 'sourceId'>>; worksStates: string[] } | null;
     /** Attendance and questions of the current Lok Sabha's members, by seat id. */
@@ -147,6 +147,28 @@ function houseData(l: { house: string; term: number; asOf: string; fromElection?
     return { house: l.house, term: l.term, asOf: l.asOf, fromElection: l.fromElection, source: l.sources[0], otherSources: l.sources.slice(1), seats: l.seats.map(seat => { const { sourceId, ...rest } = seat; void sourceId; return rest; }) };
 }
 
+export const LOK_SABHA = 'lok-sabha';
+
+/** One house's election records, by seat id, and the reason where a member has none. */
+export interface HouseElections extends Pick<ElectionHistoryRecord, 'asOf' | 'generalElections' | 'byElectionsSince' | 'redrawn' | 'note' | 'sources'> {
+    bySeat: Record<string, Omit<ElectionSummary, 'seat' | 'member'>>;
+    why: Record<string, string>;
+}
+
+/** A result belongs to a person: if the house's list has somebody else in the seat by now, it is not shown as theirs. */
+export function houseElections(e: ElectionHistoryRecord, seats: LegislatureSeat[]): HouseElections {
+    const holder = new Map(seats.map(s => [s.id, s.member?.name]));
+    const [current, past] = [true, false].map(want => e.seats.filter(s => (holder.get(s.seat) === s.member) === want));
+    return {
+        asOf: e.asOf, generalElections: e.generalElections, byElectionsSince: e.byElectionsSince, redrawn: e.redrawn, note: e.note, sources: e.sources,
+        bySeat: Object.fromEntries(current.map(({ seat, member, ...rest }) => { void member; return [seat, rest]; })),
+        why: Object.fromEntries([
+            ...past.map(s => [s.seat, `the results were last matched with ${s.member}, who is no longer listed in this seat`]),
+            ...e.unmatched.map(u => [u.seat, holder.get(u.seat) === u.name ? u.why : 'the member has changed since the results were matched']),
+        ]),
+    };
+}
+
 export async function getAtlasData(countryCode: string): Promise<AtlasData> {
     const d = getCountryData(countryCode);
     const ls = d?.legislatures.find(l => l.house === 'Lok Sabha');
@@ -160,11 +182,7 @@ export async function getAtlasData(countryCode: string): Promise<AtlasData> {
         roads: d?.tollRoads ?? [],
         people: d?.persons ?? [],
         localBodies: d?.localBodies ?? [],
-        // Every record cites the same archive, so the source is sent once.
-        elections: d?.elections.length ? {
-            source: d.elections[0].sources[0], asOf: d.elections[0].asOf,
-            bySeat: Object.fromEntries(d.elections.flatMap(e => e.seats.map(({ seat, sourceId, ...rest }) => { void sourceId; return [seat, rest]; }))),
-        } : null,
+        elections: Object.fromEntries((d?.elections ?? []).map(e => [e.state ?? LOK_SABHA, houseElections(e, d!.legislatures.find(l => l.state === e.state)?.seats ?? [])])),
         // Every seat cites the same member list, so it is sent once.
         lokSabha: ls ? houseData(ls) : null,
         mplads: mp ? {

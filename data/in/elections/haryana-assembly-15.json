@@ -1,0 +1,2639 @@
+{
+ "id": "elections-haryana-assembly-15",
+ "house": "Haryana Legislative Assembly",
+ "state": "haryana",
+ "asOf": "2026-12-23",
+ "generalElections": [
+  2024,
+  2019
+ ],
+ "byElectionsSince": "2022-01",
+ "note": "The Commission compiles these reports from the index cards filled in for each seat, and says the returning officers' statutory forms are final.",
+ "sources": [
+  {
+   "id": "eci-haryana-2019",
+   "title": "Haryana Legislative Assembly, general election 2019: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2019/doc/11697",
+   "retrievedAt": "2026-12-23",
+   "sha256": "fab889114fb35c9fd92b78570860f8912b646f650821bf7d4ac28acf95b68235"
+  },
+  {
+   "id": "eci-haryana-2024",
+   "title": "Haryana Legislative Assembly, general election 2024: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2024/6",
+   "retrievedAt": "2026-12-23",
+   "sha256": "05e6d1b1140595ae7baaa9490ff57baf68cc8498bc16b7baf81d38b2200e5349"
+  }
+ ],
+ "seats": [
+  {
+   "seat": "haryana:1",
+   "member": "Shakti Rani Sharma",
+   "listedAs": "Shakti Rani Sharma",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-haryana-2024",
+    "votes": 60612,
+    "voteShare": 41.53,
+    "margin": 10883,
+    "marginPct": 7.46,
+    "runnerUp": {
+     "name": "Pardeep Chaudhary",
+     "party": "INC"
+    },
+    "turnout": 72.12
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:2",
+   "member": "Chander Mohan",
+   "listedAs": "Chander Mohan",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-haryana-2024",
+    "votes": 67397,
+    "voteShare": 47.97,
+    "margin": 1997,
+    "marginPct": 1.42,
+    "runnerUp": {
+     "name": "Gian Chand Gupta",
+     "party": "BJP"
+    },
+    "turnout": 59.37
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 2,
+     "candidates": 14,
+     "sourceId": "eci-haryana-2019",
+     "votes": 55904,
+     "voteShare": 44.37,
+     "turnout": 59.96
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:3",
+   "member": "Shalley Chaudhary",
+   "listedAs": "Shalley Chaudhary",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-haryana-2024",
+    "votes": 62180,
+    "voteShare": 44.01,
+    "margin": 15094,
+    "marginPct": 10.68,
+    "runnerUp": {
+     "name": "Dr. Pawan Saini",
+     "party": "BJP"
+    },
+    "turnout": 73.14
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-haryana-2019",
+     "votes": 53470,
+     "voteShare": 39.56,
+     "margin": 20600,
+     "marginPct": 15.24,
+     "runnerUp": {
+      "name": "Surender Singh",
+      "party": "BJP"
+     },
+     "turnout": 74.21
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:4",
+   "member": "Anil Vij",
+   "listedAs": "Anil Vij",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-haryana-2024",
+    "votes": 59858,
+    "voteShare": 44.9,
+    "margin": 7277,
+    "marginPct": 5.46,
+    "runnerUp": {
+     "name": "Chitra Sarwara",
+     "party": "IND"
+    },
+    "turnout": 64.36
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-haryana-2019",
+     "votes": 64571,
+     "voteShare": 53.04,
+     "margin": 20165,
+     "marginPct": 16.56,
+     "runnerUp": {
+      "name": "Chitra Sarwara",
+      "party": "IND"
+     },
+     "turnout": 61.84
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:5",
+   "member": "Nirmal Singh Mohra",
+   "listedAs": "Nirmal Singh Mohra",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-haryana-2024",
+    "votes": 84475,
+    "voteShare": 50.98,
+    "margin": 11131,
+    "marginPct": 6.72,
+    "runnerUp": {
+     "name": "Aseem Goel Naneola",
+     "party": "BJP"
+    },
+    "turnout": 63.04
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "IND",
+     "position": 2,
+     "candidates": 10,
+     "sourceId": "eci-haryana-2019",
+     "votes": 55944,
+     "voteShare": 36.38,
+     "turnout": 60.5
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:6",
+   "member": "Pooja",
+   "listedAs": "Pooja",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-haryana-2024",
+    "votes": 79089,
+    "voteShare": 49.48,
+    "margin": 12865,
+    "marginPct": 8.05,
+    "runnerUp": {
+     "name": "Santosh Chauhan Sarwan",
+     "party": "BJP"
+    },
+    "turnout": 70.93
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:7",
+   "member": "Renu Bala",
+   "listedAs": "Renu Bala",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-haryana-2024",
+    "votes": 57534,
+    "voteShare": 33.04,
+    "margin": 1699,
+    "marginPct": 0.98,
+    "runnerUp": {
+     "name": "Balwant Singh",
+     "party": "BJP"
+    },
+    "turnout": 78.51
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 1,
+     "candidates": 16,
+     "sourceId": "eci-haryana-2019",
+     "votes": 65806,
+     "voteShare": 40.01,
+     "margin": 17020,
+     "marginPct": 10.35,
+     "runnerUp": {
+      "name": "Balwant Singh",
+      "party": "BJP"
+     },
+     "turnout": 77.43
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:8",
+   "member": "Chaudhary Akram Khan",
+   "listedAs": "Akram Khan",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-haryana-2024",
+    "votes": 67403,
+    "voteShare": 36.83,
+    "margin": 6868,
+    "marginPct": 3.75,
+    "runnerUp": {
+     "name": "Kanwar Pal",
+     "party": "BJP"
+    },
+    "turnout": 78.14
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 2,
+     "candidates": 10,
+     "sourceId": "eci-haryana-2019",
+     "votes": 50003,
+     "voteShare": 29.29,
+     "turnout": 78.83
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:9",
+   "member": "Ghanshyam Dass",
+   "listedAs": "Ghanshyam Dass",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-haryana-2024",
+    "votes": 73185,
+    "voteShare": 44.62,
+    "margin": 22437,
+    "marginPct": 13.68,
+    "runnerUp": {
+     "name": "Raman Tyagi",
+     "party": "INC"
+    },
+    "turnout": 67.42
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-haryana-2019",
+     "votes": 64848,
+     "voteShare": 43.02,
+     "margin": 1455,
+     "marginPct": 0.97,
+     "runnerUp": {
+      "name": "Dilbag Singh",
+      "party": "INLD"
+     },
+     "turnout": 67.22
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:10",
+   "member": "Shyam Singh Rana",
+   "listedAs": "Shyam Singh Rana",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-haryana-2024",
+    "votes": 73348,
+    "voteShare": 47.93,
+    "margin": 13132,
+    "marginPct": 8.58,
+    "runnerUp": {
+     "name": "Dr. Bishan Lal Saini",
+     "party": "INC"
+    },
+    "turnout": 73.09
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:11",
+   "member": "Nayab Singh",
+   "listedAs": "Nayab Singh",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 16,
+    "sourceId": "eci-haryana-2024",
+    "votes": 70177,
+    "voteShare": 47.4,
+    "margin": 16054,
+    "marginPct": 10.84,
+    "runnerUp": {
+     "name": "Mewa Singh",
+     "party": "INC"
+    },
+    "turnout": 75.07
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:12",
+   "member": "Ram Karan",
+   "listedAs": "Ram Karan",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-haryana-2024",
+    "votes": 61050,
+    "voteShare": 50.37,
+    "margin": 6441,
+    "marginPct": 5.31,
+    "runnerUp": {
+     "name": "Subhash Chand",
+     "party": "BJP"
+    },
+    "turnout": 70.43
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "JJP",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-haryana-2019",
+     "votes": 69233,
+     "voteShare": 55.35,
+     "margin": 37127,
+     "marginPct": 29.68,
+     "runnerUp": {
+      "name": "Krishan Kumar",
+      "party": "BJP"
+     },
+     "turnout": 77.17
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:13",
+   "member": "Ashok Kumar Arora",
+   "listedAs": "Ashok Kumar Arora",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-haryana-2024",
+    "votes": 70076,
+    "voteShare": 48.93,
+    "margin": 3243,
+    "marginPct": 2.26,
+    "runnerUp": {
+     "name": "Subhash Sudha",
+     "party": "BJP"
+    },
+    "turnout": 65.44
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:14",
+   "member": "Mandeep Chatha",
+   "listedAs": "Mandeep Chatha",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-haryana-2024",
+    "votes": 64548,
+    "voteShare": 50.19,
+    "margin": 6553,
+    "marginPct": 5.1,
+    "runnerUp": {
+     "name": "Jai Bhagwan Sharma (Dd)",
+     "party": "BJP"
+    },
+    "turnout": 68.6
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 2,
+     "candidates": 11,
+     "sourceId": "eci-haryana-2019",
+     "votes": 37299,
+     "voteShare": 30.36,
+     "turnout": 70.18
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:15",
+   "member": "Devender Hans",
+   "listedAs": "Devender Hans",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-haryana-2024",
+    "votes": 64611,
+    "voteShare": 48.26,
+    "margin": 22880,
+    "marginPct": 17.09,
+    "runnerUp": {
+     "name": "Kulwant Ram Bazigar",
+     "party": "BJP"
+    },
+    "turnout": 69.47
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "IND",
+     "position": 3,
+     "candidates": 12,
+     "sourceId": "eci-haryana-2019",
+     "votes": 29473,
+     "voteShare": 22.45,
+     "turnout": 72.85
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:16",
+   "member": "Vikas Saharan",
+   "listedAs": "Vikas Saharan",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-haryana-2024",
+    "votes": 48142,
+    "voteShare": 30.01,
+    "margin": 13419,
+    "marginPct": 8.37,
+    "runnerUp": {
+     "name": "Kamlesh Dhanda",
+     "party": "BJP"
+    },
+    "turnout": 74.57
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:17",
+   "member": "Aditya Surjewala",
+   "listedAs": "Aditya Surjewala",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-haryana-2024",
+    "votes": 83744,
+    "voteShare": 49.64,
+    "margin": 8124,
+    "marginPct": 4.82,
+    "runnerUp": {
+     "name": "Leela Ram",
+     "party": "BJP"
+    },
+    "turnout": 75.5
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:18",
+   "member": "Satpal Jamba",
+   "listedAs": "Satpal Jamba",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-haryana-2024",
+    "votes": 42805,
+    "voteShare": 31.48,
+    "margin": 2197,
+    "marginPct": 1.62,
+    "runnerUp": {
+     "name": "Satbir Bhana",
+     "party": "IND"
+    },
+    "turnout": 70.41
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:19",
+   "member": "Bhagwan Dass",
+   "listedAs": "Bhagwan Dass",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-haryana-2024",
+    "votes": 77902,
+    "voteShare": 52.34,
+    "margin": 18845,
+    "marginPct": 12.66,
+    "runnerUp": {
+     "name": "Dharam Pal",
+     "party": "INC"
+    },
+    "turnout": 63.57
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 13,
+     "sourceId": "eci-haryana-2019",
+     "votes": 40757,
+     "voteShare": 30.37,
+     "turnout": 62.47
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:20",
+   "member": "Ram Kumar Kashyap",
+   "listedAs": "Ram Kumar Kashyap",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-haryana-2024",
+    "votes": 80465,
+    "voteShare": 51.39,
+    "margin": 15149,
+    "marginPct": 9.68,
+    "runnerUp": {
+     "name": "Rakesh Kamboj",
+     "party": "INC"
+    },
+    "turnout": 71.42
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-haryana-2019",
+     "votes": 54221,
+     "voteShare": 38.01,
+     "margin": 7431,
+     "marginPct": 5.21,
+     "runnerUp": {
+      "name": "Rakesh Kamboj",
+      "party": "IND"
+     },
+     "turnout": 72.32
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:21",
+   "member": "Jagmohan Anand",
+   "listedAs": "Jagmohan Anand",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-haryana-2024",
+    "votes": 90006,
+    "voteShare": 59.66,
+    "margin": 33652,
+    "marginPct": 22.31,
+    "runnerUp": {
+     "name": "Sumita Virk",
+     "party": "INC"
+    },
+    "turnout": 56.52
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:22",
+   "member": "Harvinder Kalyan",
+   "listedAs": "Harvinder Kalyan",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-haryana-2024",
+    "votes": 87236,
+    "voteShare": 49.92,
+    "margin": 4531,
+    "marginPct": 2.59,
+    "runnerUp": {
+     "name": "Varinder Singh Rathore",
+     "party": "INC"
+    },
+    "turnout": 71.93
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-haryana-2019",
+     "votes": 67209,
+     "voteShare": 46.71,
+     "margin": 17402,
+     "marginPct": 12.1,
+     "runnerUp": {
+      "name": "Anil Kumar",
+      "party": "INC"
+     },
+     "turnout": 66.24
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:23",
+   "member": "Yoginder Singh Rana",
+   "listedAs": "Yoginder Singh Rana",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-haryana-2024",
+    "votes": 54761,
+    "voteShare": 33.74,
+    "margin": 2306,
+    "marginPct": 1.42,
+    "runnerUp": {
+     "name": "Shamsher Singh Gogi",
+     "party": "INC"
+    },
+    "turnout": 66.67
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:24",
+   "member": "Mahipal Dhanda",
+   "listedAs": "Mahipal Dhanda",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-haryana-2024",
+    "votes": 101079,
+    "voteShare": 50.25,
+    "margin": 50212,
+    "marginPct": 24.96,
+    "runnerUp": {
+     "name": "Sachin Kundu",
+     "party": "INC"
+    },
+    "turnout": 69.4
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-haryana-2019",
+     "votes": 67086,
+     "voteShare": 40.77,
+     "margin": 21961,
+     "marginPct": 13.35,
+     "runnerUp": {
+      "name": "Devender Kadian",
+      "party": "JJP"
+     },
+     "turnout": 67.88
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:25",
+   "member": "Parmod Kumar Vij",
+   "listedAs": "Parmod Kumar Vij",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-haryana-2024",
+    "votes": 81750,
+    "voteShare": 55.66,
+    "margin": 35672,
+    "marginPct": 24.29,
+    "runnerUp": {
+     "name": "Varinder Kumar Shah",
+     "party": "INC"
+    },
+    "turnout": 62.72
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-haryana-2019",
+     "votes": 76863,
+     "voteShare": 62.84,
+     "margin": 39545,
+     "marginPct": 32.33,
+     "runnerUp": {
+      "name": "Sanjay Aggarwal",
+      "party": "INC"
+     },
+     "turnout": 55.49
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:26",
+   "member": "Krishan Lal Panwar",
+   "listedAs": "Krishan Lal Panwar",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-haryana-2024",
+    "votes": 67538,
+    "voteShare": 52.09,
+    "margin": 13895,
+    "marginPct": 10.72,
+    "runnerUp": {
+     "name": "Balbir Singh Balmiki",
+     "party": "INC"
+    },
+    "turnout": 70.29
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 8,
+     "sourceId": "eci-haryana-2019",
+     "votes": 41361,
+     "voteShare": 32.49,
+     "turnout": 72.69
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:27",
+   "member": "Manmohan Bhadana",
+   "listedAs": "Manmohan Bhadana",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-haryana-2024",
+    "votes": 81293,
+    "voteShare": 48.35,
+    "margin": 19315,
+    "marginPct": 11.49,
+    "runnerUp": {
+     "name": "Dharam Singh Chhoker",
+     "party": "INC"
+    },
+    "turnout": 73.06
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:28",
+   "member": "Devender Kadyan",
+   "listedAs": "Devender Kadyan",
+   "last": {
+    "year": 2024,
+    "party": "IND",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-haryana-2024",
+    "votes": 77248,
+    "voteShare": 54.77,
+    "margin": 35209,
+    "marginPct": 24.96,
+    "runnerUp": {
+     "name": "Kuldip Sharma",
+     "party": "INC"
+    },
+    "turnout": 72.2
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:29",
+   "member": "Krishna Gahlawat",
+   "listedAs": "Krishna Gahlawat",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-haryana-2024",
+    "votes": 64614,
+    "voteShare": 46.08,
+    "margin": 4673,
+    "marginPct": 3.33,
+    "runnerUp": {
+     "name": "Jai Bhagwan Antil",
+     "party": "INC"
+    },
+    "turnout": 69.97
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:30",
+   "member": "Pawan Kharkhoda",
+   "listedAs": "Pawan Kharkhoda",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-haryana-2024",
+    "votes": 58084,
+    "voteShare": 51.08,
+    "margin": 5635,
+    "marginPct": 4.96,
+    "runnerUp": {
+     "name": "Jaiveer Singh",
+     "party": "INC"
+    },
+    "turnout": 63.77
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:31",
+   "member": "Nikhil Madaan",
+   "listedAs": "Nikhil Madaan",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-haryana-2024",
+    "votes": 84827,
+    "voteShare": 58.59,
+    "margin": 29627,
+    "marginPct": 20.46,
+    "runnerUp": {
+     "name": "Surender Panwar",
+     "party": "INC"
+    },
+    "turnout": 57.52
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:32",
+   "member": "Arvind Kumar Sharma",
+   "listedAs": "Arvind Kumar Sharma",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-haryana-2024",
+    "votes": 57055,
+    "voteShare": 43.62,
+    "margin": 10429,
+    "marginPct": 7.97,
+    "runnerUp": {
+     "name": "Jagbir Singh Malik",
+     "party": "INC"
+    },
+    "turnout": 66.54
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:33",
+   "member": "Induraj Singh Narwal",
+   "listedAs": "Induraj Singh Narwal",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-haryana-2024",
+    "votes": 54462,
+    "voteShare": 41.9,
+    "margin": 5642,
+    "marginPct": 4.34,
+    "runnerUp": {
+     "name": "Kapoor Singh Narwal",
+     "party": "IND"
+    },
+    "turnout": 68.12
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:34",
+   "member": "Vinesh",
+   "listedAs": "Vinesh",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-haryana-2024",
+    "votes": 65080,
+    "voteShare": 46.86,
+    "margin": 6015,
+    "marginPct": 4.33,
+    "runnerUp": {
+     "name": "Yogesh Kumar",
+     "party": "BJP"
+    },
+    "turnout": 74.49
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:35",
+   "member": "Ram Kumar Gautam",
+   "listedAs": "Ram Kumar Gautam",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-haryana-2024",
+    "votes": 58983,
+    "voteShare": 40.22,
+    "margin": 4037,
+    "marginPct": 2.75,
+    "runnerUp": {
+     "name": "Subhash Gangoli",
+     "party": "INC"
+    },
+    "turnout": 74.64
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:36",
+   "member": "Dr. Krishan Lal Middha",
+   "listedAs": "Dr Krishan Lal Middha",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-haryana-2024",
+    "votes": 68920,
+    "voteShare": 50.96,
+    "margin": 15860,
+    "marginPct": 11.73,
+    "runnerUp": {
+     "name": "Mahavir Gupta",
+     "party": "INC"
+    },
+    "turnout": 66.1
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-haryana-2019",
+     "votes": 58370,
+     "voteShare": 47.2,
+     "margin": 12508,
+     "marginPct": 10.12,
+     "runnerUp": {
+      "name": "Mahabir Gupta",
+      "party": "JJP"
+     },
+     "turnout": 66.74
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:37",
+   "member": "Devender Chatar Bhuj Attri",
+   "listedAs": "Devender Chatar Bhuj Attri",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 20,
+    "sourceId": "eci-haryana-2024",
+    "votes": 48968,
+    "voteShare": 29.5,
+    "margin": 32,
+    "marginPct": 0.02,
+    "runnerUp": {
+     "name": "Brijendra Singh",
+     "party": "INC"
+    },
+    "turnout": 75.59
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:38",
+   "member": "Krishan Kumar",
+   "listedAs": "Krishan Kumar",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-haryana-2024",
+    "votes": 59474,
+    "voteShare": 37.22,
+    "margin": 11499,
+    "marginPct": 7.2,
+    "runnerUp": {
+     "name": "Satbir Dablain",
+     "party": "INC"
+    },
+    "turnout": 70.99
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:39",
+   "member": "Paramvir Singh",
+   "listedAs": "Paramvir Singh",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-haryana-2024",
+    "votes": 88522,
+    "voteShare": 49.05,
+    "margin": 10836,
+    "marginPct": 6,
+    "runnerUp": {
+     "name": "Devender Singh Babli",
+     "party": "BJP"
+    },
+    "turnout": 77.68
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 3,
+     "candidates": 20,
+     "sourceId": "eci-haryana-2019",
+     "votes": 16717,
+     "voteShare": 9.41,
+     "turnout": 80.55
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:40",
+   "member": "Balwan Singh Doulatpuria",
+   "listedAs": "Balwan Singh Doulatpuria",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-haryana-2024",
+    "votes": 86172,
+    "voteShare": 44.13,
+    "margin": 2252,
+    "marginPct": 1.15,
+    "runnerUp": {
+     "name": "Dura Ram",
+     "party": "BJP"
+    },
+    "turnout": 75.21
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:41",
+   "member": "Jarnail Singh",
+   "listedAs": "Jarnail Singh",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-haryana-2024",
+    "votes": 86426,
+    "voteShare": 52.54,
+    "margin": 21442,
+    "marginPct": 13.03,
+    "runnerUp": {
+     "name": "Sunita Duggal",
+     "party": "BJP"
+    },
+    "turnout": 72.18
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 2,
+     "candidates": 15,
+     "sourceId": "eci-haryana-2019",
+     "votes": 53944,
+     "voteShare": 34.2,
+     "turnout": 73.45
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:42",
+   "member": "Shishpal Keharwala",
+   "listedAs": "Shishpal Keharwala",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-haryana-2024",
+    "votes": 66728,
+    "voteShare": 47.47,
+    "margin": 22959,
+    "marginPct": 16.33,
+    "runnerUp": {
+     "name": "Rajinder Singh Desujodha",
+     "party": "BJP"
+    },
+    "turnout": 76.13
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:43",
+   "member": "Aditya Devilal",
+   "listedAs": "Aditya Devilal",
+   "last": {
+    "year": 2024,
+    "party": "INLD",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-haryana-2024",
+    "votes": 56074,
+    "voteShare": 34.42,
+    "margin": 610,
+    "marginPct": 0.37,
+    "runnerUp": {
+     "name": "Amit Sihag",
+     "party": "INC"
+    },
+    "turnout": 78.34
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:44",
+   "member": "Arjun Chautala",
+   "listedAs": "Arjun Chautala",
+   "last": {
+    "year": 2024,
+    "party": "INLD",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-haryana-2024",
+    "votes": 43914,
+    "voteShare": 30.41,
+    "margin": 4191,
+    "marginPct": 2.9,
+    "runnerUp": {
+     "name": "Sarv Mitter",
+     "party": "INC"
+    },
+    "turnout": 76.17
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:45",
+   "member": "Gokul Setia",
+   "listedAs": "Gokul Setia",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-haryana-2024",
+    "votes": 79020,
+    "voteShare": 50,
+    "margin": 7234,
+    "marginPct": 4.58,
+    "runnerUp": {
+     "name": "Gopal Kanda",
+     "party": "Haryana Lokhit Party"
+    },
+    "turnout": 68.05
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "IND",
+     "position": 2,
+     "candidates": 18,
+     "sourceId": "eci-haryana-2019",
+     "votes": 44313,
+     "voteShare": 31.23,
+     "turnout": 68.38
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:46",
+   "member": "Bharat Singh Beniwal",
+   "listedAs": "Bharat Singh Beniwal",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-haryana-2024",
+    "votes": 77865,
+    "voteShare": 49.14,
+    "margin": 15000,
+    "marginPct": 9.47,
+    "runnerUp": {
+     "name": "Abhay Singh Chautala",
+     "party": "INLD"
+    },
+    "turnout": 80.9
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 3,
+     "candidates": 13,
+     "sourceId": "eci-haryana-2019",
+     "votes": 35383,
+     "voteShare": 23.48,
+     "turnout": 83.24
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:47",
+   "member": "Chander Parkash",
+   "listedAs": "Chander Parkash",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-haryana-2024",
+    "votes": 65371,
+    "voteShare": 48.17,
+    "margin": 1268,
+    "marginPct": 0.93,
+    "runnerUp": {
+     "name": "Bhavya Bishnoi",
+     "party": "BJP"
+    },
+    "turnout": 75.8
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:48",
+   "member": "Naresh Selwal",
+   "listedAs": "Naresh Selwal",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-haryana-2024",
+    "votes": 78448,
+    "voteShare": 54.21,
+    "margin": 28092,
+    "marginPct": 19.41,
+    "runnerUp": {
+     "name": "Anoop Dhanak",
+     "party": "BJP"
+    },
+    "turnout": 66.79
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "IND",
+     "position": 4,
+     "candidates": 15,
+     "sourceId": "eci-haryana-2019",
+     "votes": 10353,
+     "voteShare": 7.42,
+     "turnout": 71.1
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:49",
+   "member": "Jassi Petwar",
+   "listedAs": "Jassi Petwar",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-haryana-2024",
+    "votes": 84801,
+    "voteShare": 51.37,
+    "margin": 12578,
+    "marginPct": 7.62,
+    "runnerUp": {
+     "name": "Capt. Abhimanyu",
+     "party": "BJP"
+    },
+    "turnout": 76.34
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INLD",
+     "position": 4,
+     "candidates": 21,
+     "sourceId": "eci-haryana-2019",
+     "votes": 4599,
+     "voteShare": 3,
+     "turnout": 77.31
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:50",
+   "member": "Vinod Bhayana",
+   "listedAs": "Vinod Bhayana",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-haryana-2024",
+    "votes": 78686,
+    "voteShare": 55.3,
+    "margin": 21460,
+    "marginPct": 15.08,
+    "runnerUp": {
+     "name": "Rahul Makkar",
+     "party": "INC"
+    },
+    "turnout": 69.6
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 25,
+     "sourceId": "eci-haryana-2019",
+     "votes": 53191,
+     "voteShare": 41.65,
+     "margin": 22260,
+     "marginPct": 17.43,
+     "runnerUp": {
+      "name": "Rahul Makkar",
+      "party": "JJP"
+     },
+     "turnout": 69.65
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:51",
+   "member": "Ranbir Gangwa",
+   "listedAs": "Ranbir Gangwa",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-haryana-2024",
+    "votes": 66843,
+    "voteShare": 47.72,
+    "margin": 26942,
+    "marginPct": 19.23,
+    "runnerUp": {
+     "name": "Ramniwas Ghorela",
+     "party": "INC"
+    },
+    "turnout": 73.83
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:52",
+   "member": "Savitri Jindal",
+   "listedAs": "Savitri Jindal",
+   "last": {
+    "year": 2024,
+    "party": "IND",
+    "position": 1,
+    "candidates": 21,
+    "sourceId": "eci-haryana-2024",
+    "votes": 49231,
+    "voteShare": 43.76,
+    "margin": 18941,
+    "marginPct": 16.84,
+    "runnerUp": {
+     "name": "Ram Niwas Rara",
+     "party": "INC"
+    },
+    "turnout": 61.71
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:53",
+   "member": "Randhir Panihar",
+   "listedAs": "Randhir Panihar",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-haryana-2024",
+    "votes": 66330,
+    "voteShare": 51.2,
+    "margin": 12144,
+    "marginPct": 9.37,
+    "runnerUp": {
+     "name": "Anil Maan",
+     "party": "INC"
+    },
+    "turnout": 71.61
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 2,
+     "candidates": 15,
+     "sourceId": "eci-haryana-2019",
+     "votes": 37851,
+     "voteShare": 32.72,
+     "turnout": 69.89
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:54",
+   "member": "Rajbir Fartia",
+   "listedAs": "Rajbir Fartia",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-haryana-2024",
+    "votes": 81336,
+    "voteShare": 48.96,
+    "margin": 792,
+    "marginPct": 0.48,
+    "runnerUp": {
+     "name": "Jai Parkash Dalal",
+     "party": "BJP"
+    },
+    "turnout": 79.73
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:55",
+   "member": "Umed Singh",
+   "listedAs": "Umed Singh",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-haryana-2024",
+    "votes": 59315,
+    "voteShare": 41.17,
+    "margin": 7585,
+    "marginPct": 5.26,
+    "runnerUp": {
+     "name": "Somvir Singh",
+     "party": "INC"
+    },
+    "turnout": 71.36
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:56",
+   "member": "Sunil Satpal Sangwan",
+   "listedAs": "Sunil Satpal Sangwan",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-haryana-2024",
+    "votes": 65568,
+    "voteShare": 46.08,
+    "margin": 1957,
+    "marginPct": 1.38,
+    "runnerUp": {
+     "name": "Manisha Sangwan",
+     "party": "INC"
+    },
+    "turnout": 67.04
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:57",
+   "member": "Ghanshyam Saraf",
+   "listedAs": "Ghanshyam Saraf",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-haryana-2024",
+    "votes": 67087,
+    "voteShare": 46.19,
+    "margin": 32714,
+    "marginPct": 22.52,
+    "runnerUp": {
+     "name": "Om Prakash",
+     "party": "CPI(M)"
+    },
+    "turnout": 60.9
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 19,
+     "sourceId": "eci-haryana-2019",
+     "votes": 61704,
+     "voteShare": 47.4,
+     "margin": 27884,
+     "marginPct": 21.42,
+     "runnerUp": {
+      "name": "Dr. Shiv Shanker Bhardwaj",
+      "party": "JJP"
+     },
+     "turnout": 60
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:58",
+   "member": "Shruti Choudhry",
+   "listedAs": "Shruti Choudhry",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-haryana-2024",
+    "votes": 76414,
+    "voteShare": 47.55,
+    "margin": 14257,
+    "marginPct": 8.87,
+    "runnerUp": {
+     "name": "Anirudh Chaudhary",
+     "party": "INC"
+    },
+    "turnout": 71.86
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:59",
+   "member": "Kapoor Singh",
+   "listedAs": "Kapoor Singh",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-haryana-2024",
+    "votes": 80077,
+    "voteShare": 52.21,
+    "margin": 21779,
+    "marginPct": 14.2,
+    "runnerUp": {
+     "name": "Pradeep Narwal",
+     "party": "INC"
+    },
+    "turnout": 70.33
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:60",
+   "member": "Balram Dangi",
+   "listedAs": "Balram Dangi",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 19,
+    "sourceId": "eci-haryana-2024",
+    "votes": 56865,
+    "voteShare": 38.04,
+    "margin": 18060,
+    "marginPct": 12.08,
+    "runnerUp": {
+     "name": "Balraj Kundu",
+     "party": "Haryana Jan Sevak Party"
+    },
+    "turnout": 73.92
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:61",
+   "member": "Chaudhary Bhupinder Singh Hooda",
+   "listedAs": "Bhupinder Singh Hooda",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-haryana-2024",
+    "votes": 108539,
+    "voteShare": 72.72,
+    "margin": 71465,
+    "marginPct": 47.88,
+    "runnerUp": {
+     "name": "Manju",
+     "party": "BJP"
+    },
+    "turnout": 66.58
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-haryana-2019",
+     "votes": 97755,
+     "voteShare": 65.82,
+     "margin": 58312,
+     "marginPct": 39.26,
+     "runnerUp": {
+      "name": "Satish Nandal",
+      "party": "BJP"
+     },
+     "turnout": 72.36
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:62",
+   "member": "Bharat Bhushan Batra",
+   "listedAs": "Bharat Bhushan Batra",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-haryana-2024",
+    "votes": 59419,
+    "voteShare": 49.25,
+    "margin": 1341,
+    "marginPct": 1.11,
+    "runnerUp": {
+     "name": "Manish Kumar Grover",
+     "party": "BJP"
+    },
+    "turnout": 60.17
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-haryana-2019",
+     "votes": 50437,
+     "voteShare": 43.93,
+     "margin": 2735,
+     "marginPct": 2.38,
+     "runnerUp": {
+      "name": "Manish Kumar Grover",
+      "party": "BJP"
+     },
+     "turnout": 59.87
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:63",
+   "member": "Shakuntla Khatak",
+   "listedAs": "Shakuntla Khatak",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-haryana-2024",
+    "votes": 69348,
+    "voteShare": 48.41,
+    "margin": 12232,
+    "marginPct": 8.54,
+    "runnerUp": {
+     "name": "Renu Dabla",
+     "party": "BJP"
+    },
+    "turnout": 65.71
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-haryana-2019",
+     "votes": 62151,
+     "voteShare": 46.53,
+     "margin": 10624,
+     "marginPct": 7.95,
+     "runnerUp": {
+      "name": "Ramavtar Balmiki",
+      "party": "BJP"
+     },
+     "turnout": 67.26
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:64",
+   "member": "Rajesh Joon",
+   "listedAs": "Rajesh Joon",
+   "last": {
+    "year": 2024,
+    "party": "IND",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-haryana-2024",
+    "votes": 73191,
+    "voteShare": 46,
+    "margin": 41999,
+    "marginPct": 26.4,
+    "runnerUp": {
+     "name": "Dinesh Kaushik",
+     "party": "BJP"
+    },
+    "turnout": 64.38
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:65",
+   "member": "Kuldeep Vats",
+   "listedAs": "Kuldeep Vats",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-haryana-2024",
+    "votes": 68160,
+    "voteShare": 51.52,
+    "margin": 16820,
+    "marginPct": 12.71,
+    "runnerUp": {
+     "name": "Omprakash Dhankar",
+     "party": "BJP"
+    },
+    "turnout": 69.55
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-haryana-2019",
+     "votes": 45441,
+     "voteShare": 37.54,
+     "margin": 11245,
+     "marginPct": 9.29,
+     "runnerUp": {
+      "name": "Omprakash Dhankhar",
+      "party": "BJP"
+     },
+     "turnout": 68.94
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:66",
+   "member": "Geeta Bhukkal",
+   "listedAs": "Geeta Bhukkal",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-haryana-2024",
+    "votes": 66345,
+    "voteShare": 53.66,
+    "margin": 13555,
+    "marginPct": 10.96,
+    "runnerUp": {
+     "name": "Kaptan Birdhana",
+     "party": "BJP"
+    },
+    "turnout": 63.84
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-haryana-2019",
+     "votes": 46480,
+     "voteShare": 41.8,
+     "margin": 14999,
+     "marginPct": 13.49,
+     "runnerUp": {
+      "name": "Rakesh Kumar",
+      "party": "BJP"
+     },
+     "turnout": 63.99
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:67",
+   "member": "Dr. Raghuvir Singh Kadian",
+   "listedAs": "Dr. Raghuvir Singh Kadian",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-haryana-2024",
+    "votes": 60630,
+    "voteShare": 50.96,
+    "margin": 35470,
+    "marginPct": 29.82,
+    "runnerUp": {
+     "name": "Sanjay Kablana",
+     "party": "BJP"
+    },
+    "turnout": 63.88
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 1,
+     "candidates": 17,
+     "sourceId": "eci-haryana-2019",
+     "votes": 46022,
+     "voteShare": 39.4,
+     "margin": 12952,
+     "marginPct": 11.09,
+     "runnerUp": {
+      "name": "Vikram Kadian",
+      "party": "BJP"
+     },
+     "turnout": 66.9
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:68",
+   "member": "Arti Singh Rao",
+   "listedAs": "Arti Singh Rao",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-haryana-2024",
+    "votes": 57737,
+    "voteShare": 39.75,
+    "margin": 3085,
+    "marginPct": 2.12,
+    "runnerUp": {
+     "name": "Attar Lal",
+     "party": "BSP"
+    },
+    "turnout": 70.06
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:69",
+   "member": "Kanwar Singh",
+   "listedAs": "Kanwar Singh",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-haryana-2024",
+    "votes": 63036,
+    "voteShare": 40.56,
+    "margin": 2648,
+    "marginPct": 1.7,
+    "runnerUp": {
+     "name": "Rao Dan Singh",
+     "party": "INC"
+    },
+    "turnout": 72.4
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:70",
+   "member": "Om Prakash Yadav",
+   "listedAs": "Om Prakash Yadav",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-haryana-2024",
+    "votes": 57635,
+    "voteShare": 54.08,
+    "margin": 17171,
+    "marginPct": 16.11,
+    "runnerUp": {
+     "name": "Rao Narender Singh",
+     "party": "INC"
+    },
+    "turnout": 67.17
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-haryana-2019",
+     "votes": 42732,
+     "voteShare": 43.21,
+     "margin": 14715,
+     "marginPct": 14.88,
+     "runnerUp": {
+      "name": "Kamlesh Saini",
+      "party": "JJP"
+     },
+     "turnout": 68.64
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:71",
+   "member": "Manju Choudhary",
+   "listedAs": "Manju Choudhary",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-haryana-2024",
+    "votes": 61989,
+    "voteShare": 52.32,
+    "margin": 6930,
+    "marginPct": 5.85,
+    "runnerUp": {
+     "name": "Dr. Abhe Singh Yadav",
+     "party": "BJP"
+    },
+    "turnout": 70.05
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:72",
+   "member": "Dr. Krishan Kumar",
+   "listedAs": "Dr. Krishan Kumar",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-haryana-2024",
+    "votes": 86858,
+    "voteShare": 55.28,
+    "margin": 20011,
+    "marginPct": 12.73,
+    "runnerUp": {
+     "name": "Dr. M.L. Ranga",
+     "party": "INC"
+    },
+    "turnout": 67.55
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:73",
+   "member": "Anil Yadav",
+   "listedAs": "Anil Yadav",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-haryana-2024",
+    "votes": 92185,
+    "voteShare": 51.76,
+    "margin": 17209,
+    "marginPct": 9.66,
+    "runnerUp": {
+     "name": "Jagdish Yadav",
+     "party": "INC"
+    },
+    "turnout": 69.74
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:74",
+   "member": "Laxman Singh Yadav",
+   "listedAs": "Laxman Singh Yadav",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-haryana-2024",
+    "votes": 83747,
+    "voteShare": 49.95,
+    "margin": 28769,
+    "marginPct": 17.16,
+    "runnerUp": {
+     "name": "Chiranjeev Rao",
+     "party": "INC"
+    },
+    "turnout": 65.62
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:75",
+   "member": "Bimla Chaudhary",
+   "listedAs": "Bimla Chaudhary",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-haryana-2024",
+    "votes": 98519,
+    "voteShare": 62.4,
+    "margin": 46530,
+    "marginPct": 29.47,
+    "runnerUp": {
+     "name": "Pearl Choudhary",
+     "party": "INC"
+    },
+    "turnout": 61.22
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:76",
+   "member": "Rao Narbir Singh",
+   "listedAs": "Rao Narbir Singh",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-haryana-2024",
+    "votes": 145503,
+    "voteShare": 51.54,
+    "margin": 60705,
+    "marginPct": 21.5,
+    "runnerUp": {
+     "name": "Vardhan Yadav",
+     "party": "INC"
+    },
+    "turnout": 54.08
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:77",
+   "member": "Mukesh Sharma",
+   "listedAs": "Mukesh Sharma",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-haryana-2024",
+    "votes": 122615,
+    "voteShare": 53.29,
+    "margin": 68045,
+    "marginPct": 29.57,
+    "runnerUp": {
+     "name": "Naveen Goyal",
+     "party": "IND"
+    },
+    "turnout": 51.87
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:78",
+   "member": "Tejpal Tanwar",
+   "listedAs": "Tejpal Tanwar",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-haryana-2024",
+    "votes": 61243,
+    "voteShare": 30.09,
+    "margin": 11877,
+    "marginPct": 5.83,
+    "runnerUp": {
+     "name": "Rohtas Singh",
+     "party": "INC"
+    },
+    "turnout": 70.81
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:79",
+   "member": "Ch. Aftab Ahmed",
+   "listedAs": "Aftab Ahmed",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-haryana-2024",
+    "votes": 91833,
+    "voteShare": 59.26,
+    "margin": 46963,
+    "marginPct": 30.31,
+    "runnerUp": {
+     "name": "Tahir Hussain",
+     "party": "INLD"
+    },
+    "turnout": 74.41
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-haryana-2019",
+     "votes": 52311,
+     "voteShare": 41.77,
+     "margin": 4038,
+     "marginPct": 3.22,
+     "runnerUp": {
+      "name": "Zakir Hussain",
+      "party": "BJP"
+     },
+     "turnout": 73.43
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:80",
+   "member": "Ch. Mamman Khan",
+   "listedAs": "Mamman Khan",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-haryana-2024",
+    "votes": 130497,
+    "voteShare": 72.03,
+    "margin": 98441,
+    "marginPct": 54.34,
+    "runnerUp": {
+     "name": "Naseem Ahmed",
+     "party": "BJP"
+    },
+    "turnout": 73.21
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-haryana-2019",
+     "votes": 84546,
+     "voteShare": 57.62,
+     "margin": 37004,
+     "marginPct": 25.22,
+     "runnerUp": {
+      "name": "Naseem Ahmed",
+      "party": "BJP"
+     },
+     "turnout": 70.24
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:81",
+   "member": "Mohd. Ilyas",
+   "listedAs": "Mohammad Ilyas",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-haryana-2024",
+    "votes": 85300,
+    "voteShare": 58.31,
+    "margin": 31916,
+    "marginPct": 21.82,
+    "runnerUp": {
+     "name": "Rahish Khan",
+     "party": "IND"
+    },
+    "turnout": 70.86
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-haryana-2019",
+     "votes": 35092,
+     "voteShare": 28.76,
+     "margin": 816,
+     "marginPct": 0.67,
+     "runnerUp": {
+      "name": "Rahish Khan",
+      "party": "IND"
+     },
+     "turnout": 70.77
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:82",
+   "member": "Mohd. Israil",
+   "listedAs": "Mohd Israil",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-haryana-2024",
+    "votes": 79907,
+    "voteShare": 42.45,
+    "margin": 32396,
+    "marginPct": 17.21,
+    "runnerUp": {
+     "name": "Manoj Kumar",
+     "party": "BJP"
+    },
+    "turnout": 77.76
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 2,
+     "candidates": 10,
+     "sourceId": "eci-haryana-2019",
+     "votes": 43857,
+     "voteShare": 27.38,
+     "turnout": 76.65
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:83",
+   "member": "Harinder Singh",
+   "listedAs": "Harinder Singh",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-haryana-2024",
+    "votes": 68865,
+    "voteShare": 48.79,
+    "margin": 2595,
+    "marginPct": 1.84,
+    "runnerUp": {
+     "name": "Udai Bhan",
+     "party": "INC"
+    },
+    "turnout": 71.2
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:84",
+   "member": "Gaurav Gautam",
+   "listedAs": "Gaurav Gautam",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-haryana-2024",
+    "votes": 109118,
+    "voteShare": 56.57,
+    "margin": 33605,
+    "marginPct": 17.42,
+    "runnerUp": {
+     "name": "Karan Singh Dalal",
+     "party": "INC"
+    },
+    "turnout": 71.59
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:85",
+   "member": "Raghubir Tewatia",
+   "listedAs": "Raghubir Tewatia",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-haryana-2024",
+    "votes": 70262,
+    "voteShare": 42.02,
+    "margin": 20541,
+    "marginPct": 12.29,
+    "runnerUp": {
+     "name": "Tek Chand Sharma",
+     "party": "BJP"
+    },
+    "turnout": 73.65
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 2,
+     "candidates": 10,
+     "sourceId": "eci-haryana-2019",
+     "votes": 48196,
+     "voteShare": 32.78,
+     "turnout": 76.71
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:86",
+   "member": "Satish Kumar Phagna",
+   "listedAs": "Satish Kumar Phagna",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-haryana-2024",
+    "votes": 91992,
+    "voteShare": 47.54,
+    "margin": 33217,
+    "marginPct": 17.17,
+    "runnerUp": {
+     "name": "Neeraj Sharma",
+     "party": "INC"
+    },
+    "turnout": 60.19
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:87",
+   "member": "Dhanesh Adlakha",
+   "listedAs": "Dhanesh Adlakha",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-haryana-2024",
+    "votes": 79476,
+    "voteShare": 49.68,
+    "margin": 6181,
+    "marginPct": 3.86,
+    "runnerUp": {
+     "name": "Vijay Pratap Singh",
+     "party": "INC"
+    },
+    "turnout": 48.15
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:88",
+   "member": "Mool Chand Sharma",
+   "listedAs": "Mool Chand Sharma",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-haryana-2024",
+    "votes": 61806,
+    "voteShare": 42.16,
+    "margin": 17730,
+    "marginPct": 12.09,
+    "runnerUp": {
+     "name": "Sharda Rathore",
+     "party": "IND"
+    },
+    "turnout": 53.31
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-haryana-2019",
+     "votes": 66708,
+     "voteShare": 54.42,
+     "margin": 41713,
+     "marginPct": 34.03,
+     "runnerUp": {
+      "name": "Anand Kaushik",
+      "party": "INC"
+     },
+     "turnout": 51.39
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:89",
+   "member": "Vipul Goel",
+   "listedAs": "Vipul Goel",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-haryana-2024",
+    "votes": 93651,
+    "voteShare": 65.45,
+    "margin": 48388,
+    "marginPct": 33.82,
+    "runnerUp": {
+     "name": "Lakhan Kumar Singla",
+     "party": "INC"
+    },
+    "turnout": 53.79
+   },
+   "sourceId": "eci-haryana-2024"
+  },
+  {
+   "seat": "haryana:90",
+   "member": "Rajesh Nagar",
+   "listedAs": "Rajesh Nagar",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-haryana-2024",
+    "votes": 94229,
+    "voteShare": 46.26,
+    "margin": 37401,
+    "marginPct": 18.36,
+    "runnerUp": {
+     "name": "Lalit Nagar",
+     "party": "IND"
+    },
+    "turnout": 54.36
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-haryana-2019",
+     "votes": 97126,
+     "voteShare": 57.38,
+     "margin": 33841,
+     "marginPct": 19.99,
+     "runnerUp": {
+      "name": "Lalit Nagar",
+      "party": "INC"
+     },
+     "turnout": 55.79
+    }
+   ],
+   "sourceId": "eci-haryana-2024"
+  }
+ ],
+ "unmatched": []
+}

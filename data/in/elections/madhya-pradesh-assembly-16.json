@@ -1,0 +1,5120 @@
+{
+ "id": "elections-madhya-pradesh-assembly-16",
+ "house": "Madhya Pradesh Legislative Assembly",
+ "state": "madhya-pradesh",
+ "asOf": "2026-12-23",
+ "generalElections": [
+  2023
+ ],
+ "byElectionsSince": "2022-01",
+ "note": "The Commission compiles these reports from the index cards filled in for each seat, and says the returning officers' statutory forms are final.",
+ "sources": [
+  {
+   "id": "eci-by-madhya-pradesh-123-2024-07",
+   "title": "Amarwara (assembly), by-election of July 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/31",
+   "retrievedAt": "2026-12-23",
+   "sha256": "3139566f331f13f381db02dc3b576865c162809c74ba2cde14e235fdfb34c2e9"
+  },
+  {
+   "id": "eci-by-madhya-pradesh-156-2024-11",
+   "title": "Budhni (assembly), by-election of November 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/31",
+   "retrievedAt": "2026-12-23",
+   "sha256": "b61dec7db73b3b3403b2134438b301c815de8d342c5ebc76995441cc3865bed6"
+  },
+  {
+   "id": "eci-by-madhya-pradesh-22-2026-08",
+   "title": "Datia (assembly), by-election of July 2026: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2026/37",
+   "retrievedAt": "2026-12-23",
+   "sha256": "1ee70217dfd644aa2056d3f3c5229554e0fac447517ed6c093b409006b0f039a"
+  },
+  {
+   "id": "eci-madhya-pradesh-2023",
+   "title": "Madhya Pradesh Legislative Assembly, general election 2023: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2023/33",
+   "retrievedAt": "2026-12-23",
+   "sha256": "cd396988e21825b75b3fef068005f5a60919b89df824758550d33c83b7a36f1e"
+  }
+ ],
+ "seats": [
+  {
+   "seat": "madhya-pradesh:1",
+   "member": "Babu Jandel",
+   "listedAs": "Babu Jandel",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 96844,
+    "voteShare": 45.7,
+    "margin": 11130,
+    "marginPct": 5.25,
+    "runnerUp": {
+     "name": "Durgalal Vijay (Vakeel Saab)",
+     "party": "BJP"
+    },
+    "turnout": 81.83
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:3",
+   "member": "Sarla Bijendra Rawat",
+   "listedAs": "Smt. Sarla Vijendra Rawat",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 66787,
+    "voteShare": 37.07,
+    "margin": 9805,
+    "marginPct": 5.44,
+    "runnerUp": {
+     "name": "Baij Nath Kushwah",
+     "party": "INC"
+    },
+    "turnout": 77
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:4",
+   "member": "Pankaj Upadhyay",
+   "listedAs": "Pankaj Upadhyay",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 89253,
+    "voteShare": 46.71,
+    "margin": 30281,
+    "marginPct": 15.85,
+    "runnerUp": {
+     "name": "Subedar Singh Sikarwar Rajoudha",
+     "party": "BJP"
+    },
+    "turnout": 72.57
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:5",
+   "member": "Adal Singh Kansana",
+   "listedAs": "Aidal Singh Kansana",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 72508,
+    "voteShare": 38.95,
+    "margin": 16008,
+    "marginPct": 8.6,
+    "runnerUp": {
+     "name": "Kuldeep Singh Sikarwar",
+     "party": "BSP"
+    },
+    "turnout": 72.44
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:6",
+   "member": "Dinesh Gurjar",
+   "listedAs": "Dinesh Gurjar",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 73695,
+    "voteShare": 43.2,
+    "margin": 19871,
+    "marginPct": 11.65,
+    "runnerUp": {
+     "name": "Raghuraj Singh Kansana",
+     "party": "BJP"
+    },
+    "turnout": 64.89
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:7",
+   "member": "Narendra Singh Tomar",
+   "listedAs": "Narendra Singh Tomar",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 79137,
+    "voteShare": 48.94,
+    "margin": 24461,
+    "marginPct": 15.13,
+    "runnerUp": {
+     "name": "Balveer Singh Dandotiya",
+     "party": "BSP"
+    },
+    "turnout": 69.76
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:8",
+   "member": "Devendra Ramnarayan Sakhwar",
+   "listedAs": "Devendra Ramnarayan Sakhwar",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 80373,
+    "voteShare": 55.38,
+    "margin": 22627,
+    "marginPct": 15.59,
+    "runnerUp": {
+     "name": "Kamlesh Jatav",
+     "party": "BJP"
+    },
+    "turnout": 60.1
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:9",
+   "member": "Hemant Satyadev Katare",
+   "listedAs": "Hemant Satyadev Katare",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 38,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 69542,
+    "voteShare": 45.51,
+    "margin": 20228,
+    "marginPct": 13.24,
+    "runnerUp": {
+     "name": "Arvind Bhadoria",
+     "party": "BJP"
+    },
+    "turnout": 63.39
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:10",
+   "member": "Narendra Singh Kushwaha",
+   "listedAs": "Narendra Singh Kushwah",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 24,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 66420,
+    "voteShare": 40.96,
+    "margin": 14146,
+    "marginPct": 8.72,
+    "runnerUp": {
+     "name": "Chaudhary Rakesh Singh Chaturvedi",
+     "party": "INC"
+    },
+    "turnout": 58.95
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:11",
+   "member": "Ambrish Sharma Guddu",
+   "listedAs": "Ambrish Sharma \"guddu\"",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 75347,
+    "voteShare": 42.87,
+    "margin": 12397,
+    "marginPct": 7.05,
+    "runnerUp": {
+     "name": "Dr. Govind Singh",
+     "party": "INC"
+    },
+    "turnout": 67.58
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:12",
+   "member": "Rakesh Shukla",
+   "listedAs": "Rakesh Shukla",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 87153,
+    "voteShare": 48.01,
+    "margin": 22010,
+    "marginPct": 12.12,
+    "runnerUp": {
+     "name": "Rahul Singh Bhadouria",
+     "party": "INC"
+    },
+    "turnout": 64.88
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:13",
+   "member": "Keshav Desai (Jatav)",
+   "listedAs": "Keshav Desai",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 69941,
+    "voteShare": 47.32,
+    "margin": 607,
+    "marginPct": 0.41,
+    "runnerUp": {
+     "name": "Lal Singh Arya",
+     "party": "BJP"
+    },
+    "turnout": 61.65
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:14",
+   "member": "Sahab Singh Gurjar",
+   "listedAs": "Sahab Singh Gurjar",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 20,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 79841,
+    "voteShare": 42.34,
+    "margin": 3282,
+    "marginPct": 1.74,
+    "runnerUp": {
+     "name": "Bharat Singh Kushwah",
+     "party": "BJP"
+    },
+    "turnout": 74.64
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:15",
+   "member": "Pradhuman Singh Tomar",
+   "listedAs": "Pradhuman Singh Tomar",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 19,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 104775,
+    "voteShare": 52.92,
+    "margin": 19140,
+    "marginPct": 9.67,
+    "runnerUp": {
+     "name": "Sunil Sharma",
+     "party": "INC"
+    },
+    "turnout": 65.77
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:16",
+   "member": "Dr. Satish Sikarwar",
+   "listedAs": "Dr Satish Sikarwar",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 100301,
+    "voteShare": 51.83,
+    "margin": 15353,
+    "marginPct": 7.93,
+    "runnerUp": {
+     "name": "Maya Singh (Mami Ji)",
+     "party": "BJP"
+    },
+    "turnout": 58.36
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:17",
+   "member": "Narayan Singh Kushwaha",
+   "listedAs": "Narayan Singh Kushwah",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 82317,
+    "voteShare": 49.4,
+    "margin": 2536,
+    "marginPct": 1.52,
+    "runnerUp": {
+     "name": "Praveen Pathak",
+     "party": "INC"
+    },
+    "turnout": 64.51
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:18",
+   "member": "Mohan Singh Rathore",
+   "listedAs": "Mohan Singh Rathore",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 97000,
+    "voteShare": 53.05,
+    "margin": 22354,
+    "marginPct": 12.23,
+    "runnerUp": {
+     "name": "Lakhan Singh Yadav",
+     "party": "INC"
+    },
+    "turnout": 75.26
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:19",
+   "member": "Suresh Raje",
+   "listedAs": "Suresh Raje",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 84717,
+    "voteShare": 48.08,
+    "margin": 2267,
+    "marginPct": 1.29,
+    "runnerUp": {
+     "name": "Imarti Devi",
+     "party": "BJP"
+    },
+    "turnout": 72.7
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:20",
+   "member": "Pradeep Agrawal",
+   "listedAs": "Pradeep Agrawal",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 19,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 43834,
+    "voteShare": 31.14,
+    "margin": 2558,
+    "marginPct": 1.82,
+    "runnerUp": {
+     "name": "Ghanshyam Singh",
+     "party": "INC"
+    },
+    "turnout": 73.33
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:21",
+   "member": "Phool Singh Baraiya",
+   "listedAs": "Phool Singh Baraiya",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 82043,
+    "voteShare": 58.67,
+    "margin": 29438,
+    "marginPct": 21.05,
+    "runnerUp": {
+     "name": "Ghanshyam Pironiya",
+     "party": "BJP"
+    },
+    "turnout": 73.62
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:22",
+   "member": "Ghanshyam Singh",
+   "listedAs": "Ghanshyam Singh",
+   "last": {
+    "year": 2026,
+    "byElection": true,
+    "date": "2026-08-03",
+    "party": "INC",
+    "position": 1,
+    "candidates": 21,
+    "sourceId": "eci-by-madhya-pradesh-22-2026-08",
+    "votes": 66757,
+    "voteShare": 42.39,
+    "margin": 6016,
+    "marginPct": 3.82,
+    "runnerUp": {
+     "name": "Ashutosh Tiwari",
+     "party": "BJP"
+    },
+    "turnout": 71.34
+   },
+   "sourceId": "eci-by-madhya-pradesh-22-2026-08"
+  },
+  {
+   "seat": "madhya-pradesh:23",
+   "member": "Ramesh Prasad Khatik",
+   "listedAs": "Khatik Ramesh Prasad",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 99304,
+    "voteShare": 49.11,
+    "margin": 3103,
+    "marginPct": 1.53,
+    "runnerUp": {
+     "name": "Pragilal Jatav",
+     "party": "INC"
+    },
+    "turnout": 76.22
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:24",
+   "member": "Kailash Kushwaha",
+   "listedAs": "Kailash Kushwah",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 99739,
+    "voteShare": 51.57,
+    "margin": 49481,
+    "marginPct": 25.58,
+    "runnerUp": {
+     "name": "Suresh Dhakad Ranthkheda",
+     "party": "BJP"
+    },
+    "turnout": 79.37
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:25",
+   "member": "Devendra Kumar Jain",
+   "listedAs": "Devendra Kumar Jain 'patte Wale'",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 112324,
+    "voteShare": 56.74,
+    "margin": 43030,
+    "marginPct": 21.74,
+    "runnerUp": {
+     "name": "K. P. Singh 'kakka Joo'",
+     "party": "INC"
+    },
+    "turnout": 76.55
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:26",
+   "member": "Preetam Lodhi",
+   "listedAs": "Preetam Lodhi",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 16,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 121228,
+    "voteShare": 52.48,
+    "margin": 21882,
+    "marginPct": 9.47,
+    "runnerUp": {
+     "name": "Arvind Singh Lodhi",
+     "party": "INC"
+    },
+    "turnout": 86.08
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:27",
+   "member": "Mahendra Ramsingh Yadav Khatora",
+   "listedAs": "Mahendra Ramsingh Yadav Khatora",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 108685,
+    "voteShare": 54.32,
+    "margin": 50973,
+    "marginPct": 25.48,
+    "runnerUp": {
+     "name": "Baijnath Singh Yadav Dada Ji",
+     "party": "INC"
+    },
+    "turnout": 79.15
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:28",
+   "member": "Rishi Agrawal",
+   "listedAs": "Rishi Agrawal",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 93708,
+    "voteShare": 51.19,
+    "margin": 14796,
+    "marginPct": 8.08,
+    "runnerUp": {
+     "name": "Mahendra Singh Sisodia (Sanju Bhaiya)",
+     "party": "BJP"
+    },
+    "turnout": 81.32
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:29",
+   "member": "Pannalal Shakya",
+   "listedAs": "Panna Lal Shakya",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 114801,
+    "voteShare": 66.59,
+    "margin": 66454,
+    "marginPct": 38.55,
+    "runnerUp": {
+     "name": "Pankaj Kaneriya",
+     "party": "INC"
+    },
+    "turnout": 73.29
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:30",
+   "member": "Priyanka Penchi",
+   "listedAs": "Priyanka Penchi",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 110254,
+    "voteShare": 56.47,
+    "margin": 61570,
+    "marginPct": 31.53,
+    "runnerUp": {
+     "name": "Lakshman Singh",
+     "party": "INC"
+    },
+    "turnout": 82.48
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:31",
+   "member": "Jaywardhan Singh",
+   "listedAs": "Jaivardhan Singh",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 95738,
+    "voteShare": 48.58,
+    "margin": 4505,
+    "marginPct": 2.29,
+    "runnerUp": {
+     "name": "Heerendra Singh Bunty Peelaghata",
+     "party": "BJP"
+    },
+    "turnout": 83.41
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:32",
+   "member": "Engineer Haribaboo Rai",
+   "listedAs": "Haribaboo Rai",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 86180,
+    "voteShare": 49.87,
+    "margin": 8373,
+    "marginPct": 4.85,
+    "runnerUp": {
+     "name": "Jajpal Singh ''jajji''",
+     "party": "BJP"
+    },
+    "turnout": 79.07
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:33",
+   "member": "Jagannath Singh Raghuvanshi",
+   "listedAs": "Jagannath Singh Raghuwanshi",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 85064,
+    "voteShare": 53.49,
+    "margin": 21768,
+    "marginPct": 13.69,
+    "runnerUp": {
+     "name": "Gopal Singh Chauhan (Daggi Raja)",
+     "party": "INC"
+    },
+    "turnout": 80.25
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:34",
+   "member": "Brijendra Singh Yadav",
+   "listedAs": "Brajendra Singh Yadav",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 77062,
+    "voteShare": 44.99,
+    "margin": 5422,
+    "marginPct": 3.17,
+    "runnerUp": {
+     "name": "Rao Yadvendra Singh",
+     "party": "INC"
+    },
+    "turnout": 79.85
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:35",
+   "member": "Nirmla Sapre",
+   "listedAs": "Adv. Nirmla Sapre",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 72458,
+    "voteShare": 50.43,
+    "margin": 6155,
+    "marginPct": 4.28,
+    "runnerUp": {
+     "name": "Mahesh Rai",
+     "party": "BJP"
+    },
+    "turnout": 75.36
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:36",
+   "member": "Bhupendra Singh",
+   "listedAs": "Bhoopendra Singh",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 106436,
+    "voteShare": 62.21,
+    "margin": 47325,
+    "marginPct": 27.66,
+    "runnerUp": {
+     "name": "Bahen Raksha Singh Rajput",
+     "party": "INC"
+    },
+    "turnout": 80.03
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:37",
+   "member": "Govind Singh Rajput",
+   "listedAs": "Govind Singh Rajput",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 83551,
+    "voteShare": 48.73,
+    "margin": 2178,
+    "marginPct": 1.27,
+    "runnerUp": {
+     "name": "Neeraj Sharma",
+     "party": "INC"
+    },
+    "turnout": 76.41
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:38",
+   "member": "Brij Bihari Pateria",
+   "listedAs": "Brijbihari Pateriya\"gudda Bhaiya\"",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 94932,
+    "voteShare": 55.17,
+    "margin": 27223,
+    "marginPct": 15.82,
+    "runnerUp": {
+     "name": "Harsh Yadav",
+     "party": "INC"
+    },
+    "turnout": 79.48
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:39",
+   "member": "Gopal Bhargav",
+   "listedAs": "Gopal Bhargava",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 130916,
+    "voteShare": 67.04,
+    "margin": 72800,
+    "marginPct": 37.28,
+    "runnerUp": {
+     "name": "Er. Jyoti Patel",
+     "party": "INC"
+    },
+    "turnout": 80.18
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:40",
+   "member": "Pradeep Lariya",
+   "listedAs": "Er. Pradeep Lariya",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 88202,
+    "voteShare": 52.02,
+    "margin": 14412,
+    "marginPct": 8.5,
+    "runnerUp": {
+     "name": "Advocate Surendra Choudhary",
+     "party": "INC"
+    },
+    "turnout": 71.5
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:41",
+   "member": "Shailendra Kumar Jain",
+   "listedAs": "Shalendra Kumar Jain",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 21,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 74769,
+    "voteShare": 52.9,
+    "margin": 15021,
+    "marginPct": 10.63,
+    "runnerUp": {
+     "name": "Smt. Nidhi Sunil Jain",
+     "party": "INC"
+    },
+    "turnout": 67.45
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:42",
+   "member": "Veerendra Singh Lodhi",
+   "listedAs": "Veerendra Singh Lodhi",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 90911,
+    "voteShare": 46.83,
+    "margin": 34751,
+    "marginPct": 17.9,
+    "runnerUp": {
+     "name": "Tarvar Singh Lodhi \"bantu Bhaiya\"",
+     "party": "INC"
+    },
+    "turnout": 78.22
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:43",
+   "member": "Yadvendra Singh",
+   "listedAs": "Yadvendra Singh (Jaggu Bhaiya)",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 22,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 83397,
+    "voteShare": 46.87,
+    "margin": 9118,
+    "marginPct": 5.12,
+    "runnerUp": {
+     "name": "Rakesh Giri",
+     "party": "BJP"
+    },
+    "turnout": 78.8
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:44",
+   "member": "Harishankar Khatik",
+   "listedAs": "Khatik Harishankar",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 75943,
+    "voteShare": 45.7,
+    "margin": 11216,
+    "marginPct": 6.75,
+    "runnerUp": {
+     "name": "Ahirwar Kiran",
+     "party": "INC"
+    },
+    "turnout": 75.3
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:45",
+   "member": "Nitendra Brajendra Singh Rathore",
+   "listedAs": "Nitendra Brajendra Singh Rathore",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 85739,
+    "voteShare": 48.35,
+    "margin": 1831,
+    "marginPct": 1.03,
+    "runnerUp": {
+     "name": "Dr. Shishupal Yadav",
+     "party": "BJP"
+    },
+    "turnout": 83.2
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:46",
+   "member": "Anil Jain",
+   "listedAs": "Anil Jain",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 54186,
+    "voteShare": 33.43,
+    "margin": 17157,
+    "marginPct": 10.58,
+    "runnerUp": {
+     "name": "Amit Rai Jijoura",
+     "party": "INC"
+    },
+    "turnout": 81.67
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:47",
+   "member": "Chanda Surendra Singh Gour",
+   "listedAs": "Chanda-Surendra Singh Gour",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 83739,
+    "voteShare": 44.32,
+    "margin": 8117,
+    "marginPct": 4.3,
+    "runnerUp": {
+     "name": "Rahul Singh Lodhi",
+     "party": "BJP"
+    },
+    "turnout": 75.61
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:48",
+   "member": "Kamakhya Pratap Singh",
+   "listedAs": "Kamakhya Pratap Singh (Teeka Raja)",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 76969,
+    "voteShare": 44.84,
+    "margin": 26617,
+    "marginPct": 15.51,
+    "runnerUp": {
+     "name": "Dixit Neeraj Vinod",
+     "party": "INC"
+    },
+    "turnout": 72.81
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:49",
+   "member": "Dileep Ahirwar",
+   "listedAs": "Ahirwar Dileep",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 69668,
+    "voteShare": 43.14,
+    "margin": 15491,
+    "marginPct": 9.59,
+    "runnerUp": {
+     "name": "Anuragi Harprasad (Gopi Master)",
+     "party": "INC"
+    },
+    "turnout": 68.19
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:50",
+   "member": "Arvind Pateriya",
+   "listedAs": "Arvind Pateriya",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 19,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 69698,
+    "voteShare": 38.14,
+    "margin": 5867,
+    "marginPct": 3.21,
+    "runnerUp": {
+     "name": "Vikram Singh (Naati Raja)",
+     "party": "INC"
+    },
+    "turnout": 72.98
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:51",
+   "member": "Lalita Yadav",
+   "listedAs": "Lalita Yadav",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 77687,
+    "voteShare": 45.38,
+    "margin": 6967,
+    "marginPct": 4.07,
+    "runnerUp": {
+     "name": "Alok Chaturvedi (Pajjan Bhaiya)",
+     "party": "INC"
+    },
+    "turnout": 73.82
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:52",
+   "member": "Rajesh Kumar Shukla (Bablu Bhaiya)",
+   "listedAs": "Bablu Rajesh Shukla",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 88223,
+    "voteShare": 52.59,
+    "margin": 32462,
+    "marginPct": 19.35,
+    "runnerUp": {
+     "name": "Advocate- Charan Singh Yadav",
+     "party": "INC"
+    },
+    "turnout": 72.67
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:53",
+   "member": "Ramshri (Bahin Ramsiya Bharti) Rajput",
+   "listedAs": "Bahin Ramsiya Bharti",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 89053,
+    "voteShare": 52.04,
+    "margin": 21532,
+    "marginPct": 12.58,
+    "runnerUp": {
+     "name": "Kunwar Pradyumna Singh Lodhi",
+     "party": "BJP"
+    },
+    "turnout": 73.51
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:54",
+   "member": "Lakhan Patel",
+   "listedAs": "Lakhan Patel",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 82603,
+    "voteShare": 44.09,
+    "margin": 18159,
+    "marginPct": 9.69,
+    "runnerUp": {
+     "name": "Rao Brajendra Singh",
+     "party": "INC"
+    },
+    "turnout": 78.97
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:55",
+   "member": "Jayant Malaiya",
+   "listedAs": "Jayant Malaiya",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 19,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 112278,
+    "voteShare": 59.79,
+    "margin": 51351,
+    "marginPct": 27.34,
+    "runnerUp": {
+     "name": "Ajay Kumar Tandon",
+     "party": "INC"
+    },
+    "turnout": 76.4
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:56",
+   "member": "Dharmendra Singh Lodhi",
+   "listedAs": "Dharmendra Bhav Singh Lodhi",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 72249,
+    "voteShare": 37.21,
+    "margin": 15883,
+    "marginPct": 8.18,
+    "runnerUp": {
+     "name": "Pratap Singh",
+     "party": "INC"
+    },
+    "turnout": 81.13
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:57",
+   "member": "Umadevi Khatik",
+   "listedAs": "Smt Umadevi Lalchand Khatik",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 106546,
+    "voteShare": 58.48,
+    "margin": 57021,
+    "marginPct": 31.3,
+    "runnerUp": {
+     "name": "Pradeep Khatik",
+     "party": "INC"
+    },
+    "turnout": 74.27
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:58",
+   "member": "Prahlad Lodhi",
+   "listedAs": "Prahlad Lodhi",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 16,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 106411,
+    "voteShare": 49.76,
+    "margin": 22043,
+    "marginPct": 10.31,
+    "runnerUp": {
+     "name": "Pandit Mukesh Nayak",
+     "party": "INC"
+    },
+    "turnout": 75.81
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:59",
+   "member": "Rajesh Kumar Verma",
+   "listedAs": "Rajesh Kumar Verma",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 77196,
+    "voteShare": 45.89,
+    "margin": 1160,
+    "marginPct": 0.69,
+    "runnerUp": {
+     "name": "Jeevan Lal Siddharth",
+     "party": "INC"
+    },
+    "turnout": 72.43
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:60",
+   "member": "Brijendra Pratap Singh",
+   "listedAs": "Brijendra Pratap Singh",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 96668,
+    "voteShare": 51.15,
+    "margin": 17910,
+    "marginPct": 9.48,
+    "runnerUp": {
+     "name": "Bharat Milan Pandey",
+     "party": "INC"
+    },
+    "turnout": 75.33
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:61",
+   "member": "Surendra Singh Geharwar",
+   "listedAs": "Surendra Singh Gaharwar",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 16,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 58009,
+    "voteShare": 37.27,
+    "margin": 6670,
+    "marginPct": 4.29,
+    "runnerUp": {
+     "name": "Neelanshu",
+     "party": "INC"
+    },
+    "turnout": 71.09
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:62",
+   "member": "Pratima Baagri",
+   "listedAs": "Pratima Bagri",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 77626,
+    "voteShare": 49.42,
+    "margin": 36060,
+    "marginPct": 22.96,
+    "runnerUp": {
+     "name": "Kalpana Verma",
+     "party": "INC"
+    },
+    "turnout": 71.4
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:63",
+   "member": "Siddharth Sukhlal Kushwaha",
+   "listedAs": "Dabbu Siddharth Sukhlal Kushwaha",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 28,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 70638,
+    "voteShare": 39.61,
+    "margin": 4041,
+    "marginPct": 2.27,
+    "runnerUp": {
+     "name": "Ganesh Singh",
+     "party": "BJP"
+    },
+    "turnout": 72.51
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:64",
+   "member": "Nagendra Singh",
+   "listedAs": "Nagendra Singh",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 70712,
+    "voteShare": 38.59,
+    "margin": 17369,
+    "marginPct": 9.48,
+    "runnerUp": {
+     "name": "Yadvendra Singh",
+     "party": "BSP"
+    },
+    "turnout": 76.43
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:65",
+   "member": "Shrikant Chaturvedi",
+   "listedAs": "Shrikant Chaturvedi",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 76870,
+    "voteShare": 38.98,
+    "margin": 21394,
+    "marginPct": 10.85,
+    "runnerUp": {
+     "name": "Dharmesh Ghai (Romi)",
+     "party": "INC"
+    },
+    "turnout": 76.9
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:66",
+   "member": "Dr. Rajendra Kumar Singh",
+   "listedAs": "Dr. Rajendra Kumar Singh",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 80949,
+    "voteShare": 43.72,
+    "margin": 6490,
+    "marginPct": 3.51,
+    "runnerUp": {
+     "name": "Ramkhelawan Patel",
+     "party": "BJP"
+    },
+    "turnout": 75.61
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:67",
+   "member": "Vikram Singh",
+   "listedAs": "Vikram Singh (Vicky)",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 85287,
+    "voteShare": 43.66,
+    "margin": 22581,
+    "marginPct": 11.56,
+    "runnerUp": {
+     "name": "Ram Shankar Payasi",
+     "party": "INC"
+    },
+    "turnout": 74.11
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:68",
+   "member": "Divyaraj Singh",
+   "listedAs": "Divyaraj Singh",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 54875,
+    "voteShare": 38.42,
+    "margin": 13790,
+    "marginPct": 9.66,
+    "runnerUp": {
+     "name": "V. D. Pandey",
+     "party": "BSP"
+    },
+    "turnout": 64.62
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:69",
+   "member": "Abhay Kumar Mishra",
+   "listedAs": "Abhay Mishra",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 56024,
+    "voteShare": 34.92,
+    "margin": 637,
+    "marginPct": 0.4,
+    "runnerUp": {
+     "name": "K. P. Tripathi",
+     "party": "BJP"
+    },
+    "turnout": 70.95
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:70",
+   "member": "Siddharth Tiwari (Raj)",
+   "listedAs": "Siddharth Tiwari 'raj'",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 61082,
+    "voteShare": 40.99,
+    "margin": 4746,
+    "marginPct": 3.18,
+    "runnerUp": {
+     "name": "Rama Shankar Singh",
+     "party": "INC"
+    },
+    "turnout": 68.53
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:71",
+   "member": "Pradeep Patel",
+   "listedAs": "Pradeep Patel",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 70119,
+    "voteShare": 45.14,
+    "margin": 7174,
+    "marginPct": 4.62,
+    "runnerUp": {
+     "name": "Sukhendra Singh Banna",
+     "party": "INC"
+    },
+    "turnout": 68.16
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:72",
+   "member": "Girish Gautam",
+   "listedAs": "Girish Gautam",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 63722,
+    "voteShare": 40.99,
+    "margin": 24386,
+    "marginPct": 15.69,
+    "runnerUp": {
+     "name": "Padmesh Gautam",
+     "party": "INC"
+    },
+    "turnout": 63.3
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:73",
+   "member": "Engineer Narendra Prajapati",
+   "listedAs": "Engineer Narendra Prajapati",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 78754,
+    "voteShare": 50.47,
+    "margin": 31912,
+    "marginPct": 20.45,
+    "runnerUp": {
+     "name": "Smt. Babita Saket",
+     "party": "INC"
+    },
+    "turnout": 62.53
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:74",
+   "member": "Rajendra Shukla",
+   "listedAs": "Rajendra Shukla",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 77680,
+    "voteShare": 51.16,
+    "margin": 21339,
+    "marginPct": 14.05,
+    "runnerUp": {
+     "name": "Er. Rajendra Sharma",
+     "party": "INC"
+    },
+    "turnout": 68.9
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:75",
+   "member": "Nagendra Singh",
+   "listedAs": "Nagendra Singh",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 20,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 68715,
+    "voteShare": 41.62,
+    "margin": 2493,
+    "marginPct": 1.51,
+    "runnerUp": {
+     "name": "Kapidhwaj Singh \"bhaiya Saheb\"",
+     "party": "INC"
+    },
+    "turnout": 70.77
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:76",
+   "member": "Ajay Arjun Singh",
+   "listedAs": "Ajay Arjun Singh",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 97517,
+    "voteShare": 51.66,
+    "margin": 27777,
+    "marginPct": 14.72,
+    "runnerUp": {
+     "name": "Sharadendu Tiwari",
+     "party": "BJP"
+    },
+    "turnout": 71.51
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:77",
+   "member": "Riti Pathak",
+   "listedAs": "Riti Pathak",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 88664,
+    "voteShare": 50.12,
+    "margin": 35418,
+    "marginPct": 20.02,
+    "runnerUp": {
+     "name": "Gyan Singh",
+     "party": "INC"
+    },
+    "turnout": 69.01
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:78",
+   "member": "Vishwamitra Pathak",
+   "listedAs": "Vishwamitra Pathak",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 87085,
+    "voteShare": 49.35,
+    "margin": 16478,
+    "marginPct": 9.34,
+    "runnerUp": {
+     "name": "Kamleshwar Indrajeet Kumar",
+     "party": "INC"
+    },
+    "turnout": 69.69
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:79",
+   "member": "Radha Ravindra Singh",
+   "listedAs": "Radha Ravindra Singh",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 105410,
+    "voteShare": 58.46,
+    "margin": 59879,
+    "marginPct": 33.21,
+    "runnerUp": {
+     "name": "Manik Singh",
+     "party": "INC"
+    },
+    "turnout": 71.84
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:80",
+   "member": "Ram Niwas Shah",
+   "listedAs": "Ram Niwas Shah",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 74669,
+    "voteShare": 46.93,
+    "margin": 37977,
+    "marginPct": 23.87,
+    "runnerUp": {
+     "name": "Renu Shah",
+     "party": "INC"
+    },
+    "turnout": 73.53
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:81",
+   "member": "Rajendra Meshram",
+   "listedAs": "Rajendra Meshram",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 88660,
+    "voteShare": 46.07,
+    "margin": 22454,
+    "marginPct": 11.67,
+    "runnerUp": {
+     "name": "Banshmani Prasad Verma",
+     "party": "INC"
+    },
+    "turnout": 79.84
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:82",
+   "member": "Kunwar Singh Tekam",
+   "listedAs": "Kunwar Singh Tekam",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 82063,
+    "voteShare": 44.14,
+    "margin": 3321,
+    "marginPct": 1.79,
+    "runnerUp": {
+     "name": "Kamlesh Singh",
+     "party": "INC"
+    },
+    "turnout": 74.01
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:83",
+   "member": "Sharad Juglal Kol",
+   "listedAs": "Sharad Juglal Kol",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 102816,
+    "voteShare": 49.09,
+    "margin": 26482,
+    "marginPct": 12.64,
+    "runnerUp": {
+     "name": "Ramlakhan Singh",
+     "party": "INC"
+    },
+    "turnout": 75.21
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:84",
+   "member": "Manisha Singh",
+   "listedAs": "Manisha Singh",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 114967,
+    "voteShare": 54.87,
+    "margin": 37951,
+    "marginPct": 18.11,
+    "runnerUp": {
+     "name": "Narendra Singh Maravi",
+     "party": "INC"
+    },
+    "turnout": 81.72
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:85",
+   "member": "Jaisingh Maravi",
+   "listedAs": "Jaisingh Maravi",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 107698,
+    "voteShare": 53.66,
+    "margin": 31705,
+    "marginPct": 15.8,
+    "runnerUp": {
+     "name": "Uma Dhurvey",
+     "party": "INC"
+    },
+    "turnout": 81.43
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:86",
+   "member": "Dileep Jaiswal",
+   "listedAs": "Dilip Jaiswal",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 65818,
+    "voteShare": 55.48,
+    "margin": 22788,
+    "marginPct": 19.21,
+    "runnerUp": {
+     "name": "Suneel Saraf",
+     "party": "INC"
+    },
+    "turnout": 78.84
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:87",
+   "member": "Bisahulal Singh",
+   "listedAs": "Bisahu Lal Singh",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 77110,
+    "voteShare": 55.13,
+    "margin": 20419,
+    "marginPct": 14.6,
+    "runnerUp": {
+     "name": "Ramesh Kumar Singh",
+     "party": "INC"
+    },
+    "turnout": 78.35
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:88",
+   "member": "Phundelal Singh Marko",
+   "listedAs": "Phundelal Singh Marko",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 68020,
+    "voteShare": 42.14,
+    "margin": 4486,
+    "marginPct": 2.78,
+    "runnerUp": {
+     "name": "Heera Singh Shyam",
+     "party": "BJP"
+    },
+    "turnout": 80.5
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:89",
+   "member": "Shivnarayan Singh (Lallu Bhaiya)",
+   "listedAs": "Shivnarayan Gyan Singh (Lallu Bhaiya)",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 89954,
+    "voteShare": 49.51,
+    "margin": 23711,
+    "marginPct": 13.05,
+    "runnerUp": {
+     "name": "Savitri Singh Dhurve",
+     "party": "INC"
+    },
+    "turnout": 79.3
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:90",
+   "member": "Meena Singh Mandwe",
+   "listedAs": "Meena Singh",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 86089,
+    "voteShare": 44.25,
+    "margin": 25265,
+    "marginPct": 12.99,
+    "runnerUp": {
+     "name": "Tilak Raj Singh",
+     "party": "INC"
+    },
+    "turnout": 77.7
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:91",
+   "member": "Dhirendra Bahadur Singh",
+   "listedAs": "Dhirendra Bahadur Singh Dhiru",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 112916,
+    "voteShare": 56.92,
+    "margin": 50993,
+    "marginPct": 25.7,
+    "runnerUp": {
+     "name": "Vijay Raghvendra Singh (Basant Singh)",
+     "party": "INC"
+    },
+    "turnout": 78.23
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:92",
+   "member": "Sanjay Pathak",
+   "listedAs": "Sanjay Satyendra Pathak",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 98010,
+    "voteShare": 52.99,
+    "margin": 24346,
+    "marginPct": 13.16,
+    "runnerUp": {
+     "name": "Neeraj Dada",
+     "party": "INC"
+    },
+    "turnout": 77.92
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:93",
+   "member": "Sandip Shriprasad Jaiswal",
+   "listedAs": "Sandeep Shriprasad Jaiswal",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 89652,
+    "voteShare": 50.85,
+    "margin": 24903,
+    "marginPct": 14.13,
+    "runnerUp": {
+     "name": "Mithlesh Jain, Advocate",
+     "party": "INC"
+    },
+    "turnout": 70.55
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:94",
+   "member": "Pranay Prabhat Pandey (Guddu Bhaiya)",
+   "listedAs": "Pranay Prabhat Pandey (Guddu Bhaiya)",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 94817,
+    "voteShare": 47.38,
+    "margin": 23622,
+    "marginPct": 11.8,
+    "runnerUp": {
+     "name": "Kunwar Saurabh Singh",
+     "party": "INC"
+    },
+    "turnout": 81.7
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:95",
+   "member": "Ajay Vishnoi",
+   "listedAs": "Ajay Vishnoi",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 19,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 113223,
+    "voteShare": 54.21,
+    "margin": 30255,
+    "marginPct": 14.49,
+    "runnerUp": {
+     "name": "Neelesh Awasthi",
+     "party": "INC"
+    },
+    "turnout": 81.11
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:96",
+   "member": "Neeraj Singh Thakur",
+   "listedAs": "Neeraj Singh Lodhi",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 109506,
+    "voteShare": 55.36,
+    "margin": 39957,
+    "marginPct": 20.2,
+    "runnerUp": {
+     "name": "Sanjay Yadav \"seoni Tola\"",
+     "party": "INC"
+    },
+    "turnout": 81.61
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:97",
+   "member": "Lakhan Ghanghoriya",
+   "listedAs": "Lakhan Ghanghoria",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 95673,
+    "voteShare": 55.35,
+    "margin": 27741,
+    "marginPct": 16.05,
+    "runnerUp": {
+     "name": "Anchal Sonkar",
+     "party": "BJP"
+    },
+    "turnout": 69.76
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:98",
+   "member": "Dr. Abhilash Pandey",
+   "listedAs": "Abhilash Pandey",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 88419,
+    "voteShare": 56.09,
+    "margin": 22655,
+    "marginPct": 14.37,
+    "runnerUp": {
+     "name": "Vinay Saxena",
+     "party": "INC"
+    },
+    "turnout": 72.86
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:99",
+   "member": "Ashok Ishwardas Rohani",
+   "listedAs": "Ashok Ishwardas Rohani",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 76966,
+    "voteShare": 59.6,
+    "margin": 30045,
+    "marginPct": 23.27,
+    "runnerUp": {
+     "name": "Abhishek Chintu Chouksey",
+     "party": "INC"
+    },
+    "turnout": 69.19
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:100",
+   "member": "Rakesh Singh",
+   "listedAs": "Rakesh Singh",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 96268,
+    "voteShare": 57.82,
+    "margin": 30134,
+    "marginPct": 18.1,
+    "runnerUp": {
+     "name": "Tarun Bhanot",
+     "party": "INC"
+    },
+    "turnout": 72.47
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:101",
+   "member": "Susheel Kumar Tiwari (Indu Bhaiya)",
+   "listedAs": "Sushil Kumar Tiwari (Indu Bhaiya)",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 119071,
+    "voteShare": 57.33,
+    "margin": 40541,
+    "marginPct": 19.52,
+    "runnerUp": {
+     "name": "Rajesh Patel",
+     "party": "INC"
+    },
+    "turnout": 77.55
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:102",
+   "member": "Santosh Varkade",
+   "listedAs": "Santosh Varkade",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 101777,
+    "voteShare": 56.07,
+    "margin": 42772,
+    "marginPct": 23.56,
+    "runnerUp": {
+     "name": "Ekta Thakur",
+     "party": "INC"
+    },
+    "turnout": 80.71
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:103",
+   "member": "Om Prakash Dhurwey",
+   "listedAs": "Omprakash Dhurwey",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 84844,
+    "voteShare": 38.23,
+    "margin": 5617,
+    "marginPct": 2.53,
+    "runnerUp": {
+     "name": "Bhoopendra Maravi (Bablu)",
+     "party": "INC"
+    },
+    "turnout": 83.09
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:104",
+   "member": "Omkar Singh Markam",
+   "listedAs": "Omkar Singh Markam",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 93946,
+    "voteShare": 45.11,
+    "margin": 12265,
+    "marginPct": 5.89,
+    "runnerUp": {
+     "name": "Pankaj Singh Tekam",
+     "party": "BJP"
+    },
+    "turnout": 84.16
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:105",
+   "member": "Narayan Singh Patta",
+   "listedAs": "Narayan Singh Patta",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 89222,
+    "voteShare": 41.68,
+    "margin": 11065,
+    "marginPct": 5.17,
+    "runnerUp": {
+     "name": "Dr. Vijay Anand Maravi",
+     "party": "BJP"
+    },
+    "turnout": 82.54
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:106",
+   "member": "Chain Singh Warkade",
+   "listedAs": "Chainsingh Warkade",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 99644,
+    "voteShare": 45.73,
+    "margin": 9723,
+    "marginPct": 4.46,
+    "runnerUp": {
+     "name": "Faggan Singh Kulaste",
+     "party": "BJP"
+    },
+    "turnout": 82.43
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:107",
+   "member": "Sampatiya Uikey",
+   "listedAs": "Sampatiya Uikey",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 113135,
+    "voteShare": 50.84,
+    "margin": 15947,
+    "marginPct": 7.17,
+    "runnerUp": {
+     "name": "Dr. Ashok Marskole",
+     "party": "INC"
+    },
+    "turnout": 82.98
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:108",
+   "member": "Sanjay Uikey",
+   "listedAs": "Sanjay Uikey",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 90142,
+    "voteShare": 45.33,
+    "margin": 551,
+    "marginPct": 0.28,
+    "runnerUp": {
+     "name": "Bhagat Singh Netam",
+     "party": "BJP"
+    },
+    "turnout": 85.83
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:109",
+   "member": "Rajkumar Karrahe",
+   "listedAs": "Rajkumar Karrahe",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 101005,
+    "voteShare": 47.61,
+    "margin": 2773,
+    "marginPct": 1.31,
+    "runnerUp": {
+     "name": "Hina Likhiram Kawre",
+     "party": "INC"
+    },
+    "turnout": 85.26
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:110",
+   "member": "Madhu Bhagat",
+   "listedAs": "Madhu Bhau Bhagat",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 100992,
+    "voteShare": 51.81,
+    "margin": 25948,
+    "marginPct": 13.31,
+    "runnerUp": {
+     "name": "Kawre Ramkishor (Nano)",
+     "party": "BJP"
+    },
+    "turnout": 86.37
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:111",
+   "member": "Anubha Munjare",
+   "listedAs": "Anubha Munjare",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 108770,
+    "voteShare": 54.83,
+    "margin": 29195,
+    "marginPct": 14.72,
+    "runnerUp": {
+     "name": "Gaurishankar Bisen Chaturbhug Bisen",
+     "party": "BJP"
+    },
+    "turnout": 85.04
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:112",
+   "member": "Vivek Vicky Patel",
+   "listedAs": "Vivek Vicky Patel",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 79597,
+    "voteShare": 45.22,
+    "margin": 1003,
+    "marginPct": 0.57,
+    "runnerUp": {
+     "name": "Pradeep Amratlal Jaiswal (Gudda)",
+     "party": "BJP"
+    },
+    "turnout": 86.25
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:113",
+   "member": "Gaurav Singh Pardhi",
+   "listedAs": "Gaurav Singh Pardhi",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 85950,
+    "voteShare": 48.51,
+    "margin": 21931,
+    "marginPct": 12.38,
+    "runnerUp": {
+     "name": "Bodhsingh Bhagat",
+     "party": "INC"
+    },
+    "turnout": 87.45
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:114",
+   "member": "Kamal Marskole",
+   "listedAs": "Kamal Marskole",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 112074,
+    "voteShare": 51.83,
+    "margin": 17081,
+    "marginPct": 7.9,
+    "runnerUp": {
+     "name": "Arjun Singh Kakodia",
+     "party": "INC"
+    },
+    "turnout": 88.64
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:115",
+   "member": "Dinesh Rai Munmun",
+   "listedAs": "Dinesh Rai Munmun",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 116795,
+    "voteShare": 50.03,
+    "margin": 18418,
+    "marginPct": 7.89,
+    "runnerUp": {
+     "name": "Anand Panjwani",
+     "party": "INC"
+    },
+    "turnout": 84.87
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:116",
+   "member": "Rajneesh Harvansh Singh",
+   "listedAs": "Rajneesh Harvansh Singh",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 122814,
+    "voteShare": 53.2,
+    "margin": 33760,
+    "marginPct": 14.62,
+    "runnerUp": {
+     "name": "Rakesh Pal Singh",
+     "party": "BJP"
+    },
+    "turnout": 88.64
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:117",
+   "member": "Yogendra Singh (Baba)",
+   "listedAs": "Yogendra Singh Baba",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 114519,
+    "voteShare": 45.76,
+    "margin": 18621,
+    "marginPct": 7.44,
+    "runnerUp": {
+     "name": "Vijay Uikey",
+     "party": "BJP"
+    },
+    "turnout": 84.92
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:118",
+   "member": "Mahendra Nagesh",
+   "listedAs": "Mahendra Nagesh",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 91737,
+    "voteShare": 50.46,
+    "margin": 47788,
+    "marginPct": 26.29,
+    "runnerUp": {
+     "name": "Narmada Prasad Prajapati (N.P.)",
+     "party": "INC"
+    },
+    "turnout": 83.94
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:119",
+   "member": "Prahlad Singh Patel",
+   "listedAs": "Prahlad Singh Patel",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 110226,
+    "voteShare": 56.33,
+    "margin": 31310,
+    "marginPct": 16,
+    "runnerUp": {
+     "name": "Lakhan Singh Patel",
+     "party": "INC"
+    },
+    "turnout": 84.29
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:120",
+   "member": "Vishwanath Singh",
+   "listedAs": "Vishwanath Singh \"mulam Bhaiya\"",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 83916,
+    "voteShare": 51.61,
+    "margin": 12347,
+    "marginPct": 7.59,
+    "runnerUp": {
+     "name": "Sanjay Sharma \"sanju Bhaiya''",
+     "party": "INC"
+    },
+    "turnout": 86.29
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:121",
+   "member": "Uday Pratap Singh",
+   "listedAs": "Uday Pratap Singh",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 111811,
+    "voteShare": 62.5,
+    "margin": 56529,
+    "marginPct": 31.6,
+    "runnerUp": {
+     "name": "Sunita Patel",
+     "party": "INC"
+    },
+    "turnout": 84.05
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:122",
+   "member": "Sunil Uikey",
+   "listedAs": "Sunil Uikey",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 83377,
+    "voteShare": 43.72,
+    "margin": 3210,
+    "marginPct": 1.68,
+    "runnerUp": {
+     "name": "Nathanshah Kawreti",
+     "party": "BJP"
+    },
+    "turnout": 86
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:123",
+   "member": "Kamlesh Pratap Shah",
+   "listedAs": "Kamlesh Pratap Shah",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-07-13",
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-by-madhya-pradesh-123-2024-07",
+    "votes": 83105,
+    "voteShare": 40.84,
+    "margin": 3027,
+    "marginPct": 1.49,
+    "runnerUp": {
+     "name": "Dheeran Sah Sukharam Das Invati",
+     "party": "INC"
+    },
+    "turnout": 78.84
+   },
+   "earlier": [
+    {
+     "year": 2023,
+     "party": "INC",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-madhya-pradesh-2023",
+     "votes": 109765,
+     "voteShare": 48.35,
+     "margin": 25086,
+     "marginPct": 11.05,
+     "runnerUp": {
+      "name": "Monika Manmohan Shah Batti",
+      "party": "BJP"
+     },
+     "turnout": 89.09
+    }
+   ],
+   "sourceId": "eci-by-madhya-pradesh-123-2024-07"
+  },
+  {
+   "seat": "madhya-pradesh:124",
+   "member": "Chaudhary Sujeet Mer Singh",
+   "listedAs": "Choudhary Sujeet Mersingh",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 81613,
+    "voteShare": 42.36,
+    "margin": 8589,
+    "marginPct": 4.46,
+    "runnerUp": {
+     "name": "Lakhan Kumar Varma",
+     "party": "BJP"
+    },
+    "turnout": 88.31
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:125",
+   "member": "Vijay Revnath Chore",
+   "listedAs": "Vijay Revnath Chore",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 92509,
+    "voteShare": 49.95,
+    "margin": 11542,
+    "marginPct": 6.23,
+    "runnerUp": {
+     "name": "Nanabhau Mohod",
+     "party": "BJP"
+    },
+    "turnout": 88
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:126",
+   "member": "Kamal Nath",
+   "listedAs": "Kamal Nath",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 132302,
+    "voteShare": 56.44,
+    "margin": 36594,
+    "marginPct": 15.61,
+    "runnerUp": {
+     "name": "Vivek Bunty Sahu",
+     "party": "BJP"
+    },
+    "turnout": 82.89
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:127",
+   "member": "Sohanlal Balmik",
+   "listedAs": "Sohanlal Balmik",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 88227,
+    "voteShare": 47.75,
+    "margin": 2168,
+    "marginPct": 1.17,
+    "runnerUp": {
+     "name": "Jyoti Dehariya",
+     "party": "BJP"
+    },
+    "turnout": 84.53
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:128",
+   "member": "Nilesh Pusaram Uikey",
+   "listedAs": "Neelesh Pusaram Uikey",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 90944,
+    "voteShare": 49.01,
+    "margin": 10457,
+    "marginPct": 5.63,
+    "runnerUp": {
+     "name": "Prakash Bhau Uiekey",
+     "party": "BJP"
+    },
+    "turnout": 86.6
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:129",
+   "member": "Chandrashekhar Deshmukh",
+   "listedAs": "Chandrashekhar Deshmukh",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 96066,
+    "voteShare": 51.38,
+    "margin": 14842,
+    "marginPct": 7.94,
+    "runnerUp": {
+     "name": "Sukhdeo Panse",
+     "party": "INC"
+    },
+    "turnout": 81.02
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:130",
+   "member": "Dr. Yogesh Pandagre",
+   "listedAs": "Dr. Yogesh Pandagre",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 86726,
+    "voteShare": 51.4,
+    "margin": 12118,
+    "marginPct": 7.18,
+    "runnerUp": {
+     "name": "Manoj Malve",
+     "party": "INC"
+    },
+    "turnout": 78.03
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:131",
+   "member": "Hemant Vijay Khandelwal",
+   "listedAs": "Hemant Vijay Khandelwal",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 109183,
+    "voteShare": 51.85,
+    "margin": 15533,
+    "marginPct": 7.38,
+    "runnerUp": {
+     "name": "Nilay Vinod Daga",
+     "party": "INC"
+    },
+    "turnout": 82.42
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:132",
+   "member": "Ganga Sajjan Singh Uikey",
+   "listedAs": "Ganga Sajjan Singh Uikey",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 103710,
+    "voteShare": 47.38,
+    "margin": 4213,
+    "marginPct": 1.92,
+    "runnerUp": {
+     "name": "Rahul Uikey",
+     "party": "INC"
+    },
+    "turnout": 84.09
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:133",
+   "member": "Mahendra Keshar Singh Chauhan",
+   "listedAs": "Mahendra Singh Keshar Singh Chouhan",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 97938,
+    "voteShare": 43.84,
+    "margin": 8230,
+    "marginPct": 3.68,
+    "runnerUp": {
+     "name": "Dharmu Singh Sirsam",
+     "party": "INC"
+    },
+    "turnout": 84.92
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:134",
+   "member": "Kunwar Abhijeet Shah (Ankit Baba)",
+   "listedAs": "Abhijeet Shah (Ankit Baba)",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 76554,
+    "voteShare": 47.41,
+    "margin": 950,
+    "marginPct": 0.59,
+    "runnerUp": {
+     "name": "Sanjay Shah \"makdai\"",
+     "party": "BJP"
+    },
+    "turnout": 85.15
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:135",
+   "member": "Dr. Ramkishor Dogne",
+   "listedAs": "Dr. Ramkishore Dogne",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 94553,
+    "voteShare": 48.1,
+    "margin": 870,
+    "marginPct": 0.44,
+    "runnerUp": {
+     "name": "Kamal Patel",
+     "party": "BJP"
+    },
+    "turnout": 83.29
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:136",
+   "member": "Premshanker Kunjilal Verma (Baghwara)",
+   "listedAs": "Premshankar Kunjilal Verma",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 103882,
+    "voteShare": 49.98,
+    "margin": 36014,
+    "marginPct": 17.33,
+    "runnerUp": {
+     "name": "Ajay Balram Singh Patel",
+     "party": "INC"
+    },
+    "turnout": 84.76
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:137",
+   "member": "Dr. Sitasaran Sharma",
+   "listedAs": "Dr. Sita Saran Sharma",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 73161,
+    "voteShare": 42.87,
+    "margin": 15506,
+    "marginPct": 9.09,
+    "runnerUp": {
+     "name": "Bhagvati Prasad Chourey",
+     "party": "IND"
+    },
+    "turnout": 77.14
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:138",
+   "member": "Vijaypal Singh",
+   "listedAs": "Vijaypal Singh",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 103379,
+    "voteShare": 48.89,
+    "margin": 1762,
+    "marginPct": 0.83,
+    "runnerUp": {
+     "name": "Pushpraj Singh",
+     "party": "INC"
+    },
+    "turnout": 87.06
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:139",
+   "member": "Thakur Das Nagwanshi",
+   "listedAs": "Thakurdas Nagwanshi",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 107372,
+    "voteShare": 55.09,
+    "margin": 30523,
+    "marginPct": 15.66,
+    "runnerUp": {
+     "name": "Veerendra Belwanshi",
+     "party": "INC"
+    },
+    "turnout": 84.44
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:140",
+   "member": "Narendra Shivaji Patel",
+   "listedAs": "Narendra Shivaji Patel",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 124279,
+    "voteShare": 57.67,
+    "margin": 42823,
+    "marginPct": 19.87,
+    "runnerUp": {
+     "name": "Devendra Singh Patel",
+     "party": "INC"
+    },
+    "turnout": 82.4
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:141",
+   "member": "Surendra Patwa",
+   "listedAs": "Surendra Patwa",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 119289,
+    "voteShare": 58.2,
+    "margin": 40779,
+    "marginPct": 19.9,
+    "runnerUp": {
+     "name": "Rajkumar Patel",
+     "party": "INC"
+    },
+    "turnout": 80.16
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:142",
+   "member": "Dr. Prabhuram Choudhary",
+   "listedAs": "Dr. Prabhuram Choudhary",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 122960,
+    "voteShare": 59.45,
+    "margin": 44273,
+    "marginPct": 21.41,
+    "runnerUp": {
+     "name": "Dr. G. C. Gautam",
+     "party": "INC"
+    },
+    "turnout": 78.27
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:143",
+   "member": "Devendra Patel",
+   "listedAs": "Devendra Patel",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 95935,
+    "voteShare": 51.39,
+    "margin": 11454,
+    "marginPct": 6.14,
+    "runnerUp": {
+     "name": "Rampal Singh",
+     "party": "BJP"
+    },
+    "turnout": 82.94
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:144",
+   "member": "Mukesh Tandon",
+   "listedAs": "Mukesh Tandan",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 99246,
+    "voteShare": 56.31,
+    "margin": 26810,
+    "marginPct": 15.21,
+    "runnerUp": {
+     "name": "Shashank Shri Krishan Bhargava",
+     "party": "INC"
+    },
+    "turnout": 77.96
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:145",
+   "member": "Hari Singh Raghuvanshi",
+   "listedAs": "Harisingh Raghuwanshi \"badda\"",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 98722,
+    "voteShare": 56.33,
+    "margin": 27667,
+    "marginPct": 15.79,
+    "runnerUp": {
+     "name": "Nishank Jain",
+     "party": "INC"
+    },
+    "turnout": 82.52
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:146",
+   "member": "Harisingh Sapre",
+   "listedAs": "Hari Singh Sapre",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 102343,
+    "voteShare": 55.69,
+    "margin": 26069,
+    "marginPct": 14.19,
+    "runnerUp": {
+     "name": "Rani Ahirwar",
+     "party": "INC"
+    },
+    "turnout": 78.36
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:147",
+   "member": "Umakant Sharma",
+   "listedAs": "Umakant Sharma",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 97995,
+    "voteShare": 54.83,
+    "margin": 27682,
+    "marginPct": 15.49,
+    "runnerUp": {
+     "name": "Gagnendra Singh Raghuwanshi",
+     "party": "INC"
+    },
+    "turnout": 80.59
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:148",
+   "member": "Suryaprakash Meena",
+   "listedAs": "Surya Prakash Meena",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 87234,
+    "voteShare": 53.74,
+    "margin": 19264,
+    "marginPct": 11.87,
+    "runnerUp": {
+     "name": "Sindhu Vikram Singh (Bhanwar Bana)",
+     "party": "INC"
+    },
+    "turnout": 80.92
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:149",
+   "member": "Vishnu Khatri",
+   "listedAs": "Vishnu Khatri",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 107844,
+    "voteShare": 54.65,
+    "margin": 25397,
+    "marginPct": 12.87,
+    "runnerUp": {
+     "name": "Jayshree Harikaran",
+     "party": "INC"
+    },
+    "turnout": 79.51
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:150",
+   "member": "Atif Arif Aqueel",
+   "listedAs": "Atif Arif Aqueel",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 96125,
+    "voteShare": 56.38,
+    "margin": 26987,
+    "marginPct": 15.83,
+    "runnerUp": {
+     "name": "Alok Sharma",
+     "party": "BJP"
+    },
+    "turnout": 69.44
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:151",
+   "member": "Vishwas Kailash Sarang",
+   "listedAs": "Vishvas Sarang",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 23,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 124552,
+    "voteShare": 54.05,
+    "margin": 24569,
+    "marginPct": 10.66,
+    "runnerUp": {
+     "name": "Manoj Shukla",
+     "party": "INC"
+    },
+    "turnout": 65.97
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:152",
+   "member": "Bhagwandas Sabnani",
+   "listedAs": "Bhagwandas Sabnani",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 76689,
+    "voteShare": 54.27,
+    "margin": 15833,
+    "marginPct": 11.2,
+    "runnerUp": {
+     "name": "P.C. Sharma (Prakash Mangeelal Sharma)",
+     "party": "INC"
+    },
+    "turnout": 60.6
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:153",
+   "member": "Arif Masood",
+   "listedAs": "Arif Masood",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 82371,
+    "voteShare": 54.33,
+    "margin": 15891,
+    "marginPct": 10.48,
+    "runnerUp": {
+     "name": "Dhruv Narayan Singh",
+     "party": "BJP"
+    },
+    "turnout": 61.24
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:154",
+   "member": "Krishna Gaur",
+   "listedAs": "Krishna Gaur",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 173159,
+    "voteShare": 68.96,
+    "margin": 106668,
+    "marginPct": 42.48,
+    "runnerUp": {
+     "name": "Ravindra Sahu \"jhoomarwala\"",
+     "party": "INC"
+    },
+    "turnout": 63.79
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:155",
+   "member": "Rameshwar Sharma",
+   "listedAs": "Rameshwar Sharma",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 177755,
+    "voteShare": 67.31,
+    "margin": 97910,
+    "marginPct": 37.07,
+    "runnerUp": {
+     "name": "Naresh Gyanchandani",
+     "party": "INC"
+    },
+    "turnout": 71.16
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:156",
+   "member": "Ramakant Bhargav",
+   "listedAs": "Ramakant Bhargava",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-11-23",
+    "party": "BJP",
+    "position": 1,
+    "candidates": 20,
+    "sourceId": "eci-by-madhya-pradesh-156-2024-11",
+    "votes": 107478,
+    "voteShare": 50.32,
+    "margin": 13901,
+    "marginPct": 6.51,
+    "runnerUp": {
+     "name": "Rajkumar Patel",
+     "party": "INC"
+    },
+    "turnout": 77.17
+   },
+   "sourceId": "eci-by-madhya-pradesh-156-2024-11"
+  },
+  {
+   "seat": "madhya-pradesh:157",
+   "member": "Gopal Singh Engineer",
+   "listedAs": "Gopal Singh Engineer",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 118750,
+    "voteShare": 50.44,
+    "margin": 7903,
+    "marginPct": 3.36,
+    "runnerUp": {
+     "name": "Kamal Singh Chauhan",
+     "party": "INC"
+    },
+    "turnout": 84.84
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:158",
+   "member": "Karan Singh Verma",
+   "listedAs": "Karan Singh Verma",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 103205,
+    "voteShare": 52.59,
+    "margin": 16346,
+    "marginPct": 8.33,
+    "runnerUp": {
+     "name": "Shailendra Patel",
+     "party": "INC"
+    },
+    "turnout": 87.15
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:159",
+   "member": "Sudesh Rai",
+   "listedAs": "Sudesh Rai",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 105997,
+    "voteShare": 58.4,
+    "margin": 37851,
+    "marginPct": 20.85,
+    "runnerUp": {
+     "name": "Shashank Ramesh Saxena",
+     "party": "INC"
+    },
+    "turnout": 81.89
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:160",
+   "member": "Mohan Sharma",
+   "listedAs": "Mohan Sharma",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 113084,
+    "voteShare": 56.29,
+    "margin": 31915,
+    "marginPct": 15.89,
+    "runnerUp": {
+     "name": "Girish Bhandari",
+     "party": "INC"
+    },
+    "turnout": 83.94
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:161",
+   "member": "Narayan Singh Panwar",
+   "listedAs": "Narayan Singh Panwar",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 117846,
+    "voteShare": 57.61,
+    "margin": 36211,
+    "marginPct": 17.7,
+    "runnerUp": {
+     "name": "Purushottam Dangi",
+     "party": "INC"
+    },
+    "turnout": 84.78
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:162",
+   "member": "Amar Singh Yadav",
+   "listedAs": "Amar Singh Yadav",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 104032,
+    "voteShare": 53.53,
+    "margin": 22539,
+    "marginPct": 11.6,
+    "runnerUp": {
+     "name": "Bapu Singh Tanwar",
+     "party": "INC"
+    },
+    "turnout": 84
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:163",
+   "member": "Hajarilal Dangi",
+   "listedAs": "Hajarilal Dangi",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 105694,
+    "voteShare": 52.2,
+    "margin": 13678,
+    "marginPct": 6.75,
+    "runnerUp": {
+     "name": "Priyavrat Singh",
+     "party": "INC"
+    },
+    "turnout": 87.22
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:164",
+   "member": "Gautam Tetwal",
+   "listedAs": "Gotam Tetwal",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 97095,
+    "voteShare": 55.5,
+    "margin": 23054,
+    "marginPct": 13.18,
+    "runnerUp": {
+     "name": "Kala-Mahesh Malviya",
+     "party": "INC"
+    },
+    "turnout": 84.82
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:165",
+   "member": "Bhairon Singh Bapu",
+   "listedAs": "Bhairon Singh \" Bapu \"",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 97584,
+    "voteShare": 48.27,
+    "margin": 12645,
+    "marginPct": 6.26,
+    "runnerUp": {
+     "name": "Vikram Singh Rana \"guddu Bhaiya\"",
+     "party": "BJP"
+    },
+    "turnout": 85.93
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:166",
+   "member": "Madhav Singh Madhu Gehlot",
+   "listedAs": "Madhav Singh (Madhu Gehlot)",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 102176,
+    "voteShare": 51.46,
+    "margin": 13002,
+    "marginPct": 6.55,
+    "runnerUp": {
+     "name": "Vipin Wankhede",
+     "party": "INC"
+    },
+    "turnout": 85.03
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:167",
+   "member": "Arun Bhimawad",
+   "listedAs": "Arun Bhimawad",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 98960,
+    "voteShare": 47.33,
+    "margin": 28,
+    "marginPct": 0.01,
+    "runnerUp": {
+     "name": "Karada Hukumsingh",
+     "party": "INC"
+    },
+    "turnout": 85.63
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:168",
+   "member": "Indar Singh Parmar",
+   "listedAs": "Inder Singh Parmar",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 96054,
+    "voteShare": 51.84,
+    "margin": 13660,
+    "marginPct": 7.37,
+    "runnerUp": {
+     "name": "Ramveer Singh Sikarwar",
+     "party": "INC"
+    },
+    "turnout": 85.08
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:169",
+   "member": "Ghanshyam Chandrvanshi",
+   "listedAs": "Ghanshyam Chandravanshi",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 98216,
+    "voteShare": 50.41,
+    "margin": 11765,
+    "marginPct": 6.04,
+    "runnerUp": {
+     "name": "Kunal Choudhary",
+     "party": "INC"
+    },
+    "turnout": 85.64
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:170",
+   "member": "Dr. Rajesh Sonkar",
+   "listedAs": "Dr. Rajesh Sonkar",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 108869,
+    "voteShare": 54.21,
+    "margin": 25437,
+    "marginPct": 12.67,
+    "runnerUp": {
+     "name": "Sajjan Singh Verma",
+     "party": "INC"
+    },
+    "turnout": 85.73
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:171",
+   "member": "Gayatri Raje Pawar",
+   "listedAs": "Gayatri Raje Puar",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 117422,
+    "voteShare": 55.33,
+    "margin": 26956,
+    "marginPct": 12.7,
+    "runnerUp": {
+     "name": "Pradeep Choudhary",
+     "party": "INC"
+    },
+    "turnout": 75.24
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:172",
+   "member": "Manoj Narayan Singh Choudhary",
+   "listedAs": "Manoj Narayansingh Choudhari",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 89842,
+    "voteShare": 49.89,
+    "margin": 4142,
+    "marginPct": 2.3,
+    "runnerUp": {
+     "name": "Rajveer Singh Rajendra Singh Baghel",
+     "party": "INC"
+    },
+    "turnout": 86.6
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:173",
+   "member": "Aashish Govind Sharma",
+   "listedAs": "Aashish Govind Sharma",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 98629,
+    "voteShare": 51.35,
+    "margin": 12542,
+    "marginPct": 6.53,
+    "runnerUp": {
+     "name": "Deepak Kelash Joshi",
+     "party": "INC"
+    },
+    "turnout": 81.49
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:174",
+   "member": "Murli Bhawara",
+   "listedAs": "Murli Bhawara",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 105320,
+    "voteShare": 50.27,
+    "margin": 7779,
+    "marginPct": 3.71,
+    "runnerUp": {
+     "name": "Gopal Bhosle",
+     "party": "INC"
+    },
+    "turnout": 82.43
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:175",
+   "member": "Narayan Patel",
+   "listedAs": "Narayan Patel",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 80880,
+    "voteShare": 47.94,
+    "margin": 589,
+    "marginPct": 0.35,
+    "runnerUp": {
+     "name": "Uttam Rajnarayan Singh Purni",
+     "party": "INC"
+    },
+    "turnout": 78.02
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:176",
+   "member": "Dr. Kunwar Vijay Shah",
+   "listedAs": "Kunwar Vijay Shah",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 116580,
+    "voteShare": 64.27,
+    "margin": 59996,
+    "marginPct": 33.08,
+    "runnerUp": {
+     "name": "Sukhram Salve",
+     "party": "INC"
+    },
+    "turnout": 79.89
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:177",
+   "member": "Kanchan Mukesh Tanve",
+   "listedAs": "Kanchan Mukesh Tanve",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 109067,
+    "voteShare": 59.19,
+    "margin": 38049,
+    "marginPct": 20.65,
+    "runnerUp": {
+     "name": "Kundan Malviya",
+     "party": "INC"
+    },
+    "turnout": 67.67
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:178",
+   "member": "Chhaya Govind More",
+   "listedAs": "Chaya More",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 123332,
+    "voteShare": 54.78,
+    "margin": 28816,
+    "marginPct": 12.8,
+    "runnerUp": {
+     "name": "Rupali Nandu Bare",
+     "party": "INC"
+    },
+    "turnout": 79.8
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:179",
+   "member": "Manju Rajendra Dadu",
+   "listedAs": "Manju Rajendra Dadu",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 113400,
+    "voteShare": 54.85,
+    "margin": 44805,
+    "marginPct": 21.67,
+    "runnerUp": {
+     "name": "Gendu Bai",
+     "party": "INC"
+    },
+    "turnout": 78.64
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:180",
+   "member": "Archna Chitnis",
+   "listedAs": "Archana Didi",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 100397,
+    "voteShare": 40.67,
+    "margin": 31171,
+    "marginPct": 12.63,
+    "runnerUp": {
+     "name": "Thakur Surendra Singh \"shera Bhaiya\"",
+     "party": "INC"
+    },
+    "turnout": 77.06
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:181",
+   "member": "Jhuma Dr Dhyan Singh Solanki",
+   "listedAs": "Smt Jhuma Dr Dhyansingh Solanki",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 92135,
+    "voteShare": 47.47,
+    "margin": 603,
+    "marginPct": 0.31,
+    "runnerUp": {
+     "name": "Nanda Brahmne",
+     "party": "BJP"
+    },
+    "turnout": 77.98
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:182",
+   "member": "Sachin Birla",
+   "listedAs": "Sachin Birla",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 90467,
+    "voteShare": 49.66,
+    "margin": 5499,
+    "marginPct": 3.02,
+    "runnerUp": {
+     "name": "Narendra Patel",
+     "party": "INC"
+    },
+    "turnout": 78.52
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:183",
+   "member": "Rajkumar Mev",
+   "listedAs": "Rajkumar Mev",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 94383,
+    "voteShare": 50.25,
+    "margin": 5919,
+    "marginPct": 3.15,
+    "runnerUp": {
+     "name": "Dr. Vijaylaxmi Sadho",
+     "party": "INC"
+    },
+    "turnout": 82.82
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:184",
+   "member": "Sachin Shubhash Yadav",
+   "listedAs": "Sachin Subhashchandra Yadav",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 102761,
+    "voteShare": 50.17,
+    "margin": 5672,
+    "marginPct": 2.77,
+    "runnerUp": {
+     "name": "Atmaram Patel",
+     "party": "BJP"
+    },
+    "turnout": 86
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:185",
+   "member": "Balkrishna Patidar",
+   "listedAs": "Balkrishn Patidar",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 101683,
+    "voteShare": 51.63,
+    "margin": 13765,
+    "marginPct": 6.99,
+    "runnerUp": {
+     "name": "Ravi Joshi",
+     "party": "INC"
+    },
+    "turnout": 81.09
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:186",
+   "member": "Kedar Chidabhai Dawar",
+   "listedAs": "Kedar Chidabhai Dawar",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 99043,
+    "voteShare": 49.8,
+    "margin": 12167,
+    "marginPct": 6.12,
+    "runnerUp": {
+     "name": "Chandar Singh Waskle",
+     "party": "BJP"
+    },
+    "turnout": 78.71
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:187",
+   "member": "Montu Solanki",
+   "listedAs": "Montu Solanki",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 106136,
+    "voteShare": 48.28,
+    "margin": 1677,
+    "marginPct": 0.76,
+    "runnerUp": {
+     "name": "Antar Singh Arya",
+     "party": "BJP"
+    },
+    "turnout": 77.29
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:188",
+   "member": "Bala Bachchan",
+   "listedAs": "Bala Bachchan",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 100333,
+    "voteShare": 47.75,
+    "margin": 890,
+    "marginPct": 0.42,
+    "runnerUp": {
+     "name": "Antar Devisingh Patel",
+     "party": "BJP"
+    },
+    "turnout": 83.11
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:189",
+   "member": "Shyam Barde",
+   "listedAs": "Shyam Barde",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 97181,
+    "voteShare": 48.64,
+    "margin": 13442,
+    "marginPct": 6.73,
+    "runnerUp": {
+     "name": "Chandrabhaga Kirade (Buaji )",
+     "party": "INC"
+    },
+    "turnout": 77.81
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:190",
+   "member": "Rajan Mandloi",
+   "listedAs": "Rajan Mandloi",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 101197,
+    "voteShare": 50.28,
+    "margin": 11172,
+    "marginPct": 5.55,
+    "runnerUp": {
+     "name": "Premsingh Patel",
+     "party": "BJP"
+    },
+    "turnout": 73.1
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:191",
+   "member": "Nagar Singh Chouhan",
+   "listedAs": "Chouhan Nagar Singh",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 83764,
+    "voteShare": 44.63,
+    "margin": 3723,
+    "marginPct": 1.98,
+    "runnerUp": {
+     "name": "Mukesh Patel",
+     "party": "INC"
+    },
+    "turnout": 70.85
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:192",
+   "member": "Sena Mahesh Patel",
+   "listedAs": "Sena - Mahesh Patel",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 80784,
+    "voteShare": 48.71,
+    "margin": 38757,
+    "marginPct": 23.37,
+    "runnerUp": {
+     "name": "Vishal Rawat",
+     "party": "BJP"
+    },
+    "turnout": 55.02
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:193",
+   "member": "Dr. Vikrant Bhuria",
+   "listedAs": "Dr. Vikrant Bhuria",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 103151,
+    "voteShare": 49.87,
+    "margin": 15693,
+    "marginPct": 7.59,
+    "runnerUp": {
+     "name": "Bhanu Bhuriya",
+     "party": "BJP"
+    },
+    "turnout": 66.22
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:194",
+   "member": "Veersingh Bhuriya",
+   "listedAs": "Veersingh Bhuriya",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 105197,
+    "voteShare": 45.45,
+    "margin": 1340,
+    "marginPct": 0.58,
+    "runnerUp": {
+     "name": "Kalsingh Bhabar",
+     "party": "BJP"
+    },
+    "turnout": 87.49
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:195",
+   "member": "Nirmala Bhuriya",
+   "listedAs": "Nirmala Dileepsingh Bhuria",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 101512,
+    "voteShare": 44.12,
+    "margin": 5647,
+    "marginPct": 2.45,
+    "runnerUp": {
+     "name": "Valsingh Maida",
+     "party": "INC"
+    },
+    "turnout": 79.97
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:196",
+   "member": "Pratap Grewal",
+   "listedAs": "Pratap Grewal",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 86114,
+    "voteShare": 49.35,
+    "margin": 4128,
+    "marginPct": 2.37,
+    "runnerUp": {
+     "name": "Welsingh Bhuriya \"",
+     "party": "BJP"
+    },
+    "turnout": 77.35
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:197",
+   "member": "Umang Singhar",
+   "listedAs": "Umang Singhar",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 98982,
+    "voteShare": 54.01,
+    "margin": 22119,
+    "marginPct": 12.07,
+    "runnerUp": {
+     "name": "Sardar Singh Meda",
+     "party": "BJP"
+    },
+    "turnout": 74.14
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:198",
+   "member": "Surendra Singh Honey Baghel",
+   "listedAs": "Baghel Surendra Singh Honey",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 114464,
+    "voteShare": 61.32,
+    "margin": 49888,
+    "marginPct": 26.72,
+    "runnerUp": {
+     "name": "Bhinde Jaydeep Patel",
+     "party": "BJP"
+    },
+    "turnout": 75.71
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:199",
+   "member": "Dr. Hiralal Alawa",
+   "listedAs": "Dr. Hiralal Alawa",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 90229,
+    "voteShare": 47.87,
+    "margin": 708,
+    "marginPct": 0.38,
+    "runnerUp": {
+     "name": "Kannoj Parmeshwar (Shiwram Gopal)",
+     "party": "BJP"
+    },
+    "turnout": 77.86
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:200",
+   "member": "Kalu Singh Thakur",
+   "listedAs": "Kalusingh Thakur",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 84207,
+    "voteShare": 47.76,
+    "margin": 356,
+    "marginPct": 0.2,
+    "runnerUp": {
+     "name": "Panchilal Meda",
+     "party": "INC"
+    },
+    "turnout": 80.52
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:201",
+   "member": "Neena Vikram Verma",
+   "listedAs": "Neena Vikram Verma",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 90371,
+    "voteShare": 44.08,
+    "margin": 9694,
+    "marginPct": 4.73,
+    "runnerUp": {
+     "name": "Prabha Balmukund Gautam",
+     "party": "INC"
+    },
+    "turnout": 79.5
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:202",
+   "member": "Bhanwar Singh Shekhawat (Babuji)",
+   "listedAs": "Bhanwarsingh Shekhawat \"babu Ji\"",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 93733,
+    "voteShare": 49.79,
+    "margin": 2976,
+    "marginPct": 1.58,
+    "runnerUp": {
+     "name": "Rajvardhansingh Prem Singh Dattigaon",
+     "party": "BJP"
+    },
+    "turnout": 85.45
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:203",
+   "member": "Manoj Nirbhay Singh Patel",
+   "listedAs": "Manoj Nirbhay Singh Patel",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 95577,
+    "voteShare": 43.14,
+    "margin": 13698,
+    "marginPct": 6.18,
+    "runnerUp": {
+     "name": "Vishal Jagdish Patel",
+     "party": "INC"
+    },
+    "turnout": 83.05
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:204",
+   "member": "Kailash Vijayvargiya",
+   "listedAs": "Kailash Vijayvargiya",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 158123,
+    "voteShare": 59.67,
+    "margin": 57939,
+    "marginPct": 21.87,
+    "runnerUp": {
+     "name": "Sanjay Shukla",
+     "party": "INC"
+    },
+    "turnout": 72.81
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:205",
+   "member": "Ramesh Mendola",
+   "listedAs": "Ramesh Mendola",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 169071,
+    "voteShare": 71.58,
+    "margin": 107047,
+    "marginPct": 45.32,
+    "runnerUp": {
+     "name": "Chintu Choukse",
+     "party": "INC"
+    },
+    "turnout": 67.94
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:206",
+   "member": "Golu Rakesh Shukla",
+   "listedAs": "Golu Shukla Rakesh",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 73541,
+    "voteShare": 54.61,
+    "margin": 14757,
+    "marginPct": 10.96,
+    "runnerUp": {
+     "name": "Deepak Mahesh Joshi \" Pintu \"",
+     "party": "INC"
+    },
+    "turnout": 71.92
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:207",
+   "member": "Malini Laxman Singh Gaur",
+   "listedAs": "Malini Laxmansingh Gaur",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 118870,
+    "voteShare": 68.09,
+    "margin": 69837,
+    "marginPct": 40,
+    "runnerUp": {
+     "name": "P L Raja Mandhwani",
+     "party": "INC"
+    },
+    "turnout": 72.85
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:208",
+   "member": "Mahendra Hardia",
+   "listedAs": "Mahendra Hardia",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 16,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 144733,
+    "voteShare": 51.43,
+    "margin": 15671,
+    "marginPct": 5.57,
+    "runnerUp": {
+     "name": "Satyanarayan Rameshwar Patel",
+     "party": "INC"
+    },
+    "turnout": 68.3
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:209",
+   "member": "Usha Thakur",
+   "listedAs": "Usha Babu Singh Thakur",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 102989,
+    "voteShare": 47.1,
+    "margin": 34392,
+    "marginPct": 15.73,
+    "runnerUp": {
+     "name": "Antar Singh Darbar",
+     "party": "IND"
+    },
+    "turnout": 77.89
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:210",
+   "member": "Mahadev Verma (Madhu Verma)",
+   "listedAs": "Madhu Verma",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 151672,
+    "voteShare": 55.42,
+    "margin": 35522,
+    "marginPct": 12.98,
+    "runnerUp": {
+     "name": "Jitu Patwari",
+     "party": "INC"
+    },
+    "turnout": 76.71
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:211",
+   "member": "Tulsiram Silawat",
+   "listedAs": "Tulsiram Silawat",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 151048,
+    "voteShare": 61.7,
+    "margin": 68854,
+    "marginPct": 28.13,
+    "runnerUp": {
+     "name": "Reena Bourasi Didi",
+     "party": "INC"
+    },
+    "turnout": 80.94
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:212",
+   "member": "Tejbahadur Singh Chauhan",
+   "listedAs": "Dr. Tejbahadur Singh Chauhan",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 93552,
+    "voteShare": 52.18,
+    "margin": 15927,
+    "marginPct": 8.88,
+    "runnerUp": {
+     "name": "Dilip Singh Gurjar",
+     "party": "INC"
+    },
+    "turnout": 81.15
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:213",
+   "member": "Dinesh Jain Bose",
+   "listedAs": "Dinesh Jain Boss",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 75454,
+    "voteShare": 42.57,
+    "margin": 290,
+    "marginPct": 0.16,
+    "runnerUp": {
+     "name": "Bahadur Singh Chouhan",
+     "party": "BJP"
+    },
+    "turnout": 82.36
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:214",
+   "member": "Mahesh Parmar",
+   "listedAs": "Mahesh Parmar",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 75819,
+    "voteShare": 49.25,
+    "margin": 2183,
+    "marginPct": 1.42,
+    "runnerUp": {
+     "name": "Tarachand Goyal",
+     "party": "BJP"
+    },
+    "turnout": 82.03
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:215",
+   "member": "Satish Malviya",
+   "listedAs": "Satish Malviya",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 96236,
+    "voteShare": 52.27,
+    "margin": 17666,
+    "marginPct": 9.6,
+    "runnerUp": {
+     "name": "Ramlal Malviya",
+     "party": "INC"
+    },
+    "turnout": 82.66
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:216",
+   "member": "Anil Jain Kaluheda",
+   "listedAs": "Anil Jain Kaluheda",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 93535,
+    "voteShare": 57.71,
+    "margin": 27513,
+    "marginPct": 16.98,
+    "runnerUp": {
+     "name": "Smt. Maya Rajesh Trivedi",
+     "party": "INC"
+    },
+    "turnout": 71.37
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:217",
+   "member": "Dr. Mohan Yadav",
+   "listedAs": "Dr. Mohan Yadav",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 95699,
+    "voteShare": 52.08,
+    "margin": 12941,
+    "marginPct": 7.04,
+    "runnerUp": {
+     "name": "Chetan Premnarayan Yadav",
+     "party": "INC"
+    },
+    "turnout": 71.43
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:218",
+   "member": "Jitendra Uday Singh Pandya",
+   "listedAs": "Jitendra Uday Singh Pandya",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 80728,
+    "voteShare": 46.96,
+    "margin": 36693,
+    "marginPct": 21.35,
+    "runnerUp": {
+     "name": "Murli Morwal",
+     "party": "INC"
+    },
+    "turnout": 84.39
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:219",
+   "member": "Mathuralal Damar",
+   "listedAs": "Mathura Lal Damar",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 102968,
+    "voteShare": 55.83,
+    "margin": 34324,
+    "marginPct": 18.61,
+    "runnerUp": {
+     "name": "Laxman Singh Dindor",
+     "party": "INC"
+    },
+    "turnout": 86.47
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:220",
+   "member": "Chetanya Kumar Kashyap",
+   "listedAs": "Chetanya Kasyap \"bhaiyyaji\"",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 109656,
+    "voteShare": 67.83,
+    "margin": 60708,
+    "marginPct": 37.55,
+    "runnerUp": {
+     "name": "Paras Dada",
+     "party": "INC"
+    },
+    "turnout": 74.68
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:221",
+   "member": "Kamleshwar Dodiyar",
+   "listedAs": "Kamleshwar Dodiyar",
+   "last": {
+    "year": 2023,
+    "party": "BAP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 71219,
+    "voteShare": 37.36,
+    "margin": 4618,
+    "marginPct": 2.42,
+    "runnerUp": {
+     "name": "Harsh Vijay Gehlot \"guddu\"",
+     "party": "INC"
+    },
+    "turnout": 90.73
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:222",
+   "member": "Dr. Rajendra Pandey (Raju Bhaiya)",
+   "listedAs": "Rajendra Pandey \"raju Bhaiya\"",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 92019,
+    "voteShare": 44.89,
+    "margin": 26021,
+    "marginPct": 12.69,
+    "runnerUp": {
+     "name": "Virendra Singh Solanki",
+     "party": "INC"
+    },
+    "turnout": 86.26
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:223",
+   "member": "Dr. Chintamani Malviya",
+   "listedAs": "Dr. Chintamani Malviya",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 106762,
+    "voteShare": 57.44,
+    "margin": 68884,
+    "marginPct": 37.06,
+    "runnerUp": {
+     "name": "Premchandra Guddu",
+     "party": "IND"
+    },
+    "turnout": 83.65
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:224",
+   "member": "Vipin Jain",
+   "listedAs": "Vipin Jain",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 105316,
+    "voteShare": 49.43,
+    "margin": 2049,
+    "marginPct": 0.96,
+    "runnerUp": {
+     "name": "Yashpalsingh Sisodiya",
+     "party": "BJP"
+    },
+    "turnout": 81.82
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:225",
+   "member": "Jagdish Devda",
+   "listedAs": "Jagdish Devda",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 115498,
+    "voteShare": 54.2,
+    "margin": 59024,
+    "marginPct": 27.7,
+    "runnerUp": {
+     "name": "Shyamlal Jokchand",
+     "party": "IND"
+    },
+    "turnout": 86.73
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:226",
+   "member": "Hardeepsingh Dang",
+   "listedAs": "Dung Hardeepsingh",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 124295,
+    "voteShare": 53.06,
+    "margin": 22669,
+    "marginPct": 9.68,
+    "runnerUp": {
+     "name": "Rakesh Patidar",
+     "party": "INC"
+    },
+    "turnout": 84.23
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:227",
+   "member": "Chandar Singh Sisodiya",
+   "listedAs": "Chandar Singh Sisodiya",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 108602,
+    "voteShare": 52.81,
+    "margin": 18107,
+    "marginPct": 8.8,
+    "runnerUp": {
+     "name": "Subhash Kumar Sojatia",
+     "party": "INC"
+    },
+    "turnout": 82.18
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:228",
+   "member": "Anirudha (Madhav) Maroo",
+   "listedAs": "Aniruddha (Madhav) Maroo",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 90980,
+    "voteShare": 53.94,
+    "margin": 18987,
+    "marginPct": 11.26,
+    "runnerUp": {
+     "name": "Narendra Nahata",
+     "party": "INC"
+    },
+    "turnout": 84.3
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:229",
+   "member": "Dilip Singh Parihar",
+   "listedAs": "Dilip Singh Parihar",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 105290,
+    "voteShare": 55.67,
+    "margin": 26283,
+    "marginPct": 13.9,
+    "runnerUp": {
+     "name": "Umrao Singh Gurjar",
+     "party": "INC"
+    },
+    "turnout": 82.57
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  },
+  {
+   "seat": "madhya-pradesh:230",
+   "member": "Omprakash Sakhlecha",
+   "listedAs": "Omprakash Sakhlecha",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-madhya-pradesh-2023",
+    "votes": 60458,
+    "voteShare": 38,
+    "margin": 2364,
+    "marginPct": 1.49,
+    "runnerUp": {
+     "name": "Samandar Patel",
+     "party": "INC"
+    },
+    "turnout": 87.58
+   },
+   "sourceId": "eci-madhya-pradesh-2023"
+  }
+ ],
+ "unmatched": [
+  {
+   "seat": "madhya-pradesh:2",
+   "name": "Ramniwas Rawat",
+   "why": "the 2024 by-election was won by Mukesh Malhotra; the High Court set that result aside and declared the runner-up, Ramniwas Rawat, elected, and the Supreme Court upheld this on 9 December 2026"
+  }
+ ]
+}

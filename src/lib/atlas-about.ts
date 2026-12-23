@@ -69,12 +69,12 @@ export function describeRoute(country: string, route: AtlasRoute, data: AtlasDat
             const house = data.assemblies[route.state];
             const seat = house?.seats.find(x => x.id === `${route.state}:${route.number}`);
             if (!house || !seat) return null;
-            const won = seat.member && data.elections?.bySeat[seat.id]?.last;
+            const won = seat.member && data.elections[route.state]?.bySeat[seat.id]?.last;
             return {
                 title: `${seat.name} (assembly), ${stateName(route.state)}`,
                 summary: [
                     sitting(house, seat.name, seat.member),
-                    won && won.marginPct != null && `Won in ${won.year} by ${won.marginPct}% of the votes cast.`,
+                    won && won.marginPct != null && `Won in ${won.year} by ${won.marginPct}% of the votes counted.`,
                 ].filter(Boolean).join(' '),
             };
         }

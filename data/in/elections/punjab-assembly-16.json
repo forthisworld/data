@@ -1,0 +1,3089 @@
+{
+ "id": "elections-punjab-assembly-16",
+ "house": "Punjab Legislative Assembly",
+ "state": "punjab",
+ "asOf": "2026-12-23",
+ "generalElections": [
+  2022,
+  2017
+ ],
+ "byElectionsSince": "2022-01",
+ "note": "The Commission compiles these reports from the index cards filled in for each seat, and says the returning officers' statutory forms are final.",
+ "sources": [
+  {
+   "id": "eci-by-punjab-10-2024-11",
+   "title": "Dera Baba Nanak (assembly), by-election of November 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/31",
+   "retrievedAt": "2026-12-23",
+   "sha256": "7d0c44def098ed9298f3d6d6bb0ad1aa99a46c2a7f018ccba3d40bd962d861d5"
+  },
+  {
+   "id": "eci-by-punjab-103-2024-11",
+   "title": "Barnala (assembly), by-election of November 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/31",
+   "retrievedAt": "2026-12-23",
+   "sha256": "179f35fb0a74e2425de1709ae5405539ffbe05e1466b7f1795d5ab0257d5fe9b"
+  },
+  {
+   "id": "eci-by-punjab-34-2024-07",
+   "title": "Jalandhar West (assembly), by-election of July 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/31",
+   "retrievedAt": "2026-12-23",
+   "sha256": "1fe9d61782b251ab13649c74a4db19d2f324c5cd0592cd2eaebc7345f9dcfa37"
+  },
+  {
+   "id": "eci-by-punjab-44-2024-11",
+   "title": "Chabbewal (assembly), by-election of November 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/31",
+   "retrievedAt": "2026-12-23",
+   "sha256": "cd8dc3d1ea408a1a8111a8f5f85044a3a738867ebc04a66db1ceaac3aadf1569"
+  },
+  {
+   "id": "eci-by-punjab-64-2025-06",
+   "title": "Ludhiana West (assembly), by-election of June 2025: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2025/13",
+   "retrievedAt": "2026-12-23",
+   "sha256": "12c18087df4680389fcfb83090389fcfbd2a9e7114e1a690757fb6c546a3f7f0"
+  },
+  {
+   "id": "eci-by-punjab-84-2024-11",
+   "title": "Gidderbaha (assembly), by-election of November 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/31",
+   "retrievedAt": "2026-12-23",
+   "sha256": "4f086604f446a8a657b0ce9ab5dedf9429e841a3cdeabc2a1435fa6ad551220e"
+  },
+  {
+   "id": "eci-punjab-2017",
+   "title": "Punjab Legislative Assembly, general election 2017: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2017/doc/3614",
+   "retrievedAt": "2026-12-23",
+   "sha256": "734173dba6e14719cd41e5134c27ac37f118eaaf39e5668df14ec58199a55b2e"
+  },
+  {
+   "id": "eci-punjab-2022",
+   "title": "Punjab Legislative Assembly, general election 2022: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2022/doc/14165",
+   "retrievedAt": "2026-12-23",
+   "sha256": "58b08ae8fdb316b01418ab5332c9d5671254c604bdd820d7cb3f9cc28ea9309a"
+  }
+ ],
+ "seats": [
+  {
+   "seat": "punjab:1",
+   "member": "Naresh Puri",
+   "listedAs": "Naresh Puri",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-punjab-2022",
+    "votes": 46916,
+    "voteShare": 36.27,
+    "margin": 4636,
+    "marginPct": 3.58,
+    "runnerUp": {
+     "name": "Dinesh Singh (Babbu)",
+     "party": "BJP"
+    },
+    "turnout": 75.95
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "IND",
+     "position": 3,
+     "candidates": 9,
+     "sourceId": "eci-punjab-2017",
+     "votes": 28675,
+     "voteShare": 22.87,
+     "turnout": 78.85
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:2",
+   "member": "Lal Chand",
+   "listedAs": "Lal Chand",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-punjab-2022",
+    "votes": 50339,
+    "voteShare": 36.59,
+    "margin": 1204,
+    "marginPct": 0.88,
+    "runnerUp": {
+     "name": "Joginder Pal",
+     "party": "INC"
+    },
+    "turnout": 73.6
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "RMPI",
+     "position": 3,
+     "candidates": 16,
+     "sourceId": "eci-punjab-2017",
+     "votes": 13353,
+     "voteShare": 10.19,
+     "turnout": 75.2
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:3",
+   "member": "Ashwani Kumar Sharma",
+   "listedAs": "Ashwani Kumar Sharma",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-punjab-2022",
+    "votes": 43132,
+    "voteShare": 38.01,
+    "margin": 7759,
+    "marginPct": 6.84,
+    "runnerUp": {
+     "name": "Amit Vij",
+     "party": "INC"
+    },
+    "turnout": 73.82
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 10,
+     "sourceId": "eci-punjab-2017",
+     "votes": 45213,
+     "voteShare": 40.79,
+     "turnout": 76.13
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:4",
+   "member": "Barindermeet Singh Pahra",
+   "listedAs": "Barindermeet Singh Pahra",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-punjab-2022",
+    "votes": 43743,
+    "voteShare": 35.23,
+    "margin": 7335,
+    "marginPct": 5.91,
+    "runnerUp": {
+     "name": "Gurbachan Singh Babehali",
+     "party": "SAD"
+    },
+    "turnout": 72.36
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-punjab-2017",
+     "votes": 67709,
+     "voteShare": 57.68,
+     "margin": 28956,
+     "marginPct": 24.67,
+     "runnerUp": {
+      "name": "Gurbachan Singh Babehali",
+      "party": "SAD"
+     },
+     "turnout": 75.6
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:5",
+   "member": "Aruna Chaudhary",
+   "listedAs": "Aruna Chaudhary",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-punjab-2022",
+    "votes": 51133,
+    "voteShare": 36.6,
+    "margin": 1131,
+    "marginPct": 0.81,
+    "runnerUp": {
+     "name": "Shamsher Singh",
+     "party": "AAP"
+    },
+    "turnout": 71.03
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-punjab-2017",
+     "votes": 72176,
+     "voteShare": 55.3,
+     "margin": 31917,
+     "marginPct": 24.45,
+     "runnerUp": {
+      "name": "Bishan Dass",
+      "party": "BJP"
+     },
+     "turnout": 71.8
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:6",
+   "member": "Partap Singh Bajwa",
+   "listedAs": "Partap Singh Bajwa",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-punjab-2022",
+    "votes": 48679,
+    "voteShare": 36.55,
+    "margin": 7174,
+    "marginPct": 5.39,
+    "runnerUp": {
+     "name": "Guriqbal Singh Mahal",
+     "party": "SAD"
+    },
+    "turnout": 72.16
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:7",
+   "member": "Amansher Singh (Shery Kalsi)",
+   "listedAs": "Amansher Singh (Shery Kalsi)",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-punjab-2022",
+    "votes": 55570,
+    "voteShare": 43.57,
+    "margin": 28472,
+    "marginPct": 22.32,
+    "runnerUp": {
+     "name": "Ashwani Sekhri",
+     "party": "INC"
+    },
+    "turnout": 67.22
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:8",
+   "member": "Amarpal Singh",
+   "listedAs": "Amarpal Singh",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-punjab-2022",
+    "votes": 53205,
+    "voteShare": 42.74,
+    "margin": 16963,
+    "marginPct": 13.63,
+    "runnerUp": {
+     "name": "Rajanbir Singh",
+     "party": "SAD"
+    },
+    "turnout": 68.69
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "AAP",
+     "position": 3,
+     "candidates": 7,
+     "sourceId": "eci-punjab-2017",
+     "votes": 24294,
+     "voteShare": 19.51,
+     "turnout": 73.05
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:9",
+   "member": "Tript Rajinder Singh Bajwa",
+   "listedAs": "Tript Rajinder Singh Bajwa",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-punjab-2022",
+    "votes": 46311,
+    "voteShare": 35.95,
+    "margin": 5545,
+    "marginPct": 4.3,
+    "runnerUp": {
+     "name": "Lakhbir Singh Lodhinangal",
+     "party": "SAD"
+    },
+    "turnout": 72.43
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-punjab-2017",
+     "votes": 54348,
+     "voteShare": 43.81,
+     "margin": 1999,
+     "marginPct": 1.61,
+     "runnerUp": {
+      "name": "Nirmal Singh Kahlon",
+      "party": "SAD"
+     },
+     "turnout": 75.04
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:10",
+   "member": "Gurdeep Singh Randhawa",
+   "listedAs": "Gurdeep Singh Randhawa",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-11-23",
+    "party": "AAP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-by-punjab-10-2024-11",
+    "votes": 59104,
+    "voteShare": 47.68,
+    "margin": 5699,
+    "marginPct": 4.6,
+    "runnerUp": {
+     "name": "Jatinder Kaur Randhawa",
+     "party": "INC"
+    },
+    "turnout": 63.37
+   },
+   "earlier": [
+    {
+     "year": 2022,
+     "party": "AAP",
+     "position": 3,
+     "candidates": 10,
+     "sourceId": "eci-punjab-2022",
+     "votes": 31742,
+     "voteShare": 21.99,
+     "turnout": 73.25
+    }
+   ],
+   "sourceId": "eci-by-punjab-10-2024-11"
+  },
+  {
+   "seat": "punjab:11",
+   "member": "Kuldeep Singh Dhaliwal",
+   "listedAs": "Kuldeep Singh Dhaliwal",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-punjab-2022",
+    "votes": 43555,
+    "voteShare": 35.69,
+    "margin": 7843,
+    "marginPct": 6.43,
+    "runnerUp": {
+     "name": "Amarpal Singh Bonny Ajnala",
+     "party": "SAD"
+    },
+    "turnout": 76.9
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:12",
+   "member": "Sukhbinder Singh Sarkaria",
+   "listedAs": "Sukhbinder Singh Sarkaria",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-punjab-2022",
+    "votes": 46872,
+    "voteShare": 35.08,
+    "margin": 5474,
+    "marginPct": 4.1,
+    "runnerUp": {
+     "name": "Vir Singh Lopoke",
+     "party": "SAD"
+    },
+    "turnout": 74.72
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-punjab-2017",
+     "votes": 59628,
+     "voteShare": 45.17,
+     "margin": 5727,
+     "marginPct": 4.34,
+     "runnerUp": {
+      "name": "Vir Singh Lopoke",
+      "party": "SAD"
+     },
+     "turnout": 78.95
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:13",
+   "member": "Ganieve Kaur Majithia",
+   "listedAs": "Ganieve Kaur Majithia",
+   "last": {
+    "year": 2022,
+    "party": "SAD",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-punjab-2022",
+    "votes": 57027,
+    "voteShare": 46.69,
+    "margin": 26062,
+    "marginPct": 21.34,
+    "runnerUp": {
+     "name": "Sukhjinder Raj Singh (Lalli)",
+     "party": "AAP"
+    },
+    "turnout": 72.81
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:14",
+   "member": "E.T.O. Harbhajan Singh",
+   "listedAs": "Harbhajan Singh E.T.O.",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-punjab-2022",
+    "votes": 59724,
+    "voteShare": 46.41,
+    "margin": 25383,
+    "marginPct": 19.73,
+    "runnerUp": {
+     "name": "Sukhwinder Singh \"danny\" Bandala",
+     "party": "INC"
+    },
+    "turnout": 70.6
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "AAP",
+     "position": 3,
+     "candidates": 8,
+     "sourceId": "eci-punjab-2017",
+     "votes": 33912,
+     "voteShare": 26.99,
+     "turnout": 74.08
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:17",
+   "member": "Ajay Gupta",
+   "listedAs": "Ajay Gupta",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-punjab-2022",
+    "votes": 40837,
+    "voteShare": 46.83,
+    "margin": 14026,
+    "marginPct": 16.08,
+    "runnerUp": {
+     "name": "Om Parkash Soni",
+     "party": "INC"
+    },
+    "turnout": 59.25
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "AAP",
+     "position": 3,
+     "candidates": 9,
+     "sourceId": "eci-punjab-2017",
+     "votes": 7171,
+     "voteShare": 7.91,
+     "turnout": 66.72
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:18",
+   "member": "Jeevan Jyot Kaur",
+   "listedAs": "Jeevan Jyot Kaur",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-punjab-2022",
+    "votes": 39679,
+    "voteShare": 36.74,
+    "margin": 6750,
+    "marginPct": 6.25,
+    "runnerUp": {
+     "name": "Navjot Singh Sidhu",
+     "party": "INC"
+    },
+    "turnout": 64.17
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:19",
+   "member": "Dr. Inderbir Singh Nijjar",
+   "listedAs": "Inderbir Singh Nijjar",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-punjab-2022",
+    "votes": 53053,
+    "voteShare": 50.1,
+    "margin": 27503,
+    "marginPct": 25.97,
+    "runnerUp": {
+     "name": "Talbir Singh Gill",
+     "party": "SAD"
+    },
+    "turnout": 59.58
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "AAP",
+     "position": 2,
+     "candidates": 12,
+     "sourceId": "eci-punjab-2017",
+     "votes": 24923,
+     "voteShare": 26.7,
+     "turnout": 62.74
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:20",
+   "member": "ADC Jaswinder Singh Ramdas",
+   "listedAs": "Jaswinder Singh",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-punjab-2022",
+    "votes": 56798,
+    "voteShare": 44.32,
+    "margin": 19794,
+    "marginPct": 15.45,
+    "runnerUp": {
+     "name": "Gulzar Singh Ranike",
+     "party": "SAD"
+    },
+    "turnout": 67.25
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:22",
+   "member": "Sarvan Singh Dhun",
+   "listedAs": "Sarvan Singh Dhun",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-punjab-2022",
+    "votes": 64541,
+    "voteShare": 41.64,
+    "margin": 11882,
+    "marginPct": 7.67,
+    "runnerUp": {
+     "name": "Virsa Singh Valtoha",
+     "party": "SAD"
+    },
+    "turnout": 71.08
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:24",
+   "member": "Manjinder Singh Lalpura",
+   "listedAs": "Manjinder Singh Lalpura",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-punjab-2022",
+    "votes": 55756,
+    "voteShare": 38.38,
+    "margin": 16491,
+    "marginPct": 11.35,
+    "runnerUp": {
+     "name": "Ramanjeet Singh Sahota Sikki",
+     "party": "INC"
+    },
+    "turnout": 71.37
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:26",
+   "member": "Sukhpal Singh Khaira",
+   "listedAs": "Sukhpal Singh Khaira",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-punjab-2022",
+    "votes": 37254,
+    "voteShare": 41.15,
+    "margin": 9225,
+    "marginPct": 10.19,
+    "runnerUp": {
+     "name": "Bibi Jagir Kaur",
+     "party": "SAD"
+    },
+    "turnout": 66.14
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "AAP",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-punjab-2017",
+     "votes": 48873,
+     "voteShare": 49.9,
+     "margin": 8202,
+     "marginPct": 8.37,
+     "runnerUp": {
+      "name": "Yuvraj Bhupinder Singh",
+      "party": "SAD"
+     },
+     "turnout": 74.87
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:27",
+   "member": "Rana Gurjeet Singh",
+   "listedAs": "Rana Gurjeet Singh",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-punjab-2022",
+    "votes": 44096,
+    "voteShare": 42.94,
+    "margin": 7304,
+    "marginPct": 7.11,
+    "runnerUp": {
+     "name": "Manju Rana",
+     "party": "AAP"
+    },
+    "turnout": 68.41
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-punjab-2017",
+     "votes": 56378,
+     "voteShare": 53.42,
+     "margin": 28817,
+     "marginPct": 27.3,
+     "runnerUp": {
+      "name": "Advocate Paramjit Singh",
+      "party": "SAD"
+     },
+     "turnout": 74.69
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:28",
+   "member": "Rana Inder Partap Singh",
+   "listedAs": "Rana Inder Partap Singh",
+   "last": {
+    "year": 2022,
+    "party": "IND",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-punjab-2022",
+    "votes": 41337,
+    "voteShare": 38.24,
+    "margin": 11434,
+    "marginPct": 10.58,
+    "runnerUp": {
+     "name": "Sajjan Singh Cheema",
+     "party": "AAP"
+    },
+    "turnout": 72.8
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:29",
+   "member": "Balwinder Singh Dhaliwal",
+   "listedAs": "Balwinder Singh Dhaliwal",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-punjab-2022",
+    "votes": 37217,
+    "voteShare": 29.08,
+    "margin": 2712,
+    "marginPct": 2.12,
+    "runnerUp": {
+     "name": "Joginder Singh Mann",
+     "party": "AAP"
+    },
+    "turnout": 66.28
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:30",
+   "member": "Vikramjit Singh Chaudhary",
+   "listedAs": "Vikramjit Singh Chaudhary",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-punjab-2022",
+    "votes": 48288,
+    "voteShare": 34.52,
+    "margin": 12303,
+    "marginPct": 8.8,
+    "runnerUp": {
+     "name": "Baldev Singh Khaira",
+     "party": "SAD"
+    },
+    "turnout": 67.5
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 2,
+     "candidates": 8,
+     "sourceId": "eci-punjab-2017",
+     "votes": 37859,
+     "voteShare": 25.76,
+     "turnout": 75.78
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:31",
+   "member": "Inderjit Kaur Mann",
+   "listedAs": "Inderjit Kaur Mann",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-punjab-2022",
+    "votes": 42868,
+    "voteShare": 31.95,
+    "margin": 2869,
+    "marginPct": 2.14,
+    "runnerUp": {
+     "name": "Gurpartap Singh Wadala",
+     "party": "SAD"
+    },
+    "turnout": 68.83
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:32",
+   "member": "Hardev Singh Laddi",
+   "listedAs": "Hardev Singh Laddi",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-punjab-2022",
+    "votes": 51661,
+    "voteShare": 38.99,
+    "margin": 12079,
+    "marginPct": 9.12,
+    "runnerUp": {
+     "name": "Bachitar Singh Kohar",
+     "party": "SAD"
+    },
+    "turnout": 72.77
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 2,
+     "candidates": 11,
+     "sourceId": "eci-punjab-2017",
+     "votes": 42008,
+     "voteShare": 31.04,
+     "turnout": 78.58
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:33",
+   "member": "Balkar Singh",
+   "listedAs": "Balkar Singh",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-punjab-2022",
+    "votes": 41830,
+    "voteShare": 33.47,
+    "margin": 4574,
+    "marginPct": 3.66,
+    "runnerUp": {
+     "name": "Chaudhary Surinder Singh",
+     "party": "INC"
+    },
+    "turnout": 67.65
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:34",
+   "member": "Mohinder Paul",
+   "listedAs": "Mohinder Bhagat",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-07-13",
+    "party": "AAP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-by-punjab-34-2024-07",
+    "votes": 55246,
+    "voteShare": 58.39,
+    "margin": 37325,
+    "marginPct": 39.45,
+    "runnerUp": {
+     "name": "Sheetal Angural",
+     "party": "BJP"
+    },
+    "turnout": 55
+   },
+   "earlier": [
+    {
+     "year": 2022,
+     "party": "BJP",
+     "position": 3,
+     "candidates": 12,
+     "sourceId": "eci-punjab-2022",
+     "votes": 33486,
+     "voteShare": 28.81,
+     "turnout": 67.71
+    },
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 7,
+     "sourceId": "eci-punjab-2017",
+     "votes": 36649,
+     "voteShare": 33.14,
+     "turnout": 72.81
+    }
+   ],
+   "sourceId": "eci-by-punjab-34-2024-07"
+  },
+  {
+   "seat": "punjab:35",
+   "member": "Raman Arora",
+   "listedAs": "Raman Arora",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-punjab-2022",
+    "votes": 33011,
+    "voteShare": 30.98,
+    "margin": 247,
+    "marginPct": 0.23,
+    "runnerUp": {
+     "name": "Rajinder Beri",
+     "party": "INC"
+    },
+    "turnout": 61.14
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:36",
+   "member": "Avtar Singh Junior",
+   "listedAs": "Avtar Singh Junior",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-punjab-2022",
+    "votes": 47338,
+    "voteShare": 36.94,
+    "margin": 9486,
+    "marginPct": 7.4,
+    "runnerUp": {
+     "name": "K D Bhandari",
+     "party": "BJP"
+    },
+    "turnout": 66.69
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-punjab-2017",
+     "votes": 69715,
+     "voteShare": 56,
+     "margin": 32291,
+     "marginPct": 25.94,
+     "runnerUp": {
+      "name": "K D Bhandari",
+      "party": "BJP"
+     },
+     "turnout": 72.2
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:37",
+   "member": "Pargat Singh Powar",
+   "listedAs": "Pargat Singh Powar",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-punjab-2022",
+    "votes": 40816,
+    "voteShare": 32.63,
+    "margin": 5808,
+    "marginPct": 4.64,
+    "runnerUp": {
+     "name": "Surinder Singh Sodhi",
+     "party": "AAP"
+    },
+    "turnout": 64.48
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-punjab-2017",
+     "votes": 59349,
+     "voteShare": 46.8,
+     "margin": 29124,
+     "marginPct": 22.97,
+     "runnerUp": {
+      "name": "Sarabjit Singh Makkar",
+      "party": "SAD"
+     },
+     "turnout": 68.74
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:38",
+   "member": "Sukhwinder Singh Kotli",
+   "listedAs": "Sukhwinder Singh Kotli",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-punjab-2022",
+    "votes": 39554,
+    "voteShare": 34.77,
+    "margin": 4567,
+    "marginPct": 4.01,
+    "runnerUp": {
+     "name": "Pawan Kumar Tinu",
+     "party": "SAD"
+    },
+    "turnout": 67.74
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:39",
+   "member": "Jangi Lal Mahajan",
+   "listedAs": "Jangi Lal Mahajan",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-punjab-2022",
+    "votes": 41044,
+    "voteShare": 28.64,
+    "margin": 2691,
+    "marginPct": 1.88,
+    "runnerUp": {
+     "name": "Prof. Gurdhian Singh Multani",
+     "party": "AAP"
+    },
+    "turnout": 68.87
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "IND",
+     "position": 3,
+     "candidates": 11,
+     "sourceId": "eci-punjab-2017",
+     "votes": 20542,
+     "voteShare": 15.12,
+     "turnout": 70.7
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:40",
+   "member": "Karambir Singh",
+   "listedAs": "Karambir Singh",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-punjab-2022",
+    "votes": 43272,
+    "voteShare": 32.42,
+    "margin": 8587,
+    "marginPct": 6.43,
+    "runnerUp": {
+     "name": "Arun Dogra",
+     "party": "INC"
+    },
+    "turnout": 66.27
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:41",
+   "member": "Jasvir Singh Raja Gill",
+   "listedAs": "Jasvir Singh Raja Gill",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-punjab-2022",
+    "votes": 42576,
+    "voteShare": 34.01,
+    "margin": 4190,
+    "marginPct": 3.35,
+    "runnerUp": {
+     "name": "Sangat Singh Gilzian",
+     "party": "INC"
+    },
+    "turnout": 68.39
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "AAP",
+     "position": 3,
+     "candidates": 9,
+     "sourceId": "eci-punjab-2017",
+     "votes": 32445,
+     "voteShare": 25.73,
+     "turnout": 71.53
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:42",
+   "member": "Dr. Ravjot Singh",
+   "listedAs": "Dr.Ravjot Singh",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-punjab-2022",
+    "votes": 60730,
+    "voteShare": 48.97,
+    "margin": 21356,
+    "marginPct": 17.22,
+    "runnerUp": {
+     "name": "Pawan Kumar Adia",
+     "party": "INC"
+    },
+    "turnout": 69.32
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "AAP",
+     "position": 2,
+     "candidates": 6,
+     "sourceId": "eci-punjab-2017",
+     "votes": 42797,
+     "voteShare": 34.54,
+     "turnout": 74.3
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:43",
+   "member": "Bram Shankar Sharma (Jimpa)",
+   "listedAs": "Bram Shanker (Jimpa)",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-punjab-2022",
+    "votes": 51112,
+    "voteShare": 39.96,
+    "margin": 13859,
+    "marginPct": 10.84,
+    "runnerUp": {
+     "name": "Sunder Sham Arora",
+     "party": "INC"
+    },
+    "turnout": 66.19
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:44",
+   "member": "Dr. Ishank Kumar",
+   "listedAs": "Dr. Ishank Kumar",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-11-23",
+    "party": "AAP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-by-punjab-44-2024-11",
+    "votes": 51904,
+    "voteShare": 60.78,
+    "margin": 28690,
+    "marginPct": 33.59,
+    "runnerUp": {
+     "name": "Ranjit Kumar",
+     "party": "INC"
+    },
+    "turnout": 53.4
+   },
+   "sourceId": "eci-by-punjab-44-2024-11"
+  },
+  {
+   "seat": "punjab:45",
+   "member": "Jai Krishan Singh Rouri",
+   "listedAs": "Jai Krishan",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-punjab-2022",
+    "votes": 32341,
+    "voteShare": 26.41,
+    "margin": 4179,
+    "marginPct": 3.41,
+    "runnerUp": {
+     "name": "Amarpreet Singh Lally",
+     "party": "INC"
+    },
+    "turnout": 69.47
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "AAP",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-punjab-2017",
+     "votes": 41720,
+     "voteShare": 33.2,
+     "margin": 1650,
+     "marginPct": 1.31,
+     "runnerUp": {
+      "name": "Surinder Singh Heer",
+      "party": "SAD"
+     },
+     "turnout": 74.09
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:46",
+   "member": "Dr. Sukhwinder Kumar Sukhi",
+   "listedAs": "Sukhwinder Kumar Sukhi Dr.",
+   "last": {
+    "year": 2022,
+    "party": "SAD",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-punjab-2022",
+    "votes": 37338,
+    "voteShare": 32.38,
+    "margin": 5069,
+    "marginPct": 4.4,
+    "runnerUp": {
+     "name": "Tarlochan Singh",
+     "party": "INC"
+    },
+    "turnout": 69.71
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "SAD",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-punjab-2017",
+     "votes": 45256,
+     "voteShare": 36.93,
+     "margin": 1893,
+     "marginPct": 1.54,
+     "runnerUp": {
+      "name": "Harjot",
+      "party": "AAP"
+     },
+     "turnout": 77.06
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:47",
+   "member": "Dr. Nachhatar Pal",
+   "listedAs": "Dr. Nachhatar Pal",
+   "last": {
+    "year": 2022,
+    "party": "BSP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-punjab-2022",
+    "votes": 37031,
+    "voteShare": 29.9,
+    "margin": 5376,
+    "marginPct": 4.34,
+    "runnerUp": {
+     "name": "Lalit Mohan Ballu",
+     "party": "AAP"
+    },
+    "turnout": 69.82
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BSP",
+     "position": 4,
+     "candidates": 9,
+     "sourceId": "eci-punjab-2017",
+     "votes": 19578,
+     "voteShare": 15.22,
+     "turnout": 76.49
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:48",
+   "member": "Santosh Kumari Kataria",
+   "listedAs": "Santosh Kumari Katariaa",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-punjab-2022",
+    "votes": 39633,
+    "voteShare": 34.47,
+    "margin": 4541,
+    "marginPct": 3.95,
+    "runnerUp": {
+     "name": "Sunita Rani",
+     "party": "SAD"
+    },
+    "turnout": 73.59
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:49",
+   "member": "Harjot Singh Bains",
+   "listedAs": "Harjot Singh Bains",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-punjab-2022",
+    "votes": 82132,
+    "voteShare": 57.92,
+    "margin": 45780,
+    "marginPct": 32.28,
+    "runnerUp": {
+     "name": "Kanwar Pal Singh",
+     "party": "INC"
+    },
+    "turnout": 73.19
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:50",
+   "member": "Dinesh Kumar Chadha",
+   "listedAs": "Dinesh Kumar Chadha",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-punjab-2022",
+    "votes": 59903,
+    "voteShare": 44.11,
+    "margin": 23632,
+    "marginPct": 17.4,
+    "runnerUp": {
+     "name": "Brinder Singh Dhillon",
+     "party": "INC"
+    },
+    "turnout": 73.2
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:52",
+   "member": "Anmol Gagan Mann",
+   "listedAs": "Anmol Gagan Maan",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-punjab-2022",
+    "votes": 78273,
+    "voteShare": 44.3,
+    "margin": 37885,
+    "marginPct": 21.44,
+    "runnerUp": {
+     "name": "Ranjit Singh Gill",
+     "party": "SAD"
+    },
+    "turnout": 66.12
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:53",
+   "member": "Kulwant Singh",
+   "listedAs": "Kulwant Singh",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-punjab-2022",
+    "votes": 77134,
+    "voteShare": 49.7,
+    "margin": 34097,
+    "marginPct": 21.97,
+    "runnerUp": {
+     "name": "Balbir Singh Sidhu",
+     "party": "INC"
+    },
+    "turnout": 64.84
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:54",
+   "member": "Rupinder Singh Happy",
+   "listedAs": "Rupinder Singh",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-punjab-2022",
+    "votes": 54018,
+    "voteShare": 48.17,
+    "margin": 37841,
+    "marginPct": 33.74,
+    "runnerUp": {
+     "name": "Gurpreet Singh",
+     "party": "INC"
+    },
+    "turnout": 74.84
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:55",
+   "member": "Lakhbir Singh Rai",
+   "listedAs": "Lakhbir Singh Rai",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-punjab-2022",
+    "votes": 57706,
+    "voteShare": 45.98,
+    "margin": 32199,
+    "marginPct": 25.65,
+    "runnerUp": {
+     "name": "Kuljit Singh Nagra",
+     "party": "INC"
+    },
+    "turnout": 77.37
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "AAP",
+     "position": 3,
+     "candidates": 5,
+     "sourceId": "eci-punjab-2017",
+     "votes": 29393,
+     "voteShare": 23.56,
+     "turnout": 83.34
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:56",
+   "member": "Gurinder Singh Garry Birring",
+   "listedAs": "Gurinder Singh Garry Birring",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-punjab-2022",
+    "votes": 52912,
+    "voteShare": 46.43,
+    "margin": 24663,
+    "marginPct": 21.64,
+    "runnerUp": {
+     "name": "Gurpreet Singh Raju Khanna",
+     "party": "SAD"
+    },
+    "turnout": 78.74
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:57",
+   "member": "Tarunpreet Singh Sond",
+   "listedAs": "Tarunpreet Singh Sond",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-punjab-2022",
+    "votes": 62425,
+    "voteShare": 48.55,
+    "margin": 35620,
+    "marginPct": 27.7,
+    "runnerUp": {
+     "name": "Jasdeep Kaur Yadu",
+     "party": "SAD"
+    },
+    "turnout": 74.74
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:58",
+   "member": "Jagtar Singh Diyalpura",
+   "listedAs": "Jagtar Singh Diyalpura",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-punjab-2022",
+    "votes": 57557,
+    "voteShare": 43.11,
+    "margin": 30890,
+    "marginPct": 23.13,
+    "runnerUp": {
+     "name": "Paramjit Singh Dhillon",
+     "party": "SAD"
+    },
+    "turnout": 75.65
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:59",
+   "member": "Hardip Singh Mundian",
+   "listedAs": "Hardeep Singh Mundian",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 19,
+    "sourceId": "eci-punjab-2022",
+    "votes": 61515,
+    "voteShare": 34.33,
+    "margin": 15193,
+    "marginPct": 8.48,
+    "runnerUp": {
+     "name": "Vikram Singh Bajwa",
+     "party": "INC"
+    },
+    "turnout": 67.52
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:60",
+   "member": "Daljit Singh Grewal Bhola",
+   "listedAs": "Daljit Singh Grewal (Bhola)",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-punjab-2022",
+    "votes": 68682,
+    "voteShare": 47.54,
+    "margin": 35922,
+    "marginPct": 24.86,
+    "runnerUp": {
+     "name": "Sanjeev Talwar",
+     "party": "INC"
+    },
+    "turnout": 66.33
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "AAP",
+     "position": 2,
+     "candidates": 7,
+     "sourceId": "eci-punjab-2017",
+     "votes": 41429,
+     "voteShare": 31.82,
+     "turnout": 71.46
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:61",
+   "member": "Rajinder Pal Kaur",
+   "listedAs": "Rajinder Pal Kaur",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-punjab-2022",
+    "votes": 43811,
+    "voteShare": 41.56,
+    "margin": 26138,
+    "marginPct": 24.79,
+    "runnerUp": {
+     "name": "Satinderpal Singh Tajpuri",
+     "party": "BJP"
+    },
+    "turnout": 59.13
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:62",
+   "member": "Kulwant Singh Sidhu",
+   "listedAs": "Kulwant Singh Sidhu",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-punjab-2022",
+    "votes": 44601,
+    "voteShare": 42.44,
+    "margin": 16354,
+    "marginPct": 15.56,
+    "runnerUp": {
+     "name": "Kamaljit Singh Karwal",
+     "party": "INC"
+    },
+    "turnout": 61.56
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:63",
+   "member": "Ashok Parashar (Pappi)",
+   "listedAs": "Ashok Parashar (Pappi)",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-punjab-2022",
+    "votes": 32789,
+    "voteShare": 33.32,
+    "margin": 4804,
+    "marginPct": 4.88,
+    "runnerUp": {
+     "name": "Gurdev Sharma Debi",
+     "party": "BJP"
+    },
+    "turnout": 61.91
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:64",
+   "member": "Sanjeev Arora",
+   "listedAs": "Sanjeev Arora",
+   "last": {
+    "year": 2025,
+    "byElection": true,
+    "date": "2025-06-23",
+    "party": "AAP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-by-punjab-64-2025-06",
+    "votes": 35179,
+    "voteShare": 39.02,
+    "margin": 10637,
+    "marginPct": 11.8,
+    "runnerUp": {
+     "name": "Bharat Bhushan Ashu",
+     "party": "INC"
+    },
+    "turnout": 51.44
+   },
+   "sourceId": "eci-by-punjab-64-2025-06"
+  },
+  {
+   "seat": "punjab:65",
+   "member": "Madan Lal Bagga",
+   "listedAs": "Madan Lal Bagga",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-punjab-2022",
+    "votes": 51104,
+    "voteShare": 40.59,
+    "margin": 15282,
+    "marginPct": 12.14,
+    "runnerUp": {
+     "name": "Parveen Bansal",
+     "party": "BJP"
+    },
+    "turnout": 61.37
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "IND",
+     "position": 4,
+     "candidates": 11,
+     "sourceId": "eci-punjab-2017",
+     "votes": 12136,
+     "voteShare": 9.74,
+     "turnout": 68.46
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:66",
+   "member": "Jiwan Singh Sangowal",
+   "listedAs": "Jiwan Singh Sangowal",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-punjab-2022",
+    "votes": 92696,
+    "voteShare": 50.33,
+    "margin": 57644,
+    "marginPct": 31.3,
+    "runnerUp": {
+     "name": "Darshan Singh Shivalik",
+     "party": "SAD"
+    },
+    "turnout": 67.32
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "AAP",
+     "position": 2,
+     "candidates": 10,
+     "sourceId": "eci-punjab-2017",
+     "votes": 59286,
+     "voteShare": 32.71,
+     "turnout": 75.78
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:67",
+   "member": "Manwinder Singh Giaspura",
+   "listedAs": "Manwinder Singh Giaspura",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-punjab-2022",
+    "votes": 63633,
+    "voteShare": 50.18,
+    "margin": 33009,
+    "marginPct": 26.03,
+    "runnerUp": {
+     "name": "Lakhvir Singh",
+     "party": "INC"
+    },
+    "turnout": 76.26
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:68",
+   "member": "Manpreet Singh Ayali",
+   "listedAs": "Manpreet Singh Ayali",
+   "last": {
+    "year": 2022,
+    "party": "SAD",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-punjab-2022",
+    "votes": 49909,
+    "voteShare": 34.97,
+    "margin": 5807,
+    "marginPct": 4.07,
+    "runnerUp": {
+     "name": "Capt. Sandeep Singh Sandhu",
+     "party": "INC"
+    },
+    "turnout": 75.73
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "SAD",
+     "position": 2,
+     "candidates": 9,
+     "sourceId": "eci-punjab-2017",
+     "votes": 54754,
+     "voteShare": 37.43,
+     "turnout": 81.47
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:69",
+   "member": "Hakam Singh Thekedar",
+   "listedAs": "Hakam Singh Thekedar",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-punjab-2022",
+    "votes": 63659,
+    "voteShare": 56.04,
+    "margin": 27644,
+    "marginPct": 24.33,
+    "runnerUp": {
+     "name": "Kamil Amar Singh",
+     "party": "INC"
+    },
+    "turnout": 72.27
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:70",
+   "member": "Saravjit Kaur Manuke",
+   "listedAs": "Sarvjit Kaur Manuke",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-punjab-2022",
+    "votes": 65195,
+    "voteShare": 51.95,
+    "margin": 39656,
+    "marginPct": 31.6,
+    "runnerUp": {
+     "name": "S.R. Kaler",
+     "party": "SAD"
+    },
+    "turnout": 67.69
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "AAP",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-punjab-2017",
+     "votes": 61521,
+     "voteShare": 45.35,
+     "margin": 25576,
+     "marginPct": 18.85,
+     "runnerUp": {
+      "name": "Malkit Singh Dakha",
+      "party": "INC"
+     },
+     "turnout": 77.19
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:71",
+   "member": "Manjit Singh Bilaspur",
+   "listedAs": "Manjit Singh Bilaspur",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-punjab-2022",
+    "votes": 65156,
+    "voteShare": 46.11,
+    "margin": 37984,
+    "marginPct": 26.88,
+    "runnerUp": {
+     "name": "Bhupinder Singh Sahoke",
+     "party": "INC"
+    },
+    "turnout": 71.07
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "AAP",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-punjab-2017",
+     "votes": 67313,
+     "voteShare": 44.47,
+     "margin": 27574,
+     "marginPct": 18.22,
+     "runnerUp": {
+      "name": "Rajwinder Kaur",
+      "party": "INC"
+     },
+     "turnout": 78.69
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:72",
+   "member": "Amritpal Singh Sukhanand",
+   "listedAs": "Amritpal Singh Sukhanand",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-punjab-2022",
+    "votes": 67143,
+    "voteShare": 50.4,
+    "margin": 33759,
+    "marginPct": 25.34,
+    "runnerUp": {
+     "name": "Tirath Singh Mahla",
+     "party": "SAD"
+    },
+    "turnout": 77.07
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:73",
+   "member": "Dr. Amandeep Kaur",
+   "listedAs": "Dr. Amandeep Kaur Arora",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-punjab-2022",
+    "votes": 59149,
+    "voteShare": 41.01,
+    "margin": 20915,
+    "marginPct": 14.5,
+    "runnerUp": {
+     "name": "Malvika Sood",
+     "party": "INC"
+    },
+    "turnout": 70.73
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:74",
+   "member": "Devinderjeet Singh Laddi Dhose",
+   "listedAs": "Devinderjeet Singh Laddi Dhose",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-punjab-2022",
+    "votes": 65378,
+    "voteShare": 45.97,
+    "margin": 29972,
+    "marginPct": 21.08,
+    "runnerUp": {
+     "name": "Sukhjit Singh Kaka Lohgarh",
+     "party": "INC"
+    },
+    "turnout": 78
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:75",
+   "member": "Naresh Kataria",
+   "listedAs": "Naresh Kataria",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-punjab-2022",
+    "votes": 64034,
+    "voteShare": 42.35,
+    "margin": 22776,
+    "marginPct": 15.06,
+    "runnerUp": {
+     "name": "Janmeja Singh Sekhon",
+     "party": "SAD"
+    },
+    "turnout": 80.3
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:76",
+   "member": "Ranbir Singh Bhullar",
+   "listedAs": "Ranbir Singh",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-punjab-2022",
+    "votes": 48443,
+    "voteShare": 38.91,
+    "margin": 19569,
+    "marginPct": 15.72,
+    "runnerUp": {
+     "name": "Parminder Singh Pinki",
+     "party": "INC"
+    },
+    "turnout": 71.81
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:77",
+   "member": "Rajneesh Kumar Dahiya",
+   "listedAs": "Rajneesh Kumar Dahiya",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-punjab-2022",
+    "votes": 75293,
+    "voteShare": 49.56,
+    "margin": 27746,
+    "marginPct": 18.26,
+    "runnerUp": {
+     "name": "Joginder Singh Jindu",
+     "party": "SAD"
+    },
+    "turnout": 77.19
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:78",
+   "member": "Fauja Singh Sarari",
+   "listedAs": "Fauja Singh",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-punjab-2022",
+    "votes": 68343,
+    "voteShare": 49.02,
+    "margin": 10574,
+    "marginPct": 7.58,
+    "runnerUp": {
+     "name": "Vardev Singh",
+     "party": "SAD"
+    },
+    "turnout": 80.46
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:79",
+   "member": "Jagdeep Kamboj Goldy",
+   "listedAs": "Jagdeep Kamboj",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-punjab-2022",
+    "votes": 91455,
+    "voteShare": 52.95,
+    "margin": 30930,
+    "marginPct": 17.91,
+    "runnerUp": {
+     "name": "Sukhbir Singh Badal",
+     "party": "SAD"
+    },
+    "turnout": 80.59
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:80",
+   "member": "Narinder Pal Singh Sawna",
+   "listedAs": "Narinder Pal Singh Sawna",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-punjab-2022",
+    "votes": 63157,
+    "voteShare": 43.49,
+    "margin": 27720,
+    "marginPct": 19.09,
+    "runnerUp": {
+     "name": "Surjit Kumar Jyani",
+     "party": "BJP"
+    },
+    "turnout": 81.54
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:81",
+   "member": "Sandeep Jakhar",
+   "listedAs": "Sandeep Jakhar",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-punjab-2022",
+    "votes": 49924,
+    "voteShare": 37.51,
+    "margin": 5471,
+    "marginPct": 4.11,
+    "runnerUp": {
+     "name": "Kuldeep Kumar Alias Deep Kamboj",
+     "party": "AAP"
+    },
+    "turnout": 74.47
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:82",
+   "member": "Amandeep Singh Musafir",
+   "listedAs": "Amandeep Singh Musafir",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-punjab-2022",
+    "votes": 58893,
+    "voteShare": 40.91,
+    "margin": 19173,
+    "marginPct": 13.32,
+    "runnerUp": {
+     "name": "Vandana Sangwal",
+     "party": "BJP"
+    },
+    "turnout": 78.06
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:83",
+   "member": "Gurmeet Singh Khudian",
+   "listedAs": "Gurmeet Singh Khudian",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-punjab-2022",
+    "votes": 66313,
+    "voteShare": 48.87,
+    "margin": 11396,
+    "marginPct": 8.4,
+    "runnerUp": {
+     "name": "Parkash Singh Badal",
+     "party": "SAD"
+    },
+    "turnout": 81.83
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:84",
+   "member": "Hardeep Singh Dimpy Dhillon",
+   "listedAs": "Hardeep Singh Dimpy Dhillon",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-11-23",
+    "party": "AAP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-by-punjab-84-2024-11",
+    "votes": 71644,
+    "voteShare": 52.16,
+    "margin": 21969,
+    "marginPct": 16,
+    "runnerUp": {
+     "name": "Amrita Warring",
+     "party": "INC"
+    },
+    "turnout": 82.14
+   },
+   "earlier": [
+    {
+     "year": 2022,
+     "party": "SAD",
+     "position": 2,
+     "candidates": 12,
+     "sourceId": "eci-punjab-2022",
+     "votes": 49649,
+     "voteShare": 34.53,
+     "turnout": 85.69
+    },
+    {
+     "year": 2017,
+     "party": "SAD",
+     "position": 2,
+     "candidates": 7,
+     "sourceId": "eci-punjab-2017",
+     "votes": 47288,
+     "voteShare": 33.96,
+     "turnout": 88.99
+    }
+   ],
+   "sourceId": "eci-by-punjab-84-2024-11"
+  },
+  {
+   "seat": "punjab:85",
+   "member": "Dr. Baljit Kaur",
+   "listedAs": "Dr. Baljit Kaur",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-punjab-2022",
+    "votes": 77370,
+    "voteShare": 55.6,
+    "margin": 40261,
+    "marginPct": 28.93,
+    "runnerUp": {
+     "name": "Harpreet Singh",
+     "party": "SAD"
+    },
+    "turnout": 78.66
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:86",
+   "member": "Jagdeep Singh Kaka Brar",
+   "listedAs": "Jagdeep Singh 'kaka Brar'",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-punjab-2022",
+    "votes": 76321,
+    "voteShare": 51.09,
+    "margin": 34194,
+    "marginPct": 22.89,
+    "runnerUp": {
+     "name": "Kanwarjit Singh",
+     "party": "SAD"
+    },
+    "turnout": 78.93
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "AAP",
+     "position": 3,
+     "candidates": 10,
+     "sourceId": "eci-punjab-2017",
+     "votes": 33201,
+     "voteShare": 22.57,
+     "turnout": 83.52
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:88",
+   "member": "Kultar Singh Sandhwan",
+   "listedAs": "Kultar Singh Sandhwan",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-punjab-2022",
+    "votes": 54009,
+    "voteShare": 43.81,
+    "margin": 21130,
+    "marginPct": 17.14,
+    "runnerUp": {
+     "name": "Ajaipal Singh Sandhu",
+     "party": "INC"
+    },
+    "turnout": 76.93
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "AAP",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-punjab-2017",
+     "votes": 47401,
+     "voteShare": 38.76,
+     "margin": 10075,
+     "marginPct": 8.24,
+     "runnerUp": {
+      "name": "Bhai Harnirpal Singh Kukku",
+      "party": "INC"
+     },
+     "turnout": 80.49
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:89",
+   "member": "Amolak Singh",
+   "listedAs": "Amolak Singh",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-punjab-2022",
+    "votes": 60242,
+    "voteShare": 51.79,
+    "margin": 32789,
+    "marginPct": 28.19,
+    "runnerUp": {
+     "name": "Manjit Singh Alias Suba Singh",
+     "party": "SAD"
+    },
+    "turnout": 76.63
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:90",
+   "member": "Balkar Singh Sidhu",
+   "listedAs": "Balkar Singh Sidhu",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-punjab-2022",
+    "votes": 56155,
+    "voteShare": 41.26,
+    "margin": 10410,
+    "marginPct": 7.65,
+    "runnerUp": {
+     "name": "Sikander Singh Maluka",
+     "party": "SAD"
+    },
+    "turnout": 79.74
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:91",
+   "member": "Jagsir Singh",
+   "listedAs": "Jagsir Singh",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-punjab-2022",
+    "votes": 85778,
+    "voteShare": 57.29,
+    "margin": 50212,
+    "marginPct": 33.54,
+    "runnerUp": {
+     "name": "Darshan Singh Kotfatta",
+     "party": "SAD"
+    },
+    "turnout": 80.64
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "AAP",
+     "position": 2,
+     "candidates": 7,
+     "sourceId": "eci-punjab-2017",
+     "votes": 50960,
+     "voteShare": 33.61,
+     "turnout": 84.33
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:93",
+   "member": "Amit Rattan Kotfatta",
+   "listedAs": "Amit Rattan Kotfatta",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-punjab-2022",
+    "votes": 66096,
+    "voteShare": 53.13,
+    "margin": 35479,
+    "marginPct": 28.52,
+    "runnerUp": {
+     "name": "Parkash Singh Bhatti",
+     "party": "SAD"
+    },
+    "turnout": 78.31
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "SAD",
+     "position": 2,
+     "candidates": 9,
+     "sourceId": "eci-punjab-2017",
+     "votes": 40794,
+     "voteShare": 32.1,
+     "turnout": 81.93
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:94",
+   "member": "Prof. Baljinder Kaur",
+   "listedAs": "Prof. Baljinder Kaur",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-punjab-2022",
+    "votes": 48753,
+    "voteShare": 37.04,
+    "margin": 15252,
+    "marginPct": 11.59,
+    "runnerUp": {
+     "name": "Jeetmohinder Singh Sidhu",
+     "party": "SAD"
+    },
+    "turnout": 83.73
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "AAP",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-punjab-2017",
+     "votes": 54553,
+     "voteShare": 42.48,
+     "margin": 19293,
+     "marginPct": 15.02,
+     "runnerUp": {
+      "name": "Khushbaz Singh Jatana",
+      "party": "INC"
+     },
+     "turnout": 85.99
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:95",
+   "member": "Sukhveer Singh Maiserkhana",
+   "listedAs": "Sukhveer Singh Maiserkhana",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-punjab-2022",
+    "votes": 63099,
+    "voteShare": 46.37,
+    "margin": 35008,
+    "marginPct": 25.73,
+    "runnerUp": {
+     "name": "Lakha Singh Sidhana",
+     "party": "IND"
+    },
+    "turnout": 80.56
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:96",
+   "member": "Dr. Vijay Singla",
+   "listedAs": "Dr.Vijay Singla",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-punjab-2022",
+    "votes": 100023,
+    "voteShare": 57.57,
+    "margin": 63323,
+    "marginPct": 36.44,
+    "runnerUp": {
+     "name": "Shubhdeep Singh Sidhu Moose Wala",
+     "party": "INC"
+    },
+    "turnout": 79.25
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:97",
+   "member": "Gurpreet Singh Banawali",
+   "listedAs": "Gurpreet Singh Banawali",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-punjab-2022",
+    "votes": 75817,
+    "voteShare": 49.61,
+    "margin": 41371,
+    "marginPct": 27.07,
+    "runnerUp": {
+     "name": "Bikram Singh",
+     "party": "INC"
+    },
+    "turnout": 83.6
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:98",
+   "member": "Principal Budh Ram",
+   "listedAs": "Budh Ram",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-punjab-2022",
+    "votes": 88282,
+    "voteShare": 55.04,
+    "margin": 51691,
+    "marginPct": 32.22,
+    "runnerUp": {
+     "name": "Dr. Nishan Singh Hakamwala",
+     "party": "SAD"
+    },
+    "turnout": 81.64
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "AAP",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-punjab-2017",
+     "votes": 52265,
+     "voteShare": 32.21,
+     "margin": 1276,
+     "marginPct": 0.79,
+     "runnerUp": {
+      "name": "Ranjit Kaur Bhatti",
+      "party": "INC"
+     },
+     "turnout": 87.59
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:99",
+   "member": "Barinder Kumar Goyal",
+   "listedAs": "Barinder Kumar Goyal Vakeel",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-punjab-2022",
+    "votes": 60058,
+    "voteShare": 43.59,
+    "margin": 26518,
+    "marginPct": 19.25,
+    "runnerUp": {
+     "name": "Parminder Singh Dhindsa",
+     "party": "SAD"
+    },
+    "turnout": 79.63
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:100",
+   "member": "Harpal Singh Cheema",
+   "listedAs": "Harpal Singh Cheema",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-punjab-2022",
+    "votes": 82630,
+    "voteShare": 56.89,
+    "margin": 50655,
+    "marginPct": 34.87,
+    "runnerUp": {
+     "name": "Gulzar Singh Moonak",
+     "party": "SAD"
+    },
+    "turnout": 79.03
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "AAP",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-punjab-2017",
+     "votes": 46434,
+     "voteShare": 31.88,
+     "margin": 1645,
+     "marginPct": 1.13,
+     "runnerUp": {
+      "name": "Ajaib Singh Ratolan",
+      "party": "INC"
+     },
+     "turnout": 83.62
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:101",
+   "member": "Aman Arora",
+   "listedAs": "Aman Arora",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-punjab-2022",
+    "votes": 94794,
+    "voteShare": 61.28,
+    "margin": 75277,
+    "marginPct": 48.67,
+    "runnerUp": {
+     "name": "Jaswinder Singh Dhiman",
+     "party": "INC"
+    },
+    "turnout": 78.54
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "AAP",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-punjab-2017",
+     "votes": 72815,
+     "voteShare": 46.85,
+     "margin": 30307,
+     "marginPct": 19.5,
+     "runnerUp": {
+      "name": "Gobind Singh Longowal",
+      "party": "SAD"
+     },
+     "turnout": 83.87
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:102",
+   "member": "Labh Singh Ugoke",
+   "listedAs": "Labh Singh Ugoke",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-punjab-2022",
+    "votes": 63967,
+    "voteShare": 51.07,
+    "margin": 37558,
+    "marginPct": 29.99,
+    "runnerUp": {
+     "name": "Charanjit Singh Channi",
+     "party": "INC"
+    },
+    "turnout": 78.98
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:103",
+   "member": "Kuldeep Singh Dhillon Kala Dhillon",
+   "listedAs": "Kuldeep Singh Dhillon Kala Dhillon",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-11-23",
+    "party": "INC",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-by-punjab-103-2024-11",
+    "votes": 28254,
+    "voteShare": 28.24,
+    "margin": 2157,
+    "marginPct": 2.16,
+    "runnerUp": {
+     "name": "Harinder Singh Dhaliwal",
+     "party": "AAP"
+    },
+    "turnout": 56.2
+   },
+   "sourceId": "eci-by-punjab-103-2024-11"
+  },
+  {
+   "seat": "punjab:104",
+   "member": "Kulwant Singh Pandori",
+   "listedAs": "Kulwant Singh Pandori",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-punjab-2022",
+    "votes": 53714,
+    "voteShare": 46.52,
+    "margin": 30347,
+    "marginPct": 26.28,
+    "runnerUp": {
+     "name": "Gurjant Singh Kattu",
+     "party": "SAD"
+    },
+    "turnout": 71.54
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "AAP",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-punjab-2017",
+     "votes": 57551,
+     "voteShare": 45.78,
+     "margin": 27064,
+     "marginPct": 21.53,
+     "runnerUp": {
+      "name": "Ajit Singh Shant",
+      "party": "SAD"
+     },
+     "turnout": 80.84
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:105",
+   "member": "Mohd. Jamil Ur Rahman",
+   "listedAs": "Mohammad Jamil Ur Rahman",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-punjab-2022",
+    "votes": 65948,
+    "voteShare": 52.32,
+    "margin": 21686,
+    "marginPct": 17.21,
+    "runnerUp": {
+     "name": "Razia Sultana",
+     "party": "INC"
+    },
+    "turnout": 78.59
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:106",
+   "member": "Prof. Jaswant Singh Gajjan Majra",
+   "listedAs": "Prof. Jaswant Singh Gajjan Majra",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-punjab-2022",
+    "votes": 44523,
+    "voteShare": 34.28,
+    "margin": 6043,
+    "marginPct": 4.65,
+    "runnerUp": {
+     "name": "Simranjit Singh Mann",
+     "party": "SAD"
+    },
+    "turnout": 77.95
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "Lok Insaaf Party",
+     "position": 3,
+     "candidates": 12,
+     "sourceId": "eci-punjab-2017",
+     "votes": 36063,
+     "voteShare": 27.41,
+     "turnout": 84.19
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:107",
+   "member": "Bhagwant Mann",
+   "listedAs": "Bhagwant Mann",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-punjab-2022",
+    "votes": 82592,
+    "voteShare": 64.29,
+    "margin": 58206,
+    "marginPct": 45.31,
+    "runnerUp": {
+     "name": "Dalvir Singh Goldy",
+     "party": "INC"
+    },
+    "turnout": 77.32
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:108",
+   "member": "Narinder Kaur Bharaj",
+   "listedAs": "Narinder Kaur Bharaj",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-punjab-2022",
+    "votes": 74851,
+    "voteShare": 51.67,
+    "margin": 36430,
+    "marginPct": 25.15,
+    "runnerUp": {
+     "name": "Vijay Inder Singla",
+     "party": "INC"
+    },
+    "turnout": 76.04
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:109",
+   "member": "Gurdev Singh Dev Maan",
+   "listedAs": "Gurdev Singh Dev Maan",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-punjab-2022",
+    "votes": 82053,
+    "voteShare": 57.45,
+    "margin": 52600,
+    "marginPct": 36.83,
+    "runnerUp": {
+     "name": "Kabir Dass",
+     "party": "SAD"
+    },
+    "turnout": 77.07
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "AAP",
+     "position": 2,
+     "candidates": 8,
+     "sourceId": "eci-punjab-2017",
+     "votes": 41866,
+     "voteShare": 29.39,
+     "turnout": 81.08
+    }
+   ],
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:110",
+   "member": "Dr. Balbir Singh",
+   "listedAs": "Dr.Balbir Singh",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 19,
+    "sourceId": "eci-punjab-2022",
+    "votes": 77155,
+    "voteShare": 52.05,
+    "margin": 53474,
+    "marginPct": 36.07,
+    "runnerUp": {
+     "name": "Mohit Mohindra",
+     "party": "INC"
+    },
+    "turnout": 65.58
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:111",
+   "member": "Neena Mittal",
+   "listedAs": "Neena Mittal",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-punjab-2022",
+    "votes": 54834,
+    "voteShare": 40.1,
+    "margin": 22493,
+    "marginPct": 16.45,
+    "runnerUp": {
+     "name": "Jagdish Kumar Jagga",
+     "party": "BJP"
+    },
+    "turnout": 74.86
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:112",
+   "member": "Kuljit Singh Randhawa",
+   "listedAs": "Kuljit Singh Randhawa",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-punjab-2022",
+    "votes": 70032,
+    "voteShare": 35.1,
+    "margin": 21721,
+    "marginPct": 10.89,
+    "runnerUp": {
+     "name": "Deepinder Singh Dhillon",
+     "party": "INC"
+    },
+    "turnout": 69.18
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:113",
+   "member": "Gurlal Singh",
+   "listedAs": "Gurlal Ghanaur",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-punjab-2022",
+    "votes": 62783,
+    "voteShare": 48.14,
+    "margin": 31765,
+    "marginPct": 24.36,
+    "runnerUp": {
+     "name": "Madan Lal",
+     "party": "INC"
+    },
+    "turnout": 78.97
+   },
+   "sourceId": "eci-punjab-2022"
+  },
+  {
+   "seat": "punjab:115",
+   "member": "Ajit Pal Singh Kohli",
+   "listedAs": "Ajit Pal Singh Kohli",
+   "last": {
+    "year": 2022,
+    "party": "AAP",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-punjab-2022",
+    "votes": 48104,
+    "voteShare": 46.49,
+    "margin": 19873,
+    "marginPct": 19.21,
+    "runnerUp": {
+     "name": "Amarinder Singh",
+     "party": "Punjab Lok Congress Party"
+    },
+    "turnout": 64.02
+   },
+   "sourceId": "eci-punjab-2022"
+  }
+ ],
+ "unmatched": []
+}
