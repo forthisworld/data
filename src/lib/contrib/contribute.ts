@@ -181,7 +181,7 @@ export const ContributionSchema = z.object({
     country: z.string().regex(/^[a-z]{2}$/).default('in'),
     entityType: z.enum(['toll_road', 'person', 'infrastructure', 'region']),
     entitySlug: z.string().max(100).regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, 'must be a slug like "nice-bmic"'),
-    patch: z.record(z.unknown()),
+    patch: z.record(z.string(), z.unknown()),
     sources: z.array(z.object({
         id: z.string(), title: z.string(), publisher: z.string(),
         type: z.enum(['gazette', 'concession_agreement', 'court_order', 'audit_report', 'legislative_record', 'statistics', 'rti_response', 'annual_report', 'company_filing', 'government_portal', 'news']),
