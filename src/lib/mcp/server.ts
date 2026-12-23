@@ -142,7 +142,7 @@ export function createMcpServer(address = 'local'): McpServer {
         {
             entityType: z.enum(['toll_road', 'person', 'infrastructure', 'region']),
             entitySlug: z.string(),
-            patch: z.record(z.unknown()).describe('Fields to add or replace, e.g. {"collections":[...]} or {"projectCost":{...}}'),
+            patch: z.record(z.string(), z.unknown()).describe('Fields to add or replace, e.g. {"collections":[...]} or {"projectCost":{...}}'),
             sources: ContributionSchema.shape.sources,
             submitter: z.string().describe('Your name or handle, for attribution'),
             note: z.string().optional().describe('Context for the reviewer'),
