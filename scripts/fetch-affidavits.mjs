@@ -25,9 +25,9 @@
  *
  * A member is tied to an affidavit by election + seat number + winner of that election:
  *   - assembly: the member file (Assembly Secretariat list) shows the member in seat N and not as a
- *     by-election entrant; the 2023 winner of seat N in the Lok Dhaba archive (temp/tcpd, npm run
- *     data:elections) gives the winner's party and name; exactly one candidate of seat N in the portal's
- *     2023 general election must have that party and a resembling name.
+ *     by-election entrant; the Election Commission's result for seat N (npm run data:elections) gives the
+ *     winner's party and name; exactly one candidate of seat N in the portal's 2023 general election must
+ *     have that party and a resembling name.
  *   - Lok Sabha: the member file (Lok Sabha Secretariat list) gives the member and party of seat N in the
  *     18th Lok Sabha; exactly one candidate of seat N in the portal's 2024 general election must match.
  * The run stops on any seat where that is not exactly one candidate.
@@ -40,7 +40,6 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { createHash } from 'node:crypto';
-import { gunzipSync } from 'node:zlib';
 
 const ROOT = resolve(import.meta.dirname, '..');
 const PORTAL = 'https://affidavit.eci.gov.in';
@@ -185,18 +184,13 @@ function uploaded(s) {
     return m ? new Date(`${m[2]} ${m[1]}, ${m[3]} ${m[4]} GMT+0530`) : new Date(0);
 }
 
-function winnerAc2023(seatNo) {
-    const file = resolve(ROOT, 'temp/tcpd/ld/downloads/Karnataka/Karnataka_AE.csv.gz');
-    if (!existsSync(file)) throw new Error('Run npm run data:elections first (needs the Lok Dhaba archive in temp/tcpd)');
-    const lines = gunzipSync(readFileSync(file)).toString().split('\n');
-    const head = lines[0].split(',');
-    const col = k => head.indexOf(k);
-    for (const l of lines) {
-        const r = l.split(',');
-        if (r[col('Year')] === '2023' && r[col('Poll_No')] === '0' && r[col('Position')] === '1' && Number(r[col('Constituency_No')]) === seatNo)
-            return { name: r[col('Candidate')], party: PARTY[r[col('Party')]] ?? r[col('Party')] };
-    }
-    throw new Error(`No 2023 winner of seat ${seatNo} in the Lok Dhaba archive`);
+const RESULTS_2023 = 'data/in/elections/karnataka-assembly-16.json';
+const ECI_2023 = 'eci-karnataka-2023';
+
+function winnerAc2023(seatId) {
+    const won = readJson(RESULTS_2023).seats.find(s => s.seat === seatId);
+    if (won?.last.year !== 2023 || won.last.byElection) throw new Error(`${seatId}: no member elected at the 2023 general election in ${RESULTS_2023}`);
+    return { name: won.listedAs, party: PARTY[won.last.party] ?? won.last.party };
 }
 
 async function fetchHouse(key, seatsWanted, listOnly) {
@@ -214,7 +208,7 @@ async function fetchHouse(key, seatsWanted, listOnly) {
         if (!seat) throw new Error(`${key}: no seat ${seatNo}`);
         if (seat.status !== 'sitting') { console.log(`${seat.id}: ${seat.status}, skipped`); continue; }
         if (seat.member.since) { console.log(`${seat.id}: ${seat.member.name} came in at a by-election (${seat.member.since}), skipped`); continue; }
-        const winner = cfg.kind === 'AC' ? winnerAc2023(seatNo) : { name: seat.member.name, party: seat.member.party };
+        const winner = cfg.kind === 'AC' ? winnerAc2023(seat.id) : { name: seat.member.name, party: seat.member.party };
         phase ??= await portal.phaseOf(cfg, seatNo);
         let rows = await portal.candidates(cfg, phase, seatNo);
         if (!rows.length) { phase = await portal.phaseOf(cfg, seatNo); rows = await portal.candidates(cfg, phase, seatNo); }
@@ -306,7 +300,7 @@ function build() {
         const members = new Map(membersFile.seats.map(s => [s.id, s]));
         const sources = [{ id: 'eci-affidavit-portal', title: 'Candidate Affidavit Management: candidate affidavits (Form 26)', publisher: 'Election Commission of India (affidavit.eci.gov.in)', type: 'government_portal', url: `${PORTAL}/`, retrievedAt: entry.retrievedAt, note: `Election "${cfg.portalLabel}". Each candidate's profile links the affidavit PDF; the PDFs are scans.` }];
         sources.push(...membersFile.sources);
-        if (cfg.kind === 'AC') sources.push(...readJson('data/in/elections/karnataka-assembly-16.json').sources);
+        if (cfg.kind === 'AC') sources.push(readJson(RESULTS_2023).sources.find(x => x.id === ECI_2023));
         const seats = [];
         for (const s of entry.seats) {
             const m = members.get(s.seat);
@@ -340,7 +334,7 @@ function build() {
                 seat: s.seat,
                 member: m.member.name,
                 matchedBy: cfg.kind === 'AC'
-                    ? { rule: `Winner of seat ${cfg.seatNumber(m)} at the 2023 general election: the member is listed in this seat and not as a by-election entrant, the archive names ${s.winnerInArchive} as the winner, and this is the only candidate of seat ${cfg.seatNumber(m)} on the portal with that party and name.`, sourceIds: [membersFile.sources[0].id, 'tcpd-lok-dhaba-2023-06', 'eci-affidavit-portal'] }
+                    ? { rule: `Winner of seat ${cfg.seatNumber(m)} at the 2023 general election: the member is listed in this seat and not as a by-election entrant, the Election Commission's results name ${winnerAc2023(s.seat).name} as the winner, and this is the only candidate of seat ${cfg.seatNumber(m)} on the portal with that party and name.`, sourceIds: [membersFile.sources[0].id, ECI_2023, 'eci-affidavit-portal'] }
                     : { rule: `Member for seat ${cfg.seatNumber(m)} in the 18th Lok Sabha, and the only candidate of that seat in the portal's 2024 general election with the member's party and name.`, sourceIds: [membersFile.sources[0].id, 'eci-affidavit-portal'] },
                 affidavit: { sourceId, candidateOnPortal: a.candidate, party: a.party, asWritten: { ...s.asWritten, sourceId }, sworn: { date: s.sworn.date, sourceId, locator: s.sworn.locator, ...(s.sworn.note ? { note: s.sworn.note } : {}) } },
                 ...(others.length ? { otherAffidavits: others } : {}),

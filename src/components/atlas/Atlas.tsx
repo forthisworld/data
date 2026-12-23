@@ -24,6 +24,8 @@ import maplibregl, { type LngLatBoundsLike, type MapGeoJSONFeature } from 'mapli
 import 'maplibre-gl/dist/maplibre-gl.css';
 import Fuse from 'fuse.js';
 import { Search, X, MapPin, User, Route as RouteIcon, Plus, Minus, LocateFixed } from 'lucide-react';
+import { electionScope } from '@/lib/elections';
+import type { HouseElections } from '@/services/country.service';
 import { isAssemblySeat, stateOfSeat, type AssemblyFile, type AssemblySearch, type AtlasCore } from '@/lib/atlas-files';
 import CompassMark from '@/components/CompassMark';
 import { useTheme } from '@/lib/theme';
@@ -157,7 +159,7 @@ interface AtlasProps {
 }
 
 export default function Atlas({ countryCode, countryName, data, initial }: AtlasProps) {
-    const { regions, roads, people, lokSabha, assemblies, mplads, localBodies, elections, activity, finances } = data;
+    const { regions, roads, people, lokSabha, assemblies, mplads, localBodies, activity, finances } = data;
     const { choice, dark, setTheme } = useTheme();
     const wide = useWide();
 
@@ -193,6 +195,8 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
     const [houses, setHouses] = useState<Record<string, AssemblyFile>>({});
     const [houseStatus, setHouseStatus] = useState<Record<string, 'loading' | 'ready' | 'failed'>>({});
     const acLoad = useRef<Record<string, Promise<{ house: AssemblyFile; geo: Map<string, SeatGeo> }>>>({});
+    /** How each MP was elected: read when a Lok Sabha seat is first opened. */
+    const [mpElections, setMpElections] = useState<HouseElections | 'failed' | null>(null);
     const inViewRun = useRef(0);
     const [searchIndex, setSearchIndex] = useState<AssemblySearch | null>(null);
     /** Counts selections, so a seat that finishes loading after the reader has moved on is not marked. */
@@ -755,13 +759,27 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
     const activityOf = useCallback((seat: { id: string; state: string }): ActivityInfo | undefined => activityStanding(activity, seat), [activity]);
     const financeOf = useCallback((stateSlug: string): FinanceInfo | undefined => financeStanding(finances, stateSlug), [finances]);
 
-    // A sitting member's election record, where they are matched to a person in the results archive.
-    const electionOf = useCallback((seat: { id: string; state: string; number?: number }): ElectionInfo | undefined => {
-        const summary = isAssemblySeat(seat.id) ? houses[seat.state]?.elections[seat.id] : elections?.bySeat[seat.id];
-        if (!elections || !summary) return undefined;
-        const file = isAssemblySeat(seat.id) ? `ac-${seat.number}` : `pc-${seat.id.slice(seat.id.lastIndexOf('-') + 1)}`;
-        return { summary, source: elections.source, url: `/data/elections/${seat.state}/${file}.json` };
-    }, [elections, houses]);
+    // How a sitting member was elected, or why that is not shown.
+    const electionOf = useCallback((seat: { id: string; state: string }): { info?: ElectionInfo; missing?: string } => {
+        const e = isAssemblySeat(seat.id) ? houses[seat.state]?.elections : mpElections;
+        if (e === 'failed') return { missing: 'the results could not be loaded, so check your connection and open this page again' };
+        if (!e) return isAssemblySeat(seat.id) || !data.lokSabhaElections ? {} : { missing: 'loading' };
+        const summary = e.bySeat[seat.id];
+        if (!summary) return { missing: e.why[seat.id] };
+        const cited = new Set([summary.last, ...(summary.earlier ?? [])].map(c => c.sourceId));
+        return { info: { summary, sources: e.sources.filter(s => cited.has(s.id)), scope: electionScope(e, seat.state), note: e.note } };
+    }, [houses, mpElections, data.lokSabhaElections]);
+
+    const onMp = view?.kind === 'seat' && !isAssemblySeat(view.id);
+    useEffect(() => {
+        if (!onMp || !data.lokSabhaElections || (mpElections && mpElections !== 'failed')) return;
+        let gone = false;
+        getJson<HouseElections>(data.lokSabhaElections).then(x => { if (!gone) setMpElections(x); })
+            .catch(e => { console.error('The election results could not be loaded', e); if (!gone) setMpElections('failed'); });
+        return () => { gone = true; };
+        // A failed read is tried again when the next seat is opened, not at once.
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [onMp, view, data.lokSabhaElections]);
 
     // Theme: repaint, don't rebuild.
     useEffect(() => {
@@ -869,7 +887,7 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
                 key: `spot:${spot.at.join(',')}`,
                 body: <SpotView stateName={spot.stateName ?? placeName(spot.stateSlug)} districtName={spot.districtName}
                     mp={spot.pc} mpHouse={lokSabha ?? undefined} fund={spot.pc ? fundOf(spot.pc) : undefined}
-                    mla={spot.ac} mlaHouse={house} mlaElection={spot.ac ? electionOf(spot.ac) : undefined} loading={!seatGeo} mlaNote={assemblyNote(spot.stateSlug)} noAssembly={hasNoAssembly(spot.stateSlug)} mlaUndrawn={!!assemblies[spot.stateSlug] && !assemblies[spot.stateSlug].drawn}
+                    mla={spot.ac} mlaHouse={house} mlaElection={spot.ac ? electionOf(spot.ac).info : undefined} loading={!seatGeo} mlaNote={assemblyNote(spot.stateSlug)} noAssembly={hasNoAssembly(spot.stateSlug)} mlaUndrawn={!!assemblies[spot.stateSlug] && !assemblies[spot.stateSlug].drawn}
                     cities={spot.ac ? localBodies.filter(b => b.seats.ids.includes(spot.ac!.id)) : []}
                     country={countryCode} onSeat={id => openSeat(id)}
                     onDistrict={district ? () => openPlace(district) : undefined}
@@ -890,12 +908,13 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
             // Cities are tied to assembly seats until ward boundaries are drawn.
             const acHere = ac ? [seat.id] : (inside ?? []).map(x => x.id);
             const cities = localBodies.filter(b => acHere.some(id => b.seats.ids.includes(id)));
+            const election = electionOf(seat);
             return {
                 key: `seat:${seat.id}`,
                 body: <SeatView seat={seat} house={house} stateName={placeName(seat.state)} country={countryCode}
                     districts={districts.map(d => ({ code: d.code!, name: d.name }))}
                     parent={parent} parentHouse={lokSabha ?? undefined} inside={inside} insideHouse={houses[seat.state]} insideNote={note} cities={cities}
-                    mplads={ac ? undefined : fundOf(seat)} activity={ac ? undefined : activityOf(seat)} election={electionOf(seat)}
+                    mplads={ac ? undefined : fundOf(seat)} activity={ac ? undefined : activityOf(seat)} election={election.info} noElection={election.missing}
                     onPlace={c => { const d = districts.find(x => x.code === c); if (d) openPlace(d); }} onSeat={id => openSeat(id)} />,
             };
         }

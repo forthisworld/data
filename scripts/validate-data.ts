@@ -9,7 +9,7 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'fs';
 import { join, relative } from 'path';
 import type { ActivityRecord, ElectionHistoryRecord, FinanceRecord, Entity, Legislature, LocalBody, MpladsRecord, Overview, TollRoad } from '../src/types';
-import { validateRoad, validateEntity, validateOverview, validateActivity, validateElections, validateFinances, validateLegislature, validateLocalBody, validateMplads } from '../src/lib/data/validate';
+import { validateRoad, validateEntity, validateOverview, validateActivity, validateElections, validateFinances, validateLegislature, validateLocalBody, validateMplads, validateParties } from '../src/lib/data/validate';
 
 export { validateRoad, validateEntity, validateOverview };
 
@@ -25,12 +25,13 @@ function main(): void {
     const root = join(process.cwd(), 'data');
     let failed = 0;
     for (const country of readdirSync(root).filter(d => statSync(join(root, d)).isDirectory())) {
+        const houses: Legislature[] = [];
         for (const file of walk(join(root, country))) {
             const rel = relative(process.cwd(), file).replace(/\\/g, '/');
             const json = JSON.parse(readFileSync(file, 'utf-8'));
             let errors: string[] = [];
             if (rel.includes('/toll-roads/')) errors = validateRoad(json as TollRoad);
-            else if (rel.includes('/representatives/')) errors = validateLegislature(json as Legislature);
+            else if (rel.includes('/representatives/')) { errors = validateLegislature(json as Legislature); houses.push(json as Legislature); }
             else if (rel.includes('/elections/')) errors = validateElections(json as ElectionHistoryRecord);
             else if (rel.includes('/local-bodies/')) errors = validateLocalBody(json as LocalBody);
             else if (rel.includes('/mplads/')) errors = validateMplads(json as MpladsRecord);
@@ -48,6 +49,12 @@ function main(): void {
             } else {
                 console.log(`✓ ${rel}`);
             }
+        }
+        const parties = validateParties(houses);
+        if (parties.length) {
+            failed++;
+            console.error(`✗ data/${country}/representatives: party names (scripts/lib/party-names.mjs)`);
+            parties.forEach(e => console.error(`   - ${e}`));
         }
     }
     if (failed) {

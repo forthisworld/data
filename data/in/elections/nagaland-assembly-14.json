@@ -1,0 +1,1843 @@
+{
+ "id": "elections-nagaland-assembly-14",
+ "house": "Nagaland Legislative Assembly",
+ "state": "nagaland",
+ "asOf": "2026-12-23",
+ "generalElections": [
+  2023,
+  2018
+ ],
+ "byElectionsSince": "2022-01",
+ "note": "The Commission compiles these reports from the index cards filled in for each seat, and says the returning officers' statutory forms are final.",
+ "sources": [
+  {
+   "id": "eci-by-nagaland-28-2026-05",
+   "title": "Koridang (assembly), by-election of April 2026: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2026/17",
+   "retrievedAt": "2026-12-23",
+   "sha256": "fbb6e96a7488cca7428327de497aff3f4b328a2f64df45cd0b0ff198fe5efa7e"
+  },
+  {
+   "id": "eci-by-nagaland-43-2023-12",
+   "title": "Tapi (assembly), by-election of November 2023: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2023/29",
+   "retrievedAt": "2026-12-23",
+   "sha256": "3c9159f926e27d912c0e644ab23f48d3ca03cb2d7febbef1396ef7b069e7a1e3"
+  },
+  {
+   "id": "eci-nagaland-2018",
+   "title": "Nagaland Legislative Assembly, general election 2018: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2018/doc/3652",
+   "retrievedAt": "2026-12-23",
+   "sha256": "fcb455038bd4be8e4b5a371f805d38ed997251c1d4b52fe067e80e6ef6ca7f64"
+  },
+  {
+   "id": "eci-nagaland-2023",
+   "title": "Nagaland Legislative Assembly, general election 2023: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2023/doc/14874",
+   "retrievedAt": "2026-12-23",
+   "sha256": "f0e33d5a320d327b6ab0ad6e580dee5bbce8fc69b1e103db16943716164da4d8"
+  }
+ ],
+ "seats": [
+  {
+   "seat": "nagaland:1",
+   "member": "H. Tovihoto Ayemi",
+   "listedAs": "H. Tovihoto Ayemi",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 13325,
+    "voteShare": 67.01,
+    "margin": 6959,
+    "marginPct": 34.99,
+    "runnerUp": {
+     "name": "Kewekhape Therie",
+     "party": "INC"
+    },
+    "turnout": 78.78
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 11721,
+     "voteShare": 63.53,
+     "margin": 6600,
+     "marginPct": 35.77,
+     "runnerUp": {
+      "name": "Pukhavi Yepthomi",
+      "party": "NPF"
+     },
+     "turnout": 80.9
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:2",
+   "member": "Moatoshi Longkumer",
+   "listedAs": "Moatoshi Longkumer",
+   "last": {
+    "year": 2023,
+    "party": "NDPP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 23856,
+    "voteShare": 53.19,
+    "margin": 5147,
+    "marginPct": 11.48,
+    "runnerUp": {
+     "name": "Y. Vikheho Awomi",
+     "party": "LJSP(RV)"
+    },
+    "turnout": 76.51
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NPF",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 21942,
+     "voteShare": 56.72,
+     "margin": 6939,
+     "marginPct": 17.94,
+     "runnerUp": {
+      "name": "Supulebten",
+      "party": "NDPP"
+     },
+     "turnout": 74.14
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:3",
+   "member": "Smti Hekani Jakhalu",
+   "listedAs": "Hekani Jakhalu",
+   "last": {
+    "year": 2023,
+    "party": "NDPP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 14395,
+    "voteShare": 45.16,
+    "margin": 1536,
+    "marginPct": 4.82,
+    "runnerUp": {
+     "name": "Azheto Zhimomi",
+     "party": "LJSP(RV)"
+    },
+    "turnout": 83.78
+   },
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:4",
+   "member": "N. Jacob Zhimomi",
+   "listedAs": "N. Jacob Zhimomi",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 32037,
+    "voteShare": 55.95,
+    "margin": 20096,
+    "marginPct": 35.1,
+    "runnerUp": {
+     "name": "V. Phushika Aomi",
+     "party": "IND"
+    },
+    "turnout": 75.97
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 23391,
+     "voteShare": 44.72,
+     "margin": 2595,
+     "marginPct": 4.96,
+     "runnerUp": {
+      "name": "Z. Kasheto Yeptho",
+      "party": "IND"
+     },
+     "turnout": 78.94
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:5",
+   "member": "Zhaleo Rio",
+   "listedAs": "Zhaleo Rio",
+   "last": {
+    "year": 2023,
+    "party": "NDPP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 11405,
+    "voteShare": 46.48,
+    "margin": 4175,
+    "marginPct": 17.01,
+    "runnerUp": {
+     "name": "Z. Kasheto Yeptho",
+     "party": "RPI(A)"
+    },
+    "turnout": 83.37
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NDPP",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 10939,
+     "voteShare": 47.79,
+     "margin": 4916,
+     "marginPct": 21.48,
+     "runnerUp": {
+      "name": "Dr. Kevingulie Khro",
+      "party": "NPF"
+     },
+     "turnout": 86.52
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:6",
+   "member": "Namri Nchang",
+   "listedAs": "Namri Nchang",
+   "last": {
+    "year": 2023,
+    "party": "NCP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 6736,
+    "voteShare": 29.39,
+    "margin": 337,
+    "marginPct": 1.47,
+    "runnerUp": {
+     "name": "Tarie Zeliang",
+     "party": "NDPP"
+    },
+    "turnout": 83.62
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NDPP",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 7018,
+     "voteShare": 34.24,
+     "margin": 168,
+     "marginPct": 0.82,
+     "runnerUp": {
+      "name": "Namduadi Rangkau Zeliang",
+      "party": "NPF"
+     },
+     "turnout": 76.99
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:7",
+   "member": "T. R. Zeliang",
+   "listedAs": "Taditui Rangkau Zeliang",
+   "last": {
+    "year": 2023,
+    "party": "NDPP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 16800,
+    "voteShare": 67.36,
+    "margin": 9915,
+    "marginPct": 39.75,
+    "runnerUp": {
+     "name": "Kingudi Joseph",
+     "party": "NPF"
+    },
+    "turnout": 77.3
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NPF",
+     "position": 1,
+     "candidates": 2,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 14064,
+     "voteShare": 61.66,
+     "margin": 5432,
+     "marginPct": 23.82,
+     "runnerUp": {
+      "name": "Iherie Ndang",
+      "party": "NDPP"
+     },
+     "turnout": 78.2
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:8",
+   "member": "Smti Salhoutuonuo Kruse",
+   "listedAs": "Salhoutuonuo Kruse",
+   "last": {
+    "year": 2023,
+    "party": "NDPP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 7078,
+    "voteShare": 49.74,
+    "margin": 7,
+    "marginPct": 0.05,
+    "runnerUp": {
+     "name": "Keneizhakho Nakhro",
+     "party": "IND"
+    },
+    "turnout": 80.87
+   },
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:9",
+   "member": "Dr. Tseilhoutuo Rhutso",
+   "listedAs": "Dr. Tseilhoutuo Rhutso (Dr. Ato)",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 9844,
+    "voteShare": 49.56,
+    "margin": 1342,
+    "marginPct": 6.76,
+    "runnerUp": {
+     "name": "Dr. Neikiesalie Nicky Kire",
+     "party": "NDPP"
+    },
+    "turnout": 62.52
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NPF",
+     "position": 2,
+     "candidates": 2,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 10233,
+     "voteShare": 44.52,
+     "turnout": 72.64
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:10",
+   "member": "Dr. Kekhrielhoulie Yhome",
+   "listedAs": "Dr.Kekhrielhoulie Yhome",
+   "last": {
+    "year": 2023,
+    "party": "NDPP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 7724,
+    "voteShare": 55.85,
+    "margin": 1690,
+    "marginPct": 12.22,
+    "runnerUp": {
+     "name": "Khriehu Liezietsu",
+     "party": "NPF"
+    },
+    "turnout": 77.44
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NDPP",
+     "position": 2,
+     "candidates": 2,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 5266,
+     "voteShare": 40.14,
+     "turnout": 76.95
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:11",
+   "member": "Dr. Neiphiu Rio",
+   "listedAs": "Neiphiu Rio",
+   "last": {
+    "year": 2023,
+    "party": "NDPP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 17045,
+    "voteShare": 92.87,
+    "margin": 15824,
+    "marginPct": 86.22,
+    "runnerUp": {
+     "name": "Seyievilie Sachu",
+     "party": "INC"
+    },
+    "turnout": 84.03
+   },
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:12",
+   "member": "Ar. Jwenga Seb",
+   "listedAs": "Jwenga Seb",
+   "last": {
+    "year": 2023,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 8096,
+    "voteShare": 35.9,
+    "margin": 2563,
+    "marginPct": 11.37,
+    "runnerUp": {
+     "name": "Loguseng Semp",
+     "party": "RPI(A)"
+    },
+    "turnout": 92.98
+   },
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:13",
+   "member": "Dr. Sukhato A. Sema",
+   "listedAs": "Dr. Sukhato A. Sema",
+   "last": {
+    "year": 2023,
+    "party": "LJSP(RV)",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 7808,
+    "voteShare": 52.8,
+    "margin": 850,
+    "marginPct": 5.75,
+    "runnerUp": {
+     "name": "Y. Vikheho Swu",
+     "party": "NDPP"
+    },
+    "turnout": 93.58
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 3,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 6188,
+     "voteShare": 49.43,
+     "turnout": 93.31
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:14",
+   "member": "Kevipodi Sophie",
+   "listedAs": "Kevipodi Sophie",
+   "last": {
+    "year": 2023,
+    "party": "IND",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 6643,
+    "voteShare": 50.53,
+    "margin": 177,
+    "marginPct": 1.35,
+    "runnerUp": {
+     "name": "Medo Yhokha",
+     "party": "NDPP"
+    },
+    "turnout": 90.78
+   },
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:15",
+   "member": "Kropol Vitsu",
+   "listedAs": "Kropol Vitsu",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 5985,
+    "voteShare": 36.97,
+    "margin": 450,
+    "marginPct": 2.78,
+    "runnerUp": {
+     "name": "Zale Neikha",
+     "party": "NCP"
+    },
+    "turnout": 90.9
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NPF",
+     "position": 2,
+     "candidates": 2,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 6792,
+     "voteShare": 47.19,
+     "turnout": 82.23
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:16",
+   "member": "Dr. Neisatuo Mero",
+   "listedAs": "Dr.Neisatuo Mero",
+   "last": {
+    "year": 2023,
+    "party": "IND",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 7995,
+    "voteShare": 42.06,
+    "margin": 104,
+    "marginPct": 0.55,
+    "runnerUp": {
+     "name": "Neiba Kronu",
+     "party": "NDPP"
+    },
+    "turnout": 91.36
+   },
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:17",
+   "member": "K. G. Kenye",
+   "listedAs": "K. G Kenye",
+   "last": {
+    "year": 2023,
+    "party": "NDPP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 7088,
+    "voteShare": 43.28,
+    "margin": 1279,
+    "marginPct": 7.81,
+    "runnerUp": {
+     "name": "Kevechutso Doulo",
+     "party": "LJSP(RV)"
+    },
+    "turnout": 92.65
+   },
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:18",
+   "member": "Kudecho Khamo",
+   "listedAs": "Kudecho Khamo",
+   "last": {
+    "year": 2023,
+    "party": "NDPP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 9485,
+    "voteShare": 41.15,
+    "margin": 2238,
+    "marginPct": 9.71,
+    "runnerUp": {
+     "name": "Dr. Chotisuh Sazo",
+     "party": "LJSP(RV)"
+    },
+    "turnout": 89.65
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NDPP",
+     "position": 2,
+     "candidates": 2,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 10490,
+     "voteShare": 47.65,
+     "turnout": 88.76
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:19",
+   "member": "Kuzholuzo Nienu",
+   "listedAs": "Kuzholuzo Nienu",
+   "last": {
+    "year": 2023,
+    "party": "NPF",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 9489,
+    "voteShare": 48.92,
+    "margin": 48,
+    "marginPct": 0.25,
+    "runnerUp": {
+     "name": "Kupota Khesoh",
+     "party": "NDPP"
+    },
+    "turnout": 87.68
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NPF",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 11127,
+     "voteShare": 62.41,
+     "margin": 4931,
+     "marginPct": 27.66,
+     "runnerUp": {
+      "name": "Kupota Khesoh",
+      "party": "NDPP"
+     },
+     "turnout": 84.63
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:20",
+   "member": "Z. Nyusietho Nyuthe",
+   "listedAs": "Z.Nyusietho Nyuthe",
+   "last": {
+    "year": 2023,
+    "party": "NDPP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 11256,
+    "voteShare": 58.04,
+    "margin": 3580,
+    "marginPct": 18.46,
+    "runnerUp": {
+     "name": "Yitachu",
+     "party": "LJSP(RV)"
+    },
+    "turnout": 93.01
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NDPP",
+     "position": 2,
+     "candidates": 3,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 7854,
+     "voteShare": 47.32,
+     "turnout": 92.26
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:21",
+   "member": "A. Pangjung Jamir",
+   "listedAs": "A. Pangjung Jamir",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 10319,
+    "voteShare": 58.47,
+    "margin": 3029,
+    "marginPct": 17.16,
+    "runnerUp": {
+     "name": "Amenba Yaden",
+     "party": "NCP"
+    },
+    "turnout": 94.69
+   },
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:22",
+   "member": "Nuklutoshi",
+   "listedAs": "Nuklutoshi",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 9387,
+    "voteShare": 53.36,
+    "margin": 1203,
+    "marginPct": 6.84,
+    "runnerUp": {
+     "name": "Imnatiba",
+     "party": "NDPP"
+    },
+    "turnout": 90.31
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NPF",
+     "position": 2,
+     "candidates": 4,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 5514,
+     "voteShare": 38.39,
+     "turnout": 87.7
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:23",
+   "member": "T. N. Mannen",
+   "listedAs": "T. N. Mannen",
+   "last": {
+    "year": 2023,
+    "party": "NDPP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 6825,
+    "voteShare": 54.23,
+    "margin": 1095,
+    "marginPct": 8.7,
+    "runnerUp": {
+     "name": "Bendangkokba",
+     "party": "INC"
+    },
+    "turnout": 91.62
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NDPP",
+     "position": 2,
+     "candidates": 2,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 4790,
+     "voteShare": 49.54,
+     "turnout": 95
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:24",
+   "member": "Tongpang Ozukum",
+   "listedAs": "Tongpang Ozukum",
+   "last": {
+    "year": 2023,
+    "party": "NDPP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 8046,
+    "voteShare": 51.14,
+    "margin": 2220,
+    "marginPct": 14.11,
+    "runnerUp": {
+     "name": "Er. K. Wati",
+     "party": "IND"
+    },
+    "turnout": 87.67
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "IND",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 4607,
+     "voteShare": 36.84,
+     "margin": 950,
+     "marginPct": 7.6,
+     "runnerUp": {
+      "name": "Alemtemshi Jamir",
+      "party": "NDPP"
+     },
+     "turnout": 80.34
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:25",
+   "member": "Imkongmar",
+   "listedAs": "Imkongmar",
+   "last": {
+    "year": 2023,
+    "party": "NDPP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 6818,
+    "voteShare": 41.91,
+    "margin": 1042,
+    "marginPct": 6.41,
+    "runnerUp": {
+     "name": "S. Supongmeren Jamir",
+     "party": "INC"
+    },
+    "turnout": 93.24
+   },
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:26",
+   "member": "Sharingain Longkumer",
+   "listedAs": "Sharingain Longkumer",
+   "last": {
+    "year": 2023,
+    "party": "NDPP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 7363,
+    "voteShare": 71.9,
+    "margin": 4520,
+    "marginPct": 44.14,
+    "runnerUp": {
+     "name": "Toshipokba",
+     "party": "INC"
+    },
+    "turnout": 81.99
+   },
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:27",
+   "member": "Metsubo Jamir",
+   "listedAs": "Metsubo Jamir",
+   "last": {
+    "year": 2023,
+    "party": "NDPP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 5318,
+    "voteShare": 78.66,
+    "margin": 3911,
+    "marginPct": 57.85,
+    "runnerUp": {
+     "name": "Alem Jongshi",
+     "party": "INC"
+    },
+    "turnout": 81.93
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NDPP",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 2964,
+     "voteShare": 52.87,
+     "margin": 1004,
+     "marginPct": 17.91,
+     "runnerUp": {
+      "name": "C. Apok Jamir",
+      "party": "NPF"
+     },
+     "turnout": 78.09
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:28",
+   "member": "Daochier I Imchen",
+   "listedAs": "Daochier I Imchen",
+   "last": {
+    "year": 2026,
+    "byElection": true,
+    "date": "2026-05-04",
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-by-nagaland-28-2026-05",
+    "votes": 7317,
+    "voteShare": 39.12,
+    "margin": 3123,
+    "marginPct": 16.7,
+    "runnerUp": {
+     "name": "Toshikaba",
+     "party": "IND"
+    },
+    "turnout": 83.29
+   },
+   "sourceId": "eci-by-nagaland-28-2026-05"
+  },
+  {
+   "seat": "nagaland:29",
+   "member": "Temjenmenba",
+   "listedAs": "Temjenmenba",
+   "last": {
+    "year": 2023,
+    "party": "NDPP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 6238,
+    "voteShare": 55.39,
+    "margin": 2001,
+    "marginPct": 17.77,
+    "runnerUp": {
+     "name": "Imjongwati Longkumer",
+     "party": "NPF"
+    },
+    "turnout": 87.57
+   },
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:30",
+   "member": "Temjen Imna Along",
+   "listedAs": "Temjen Imna Along",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 9274,
+    "voteShare": 62.5,
+    "margin": 3748,
+    "marginPct": 25.26,
+    "runnerUp": {
+     "name": "J. Lanu Longchar",
+     "party": "JD(U)"
+    },
+    "turnout": 92.7
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 2,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 5981,
+     "voteShare": 50.18,
+     "margin": 86,
+     "marginPct": 0.72,
+     "runnerUp": {
+      "name": "Dr. Benjongliba Aier",
+      "party": "NPF"
+     },
+     "turnout": 82.73
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:31",
+   "member": "Kazheto Kinimi",
+   "listedAs": "Kazheto",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 1,
+    "sourceId": "eci-nagaland-2023",
+    "unopposed": true
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 2,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 4844,
+     "voteShare": 54.01,
+     "margin": 735,
+     "marginPct": 8.2,
+     "runnerUp": {
+      "name": "K Khekaho Assumi",
+      "party": "NPF"
+     },
+     "turnout": 89.55
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:32",
+   "member": "Picto Shohe",
+   "listedAs": "Picto",
+   "last": {
+    "year": 2023,
+    "party": "NCP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 8294,
+    "voteShare": 51.83,
+    "margin": 602,
+    "marginPct": 3.76,
+    "runnerUp": {
+     "name": "Er Kahuli Sema",
+     "party": "BJP"
+    },
+    "turnout": 96.24
+   },
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:33",
+   "member": "S. Toiho Yeptho",
+   "listedAs": "S. Toiho Yeptho",
+   "last": {
+    "year": 2023,
+    "party": "NCP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 6919,
+    "voteShare": 50.18,
+    "margin": 69,
+    "marginPct": 0.5,
+    "runnerUp": {
+     "name": "H. Khehovi",
+     "party": "BJP"
+    },
+    "turnout": 85.86
+   },
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:34",
+   "member": "G. Ikuto Zhimomi",
+   "listedAs": "G. Ikuto Zhimomi",
+   "last": {
+    "year": 2023,
+    "party": "NDPP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 7133,
+    "voteShare": 52.04,
+    "margin": 592,
+    "marginPct": 4.32,
+    "runnerUp": {
+     "name": "Hukiye N. Tissica",
+     "party": "LJSP(RV)"
+    },
+    "turnout": 85.45
+   },
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:35",
+   "member": "K. Tokugha Sukhalu",
+   "listedAs": "K. Tokugha Sukhalu",
+   "last": {
+    "year": 2023,
+    "party": "NDPP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 15921,
+    "voteShare": 80.04,
+    "margin": 12028,
+    "marginPct": 60.47,
+    "runnerUp": {
+     "name": "Akavi Sumi",
+     "party": "NPF"
+    },
+    "turnout": 86.4
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NDPP",
+     "position": 1,
+     "candidates": 2,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 9430,
+     "voteShare": 57.56,
+     "margin": 2548,
+     "marginPct": 15.55,
+     "runnerUp": {
+      "name": "Hukavi Zhimomi",
+      "party": "NPF"
+     },
+     "turnout": 79.45
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:36",
+   "member": "G. Kaito Aye",
+   "listedAs": "G. Kaito Aye",
+   "last": {
+    "year": 2023,
+    "party": "NDPP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 8875,
+    "voteShare": 53.99,
+    "margin": 1351,
+    "marginPct": 8.22,
+    "runnerUp": {
+     "name": "Zheito Chophy",
+     "party": "LJSP(RV)"
+    },
+    "turnout": 89.15
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 6431,
+     "voteShare": 47.98,
+     "margin": 2543,
+     "marginPct": 18.97,
+     "runnerUp": {
+      "name": "Zheito Chophy",
+      "party": "NPF"
+     },
+     "turnout": 82.8
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:37",
+   "member": "Yanthungo Patton",
+   "listedAs": "Yanthungo Patton",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 16641,
+    "voteShare": 67.83,
+    "margin": 8841,
+    "marginPct": 36.04,
+    "runnerUp": {
+     "name": "Senchumo Lotha",
+     "party": "JD(U)"
+    },
+    "turnout": 95.28
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 11709,
+     "voteShare": 55.41,
+     "margin": 3092,
+     "marginPct": 14.63,
+     "runnerUp": {
+      "name": "Yankithung Yanthan",
+      "party": "NPF"
+     },
+     "turnout": 93.1
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:38",
+   "member": "Y. Mhonbemo Humtsoe",
+   "listedAs": "Y. Mhonbemo Humtsoe",
+   "last": {
+    "year": 2023,
+    "party": "NCP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 15949,
+    "voteShare": 54.64,
+    "margin": 3061,
+    "marginPct": 10.49,
+    "runnerUp": {
+     "name": "Renponthung Ezung",
+     "party": "BJP"
+    },
+    "turnout": 93.39
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "JD(U)",
+     "position": 2,
+     "candidates": 3,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 6315,
+     "voteShare": 23.96,
+     "turnout": 84.06
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:39",
+   "member": "Mhathung Yanthan",
+   "listedAs": "Mhathung Yanthan",
+   "last": {
+    "year": 2023,
+    "party": "NDPP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 15076,
+    "voteShare": 65.85,
+    "margin": 9513,
+    "marginPct": 41.55,
+    "runnerUp": {
+     "name": "Senkathung Jami",
+     "party": "RJD"
+    },
+    "turnout": 95.2
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NDPP",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 10548,
+     "voteShare": 49.97,
+     "margin": 2992,
+     "marginPct": 14.17,
+     "runnerUp": {
+      "name": "Ramongo Lotha",
+      "party": "JD(U)"
+     },
+     "turnout": 94.42
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:40",
+   "member": "Achumbemo Kikon",
+   "listedAs": "Achumbemo Kikon",
+   "last": {
+    "year": 2023,
+    "party": "NPF",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 13867,
+    "voteShare": 54.11,
+    "margin": 3589,
+    "marginPct": 14.01,
+    "runnerUp": {
+     "name": "Mmhonlumo Kikon",
+     "party": "BJP"
+    },
+    "turnout": 95.06
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NPF",
+     "position": 2,
+     "candidates": 5,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 10893,
+     "voteShare": 44.51,
+     "turnout": 94.58
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:41",
+   "member": "P. Paiwang Konyak",
+   "listedAs": "P. Paiwang Konyak",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 10428,
+    "voteShare": 52.99,
+    "margin": 4603,
+    "marginPct": 23.39,
+    "runnerUp": {
+     "name": "T. Thomas Konyak",
+     "party": "INC"
+    },
+    "turnout": 95.09
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 6981,
+     "voteShare": 41.13,
+     "margin": 2386,
+     "marginPct": 14.06,
+     "runnerUp": {
+      "name": "Y. Wangto Konyak",
+      "party": "IND"
+     },
+     "turnout": 93.63
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:42",
+   "member": "W. Chingang Konyak",
+   "listedAs": "W. Chingang Konyak",
+   "last": {
+    "year": 2023,
+    "party": "NDPP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 9166,
+    "voteShare": 58.56,
+    "margin": 2733,
+    "marginPct": 17.46,
+    "runnerUp": {
+     "name": "M. Honang Jess",
+     "party": "NPP"
+    },
+    "turnout": 95.94
+   },
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:43",
+   "member": "Wangpang Konyak",
+   "listedAs": "Wangpang Konyak",
+   "last": {
+    "year": 2023,
+    "byElection": true,
+    "date": "2023-12-03",
+    "party": "NDPP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-by-nagaland-43-2023-12",
+    "votes": 10053,
+    "voteShare": 67.84,
+    "margin": 5333,
+    "marginPct": 35.99,
+    "runnerUp": {
+     "name": "Wanglem Konyak",
+     "party": "INC"
+    },
+    "turnout": 96.72
+   },
+   "sourceId": "eci-by-nagaland-43-2023-12"
+  },
+  {
+   "seat": "nagaland:44",
+   "member": "K. Konngam Konyak",
+   "listedAs": "K Konngam Konyak",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 9803,
+    "voteShare": 58.09,
+    "margin": 2877,
+    "marginPct": 17.05,
+    "runnerUp": {
+     "name": "Pohwang Konyak",
+     "party": "NCP"
+    },
+    "turnout": 96.68
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NPF",
+     "position": 2,
+     "candidates": 4,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 5979,
+     "voteShare": 40.48,
+     "turnout": 89.46
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:45",
+   "member": "C.L. John",
+   "listedAs": "C.L. John",
+   "last": {
+    "year": 2023,
+    "party": "NDPP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 9232,
+    "voteShare": 78.55,
+    "margin": 7070,
+    "marginPct": 60.15,
+    "runnerUp": {
+     "name": "C. Kawang Konyak",
+     "party": "NPF"
+    },
+    "turnout": 96.27
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NPF",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 7463,
+     "voteShare": 69.55,
+     "margin": 4556,
+     "marginPct": 42.46,
+     "runnerUp": {
+      "name": "Er C Kawang Konyak",
+      "party": "BJP"
+     },
+     "turnout": 92.18
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:46",
+   "member": "Y. Mankhao Konyak",
+   "listedAs": "Y Mankhao Konyak",
+   "last": {
+    "year": 2023,
+    "party": "NCP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 10870,
+    "voteShare": 56.71,
+    "margin": 2611,
+    "marginPct": 13.62,
+    "runnerUp": {
+     "name": "Er. Cheong Konyak",
+     "party": "BJP"
+    },
+    "turnout": 94.2
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NDPP",
+     "position": 2,
+     "candidates": 4,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 5401,
+     "voteShare": 33.09,
+     "turnout": 89.89
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:47",
+   "member": "C. Manpon Konyak",
+   "listedAs": "C. Manpon Konyak",
+   "last": {
+    "year": 2023,
+    "party": "IND",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 6771,
+    "voteShare": 52.79,
+    "margin": 3524,
+    "marginPct": 27.48,
+    "runnerUp": {
+     "name": "Wangka Konyak",
+     "party": "RPI(A)"
+    },
+    "turnout": 94.39
+   },
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:48",
+   "member": "A. Nyamnyei Konyak",
+   "listedAs": "A Nyamnyei Konyak",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 8857,
+    "voteShare": 50.7,
+    "margin": 556,
+    "marginPct": 3.18,
+    "runnerUp": {
+     "name": "Ee Pangteang",
+     "party": "NDPP"
+    },
+    "turnout": 96.85
+   },
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:49",
+   "member": "B. Bangtick Phom",
+   "listedAs": "B. Bangtick Phom",
+   "last": {
+    "year": 2023,
+    "party": "IND",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 8646,
+    "voteShare": 51.15,
+    "margin": 694,
+    "marginPct": 4.11,
+    "runnerUp": {
+     "name": "B.S. Nganlang Phom",
+     "party": "NDPP"
+    },
+    "turnout": 92.01
+   },
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:50",
+   "member": "A. Pongshi Phom",
+   "listedAs": "A Pongshi Phom",
+   "last": {
+    "year": 2023,
+    "party": "NCP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 16908,
+    "voteShare": 57.9,
+    "margin": 5270,
+    "marginPct": 18.05,
+    "runnerUp": {
+     "name": "S. Pangnyu Phom",
+     "party": "BJP"
+    },
+    "turnout": 95.39
+   },
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:51",
+   "member": "Y. Lima Onen Chang",
+   "listedAs": "Y. Lima Onen Chang",
+   "last": {
+    "year": 2023,
+    "party": "RPI(A)",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 5151,
+    "voteShare": 50.73,
+    "margin": 188,
+    "marginPct": 1.85,
+    "runnerUp": {
+     "name": "H. Chuba Chang",
+     "party": "NDPP"
+    },
+    "turnout": 81.52
+   },
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:52",
+   "member": "Sethrongkyu",
+   "listedAs": "Sethrongkyu",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 10187,
+    "voteShare": 50.33,
+    "margin": 1623,
+    "marginPct": 8.02,
+    "runnerUp": {
+     "name": "Muthingnyuba Sangtam",
+     "party": "NCP"
+    },
+    "turnout": 91.27
+   },
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:53",
+   "member": "P. Bashangmongba Chang",
+   "listedAs": "P. Bashangmongba Chang",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 12638,
+    "voteShare": 63.3,
+    "margin": 5644,
+    "marginPct": 28.27,
+    "runnerUp": {
+     "name": "Toyang Chang",
+     "party": "NCP"
+    },
+    "turnout": 84.53
+   },
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:54",
+   "member": "Imtichoba",
+   "listedAs": "Imtichoba",
+   "last": {
+    "year": 2023,
+    "party": "RPI(A)",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 5514,
+    "voteShare": 36.19,
+    "margin": 400,
+    "marginPct": 2.63,
+    "runnerUp": {
+     "name": "K. Odibendang Chang",
+     "party": "NDPP"
+    },
+    "turnout": 91.4
+   },
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:55",
+   "member": "Naiba Konyak",
+   "listedAs": "Naiba Konyak",
+   "last": {
+    "year": 2023,
+    "party": "LJSP(RV)",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 10622,
+    "voteShare": 51.17,
+    "margin": 506,
+    "marginPct": 2.44,
+    "runnerUp": {
+     "name": "N. Bongkhao Konyak",
+     "party": "NDPP"
+    },
+    "turnout": 95.96
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NPF",
+     "position": 2,
+     "candidates": 2,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 7991,
+     "voteShare": 44.97,
+     "turnout": 95.35
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:56",
+   "member": "P. Longon Thai",
+   "listedAs": "P. Longon",
+   "last": {
+    "year": 2023,
+    "party": "NCP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 8482,
+    "voteShare": 52.18,
+    "margin": 734,
+    "marginPct": 4.52,
+    "runnerUp": {
+     "name": "H. Haiying",
+     "party": "BJP"
+    },
+    "turnout": 90.68
+   },
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:57",
+   "member": "Benei M. Lamthiu",
+   "listedAs": "Benei M Lamthiu",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 10467,
+    "voteShare": 56.06,
+    "margin": 2328,
+    "marginPct": 12.47,
+    "runnerUp": {
+     "name": "S Heno Khiamniungan",
+     "party": "NDPP"
+    },
+    "turnout": 89.63
+   },
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:58",
+   "member": "S. Keoshu Yimchunger",
+   "listedAs": "S. Keoshu Yimchunger",
+   "last": {
+    "year": 2023,
+    "party": "NDPP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 9065,
+    "voteShare": 56.25,
+    "margin": 2295,
+    "marginPct": 14.24,
+    "runnerUp": {
+     "name": "R. Tohanba",
+     "party": "LJSP(RV)"
+    },
+    "turnout": 85.77
+   },
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:59",
+   "member": "C. Kipili Sangtam",
+   "listedAs": "C. Kipili Sangtam",
+   "last": {
+    "year": 2023,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 11694,
+    "voteShare": 51.42,
+    "margin": 732,
+    "marginPct": 3.22,
+    "runnerUp": {
+     "name": "V. Kashiho Sangtam",
+     "party": "BJP"
+    },
+    "turnout": 94.1
+   },
+   "earlier": [
+    {
+     "year": 2018,
+     "party": "NPF",
+     "position": 2,
+     "candidates": 2,
+     "sourceId": "eci-nagaland-2018",
+     "votes": 8668,
+     "voteShare": 46.73,
+     "turnout": 85.3
+    }
+   ],
+   "sourceId": "eci-nagaland-2023"
+  },
+  {
+   "seat": "nagaland:60",
+   "member": "S. Kiusumew Yimchunger",
+   "listedAs": "S. Kiusumew Yimchunger",
+   "last": {
+    "year": 2023,
+    "party": "NDPP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-nagaland-2023",
+    "votes": 16098,
+    "voteShare": 53.59,
+    "margin": 2291,
+    "marginPct": 7.63,
+    "runnerUp": {
+     "name": "T. Yangseo Sangtam",
+     "party": "RPI(A)"
+    },
+    "turnout": 92.53
+   },
+   "sourceId": "eci-nagaland-2023"
+  }
+ ],
+ "unmatched": []
+}

@@ -1,0 +1,2797 @@
+{
+ "id": "elections-assam-assembly-16",
+ "house": "Assam Legislative Assembly",
+ "state": "assam",
+ "asOf": "2026-12-23",
+ "generalElections": [
+  2026
+ ],
+ "byElectionsSince": "2022-01",
+ "note": "The Commission compiles these reports from the index cards filled in for each seat, and says the returning officers' statutory forms are final.",
+ "sources": [
+  {
+   "id": "eci-assam-2026",
+   "title": "Assam Legislative Assembly, general election 2026: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2026/23",
+   "retrievedAt": "2026-12-23",
+   "sha256": "6596e5174aea2fad61e62020af8816e824642c588012aead0382dbb6e5994c76"
+  }
+ ],
+ "seats": [
+  {
+   "seat": "assam:1",
+   "member": "Sabharam Basumatary",
+   "listedAs": "Sabharam Basumatary",
+   "last": {
+    "year": 2026,
+    "party": "BPF",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-assam-2026",
+    "votes": 44394,
+    "voteShare": 44.35,
+    "margin": 22977,
+    "marginPct": 22.96,
+    "runnerUp": {
+     "name": "Phedricson Hansdak",
+     "party": "JMM"
+    },
+    "turnout": 86.93
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:2",
+   "member": "Rabiram Narzary",
+   "listedAs": "Rabiram Narzary",
+   "last": {
+    "year": 2026,
+    "party": "BPF",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-assam-2026",
+    "votes": 48775,
+    "voteShare": 51.74,
+    "margin": 24283,
+    "marginPct": 25.76,
+    "runnerUp": {
+     "name": "Raju Kumar Narzary",
+     "party": "UPPL"
+    },
+    "turnout": 86.93
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:3",
+   "member": "Sewli Mohilary",
+   "listedAs": "Sewli Mohilary",
+   "last": {
+    "year": 2026,
+    "party": "BPF",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-assam-2026",
+    "votes": 74816,
+    "voteShare": 60.84,
+    "margin": 39633,
+    "marginPct": 32.23,
+    "runnerUp": {
+     "name": "Lawrence Islary",
+     "party": "UPPL"
+    },
+    "turnout": 83.94
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:4",
+   "member": "Rupam Chandra Roy",
+   "listedAs": "Rupam Chandra Roy",
+   "last": {
+    "year": 2026,
+    "party": "BPF",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-assam-2026",
+    "votes": 62677,
+    "voteShare": 41.95,
+    "margin": 23710,
+    "marginPct": 15.87,
+    "runnerUp": {
+     "name": "Sapali Marak",
+     "party": "INC"
+    },
+    "turnout": 89.8
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:5",
+   "member": "Md. Ashraful Islam Sheikh",
+   "listedAs": "Md Ashraful Islam Sheikh",
+   "last": {
+    "year": 2026,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-assam-2026",
+    "votes": 77128,
+    "voteShare": 46.95,
+    "margin": 9022,
+    "marginPct": 5.49,
+    "runnerUp": {
+     "name": "Rezaul Karim",
+     "party": "BPF"
+    },
+    "turnout": 93.74
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:6",
+   "member": "Ashwini Ray Sarkar",
+   "listedAs": "Ashwini Ray Sarkar",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-assam-2026",
+    "votes": 110533,
+    "voteShare": 56.88,
+    "margin": 30782,
+    "marginPct": 15.84,
+    "runnerUp": {
+     "name": "Kartik Chandra Ray",
+     "party": "INC"
+    },
+    "turnout": 94.84
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:7",
+   "member": "Abdus Sobahan Ali Sarkar",
+   "listedAs": "Abdus Sobahan Ali Sarkar",
+   "last": {
+    "year": 2026,
+    "party": "INC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-assam-2026",
+    "votes": 182971,
+    "voteShare": 61.12,
+    "margin": 119097,
+    "marginPct": 39.78,
+    "runnerUp": {
+     "name": "Nizanur Rahman",
+     "party": "AIUDF"
+    },
+    "turnout": 96.25
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:8",
+   "member": "Baby Begum",
+   "listedAs": "Baby Begum",
+   "last": {
+    "year": 2026,
+    "party": "INC",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-assam-2026",
+    "votes": 118362,
+    "voteShare": 53.64,
+    "margin": 68661,
+    "marginPct": 31.12,
+    "runnerUp": {
+     "name": "Nazrul Hoque",
+     "party": "AIUDF"
+    },
+    "turnout": 94.88
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:9",
+   "member": "Md. Wazed Ali Choudhury",
+   "listedAs": "Wazed Ali Choudhury",
+   "last": {
+    "year": 2026,
+    "party": "INC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-assam-2026",
+    "votes": 113901,
+    "voteShare": 41.53,
+    "margin": 35885,
+    "marginPct": 13.08,
+    "runnerUp": {
+     "name": "Ali Akbar Miah",
+     "party": "AIUDF"
+    },
+    "turnout": 96.74
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:10",
+   "member": "Jibesh Roy",
+   "listedAs": "Jibesh Roy",
+   "last": {
+    "year": 2026,
+    "party": "AGP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-assam-2026",
+    "votes": 85937,
+    "voteShare": 48.09,
+    "margin": 2694,
+    "marginPct": 1.51,
+    "runnerUp": {
+     "name": "Amrit Badsha",
+     "party": "INC"
+    },
+    "turnout": 93.34
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:11",
+   "member": "Md. Mohibur Rohman (Bappy)",
+   "listedAs": "Mohibur Rohman (Bappy)",
+   "last": {
+    "year": 2026,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-assam-2026",
+    "votes": 169036,
+    "voteShare": 56.57,
+    "margin": 53146,
+    "marginPct": 17.79,
+    "runnerUp": {
+     "name": "Zabed Islam",
+     "party": "AGP"
+    },
+    "turnout": 96.01
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:12",
+   "member": "Aftab Uddin Mollah",
+   "listedAs": "Aftab Uddin Mollah",
+   "last": {
+    "year": 2026,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-assam-2026",
+    "votes": 162174,
+    "voteShare": 69.19,
+    "margin": 109688,
+    "marginPct": 46.8,
+    "runnerUp": {
+     "name": "Sheikh Shah Alam",
+     "party": "AIUDF"
+    },
+    "turnout": 96.45
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:13",
+   "member": "Pabitra Rabha",
+   "listedAs": "Pabitra Rabha",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-assam-2026",
+    "votes": 92216,
+    "voteShare": 62.51,
+    "margin": 39917,
+    "marginPct": 27.06,
+    "runnerUp": {
+     "name": "Markline Marak",
+     "party": "INC"
+    },
+    "turnout": 91.17
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:14",
+   "member": "Abul Kalam Rasheed Alam",
+   "listedAs": "Abul Kalam Rasheed Alam",
+   "last": {
+    "year": 2026,
+    "party": "INC",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-assam-2026",
+    "votes": 102205,
+    "voteShare": 46.99,
+    "margin": 51261,
+    "marginPct": 23.57,
+    "runnerUp": {
+     "name": "Abdur Rahim Zibran",
+     "party": "AGP"
+    },
+    "turnout": 95.12
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:15",
+   "member": "Tankeswar Rabha",
+   "listedAs": "Tankeswar Rabha",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-assam-2026",
+    "votes": 100353,
+    "voteShare": 63.58,
+    "margin": 47637,
+    "marginPct": 30.18,
+    "runnerUp": {
+     "name": "Kishore Kumar Brahma",
+     "party": "INC"
+    },
+    "turnout": 89.54
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:16",
+   "member": "Bhupen Roy",
+   "listedAs": "Bhupen Roy",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-assam-2026",
+    "votes": 111154,
+    "voteShare": 66.22,
+    "margin": 58926,
+    "marginPct": 35.11,
+    "runnerUp": {
+     "name": "Pradip Sarkar",
+     "party": "INC"
+    },
+    "turnout": 90.73
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:17",
+   "member": "Md. Nurul Islam",
+   "listedAs": "Md. Nurul Islam",
+   "last": {
+    "year": 2026,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-assam-2026",
+    "votes": 106716,
+    "voteShare": 47.47,
+    "margin": 18305,
+    "marginPct": 8.14,
+    "runnerUp": {
+     "name": "Rejaul Karim Sarkar",
+     "party": "AIUDF"
+    },
+    "turnout": 96.08
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:18",
+   "member": "Diptimayee Choudhury",
+   "listedAs": "Diptimayee Choudhury",
+   "last": {
+    "year": 2026,
+    "party": "AGP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-assam-2026",
+    "votes": 72247,
+    "voteShare": 46.08,
+    "margin": 24998,
+    "marginPct": 15.94,
+    "runnerUp": {
+     "name": "Girish Baruah",
+     "party": "INC"
+    },
+    "turnout": 90.88
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:19",
+   "member": "Paniram Brahma",
+   "listedAs": "Paniram Brahma",
+   "last": {
+    "year": 2026,
+    "party": "BPF",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-assam-2026",
+    "votes": 101275,
+    "voteShare": 53.58,
+    "margin": 38601,
+    "marginPct": 20.42,
+    "runnerUp": {
+     "name": "Ranjit Basumatary",
+     "party": "UPPL"
+    },
+    "turnout": 85.86
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:20",
+   "member": "Arup Kumar Dey",
+   "listedAs": "Arup Kumar Dey",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-assam-2026",
+    "votes": 71708,
+    "voteShare": 43.44,
+    "margin": 33927,
+    "marginPct": 20.55,
+    "runnerUp": {
+     "name": "Kamal Sing Narzary",
+     "party": "UPPL"
+    },
+    "turnout": 88.96
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:21",
+   "member": "Ranjeet Kumar Dass",
+   "listedAs": "Ranjeet Kumar Dass",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-assam-2026",
+    "votes": 113069,
+    "voteShare": 58,
+    "margin": 39152,
+    "marginPct": 20.08,
+    "runnerUp": {
+     "name": "Manoranjan Talukdar",
+     "party": "CPI(M)"
+    },
+    "turnout": 89.18
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:22",
+   "member": "Sherman Ali Ahmed",
+   "listedAs": "Sherman Ali Ahmed",
+   "last": {
+    "year": 2026,
+    "party": "AITC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-assam-2026",
+    "votes": 113480,
+    "voteShare": 43.07,
+    "margin": 27561,
+    "marginPct": 10.46,
+    "runnerUp": {
+     "name": "Abdul Khaleque",
+     "party": "INC"
+    },
+    "turnout": 94.03
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:23",
+   "member": "Abdur Rahim Ahmed",
+   "listedAs": "Abdur Rahim Ahmed",
+   "last": {
+    "year": 2026,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-assam-2026",
+    "votes": 139167,
+    "voteShare": 56.85,
+    "margin": 87349,
+    "marginPct": 35.68,
+    "runnerUp": {
+     "name": "Ashraful Hussain",
+     "party": "AIUDF"
+    },
+    "turnout": 95.39
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:24",
+   "member": "Dipak Kumar Das",
+   "listedAs": "Dipak Kumar Das",
+   "last": {
+    "year": 2026,
+    "party": "AGP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-assam-2026",
+    "votes": 94086,
+    "voteShare": 62.88,
+    "margin": 47402,
+    "marginPct": 31.68,
+    "runnerUp": {
+     "name": "Gagan Chandra Haloi",
+     "party": "IND"
+    },
+    "turnout": 87.29
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:25",
+   "member": "Md. Jakir Hussain Sikdar",
+   "listedAs": "Jakir Hussain Sikdar",
+   "last": {
+    "year": 2026,
+    "party": "INC",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-assam-2026",
+    "votes": 157748,
+    "voteShare": 60.06,
+    "margin": 65267,
+    "marginPct": 24.85,
+    "runnerUp": {
+     "name": "Minakshi Rahman",
+     "party": "AIUDF"
+    },
+    "turnout": 94.9
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:26",
+   "member": "Dharmeswar Roy",
+   "listedAs": "Dharmeswar Roy",
+   "last": {
+    "year": 2026,
+    "party": "AGP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-assam-2026",
+    "votes": 80130,
+    "voteShare": 56.04,
+    "margin": 24446,
+    "marginPct": 17.1,
+    "runnerUp": {
+     "name": "Dilip Baruah",
+     "party": "AJP"
+    },
+    "turnout": 85.21
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:27",
+   "member": "Rekibuddin Ahmed",
+   "listedAs": "Rekibuddin Ahmed",
+   "last": {
+    "year": 2026,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-assam-2026",
+    "votes": 149720,
+    "voteShare": 63.83,
+    "margin": 78696,
+    "marginPct": 33.55,
+    "runnerUp": {
+     "name": "Imdad Hussain",
+     "party": "AIUDF"
+    },
+    "turnout": 94.72
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:28",
+   "member": "Raju Mesh",
+   "listedAs": "Raju Mesh",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-assam-2026",
+    "votes": 107113,
+    "voteShare": 63.77,
+    "margin": 59554,
+    "marginPct": 35.45,
+    "runnerUp": {
+     "name": "Ramen Singh Rabha",
+     "party": "INC"
+    },
+    "turnout": 85.18
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:29",
+   "member": "Himangshu Shekhar Baishya",
+   "listedAs": "Himangshu Shekhar Baishya",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-assam-2026",
+    "votes": 109301,
+    "voteShare": 58.58,
+    "margin": 43953,
+    "marginPct": 23.56,
+    "runnerUp": {
+     "name": "Pankaj Lochan Goswami",
+     "party": "AJP"
+    },
+    "turnout": 85.72
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:30",
+   "member": "Prakash Chandra Das",
+   "listedAs": "Prakash Chandra Das",
+   "last": {
+    "year": 2026,
+    "party": "AGP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-assam-2026",
+    "votes": 81699,
+    "voteShare": 47.84,
+    "margin": 724,
+    "marginPct": 0.42,
+    "runnerUp": {
+     "name": "Nandita Das",
+     "party": "INC"
+    },
+    "turnout": 87.7
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:31",
+   "member": "Bhabesh Kalita",
+   "listedAs": "Bhabesh Kalita",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-assam-2026",
+    "votes": 107929,
+    "voteShare": 58.22,
+    "margin": 34029,
+    "marginPct": 18.36,
+    "runnerUp": {
+     "name": "Pranjit Choudhury",
+     "party": "INC"
+    },
+    "turnout": 87.77
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:32",
+   "member": "Diganta Kalita",
+   "listedAs": "Diganta Kalita",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-assam-2026",
+    "votes": 74455,
+    "voteShare": 45.33,
+    "margin": 19449,
+    "marginPct": 11.84,
+    "runnerUp": {
+     "name": "Satyabrat Kalita",
+     "party": "INC"
+    },
+    "turnout": 88.41
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:33",
+   "member": "Pradyut Bordoloi",
+   "listedAs": "Pradyut Bordoloi",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-assam-2026",
+    "votes": 103337,
+    "voteShare": 55.89,
+    "margin": 49667,
+    "marginPct": 26.86,
+    "runnerUp": {
+     "name": "Mira Borthakur Goswami",
+     "party": "INC"
+    },
+    "turnout": 75.47
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:34",
+   "member": "Dr. Tapan Das",
+   "listedAs": "Dr. Tapan Das",
+   "last": {
+    "year": 2026,
+    "party": "AGP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-assam-2026",
+    "votes": 116058,
+    "voteShare": 64.71,
+    "margin": 65385,
+    "marginPct": 36.46,
+    "runnerUp": {
+     "name": "Shri Kishor Kumar Baruah",
+     "party": "INC"
+    },
+    "turnout": 82.07
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:35",
+   "member": "Diplu Ranjan Sarmah",
+   "listedAs": "Diplu Ranjan Sarmah",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-assam-2026",
+    "votes": 89636,
+    "voteShare": 64.13,
+    "margin": 47668,
+    "marginPct": 34.11,
+    "runnerUp": {
+     "name": "Santanu Bora",
+     "party": "INC"
+    },
+    "turnout": 72.71
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:36",
+   "member": "Vijay Kumar Gupta",
+   "listedAs": "Vijay Kumar Gupta",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-assam-2026",
+    "votes": 101297,
+    "voteShare": 68.87,
+    "margin": 61921,
+    "marginPct": 42.1,
+    "runnerUp": {
+     "name": "Kunki Chowdhury",
+     "party": "AJP"
+    },
+    "turnout": 76.33
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:37",
+   "member": "Dr. Himanta Biswa Sarma",
+   "listedAs": "Himanta Biswa Sarma",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-assam-2026",
+    "votes": 127151,
+    "voteShare": 74.42,
+    "margin": 89434,
+    "marginPct": 52.35,
+    "runnerUp": {
+     "name": "Bidisha Neog",
+     "party": "INC"
+    },
+    "turnout": 82.24
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:38",
+   "member": "Narayan Deka",
+   "listedAs": "Narayan Deka",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-assam-2026",
+    "votes": 113001,
+    "voteShare": 56.07,
+    "margin": 28844,
+    "marginPct": 14.31,
+    "runnerUp": {
+     "name": "Diganta Barman",
+     "party": "INC"
+    },
+    "turnout": 91.31
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:39",
+   "member": "Jayanta Malla Baruah",
+   "listedAs": "Jayanta Mallabaruah",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-assam-2026",
+    "votes": 118611,
+    "voteShare": 64.98,
+    "margin": 60101,
+    "marginPct": 32.92,
+    "runnerUp": {
+     "name": "Ashok Kumar Sarma",
+     "party": "INC"
+    },
+    "turnout": 90.86
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:40",
+   "member": "Chandra Mohan Patowary",
+   "listedAs": "Chandramohan Patowary",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-assam-2026",
+    "votes": 100855,
+    "voteShare": 56.26,
+    "margin": 26496,
+    "marginPct": 14.78,
+    "runnerUp": {
+     "name": "Ratul Patowary",
+     "party": "INC"
+    },
+    "turnout": 87.35
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:41",
+   "member": "Thaneswar Basumatary",
+   "listedAs": "Thaneswar Basumatary",
+   "last": {
+    "year": 2026,
+    "party": "BPF",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-assam-2026",
+    "votes": 90060,
+    "voteShare": 50.95,
+    "margin": 47410,
+    "marginPct": 26.82,
+    "runnerUp": {
+     "name": "Anjan Talukdar",
+     "party": "RD"
+    },
+    "turnout": 85.94
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:42",
+   "member": "Maneswar Brahma",
+   "listedAs": "Maneswar Brahma",
+   "last": {
+    "year": 2026,
+    "party": "BPF",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-assam-2026",
+    "votes": 88820,
+    "voteShare": 55.06,
+    "margin": 49050,
+    "marginPct": 30.41,
+    "runnerUp": {
+     "name": "Rakesh Brahma",
+     "party": "UPPL"
+    },
+    "turnout": 80.03
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:43",
+   "member": "Biswajit Daimary",
+   "listedAs": "Biswajit Daimary",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-assam-2026",
+    "votes": 89308,
+    "voteShare": 49.92,
+    "margin": 26743,
+    "marginPct": 14.95,
+    "runnerUp": {
+     "name": "Pramod Boro",
+     "party": "UPPL"
+    },
+    "turnout": 83.24
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:44",
+   "member": "Victor Kumar Das",
+   "listedAs": "Victor Kumar Das",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-assam-2026",
+    "votes": 98108,
+    "voteShare": 57.54,
+    "margin": 69249,
+    "marginPct": 40.62,
+    "runnerUp": {
+     "name": "Pabitra Kumar Baro",
+     "party": "UPPL"
+    },
+    "turnout": 82.64
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:45",
+   "member": "Maheswar Baro",
+   "listedAs": "Maheswar Baro",
+   "last": {
+    "year": 2026,
+    "party": "BPF",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-assam-2026",
+    "votes": 67105,
+    "voteShare": 50.22,
+    "margin": 37797,
+    "marginPct": 28.29,
+    "runnerUp": {
+     "name": "Nerswn Boro",
+     "party": "UPPL"
+    },
+    "turnout": 82.88
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:46",
+   "member": "Rihon Daimari",
+   "listedAs": "Rihon Daimari",
+   "last": {
+    "year": 2026,
+    "party": "BPF",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-assam-2026",
+    "votes": 76800,
+    "voteShare": 54.61,
+    "margin": 27554,
+    "marginPct": 19.59,
+    "runnerUp": {
+     "name": "Dipen Boro",
+     "party": "UPPL"
+    },
+    "turnout": 82.5
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:47",
+   "member": "Charan Boro",
+   "listedAs": "Charan Boro",
+   "last": {
+    "year": 2026,
+    "party": "BPF",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-assam-2026",
+    "votes": 84718,
+    "voteShare": 53.48,
+    "margin": 55546,
+    "marginPct": 35.07,
+    "runnerUp": {
+     "name": "Priti Rekha Barla",
+     "party": "JMM"
+    },
+    "turnout": 84.83
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:48",
+   "member": "Bikan Chandra Deka",
+   "listedAs": "Bikan Chandra Deka",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-assam-2026",
+    "votes": 84309,
+    "voteShare": 54.82,
+    "margin": 54601,
+    "marginPct": 35.5,
+    "runnerUp": {
+     "name": "Rohit Pariga",
+     "party": "INC"
+    },
+    "turnout": 84.9
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:49",
+   "member": "Dr. Paramananda Rajbongshi",
+   "listedAs": "Paramananda Rajbongshi",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-assam-2026",
+    "votes": 99720,
+    "voteShare": 55.83,
+    "margin": 25245,
+    "marginPct": 14.13,
+    "runnerUp": {
+     "name": "Binanda Kumar Saikia",
+     "party": "INC"
+    },
+    "turnout": 87.58
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:50",
+   "member": "Nilima Devi",
+   "listedAs": "Nilima Devi",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-assam-2026",
+    "votes": 100078,
+    "voteShare": 54.77,
+    "margin": 23936,
+    "marginPct": 13.1,
+    "runnerUp": {
+     "name": "Rijumoni Talukdar",
+     "party": "INC"
+    },
+    "turnout": 90.23
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:51",
+   "member": "Mazibur Rahman",
+   "listedAs": "Mazibur Rahman",
+   "last": {
+    "year": 2026,
+    "party": "AIUDF",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-assam-2026",
+    "votes": 147555,
+    "voteShare": 48.5,
+    "margin": 28880,
+    "marginPct": 9.49,
+    "runnerUp": {
+     "name": "Md Aynul Hoque",
+     "party": "IND"
+    },
+    "turnout": 95.83
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:52",
+   "member": "Pijush Hazarika",
+   "listedAs": "Pijush Hazarika",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-assam-2026",
+    "votes": 155129,
+    "voteShare": 70.64,
+    "margin": 93584,
+    "marginPct": 42.62,
+    "runnerUp": {
+     "name": "Sri Bubul Das",
+     "party": "INC"
+    },
+    "turnout": 87.49
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:53",
+   "member": "Dr. Asif Mohammad Nazar",
+   "listedAs": "Dr Asif Mohammad Nazar",
+   "last": {
+    "year": 2026,
+    "party": "INC",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-assam-2026",
+    "votes": 169212,
+    "voteShare": 57.78,
+    "margin": 66295,
+    "marginPct": 22.64,
+    "runnerUp": {
+     "name": "Siddique Ahmed",
+     "party": "AIUDF"
+    },
+    "turnout": 94.98
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:54",
+   "member": "Rama Kanta Dewri",
+   "listedAs": "Rama Kanta Dewri",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-assam-2026",
+    "votes": 117942,
+    "voteShare": 66.53,
+    "margin": 65489,
+    "marginPct": 36.94,
+    "runnerUp": {
+     "name": "Bani Kanta Das",
+     "party": "AJP"
+    },
+    "turnout": 84.89
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:55",
+   "member": "Mehboob Muktar",
+   "listedAs": "Mehboob Muktar",
+   "last": {
+    "year": 2026,
+    "party": "RD",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-assam-2026",
+    "votes": 131182,
+    "voteShare": 59.6,
+    "margin": 71494,
+    "marginPct": 32.48,
+    "runnerUp": {
+     "name": "Matiur Rahman",
+     "party": "AIUDF"
+    },
+    "turnout": 92.83
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:56",
+   "member": "Nurul Huda",
+   "listedAs": "Nurul Huda",
+   "last": {
+    "year": 2026,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-assam-2026",
+    "votes": 135682,
+    "voteShare": 61.46,
+    "margin": 69766,
+    "marginPct": 31.6,
+    "runnerUp": {
+     "name": "Aminul Islam",
+     "party": "AIUDF"
+    },
+    "turnout": 94.76
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:57",
+   "member": "Keshab Mahanta",
+   "listedAs": "Keshab Mahanta",
+   "last": {
+    "year": 2026,
+    "party": "AGP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-assam-2026",
+    "votes": 74029,
+    "voteShare": 45.1,
+    "margin": 17890,
+    "marginPct": 10.9,
+    "runnerUp": {
+     "name": "Jiten Gour",
+     "party": "IND"
+    },
+    "turnout": 86.43
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:58",
+   "member": "Md. Tanzil Hussain",
+   "listedAs": "Tanzil Hussain",
+   "last": {
+    "year": 2026,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-assam-2026",
+    "votes": 145212,
+    "voteShare": 68.09,
+    "margin": 108310,
+    "marginPct": 50.78,
+    "runnerUp": {
+     "name": "Anil Saikia",
+     "party": "BJP"
+    },
+    "turnout": 93.9
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:59",
+   "member": "Jitu Goswami",
+   "listedAs": "Jitu Goswami",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-assam-2026",
+    "votes": 117127,
+    "voteShare": 59.54,
+    "margin": 56141,
+    "marginPct": 28.54,
+    "runnerUp": {
+     "name": "Rajen Gohain",
+     "party": "AJP"
+    },
+    "turnout": 84.34
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:60",
+   "member": "Rupak Sarmah",
+   "listedAs": "Rupak Sarmah",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-assam-2026",
+    "votes": 113958,
+    "voteShare": 67.4,
+    "margin": 61984,
+    "marginPct": 36.66,
+    "runnerUp": {
+     "name": "Durlav Chamua",
+     "party": "INC"
+    },
+    "turnout": 84.26
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:61",
+   "member": "Sashi Kanta Das",
+   "listedAs": "Sashi Kanta Das",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-assam-2026",
+    "votes": 111360,
+    "voteShare": 53.43,
+    "margin": 20594,
+    "marginPct": 9.88,
+    "runnerUp": {
+     "name": "Utpal Bania",
+     "party": "INC"
+    },
+    "turnout": 85.14
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:62",
+   "member": "Md. Badruddin Ajmal",
+   "listedAs": "Mohammed Badruddin Ajmal",
+   "last": {
+    "year": 2026,
+    "party": "AIUDF",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-assam-2026",
+    "votes": 119721,
+    "voteShare": 50.54,
+    "margin": 35380,
+    "marginPct": 14.94,
+    "runnerUp": {
+     "name": "Rejaul Karim Chowdhury",
+     "party": "AJP"
+    },
+    "turnout": 88.05
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:63",
+   "member": "Shiladitya Dev",
+   "listedAs": "Shiladitya Dev",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-assam-2026",
+    "votes": 144361,
+    "voteShare": 64.24,
+    "margin": 66701,
+    "marginPct": 29.68,
+    "runnerUp": {
+     "name": "Jhilli Chowdhury",
+     "party": "INC"
+    },
+    "turnout": 89.23
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:64",
+   "member": "Sibu Misra",
+   "listedAs": "Sibu Misra",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-assam-2026",
+    "votes": 115330,
+    "voteShare": 52.86,
+    "margin": 22114,
+    "marginPct": 10.13,
+    "runnerUp": {
+     "name": "Swapan Kar",
+     "party": "INC"
+    },
+    "turnout": 89.21
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:65",
+   "member": "Ashok Anand Singhal",
+   "listedAs": "Ashok Singhal",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-assam-2026",
+    "votes": 111880,
+    "voteShare": 59.63,
+    "margin": 48169,
+    "marginPct": 25.67,
+    "runnerUp": {
+     "name": "Batash Orang",
+     "party": "INC"
+    },
+    "turnout": 83.54
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:66",
+   "member": "Ritu Baran Sarmah",
+   "listedAs": "Ritu Baran Sarmah",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-assam-2026",
+    "votes": 84495,
+    "voteShare": 53.15,
+    "margin": 24562,
+    "marginPct": 15.45,
+    "runnerUp": {
+     "name": "Ripun Bora",
+     "party": "INC"
+    },
+    "turnout": 83.23
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:67",
+   "member": "Prithiraj Rava",
+   "listedAs": "Prithiraj Rava",
+   "last": {
+    "year": 2026,
+    "party": "AGP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-assam-2026",
+    "votes": 79140,
+    "voteShare": 53.39,
+    "margin": 19950,
+    "marginPct": 13.46,
+    "runnerUp": {
+     "name": "Alok Nath",
+     "party": "RD"
+    },
+    "turnout": 83.59
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:68",
+   "member": "Krishna Kamal Tanti",
+   "listedAs": "Krishna Kamal Tanti",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-assam-2026",
+    "votes": 81022,
+    "voteShare": 56.33,
+    "margin": 43315,
+    "marginPct": 30.12,
+    "runnerUp": {
+     "name": "Kartik Chandra Kurmi",
+     "party": "INC"
+    },
+    "turnout": 84.39
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:69",
+   "member": "Padma Hazarika",
+   "listedAs": "Padma Hazarika",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-assam-2026",
+    "votes": 111125,
+    "voteShare": 64.55,
+    "margin": 52916,
+    "marginPct": 30.74,
+    "runnerUp": {
+     "name": "Sunil Kumar Chhetri",
+     "party": "INC"
+    },
+    "turnout": 84.37
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:70",
+   "member": "Pallab Lochan Das",
+   "listedAs": "Pallab Lochan Das",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-assam-2026",
+    "votes": 84862,
+    "voteShare": 52.73,
+    "margin": 25770,
+    "marginPct": 16.01,
+    "runnerUp": {
+     "name": "Jayanta Borah",
+     "party": "INC"
+    },
+    "turnout": 84.89
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:71",
+   "member": "Munindra Das (Bapti)",
+   "listedAs": "Munindra Das (Bapti)",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-assam-2026",
+    "votes": 87224,
+    "voteShare": 65.86,
+    "margin": 60703,
+    "marginPct": 45.84,
+    "runnerUp": {
+     "name": "Gyanendra Sarkar",
+     "party": "CPI(ML)(L)"
+    },
+    "turnout": 84.88
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:72",
+   "member": "Utpal Borah",
+   "listedAs": "Utpal Borah",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-assam-2026",
+    "votes": 96582,
+    "voteShare": 65.72,
+    "margin": 52722,
+    "marginPct": 35.88,
+    "runnerUp": {
+     "name": "Sankar Jyoti Kutum",
+     "party": "INC"
+    },
+    "turnout": 84.54
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:73",
+   "member": "Bhupen Kumar Borah",
+   "listedAs": "Bhupen Kumar Borah",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-assam-2026",
+    "votes": 73050,
+    "voteShare": 52.01,
+    "margin": 8236,
+    "marginPct": 5.86,
+    "runnerUp": {
+     "name": "Narayan Bhuyan",
+     "party": "INC"
+    },
+    "turnout": 83.89
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:74",
+   "member": "Rishiraj Hazarika",
+   "listedAs": "Rishiraj Hazarika",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-assam-2026",
+    "votes": 82204,
+    "voteShare": 51.26,
+    "margin": 19563,
+    "marginPct": 12.2,
+    "runnerUp": {
+     "name": "Jayanta Khaund",
+     "party": "INC"
+    },
+    "turnout": 89.88
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:75",
+   "member": "Dr. Joy Prakash Das",
+   "listedAs": "Dr. Joy Prakash Das",
+   "last": {
+    "year": 2026,
+    "party": "INC",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-assam-2026",
+    "votes": 86981,
+    "voteShare": 56.66,
+    "margin": 23751,
+    "marginPct": 15.47,
+    "runnerUp": {
+     "name": "Basanta Das",
+     "party": "AGP"
+    },
+    "turnout": 88.61
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:76",
+   "member": "Manab Deka",
+   "listedAs": "Manab Deka",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-assam-2026",
+    "votes": 85726,
+    "voteShare": 60,
+    "margin": 32220,
+    "marginPct": 22.55,
+    "runnerUp": {
+     "name": "Ghana Buragohain",
+     "party": "INC"
+    },
+    "turnout": 86.62
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:77",
+   "member": "Naba Kumar Doley",
+   "listedAs": "Shri Naba Kumar Doley",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-assam-2026",
+    "votes": 92123,
+    "voteShare": 67.51,
+    "margin": 50072,
+    "marginPct": 36.69,
+    "runnerUp": {
+     "name": "Ananda Narah",
+     "party": "INC"
+    },
+    "turnout": 83.48
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:78",
+   "member": "Dr. Ranoj Pegu",
+   "listedAs": "Dr. Ranoj Pegu",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-assam-2026",
+    "votes": 83649,
+    "voteShare": 58.51,
+    "margin": 32229,
+    "marginPct": 22.54,
+    "runnerUp": {
+     "name": "Sri Sailen Sonowal",
+     "party": "INC"
+    },
+    "turnout": 79.73
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:79",
+   "member": "Jiban Gogoi",
+   "listedAs": "Jiban Gogoi",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-assam-2026",
+    "votes": 75758,
+    "voteShare": 52.07,
+    "margin": 40593,
+    "marginPct": 27.9,
+    "runnerUp": {
+     "name": "Dulal Chandra Boruah",
+     "party": "RD"
+    },
+    "turnout": 79.69
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:80",
+   "member": "Bhubon Pegu",
+   "listedAs": "Bhubon Pegu",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-assam-2026",
+    "votes": 128940,
+    "voteShare": 71.57,
+    "margin": 80124,
+    "marginPct": 44.48,
+    "runnerUp": {
+     "name": "Raju Kumar Medok",
+     "party": "INC"
+    },
+    "turnout": 80.96
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:81",
+   "member": "Bolin Chetia",
+   "listedAs": "Bolin Chetia",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-assam-2026",
+    "votes": 97087,
+    "voteShare": 60.74,
+    "margin": 41749,
+    "marginPct": 26.12,
+    "runnerUp": {
+     "name": "Jagadish Bhuyan",
+     "party": "AJP"
+    },
+    "turnout": 78.6
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:82",
+   "member": "Rupesh Gowala",
+   "listedAs": "Rupesh Gowala",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-assam-2026",
+    "votes": 86009,
+    "voteShare": 70.79,
+    "margin": 55382,
+    "marginPct": 45.58,
+    "runnerUp": {
+     "name": "Durga Bhumij",
+     "party": "INC"
+    },
+    "turnout": 81.59
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:83",
+   "member": "Bhaskar Sharma",
+   "listedAs": "Bhaskar Sharma",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-assam-2026",
+    "votes": 86349,
+    "voteShare": 61.72,
+    "margin": 55317,
+    "marginPct": 39.54,
+    "runnerUp": {
+     "name": "Rahul Chetry",
+     "party": "RD"
+    },
+    "turnout": 78.94
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:84",
+   "member": "Suren Phukan",
+   "listedAs": "Suren Phukan",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-assam-2026",
+    "votes": 65690,
+    "voteShare": 56.27,
+    "margin": 41073,
+    "marginPct": 35.18,
+    "runnerUp": {
+     "name": "Dulal Moran",
+     "party": "RD"
+    },
+    "turnout": 78.98
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:85",
+   "member": "Sanjoy Kishan",
+   "listedAs": "Sanjoy Kishan",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-assam-2026",
+    "votes": 74694,
+    "voteShare": 57.62,
+    "margin": 28276,
+    "marginPct": 21.81,
+    "runnerUp": {
+     "name": "Sibanath Chetia",
+     "party": "INC"
+    },
+    "turnout": 81.35
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:86",
+   "member": "Pulok Gohain",
+   "listedAs": "Pulok Gohain",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-assam-2026",
+    "votes": 85184,
+    "voteShare": 62.72,
+    "margin": 48497,
+    "marginPct": 35.71,
+    "runnerUp": {
+     "name": "Devid Phukan",
+     "party": "INC"
+    },
+    "turnout": 78.35
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:87",
+   "member": "Binod Hazarika",
+   "listedAs": "Binod Hazarika",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-assam-2026",
+    "votes": 89202,
+    "voteShare": 60.75,
+    "margin": 50914,
+    "marginPct": 34.67,
+    "runnerUp": {
+     "name": "Pranjal Ghatowar",
+     "party": "INC"
+    },
+    "turnout": 82.21
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:88",
+   "member": "Prasanta Phukan",
+   "listedAs": "Prasanta Phukan",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-assam-2026",
+    "votes": 106803,
+    "voteShare": 67.79,
+    "margin": 72043,
+    "marginPct": 45.73,
+    "runnerUp": {
+     "name": "Mainak Patra",
+     "party": "AJP"
+    },
+    "turnout": 79.58
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:89",
+   "member": "Chakradhar Gogoi",
+   "listedAs": "Chakradhar Gogoi",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-assam-2026",
+    "votes": 67038,
+    "voteShare": 50.7,
+    "margin": 9984,
+    "marginPct": 7.55,
+    "runnerUp": {
+     "name": "Lurinjyoti Gogoi",
+     "party": "AJP"
+    },
+    "turnout": 83.42
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:90",
+   "member": "Rameswar Teli",
+   "listedAs": "Rameswar Teli",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-assam-2026",
+    "votes": 71467,
+    "voteShare": 49.81,
+    "margin": 10459,
+    "marginPct": 7.29,
+    "runnerUp": {
+     "name": "Dhruba Gogoi",
+     "party": "INC"
+    },
+    "turnout": 80.75
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:91",
+   "member": "Bimal Borah",
+   "listedAs": "Bimal Borah",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-assam-2026",
+    "votes": 88912,
+    "voteShare": 61.19,
+    "margin": 49026,
+    "marginPct": 33.74,
+    "runnerUp": {
+     "name": "Bipul Gogoi",
+     "party": "INC"
+    },
+    "turnout": 81.43
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:92",
+   "member": "Taranga Gogoi",
+   "listedAs": "Taranga Gogoi",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-assam-2026",
+    "votes": 87768,
+    "voteShare": 70.43,
+    "margin": 62282,
+    "marginPct": 49.98,
+    "runnerUp": {
+     "name": "Pranatee Phukan",
+     "party": "INC"
+    },
+    "turnout": 79.63
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:93",
+   "member": "Dharmeswar Konwar",
+   "listedAs": "Dhormeswar Konwar",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-assam-2026",
+    "votes": 74833,
+    "voteShare": 52.06,
+    "margin": 24134,
+    "marginPct": 16.79,
+    "runnerUp": {
+     "name": "Utpal Gogoi",
+     "party": "INC"
+    },
+    "turnout": 83.21
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:94",
+   "member": "Suruj Dehingia",
+   "listedAs": "Suruj Dehingia",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-assam-2026",
+    "votes": 69530,
+    "voteShare": 55.2,
+    "margin": 16021,
+    "marginPct": 12.72,
+    "runnerUp": {
+     "name": "Jnyandip Mohan",
+     "party": "INC"
+    },
+    "turnout": 84.17
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:95",
+   "member": "Susanta Borgohain",
+   "listedAs": "Susanta Borgohain",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-assam-2026",
+    "votes": 89681,
+    "voteShare": 59.74,
+    "margin": 33528,
+    "marginPct": 22.33,
+    "runnerUp": {
+     "name": "Ajoy Kumar Gogoi",
+     "party": "INC"
+    },
+    "turnout": 83.63
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:96",
+   "member": "Akhil Gogoi",
+   "listedAs": "Akhil Gogoi",
+   "last": {
+    "year": 2026,
+    "party": "RD",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-assam-2026",
+    "votes": 86521,
+    "voteShare": 49.38,
+    "margin": 17272,
+    "marginPct": 9.86,
+    "runnerUp": {
+     "name": "Kushal Dowari",
+     "party": "BJP"
+    },
+    "turnout": 82.73
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:97",
+   "member": "Mayur Borgohain",
+   "listedAs": "Mayur Borgohain",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-assam-2026",
+    "votes": 98198,
+    "voteShare": 62.64,
+    "margin": 46701,
+    "marginPct": 29.79,
+    "runnerUp": {
+     "name": "Debabrata Saikia",
+     "party": "INC"
+    },
+    "turnout": 85.57
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:98",
+   "member": "Bhuban Gam",
+   "listedAs": "Bhuban Gam",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-assam-2026",
+    "votes": 78324,
+    "voteShare": 63.51,
+    "margin": 35300,
+    "marginPct": 28.62,
+    "runnerUp": {
+     "name": "Dr. Indraneel Pegu",
+     "party": "INC"
+    },
+    "turnout": 84.63
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:99",
+   "member": "Bikash Saikia",
+   "listedAs": "Bikash Saikia",
+   "last": {
+    "year": 2026,
+    "party": "AGP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-assam-2026",
+    "votes": 90368,
+    "voteShare": 55.84,
+    "margin": 22672,
+    "marginPct": 14.01,
+    "runnerUp": {
+     "name": "Pallabi Saikia Gogoi",
+     "party": "INC"
+    },
+    "turnout": 81.06
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:100",
+   "member": "Hitendra Nath Goswami",
+   "listedAs": "Hitendra Nath Goswami",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-assam-2026",
+    "votes": 69439,
+    "voteShare": 58.7,
+    "margin": 23182,
+    "marginPct": 19.6,
+    "runnerUp": {
+     "name": "Gaurav Gogoi",
+     "party": "INC"
+    },
+    "turnout": 79.27
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:101",
+   "member": "Rupjyoti Kurmi",
+   "listedAs": "Rupjyoti Kurmi",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-assam-2026",
+    "votes": 79632,
+    "voteShare": 58.45,
+    "margin": 26840,
+    "marginPct": 19.7,
+    "runnerUp": {
+     "name": "Gyanashree Bora",
+     "party": "RD"
+    },
+    "turnout": 81.89
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:102",
+   "member": "Dhiraj Gowala",
+   "listedAs": "Dhiraj Gowala",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-assam-2026",
+    "votes": 78743,
+    "voteShare": 47.51,
+    "margin": 23315,
+    "marginPct": 14.07,
+    "runnerUp": {
+     "name": "Pran Kurmi",
+     "party": "INC"
+    },
+    "turnout": 81.92
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:103",
+   "member": "Ajanta Neog",
+   "listedAs": "Ajanta Neog",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-assam-2026",
+    "votes": 102212,
+    "voteShare": 61.88,
+    "margin": 43759,
+    "marginPct": 26.49,
+    "runnerUp": {
+     "name": "Bitupan Saikia",
+     "party": "INC"
+    },
+    "turnout": 81.71
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:104",
+   "member": "Mridul Kumar Dutta",
+   "listedAs": "Mridul Kumar Dutta",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-assam-2026",
+    "votes": 90049,
+    "voteShare": 60.59,
+    "margin": 36953,
+    "marginPct": 24.86,
+    "runnerUp": {
+     "name": "Sagorika Bora",
+     "party": "INC"
+    },
+    "turnout": 83.53
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:105",
+   "member": "Atul Bora",
+   "listedAs": "Atul Bora",
+   "last": {
+    "year": 2026,
+    "party": "AGP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-assam-2026",
+    "votes": 80987,
+    "voteShare": 59.66,
+    "margin": 60537,
+    "marginPct": 44.6,
+    "runnerUp": {
+     "name": "Hari Prasad Saikia",
+     "party": "RD"
+    },
+    "turnout": 82.28
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:106",
+   "member": "Mrinal Saikia",
+   "listedAs": "Mrinal Saikia",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-assam-2026",
+    "votes": 91127,
+    "voteShare": 62.43,
+    "margin": 58412,
+    "marginPct": 40.01,
+    "runnerUp": {
+     "name": "Roselina Tirkey",
+     "party": "INC"
+    },
+    "turnout": 84.78
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:107",
+   "member": "Biswajit Phukan",
+   "listedAs": "Biswajit Phukan",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-assam-2026",
+    "votes": 96341,
+    "voteShare": 63.87,
+    "margin": 56080,
+    "marginPct": 37.18,
+    "runnerUp": {
+     "name": "Jiban Chutia",
+     "party": "AJP"
+    },
+    "turnout": 79.79
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:108",
+   "member": "Surjya Rongphar",
+   "listedAs": "Surjya Rongphar",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-assam-2026",
+    "votes": 69851,
+    "voteShare": 54.48,
+    "margin": 17466,
+    "marginPct": 13.62,
+    "runnerUp": {
+     "name": "Raton Engti",
+     "party": "INC"
+    },
+    "turnout": 81.27
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:109",
+   "member": "Lunsing Teron",
+   "listedAs": "Lunsing Teron",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-assam-2026",
+    "votes": 106229,
+    "voteShare": 68.23,
+    "margin": 78106,
+    "marginPct": 50.17,
+    "runnerUp": {
+     "name": "Sanjeeb Teron",
+     "party": "INC"
+    },
+    "turnout": 81.66
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:110",
+   "member": "Niso Terangpi",
+   "listedAs": "Niso Terangpi",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-assam-2026",
+    "votes": 90866,
+    "voteShare": 62.95,
+    "margin": 49740,
+    "marginPct": 34.46,
+    "runnerUp": {
+     "name": "J. I Kathar",
+     "party": "IND"
+    },
+    "turnout": 78.83
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:111",
+   "member": "Tuliram Ronghang",
+   "listedAs": "Tuliram Ronghang",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-assam-2026",
+    "votes": 83248,
+    "voteShare": 75.72,
+    "margin": 60243,
+    "marginPct": 54.8,
+    "runnerUp": {
+     "name": "Augustine Enghee",
+     "party": "INC"
+    },
+    "turnout": 82.74
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:112",
+   "member": "Dr. Habbey Teron",
+   "listedAs": "Habbey Teron",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-assam-2026",
+    "votes": 50273,
+    "voteShare": 63.29,
+    "margin": 23910,
+    "marginPct": 30.1,
+    "runnerUp": {
+     "name": "Bikram Hanse",
+     "party": "IND"
+    },
+    "turnout": 78.78
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:113",
+   "member": "Rupali Langthasa",
+   "listedAs": "Rupali Langthasa",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-assam-2026",
+    "votes": 78674,
+    "voteShare": 59.38,
+    "margin": 50306,
+    "marginPct": 37.97,
+    "runnerUp": {
+     "name": "Daniel Langthasa",
+     "party": "NPP"
+    },
+    "turnout": 83.41
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:114",
+   "member": "Kaushik Rai",
+   "listedAs": "Kaushik Rai",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-assam-2026",
+    "votes": 125302,
+    "voteShare": 81.49,
+    "margin": 99401,
+    "marginPct": 64.65,
+    "runnerUp": {
+     "name": "M. Santi Kumar Singha",
+     "party": "INC"
+    },
+    "turnout": 85.59
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:115",
+   "member": "Rajdeep Goala",
+   "listedAs": "Rajdeep Goala",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-assam-2026",
+    "votes": 103331,
+    "voteShare": 66.08,
+    "margin": 55464,
+    "marginPct": 35.47,
+    "runnerUp": {
+     "name": "Ajit Singh",
+     "party": "INC"
+    },
+    "turnout": 84.07
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:116",
+   "member": "Kamalakhya Dey Purkayastha",
+   "listedAs": "Kamalakhya Dey Purkayastha",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-assam-2026",
+    "votes": 110758,
+    "voteShare": 58.21,
+    "margin": 37680,
+    "marginPct": 19.8,
+    "runnerUp": {
+     "name": "Amar Chand Jain",
+     "party": "INC"
+    },
+    "turnout": 88.69
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:117",
+   "member": "Kishor Nath",
+   "listedAs": "Kishor Nath",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-assam-2026",
+    "votes": 102775,
+    "voteShare": 58.02,
+    "margin": 36613,
+    "marginPct": 20.67,
+    "runnerUp": {
+     "name": "Amit Kumar Kalwar",
+     "party": "INC"
+    },
+    "turnout": 85.81
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:118",
+   "member": "Dr. Rajdeep Roy",
+   "listedAs": "Dr. Rajdeep Roy",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-assam-2026",
+    "votes": 110758,
+    "voteShare": 64.09,
+    "margin": 53997,
+    "marginPct": 31.25,
+    "runnerUp": {
+     "name": "Abhijit Paul",
+     "party": "INC"
+    },
+    "turnout": 81.04
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:119",
+   "member": "Aminul Haque Laskar",
+   "listedAs": "Aminul Haque Laskar",
+   "last": {
+    "year": 2026,
+    "party": "INC",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-assam-2026",
+    "votes": 89957,
+    "voteShare": 56.05,
+    "margin": 27170,
+    "marginPct": 16.93,
+    "runnerUp": {
+     "name": "Karim Uddin Barbhuiya",
+     "party": "AGP"
+    },
+    "turnout": 81.81
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:120",
+   "member": "Amiya Kanti Das",
+   "listedAs": "Amiya Kanti Das",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-assam-2026",
+    "votes": 100634,
+    "voteShare": 62.82,
+    "margin": 44462,
+    "marginPct": 27.76,
+    "runnerUp": {
+     "name": "Dhrubajyoti Purkayastha",
+     "party": "INC"
+    },
+    "turnout": 81.26
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:121",
+   "member": "Milon Das",
+   "listedAs": "Milon Das",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-assam-2026",
+    "votes": 119591,
+    "voteShare": 63.57,
+    "margin": 55817,
+    "marginPct": 29.67,
+    "runnerUp": {
+     "name": "Rahul Roy",
+     "party": "INC"
+    },
+    "turnout": 84.68
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:122",
+   "member": "Md. Zubair Anam Mazumder",
+   "listedAs": "Zubair Anam Mazumder",
+   "last": {
+    "year": 2026,
+    "party": "INC",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-assam-2026",
+    "votes": 145661,
+    "voteShare": 64.16,
+    "margin": 105448,
+    "marginPct": 46.44,
+    "runnerUp": {
+     "name": "Zakir Hussain Laskar",
+     "party": "AGP"
+    },
+    "turnout": 81.5
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:123",
+   "member": "Jakaria Ahmed",
+   "listedAs": "Jakaria Ahmed",
+   "last": {
+    "year": 2026,
+    "party": "INC",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-assam-2026",
+    "votes": 122356,
+    "voteShare": 54.17,
+    "margin": 26003,
+    "marginPct": 11.51,
+    "runnerUp": {
+     "name": "Subrata Bhattacharjee",
+     "party": "BJP"
+    },
+    "turnout": 86.68
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:124",
+   "member": "Aminur Rashid Choudhury",
+   "listedAs": "Aminur Rashid Choudhury",
+   "last": {
+    "year": 2026,
+    "party": "INC",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-assam-2026",
+    "votes": 137257,
+    "voteShare": 57.78,
+    "margin": 86632,
+    "marginPct": 36.47,
+    "runnerUp": {
+     "name": "Ekbal Hussain",
+     "party": "AGP"
+    },
+    "turnout": 83.07
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:125",
+   "member": "Krishnendu Paul",
+   "listedAs": "Krishnendu Paul",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-assam-2026",
+    "votes": 98101,
+    "voteShare": 64.35,
+    "margin": 46764,
+    "marginPct": 30.67,
+    "runnerUp": {
+     "name": "Kartik Sena Sinha",
+     "party": "INC"
+    },
+    "turnout": 85.16
+   },
+   "sourceId": "eci-assam-2026"
+  },
+  {
+   "seat": "assam:126",
+   "member": "Bijoy Malakar",
+   "listedAs": "Bijoy Malakar",
+   "last": {
+    "year": 2026,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-assam-2026",
+    "votes": 134013,
+    "voteShare": 70.7,
+    "margin": 83765,
+    "marginPct": 44.19,
+    "runnerUp": {
+     "name": "Suruchi Roy",
+     "party": "INC"
+    },
+    "turnout": 86.94
+   },
+   "sourceId": "eci-assam-2026"
+  }
+ ],
+ "unmatched": []
+}

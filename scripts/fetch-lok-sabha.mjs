@@ -14,6 +14,7 @@
  */
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { partyName, partyShort } from './lib/party-names.mjs';
 import { renamedSlug } from './lib/state-names.mjs';
 
 const ROOT = resolve(import.meta.dirname, '..');
@@ -37,6 +38,13 @@ const ALIAS = {
 };
 const norm = s => s.toLowerCase().replace(/[^a-z]/g, '');
 const clean = s => (s ?? '').replace(/\s+/g, ' ').trim();
+
+/** The party under the same names as in the assemblies' files. The Secretariat has its own ("SS", "NCPSP"). */
+function partyOf(m) {
+    const short = partyShort(clean(m.partyFname));
+    if (!short) throw new Error(`${clean(m.constName)}: unknown party "${clean(m.partyFname)}" (${clean(m.partySname)}). Add it to scripts/lib/party-names.mjs`);
+    return { party: partyName(short), partyShort: short };
+}
 
 const res = await fetch(API, { headers: { 'user-agent': 'data-ftw-fetch-lok-sabha', accept: 'application/json' } });
 if (!res.ok) throw new Error(`${API}: ${res.status}`);
@@ -77,8 +85,7 @@ for (const { state, name, rows } of seats.values()) {
         ...(s ? {
             member: {
                 name: clean(s.mpFirstLastName),
-                party: clean(s.partyFname),
-                partyShort: clean(s.partySname) || undefined,
+                ...partyOf(s),
                 lokSabhaTerms: clean(s.lsExpr).split(',').map(Number).filter(Boolean),
             },
         } : {}),

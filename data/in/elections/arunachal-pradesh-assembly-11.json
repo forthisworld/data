@@ -1,0 +1,1808 @@
+{
+ "id": "elections-arunachal-pradesh-assembly-11",
+ "house": "Arunachal Pradesh Legislative Assembly",
+ "state": "arunachal-pradesh",
+ "asOf": "2026-12-23",
+ "generalElections": [
+  2024,
+  2019
+ ],
+ "byElectionsSince": "2022-01",
+ "note": "The Commission compiles these reports from the index cards filled in for each seat, and says the returning officers' statutory forms are final.",
+ "sources": [
+  {
+   "id": "eci-arunachal-pradesh-2019",
+   "title": "Arunachal Pradesh Legislative Assembly, general election 2019: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2019/doc/11675",
+   "retrievedAt": "2026-12-23",
+   "sha256": "4126ea8c8c9a3c84e9cdca0cda28a0dd519575bc05916bdb674ec62eb46f4560"
+  },
+  {
+   "id": "eci-arunachal-pradesh-2024",
+   "title": "Arunachal Pradesh Legislative Assembly, general election 2024: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2024/3",
+   "retrievedAt": "2026-12-23",
+   "sha256": "244d45921c45f6fc740b5ed7b0d51db7e961db601c00e66d16d7febbcb8018cd"
+  },
+  {
+   "id": "eci-by-arunachal-pradesh-1-2023-02",
+   "title": "Lumla (assembly), by-election of February 2023: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2023/doc/15328",
+   "retrievedAt": "2026-12-23",
+   "sha256": "1971cd3cf6d4eb5ac80e60003b97a34927ccb0a71daf13eeaf65690db2e0be16"
+  }
+ ],
+ "seats": [
+  {
+   "seat": "arunachal-pradesh:1",
+   "member": "Tsering Lhamu",
+   "listedAs": "Tsering Lhamu",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 5040,
+    "voteShare": 58.51,
+    "margin": 1531,
+    "marginPct": 17.77,
+    "runnerUp": {
+     "name": "Jampa Thirnly Kunkhap",
+     "party": "INC"
+    },
+    "turnout": 86.48
+   },
+   "earlier": [
+    {
+     "year": 2023,
+     "byElection": true,
+     "date": "2023-02-10",
+     "party": "BJP",
+     "position": 1,
+     "candidates": 1,
+     "sourceId": "eci-by-arunachal-pradesh-1-2023-02",
+     "unopposed": true
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:2",
+   "member": "Namgey Tsering",
+   "listedAs": "Namgey Tsering",
+   "last": {
+    "year": 2024,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 4667,
+    "voteShare": 55.6,
+    "margin": 996,
+    "marginPct": 11.87,
+    "runnerUp": {
+     "name": "Tsering Dorjee",
+     "party": "BJP"
+    },
+    "turnout": 77.89
+   },
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:3",
+   "member": "Pema Khandu",
+   "listedAs": "Pema Khandu",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 1,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "unopposed": true
+   },
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:4",
+   "member": "Phurpa Tsering",
+   "listedAs": "Phurpa Tsering",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 7430,
+    "voteShare": 54.08,
+    "margin": 1202,
+    "marginPct": 8.75,
+    "runnerUp": {
+     "name": "Yeshi Tsewang",
+     "party": "NPP"
+    },
+    "turnout": 88.39
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 1,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "unopposed": true
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:5",
+   "member": "Tseten Chombay Kee",
+   "listedAs": "Tseten Chombay Kee",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 6030,
+    "voteShare": 65.03,
+    "margin": 2869,
+    "marginPct": 30.94,
+    "runnerUp": {
+     "name": "Wangdi Dorjee Khrimey",
+     "party": "NCP"
+    },
+    "turnout": 83.56
+   },
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:6",
+   "member": "Tenzin Nyima Glow",
+   "listedAs": "Tenzin Nyima Glow",
+   "last": {
+    "year": 2024,
+    "party": "IND",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 5593,
+    "voteShare": 51.36,
+    "margin": 400,
+    "marginPct": 3.67,
+    "runnerUp": {
+     "name": "Kumsi Sidisow",
+     "party": "BJP"
+    },
+    "turnout": 73.77
+   },
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:7",
+   "member": "Dongru Siongju",
+   "listedAs": "Dongru Siongju",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 1,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "unopposed": true
+   },
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:8",
+   "member": "Kumar Waii",
+   "listedAs": "Kumar Waii",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 6554,
+    "voteShare": 52.36,
+    "margin": 635,
+    "marginPct": 5.07,
+    "runnerUp": {
+     "name": "Doba Lamnio",
+     "party": "BJP"
+    },
+    "turnout": 89.55
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "NPP",
+     "position": 2,
+     "candidates": 2,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "votes": 4650,
+     "voteShare": 47.58,
+     "turnout": 88.1
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:9",
+   "member": "Hayeng Mangfi",
+   "listedAs": "Hayeng Mangfi",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 8809,
+    "voteShare": 80.35,
+    "margin": 6685,
+    "marginPct": 60.98,
+    "runnerUp": {
+     "name": "Kompu Dolo",
+     "party": "INC"
+    },
+    "turnout": 78.88
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "votes": 5435,
+     "voteShare": 52.46,
+     "margin": 634,
+     "marginPct": 6.12,
+     "runnerUp": {
+      "name": "Laching Kacha Yangfo",
+      "party": "BJP"
+     },
+     "turnout": 87.23
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:10",
+   "member": "Ealing Tallang",
+   "listedAs": "Ealing Tallang",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 7412,
+    "voteShare": 79.95,
+    "margin": 5600,
+    "marginPct": 60.4,
+    "runnerUp": {
+     "name": "Tame Gyadi",
+     "party": "INC"
+    },
+    "turnout": 74.12
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 2,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "votes": 4155,
+     "voteShare": 49.48,
+     "turnout": 81.3
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:11",
+   "member": "Mama Natung",
+   "listedAs": "Mama Natung",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 4430,
+    "voteShare": 58.14,
+    "margin": 1249,
+    "marginPct": 16.39,
+    "runnerUp": {
+     "name": "Tani Loffa",
+     "party": "NPP"
+    },
+    "turnout": 90.21
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "votes": 4059,
+     "voteShare": 60.86,
+     "margin": 1554,
+     "marginPct": 23.3,
+     "runnerUp": {
+      "name": "Tani Loffa",
+      "party": "JD(U)"
+     },
+     "turnout": 91.47
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:12",
+   "member": "Biyuram Wahge",
+   "listedAs": "Biyuram Wahge",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 3933,
+    "voteShare": 47.48,
+    "margin": 813,
+    "marginPct": 9.81,
+    "runnerUp": {
+     "name": "Techi Hemu",
+     "party": "NCP"
+    },
+    "turnout": 88.85
+   },
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:13",
+   "member": "Techi Kaso",
+   "listedAs": "Techi Kaso",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 1,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "unopposed": true
+   },
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:14",
+   "member": "Nabam Vivek",
+   "listedAs": "Nabam Vivek",
+   "last": {
+    "year": 2024,
+    "party": "PPA",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 11409,
+    "voteShare": 54.48,
+    "margin": 2530,
+    "marginPct": 12.08,
+    "runnerUp": {
+     "name": "Tana Hali Tara",
+     "party": "BJP"
+    },
+    "turnout": 82.31
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "NPP",
+     "position": 2,
+     "candidates": 3,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "votes": 6018,
+     "voteShare": 37.17,
+     "turnout": 73.8
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:15",
+   "member": "Ratu Techi",
+   "listedAs": "Ratu Techi",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 1,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "unopposed": true
+   },
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:16",
+   "member": "Toko Tatung",
+   "listedAs": "Toko Tatung",
+   "last": {
+    "year": 2024,
+    "party": "NCP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 8255,
+    "voteShare": 50.57,
+    "margin": 228,
+    "marginPct": 1.4,
+    "runnerUp": {
+     "name": "Taba Tedir",
+     "party": "BJP"
+    },
+    "turnout": 92.88
+   },
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:17",
+   "member": "Hage Appa",
+   "listedAs": "Hage Appa",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 1,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "unopposed": true
+   },
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:18",
+   "member": "Balo Raja",
+   "listedAs": "Balo Raja",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 10029,
+    "voteShare": 65.19,
+    "margin": 5040,
+    "marginPct": 32.76,
+    "runnerUp": {
+     "name": "Mayu Taring",
+     "party": "NPP"
+    },
+    "turnout": 88.54
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "votes": 5727,
+     "voteShare": 44.97,
+     "margin": 730,
+     "marginPct": 5.73,
+     "runnerUp": {
+      "name": "Takam Pario",
+      "party": "INC"
+     },
+     "turnout": 86.82
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:19",
+   "member": "Tai Nikio",
+   "listedAs": "Tai Nikio",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 7896,
+    "voteShare": 54.01,
+    "margin": 1182,
+    "marginPct": 8.08,
+    "runnerUp": {
+     "name": "Tadar Mangku",
+     "party": "PPA"
+    },
+    "turnout": 88.75
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 2,
+     "candidates": 2,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "votes": 5363,
+     "voteShare": 49.24,
+     "turnout": 84.93
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:20",
+   "member": "Jikke Tako",
+   "listedAs": "Jikke Tako",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 1,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "unopposed": true
+   },
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:21",
+   "member": "Pani Taram",
+   "listedAs": "Pani Taram",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 11594,
+    "voteShare": 90.53,
+    "margin": 10550,
+    "marginPct": 82.38,
+    "runnerUp": {
+     "name": "Kahfa Bengia",
+     "party": "PPA"
+    },
+    "turnout": 87.95
+   },
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:22",
+   "member": "Nakap Nalo",
+   "listedAs": "Nakap Nalo",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 5415,
+    "voteShare": 57.08,
+    "margin": 1373,
+    "marginPct": 14.47,
+    "runnerUp": {
+     "name": "Tanga Byaling",
+     "party": "INC"
+    },
+    "turnout": 76.17
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 2,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "votes": 5053,
+     "voteShare": 53.38,
+     "margin": 698,
+     "marginPct": 7.37,
+     "runnerUp": {
+      "name": "Tanga Byaling",
+      "party": "INC"
+     },
+     "turnout": 86.29
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:23",
+   "member": "Nyato Dukam",
+   "listedAs": "Nyato Dukam",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 1,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "unopposed": true
+   },
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:24",
+   "member": "Taniya Soki",
+   "listedAs": "Taniya Soki",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 6671,
+    "voteShare": 49.7,
+    "margin": 228,
+    "marginPct": 1.7,
+    "runnerUp": {
+     "name": "Dikto Yekar",
+     "party": "NPP"
+    },
+    "turnout": 78.46
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "votes": 6019,
+     "voteShare": 48.65,
+     "margin": 122,
+     "marginPct": 0.99,
+     "runnerUp": {
+      "name": "Dikto Yekar",
+      "party": "JD(U)"
+     },
+     "turnout": 74.96
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:25",
+   "member": "Rotom Tebin",
+   "listedAs": "Rotom Tebin",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 8791,
+    "voteShare": 59.91,
+    "margin": 2934,
+    "marginPct": 19.99,
+    "runnerUp": {
+     "name": "Ajay Murtem",
+     "party": "NPP"
+    },
+    "turnout": 86.43
+   },
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:26",
+   "member": "Rode Bui",
+   "listedAs": "Rode Bui",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 6400,
+    "voteShare": 57.01,
+    "margin": 1591,
+    "marginPct": 14.17,
+    "runnerUp": {
+     "name": "Tabe Doni",
+     "party": "NPP"
+    },
+    "turnout": 86.83
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "votes": 4635,
+     "voteShare": 47.1,
+     "margin": 978,
+     "marginPct": 9.94,
+     "runnerUp": {
+      "name": "Paknga Bage",
+      "party": "NPP"
+     },
+     "turnout": 84.04
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:27",
+   "member": "Pesi Jilen",
+   "listedAs": "Pesi Jilen",
+   "last": {
+    "year": 2024,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 7206,
+    "voteShare": 56.55,
+    "margin": 1698,
+    "marginPct": 13.32,
+    "runnerUp": {
+     "name": "Nyamar Karbak",
+     "party": "BJP"
+    },
+    "turnout": 90.63
+   },
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:28",
+   "member": "Kardo Nyigyor",
+   "listedAs": "Kardo Nyigyor",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 6607,
+    "voteShare": 62,
+    "margin": 2605,
+    "marginPct": 24.44,
+    "runnerUp": {
+     "name": "Moli Riba",
+     "party": "IND"
+    },
+    "turnout": 85.01
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "PPA",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "votes": 3714,
+     "voteShare": 38.33,
+     "margin": 178,
+     "marginPct": 1.84,
+     "runnerUp": {
+      "name": "Tapak Lendo",
+      "party": "BJP"
+     },
+     "turnout": 85.65
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:29",
+   "member": "Nyabi Jini Dirchi",
+   "listedAs": "Nyabi Jini Dirchi",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 9174,
+    "voteShare": 55.26,
+    "margin": 1791,
+    "marginPct": 10.79,
+    "runnerUp": {
+     "name": "Gokar Basar",
+     "party": "NPP"
+    },
+    "turnout": 85.47
+   },
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:30",
+   "member": "Topin Ete",
+   "listedAs": "Topin Ete",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 7629,
+    "voteShare": 57.1,
+    "margin": 1951,
+    "marginPct": 14.6,
+    "runnerUp": {
+     "name": "Nyamo Ete",
+     "party": "NPP"
+    },
+    "turnout": 89.28
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "JD(U)",
+     "position": 2,
+     "candidates": 4,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "votes": 5034,
+     "voteShare": 43.2,
+     "turnout": 87.85
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:31",
+   "member": "Kento Jini",
+   "listedAs": "Kento Jini",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 7380,
+    "voteShare": 63.39,
+    "margin": 3158,
+    "marginPct": 27.13,
+    "runnerUp": {
+     "name": "Jarkar Gamlin",
+     "party": "PPA"
+    },
+    "turnout": 79.76
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 1,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "unopposed": true
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:32",
+   "member": "Talem Taboh",
+   "listedAs": "Talem Taboh",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 5862,
+    "voteShare": 52.48,
+    "margin": 1182,
+    "marginPct": 10.58,
+    "runnerUp": {
+     "name": "Taja Bonung",
+     "party": "NPP"
+    },
+    "turnout": 87.42
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "votes": 4949,
+     "voteShare": 48.8,
+     "margin": 85,
+     "marginPct": 0.84,
+     "runnerUp": {
+      "name": "Tamiyo Taga",
+      "party": "BJP"
+     },
+     "turnout": 89.85
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:33",
+   "member": "Pasang Dorjee Sona",
+   "listedAs": "Pasang Dorjee Sona",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 6320,
+    "voteShare": 62.42,
+    "margin": 2558,
+    "marginPct": 25.26,
+    "runnerUp": {
+     "name": "Aju Chije",
+     "party": "NCP"
+    },
+    "turnout": 90.48
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 2,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "votes": 4261,
+     "voteShare": 50.19,
+     "margin": 68,
+     "marginPct": 0.8,
+     "runnerUp": {
+      "name": "Tori Ragyor",
+      "party": "NPP"
+     },
+     "turnout": 89.35
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:34",
+   "member": "Alo Libang",
+   "listedAs": "Alo Libang",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 6095,
+    "voteShare": 53.76,
+    "margin": 915,
+    "marginPct": 8.07,
+    "runnerUp": {
+     "name": "Nobeng Burang",
+     "party": "PPA"
+    },
+    "turnout": 85.93
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "votes": 5800,
+     "voteShare": 55.94,
+     "margin": 1609,
+     "marginPct": 15.52,
+     "runnerUp": {
+      "name": "Gegong Apang",
+      "party": "JD(S)"
+     },
+     "turnout": 84.53
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:35",
+   "member": "Ojing Tasing",
+   "listedAs": "Ojing Tasing",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 7500,
+    "voteShare": 58.33,
+    "margin": 2594,
+    "marginPct": 20.18,
+    "runnerUp": {
+     "name": "Tapang Taloh",
+     "party": "NCP"
+    },
+    "turnout": 89.78
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 2,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "votes": 7647,
+     "voteShare": 67.68,
+     "margin": 4052,
+     "marginPct": 35.86,
+     "runnerUp": {
+      "name": "Tapang Taloh",
+      "party": "INC"
+     },
+     "turnout": 86.62
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:36",
+   "member": "Tojir Kadu",
+   "listedAs": "Tojir Kadu",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 4545,
+    "voteShare": 60.59,
+    "margin": 1649,
+    "marginPct": 21.98,
+    "runnerUp": {
+     "name": "Gegong Apang",
+     "party": "Arunachal Democratic Party"
+    },
+    "turnout": 90.82
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 2,
+     "candidates": 3,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "votes": 2273,
+     "voteShare": 34.04,
+     "turnout": 88.61
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:37",
+   "member": "Ninong Ering",
+   "listedAs": "Ninong Ering",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 8049,
+    "voteShare": 59.5,
+    "margin": 2871,
+    "marginPct": 21.22,
+    "runnerUp": {
+     "name": "Tapyam Pada",
+     "party": "NCP"
+    },
+    "turnout": 91.76
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "votes": 5210,
+     "voteShare": 43.02,
+     "margin": 571,
+     "marginPct": 4.71,
+     "runnerUp": {
+      "name": "Er. Tatung Jamoh",
+      "party": "BJP"
+     },
+     "turnout": 90.92
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:38",
+   "member": "Tapi Darang",
+   "listedAs": "Tapi Darang",
+   "last": {
+    "year": 2024,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 9070,
+    "voteShare": 50.4,
+    "margin": 321,
+    "marginPct": 1.78,
+    "runnerUp": {
+     "name": "Kaling Moyong",
+     "party": "BJP"
+    },
+    "turnout": 82.08
+   },
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:39",
+   "member": "Oken Tayeng",
+   "listedAs": "Oken Tayeng",
+   "last": {
+    "year": 2024,
+    "party": "PPA",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 6287,
+    "voteShare": 53.77,
+    "margin": 1017,
+    "marginPct": 8.7,
+    "runnerUp": {
+     "name": "Lombo Tayeng",
+     "party": "BJP"
+    },
+    "turnout": 94.03
+   },
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:40",
+   "member": "Oni Panyang",
+   "listedAs": "Oni Panyang",
+   "last": {
+    "year": 2024,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 6115,
+    "voteShare": 52.78,
+    "margin": 673,
+    "marginPct": 5.81,
+    "runnerUp": {
+     "name": "Olom Panyang",
+     "party": "BJP"
+    },
+    "turnout": 94.58
+   },
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:41",
+   "member": "Mopi Mihu",
+   "listedAs": "Mopi Mihu",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 2711,
+    "voteShare": 63.62,
+    "margin": 1173,
+    "marginPct": 27.53,
+    "runnerUp": {
+     "name": "Eri Tayu",
+     "party": "IND"
+    },
+    "turnout": 89.57
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 2,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "votes": 2416,
+     "voteShare": 64.53,
+     "margin": 1134,
+     "marginPct": 30.29,
+     "runnerUp": {
+      "name": "Singe Milli",
+      "party": "INC"
+     },
+     "turnout": 87.33
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:42",
+   "member": "Puinnyo Apum",
+   "listedAs": "Puinnyo Apum",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 6009,
+    "voteShare": 49.17,
+    "margin": 222,
+    "marginPct": 1.82,
+    "runnerUp": {
+     "name": "Raju Tayeng",
+     "party": "PPA"
+    },
+    "turnout": 93.43
+   },
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:43",
+   "member": "Mutchu Mithi",
+   "listedAs": "Mutchu Mithi",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 1,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "unopposed": true
+   },
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:44",
+   "member": "Dr. Mohesh Chai",
+   "listedAs": "Dr. Mohesh Chai",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 8535,
+    "voteShare": 51.7,
+    "margin": 2805,
+    "marginPct": 16.99,
+    "runnerUp": {
+     "name": "Karikho Kri",
+     "party": "NPP"
+    },
+    "turnout": 78.51
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 3,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "votes": 7383,
+     "voteShare": 45.29,
+     "turnout": 86.31
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:45",
+   "member": "Dasanglu Pul",
+   "listedAs": "Dasanglu Pul",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 1,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "unopposed": true
+   },
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:46",
+   "member": "Chowna Mein",
+   "listedAs": "Chowna Mein",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 1,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "unopposed": true
+   },
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:47",
+   "member": "Chau Zingnu Namchoom",
+   "listedAs": "Chau Zingnu Namchoom",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 14540,
+    "voteShare": 68.88,
+    "margin": 8556,
+    "marginPct": 40.53,
+    "runnerUp": {
+     "name": "Likha Saaya",
+     "party": "NCP"
+    },
+    "turnout": 85.72
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "votes": 13392,
+     "voteShare": 69.79,
+     "margin": 10755,
+     "marginPct": 56.05,
+     "runnerUp": {
+      "name": "Shri Mualin Agan",
+      "party": "NPP"
+     },
+     "turnout": 83.95
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:48",
+   "member": "Likha Soni",
+   "listedAs": "Likha Soni",
+   "last": {
+    "year": 2024,
+    "party": "NCP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 7804,
+    "voteShare": 45.28,
+    "margin": 654,
+    "marginPct": 3.79,
+    "runnerUp": {
+     "name": "Chow Sujana Namchoom",
+     "party": "BJP"
+    },
+    "turnout": 81.23
+   },
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:49",
+   "member": "Nikh Kamin",
+   "listedAs": "Nikh Kamin",
+   "last": {
+    "year": 2024,
+    "party": "NCP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 10497,
+    "voteShare": 51.04,
+    "margin": 1352,
+    "marginPct": 6.57,
+    "runnerUp": {
+     "name": "Somlung Mossang",
+     "party": "BJP"
+    },
+    "turnout": 89
+   },
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:50",
+   "member": "Kamlung Mosang",
+   "listedAs": "Kamlung Mosang",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 11021,
+    "voteShare": 57.62,
+    "margin": 3127,
+    "marginPct": 16.35,
+    "runnerUp": {
+     "name": "Chatu Longri",
+     "party": "INC"
+    },
+    "turnout": 84.3
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 2,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "votes": 9760,
+     "voteShare": 61.38,
+     "margin": 3856,
+     "marginPct": 24.25,
+     "runnerUp": {
+      "name": "Chatu Longri",
+      "party": "INC"
+     },
+     "turnout": 79.61
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:51",
+   "member": "Laisam Simai",
+   "listedAs": "Laisam Simai",
+   "last": {
+    "year": 2024,
+    "party": "IND",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 3180,
+    "voteShare": 36.06,
+    "margin": 68,
+    "marginPct": 0.77,
+    "runnerUp": {
+     "name": "Izmir Tikhak",
+     "party": "BJP"
+    },
+    "turnout": 89.78
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "votes": 3761,
+     "voteShare": 47.56,
+     "margin": 1510,
+     "marginPct": 19.09,
+     "runnerUp": {
+      "name": "Tainan James Jugli",
+      "party": "NPP"
+     },
+     "turnout": 88.2
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:52",
+   "member": "Hamjong Tangha",
+   "listedAs": "Hamjong Tangha",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 3654,
+    "voteShare": 61.84,
+    "margin": 1482,
+    "marginPct": 25.08,
+    "runnerUp": {
+     "name": "Timpu Ngemu",
+     "party": "NPP"
+    },
+    "turnout": 92.27
+   },
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:53",
+   "member": "Tesam Pongte",
+   "listedAs": "Tesam Pongte",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 4524,
+    "voteShare": 51.81,
+    "margin": 2002,
+    "marginPct": 22.93,
+    "runnerUp": {
+     "name": "Dihom Kitnya",
+     "party": "NPP"
+    },
+    "turnout": 83.88
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 2,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "votes": 5417,
+     "voteShare": 68.35,
+     "margin": 3015,
+     "marginPct": 38.04,
+     "runnerUp": {
+      "name": "Thinghaap Taiju",
+      "party": "INC"
+     },
+     "turnout": 83.7
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:54",
+   "member": "Wangki Lowang",
+   "listedAs": "Wangki Lowang",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 3781,
+    "voteShare": 49.65,
+    "margin": 56,
+    "marginPct": 0.74,
+    "runnerUp": {
+     "name": "Ngonglin Boi",
+     "party": "NCP"
+    },
+    "turnout": 79.41
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "votes": 3202,
+     "voteShare": 45.09,
+     "margin": 1682,
+     "marginPct": 23.68,
+     "runnerUp": {
+      "name": "Ngonglin Boi",
+      "party": "JD(U)"
+     },
+     "turnout": 77.31
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:55",
+   "member": "Wanglam Sawin",
+   "listedAs": "Wanglam Sawin",
+   "last": {
+    "year": 2024,
+    "party": "IND",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 4544,
+    "voteShare": 55.82,
+    "margin": 2216,
+    "marginPct": 27.22,
+    "runnerUp": {
+     "name": "Kamrang Tesia",
+     "party": "BJP"
+    },
+    "turnout": 79.57
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "votes": 5051,
+     "voteShare": 67.65,
+     "margin": 3381,
+     "marginPct": 45.29,
+     "runnerUp": {
+      "name": "Danhang Phuksa",
+      "party": "NPP"
+     },
+     "turnout": 79.11
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:56",
+   "member": "Chakat Aboh",
+   "listedAs": "Chakat Aboh",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 4093,
+    "voteShare": 40.08,
+    "margin": 804,
+    "marginPct": 7.87,
+    "runnerUp": {
+     "name": "Yang Sen Matey",
+     "party": "NCP"
+    },
+    "turnout": 85.95
+   },
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:57",
+   "member": "Wanglin Lowangdong",
+   "listedAs": "Wanglin Lowangdong",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 4731,
+    "voteShare": 57.19,
+    "margin": 1452,
+    "marginPct": 17.55,
+    "runnerUp": {
+     "name": "Jowang Hosai",
+     "party": "NCP"
+    },
+    "turnout": 89.95
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "votes": 2499,
+     "voteShare": 33.2,
+     "margin": 97,
+     "marginPct": 1.29,
+     "runnerUp": {
+      "name": "Jowang Hosai",
+      "party": "BJP"
+     },
+     "turnout": 91.58
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:58",
+   "member": "Gabriel Denwang Wangsu",
+   "listedAs": "Gabriel Denwang Wangsu",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 5584,
+    "voteShare": 47.1,
+    "margin": 2059,
+    "marginPct": 17.37,
+    "runnerUp": {
+     "name": "Panjam Wangsa",
+     "party": "NPP"
+    },
+    "turnout": 93.75
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "votes": 6707,
+     "voteShare": 65.92,
+     "margin": 4236,
+     "marginPct": 41.64,
+     "runnerUp": {
+      "name": "Nokchai Boham",
+      "party": "INC"
+     },
+     "turnout": 91.21
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:59",
+   "member": "Thangwang Wangham",
+   "listedAs": "Thangwang Wangham",
+   "last": {
+    "year": 2024,
+    "party": "NPP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 6702,
+    "voteShare": 50.45,
+    "margin": 169,
+    "marginPct": 1.27,
+    "runnerUp": {
+     "name": "Tanpho Wangnaw",
+     "party": "BJP"
+    },
+    "turnout": 88.96
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "NPP",
+     "position": 2,
+     "candidates": 5,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "votes": 3768,
+     "voteShare": 35.77,
+     "turnout": 90.17
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  },
+  {
+   "seat": "arunachal-pradesh:60",
+   "member": "Honchun Ngandam",
+   "listedAs": "Honchun Ngandam",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 2,
+    "sourceId": "eci-arunachal-pradesh-2024",
+    "votes": 9623,
+    "voteShare": 65.44,
+    "margin": 4662,
+    "marginPct": 31.7,
+    "runnerUp": {
+     "name": "Holai Wangsa",
+     "party": "IND"
+    },
+    "turnout": 90.73
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-arunachal-pradesh-2019",
+     "votes": 6837,
+     "voteShare": 54.75,
+     "margin": 3738,
+     "marginPct": 29.93,
+     "runnerUp": {
+      "name": "Thangkai Khusumchai",
+      "party": "INC"
+     },
+     "turnout": 92.48
+    }
+   ],
+   "sourceId": "eci-arunachal-pradesh-2024"
+  }
+ ],
+ "unmatched": []
+}

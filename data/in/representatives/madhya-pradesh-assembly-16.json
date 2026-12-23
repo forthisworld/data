@@ -13,6 +13,15 @@
    "url": "https://mpla.neva.gov.in/ContactDirectory/MenuContactDirec",
    "retrievedAt": "2026-12-23",
    "note": "A seat that the list leaves out, or marks vacant, is shown as vacant."
+  },
+  {
+   "id": "pioneer-vijaypur-2026-12",
+   "title": "SC backs MP HC order, BJP's Rawat declared Vijaypur MLA",
+   "publisher": "The Pioneer",
+   "type": "news_article",
+   "url": "https://dailypioneer.com/india/sc-backs-mp-hc-order-bjps-rawat-declared-vijaypur-mla",
+   "publishedDate": "2026-12-10",
+   "retrievedAt": "2026-12-23"
   }
  ],
  "seats": [
@@ -40,7 +49,9 @@
    "member": {
     "name": "Ramniwas Rawat",
     "party": "Bharatiya Janata Party",
-    "partyShort": "BJP"
+    "partyShort": "BJP",
+    "note": "Declared elected by the High Court, which set aside the 2024 by-election result; upheld by the Supreme Court in December 2026",
+    "noteSourceId": "pioneer-vijaypur-2026-12"
    },
    "sourceId": "neva-mpla-16"
   },

@@ -5,7 +5,8 @@
  */
 
 import { getCountryData } from '@/lib/data/store';
-import { getAtlasData } from '@/services/country.service';
+import { getAtlasData, LOK_SABHA, type HouseElections } from '@/services/country.service';
+import { electionScope } from '@/lib/elections';
 import { activityStanding, financeStanding, fundStanding, pct } from '@/lib/standing';
 import { atlasPath, parseAtlasPath } from '@/lib/atlas-route';
 import { places } from '@/lib/data/places.generated';
@@ -23,10 +24,8 @@ const ACTIVITY_CAVEATS = [
     'A question asked with other members counts for each of them.',
     'Ministers and the Speaker do not sign the register or ask questions. They have no figures, which is not the same as zero.',
 ];
-const ELECTION_CAVEATS = [
-    'The archive ends in June 2023, so the 2024 Lok Sabha election and later by-elections are not in it.',
-    'Which contests belong to one person is a linking of names. It can be wrong or incomplete.',
-];
+/** What the election record covers for one state, and what its publisher says about it. */
+const electionCaveats = (e: HouseElections, state: string) => [electionScope(e, state), 'A result is tied to a member by seat and name.', e.note];
 
 const stateName = (country: string, slug: string) => places[country]?.states[slug] ?? slug;
 
@@ -71,9 +70,10 @@ export async function getRepresentative(country: string, path: string) {
     const act = assembly ? undefined : activityStanding(data.activity, seat);
     if (assembly) notOnRecord.push('Attendance and questions in the assembly, and the MLA\'s local fund.');
     else if (!act) notOnRecord.push('Attendance and questions in the Lok Sabha.');
-    const won = data.elections?.bySeat[seat.id];
-    const unmatched = d.elections.flatMap(e => e.unmatched).find(u => u.seat === seat.id);
-    if (!won) notOnRecord.push(`Election record${unmatched ? `: ${unmatched.why}` : ''}.`);
+    const results = data.elections[house.state ?? LOK_SABHA];
+    const won = results?.bySeat[seat.id];
+    const cited = new Set(won ? [won.last, ...(won.earlier ?? [])].map(c => c.sourceId) : []);
+    if (!won && seat.member) notOnRecord.push(`How this member was elected${results?.why[seat.id] ? `: ${results.why[seat.id]}` : ''}.`);
     notOnRecord.push('Declared assets, liabilities and criminal cases (from the candidate\'s election affidavit).');
 
     const link = (h: Legislature | undefined, s: LegislatureSeat) => h && { seat: s.name, member: s.member?.name ?? null, party: s.member?.party, path: seatPath(country, h, s) };
@@ -113,9 +113,9 @@ export async function getRepresentative(country: string, path: string) {
             rankInStateByShareSigned: act.rank,
             caveats: ACTIVITY_CAVEATS, sources: [act.source, act.questionsSource],
         }),
-        elections: won && data.elections && {
-            contests: won.contests, wins: won.wins, firstContest: won.first, winThatMadeThemTheMember: won.last,
-            matchedAs: won.basis, caveats: ELECTION_CAVEATS, source: data.elections.source,
+        elections: won && {
+            nameInTheResults: won.listedAs, winThatMadeThemTheMember: won.last, earlierContestsInThisSeat: won.earlier ?? [],
+            caveats: electionCaveats(results, seat.state), sources: results.sources.filter(s => cited.has(s.id)),
         },
         lokSabhaSeat: parent && link(lokSabha, parent),
         assemblySeatsInside: inside.length ? inside.map(s => link(stateHouse, s)) : undefined,
@@ -132,26 +132,27 @@ export async function listRepresentatives(country: string, state: string, house:
     if (!h && hasNoAssembly(state)) return { error: `${stateName(country, state)} is a union territory without a legislative assembly. Its Lok Sabha seat is on record (house: lok-sabha).` };
     if (!h) return { error: `The ${stateName(country, state)} assembly is not on record yet. On record: ${assembliesOnRecord(country)}.` };
     const data = await getAtlasData(country);
+    const results = data.elections[h.state ?? LOK_SABHA];
     const p = party?.trim().toLowerCase();
     const seats = h.seats.filter(s => s.state === state && (!p || s.member?.party.toLowerCase() === p || s.member?.partyShort?.toLowerCase() === p));
     const rows = seats.map(s => {
         const fund = house === 'lok_sabha' ? data.mplads?.bySeat[s.id] : undefined;
         const act = house === 'lok_sabha' ? data.activity?.bySeat[s.id] : undefined;
-        const win = data.elections?.bySeat[s.id]?.last;
+        const win = results?.bySeat[s.id]?.last;
         return {
             seat: s.name, member: s.member?.name ?? null, party: s.member ? s.member.partyShort ?? s.member.party : undefined, path: seatPath(country, h, s),
             ...(fund && { fundAllocated: fund.allocated, percentOfFundProposed: pct(fund.recommended.amount, fund.allocated), percentOfFundPaid: pct(fund.paid, fund.allocated) }),
             ...(act && (act.na ? { attendanceNotApplicable: act.na } : { percentOfDaysSigned: act.sitting ? pct(act.signed ?? 0, act.sitting) : null, sittingDays: act.sitting, daysMarkedNotRequired: act.notRequired, questions: act.questions })),
-            ...(win && { won: { year: win.year, marginPercent: win.marginPct } }),
+            ...(win && { won: { year: win.year, byElection: win.byElection, unopposed: win.unopposed, marginPercent: win.marginPct } }),
         };
     });
     return {
         house: h.house, term: h.term, state: stateName(country, state), count: rows.length, memberListReadOn: h.asOf, currency: 'INR', seats: rows,
-        caveats: house === 'lok_sabha' ? [...FUND_CAVEATS, ...ACTIVITY_CAVEATS] : ELECTION_CAVEATS,
+        caveats: [...(house === 'lok_sabha' ? [...FUND_CAVEATS, ...ACTIVITY_CAVEATS] : []), ...(results ? ['"won" is the election that made them the member. Its margin is in per cent of the votes counted.', results.note] : [])],
         sources: [...new Map([
             h.sources[0],
             ...(house === 'lok_sabha' ? [data.mplads?.source, data.activity?.source, data.activity?.questionsSource] : []),
-            rows.some(r => r.won) ? data.elections?.source : undefined,
+            ...(results?.sources.filter(s => seats.some(x => results.bySeat[x.id]?.last.sourceId === s.id)) ?? []),
         ].flatMap(s => (s ? [[s.id, s] as const] : []))).values()],
     };
 }

@@ -1,0 +1,916 @@
+{
+ "id": "elections-mizoram-assembly-9",
+ "house": "Mizoram Legislative Assembly",
+ "state": "mizoram",
+ "asOf": "2026-12-23",
+ "generalElections": [
+  2023
+ ],
+ "byElectionsSince": "2022-01",
+ "note": "The Commission compiles these reports from the index cards filled in for each seat, and says the returning officers' statutory forms are final.",
+ "sources": [
+  {
+   "id": "eci-by-mizoram-2-2025-11",
+   "title": "Dampa (assembly), by-election of November 2025: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2025/14",
+   "retrievedAt": "2026-12-23",
+   "sha256": "d5f98ec2fbc6228f26adfa3e0deea7085bc7338fa4af3ad7ac0ce5a31616d1fd"
+  },
+  {
+   "id": "eci-mizoram-2023",
+   "title": "Mizoram Legislative Assembly, general election 2023: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2023/32",
+   "retrievedAt": "2026-12-23",
+   "sha256": "40ec038e6d69a5f2401c01260b1930b73860e41f940ae175866245f1946a04a6"
+  }
+ ],
+ "seats": [
+  {
+   "seat": "mizoram:1",
+   "member": "Robert Romawia Royte",
+   "listedAs": "Robert Romawia Royte",
+   "last": {
+    "year": 2023,
+    "party": "MNF",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 5705,
+    "voteShare": 32.42,
+    "margin": 306,
+    "marginPct": 1.74,
+    "runnerUp": {
+     "name": "K J Lalbiakngheta",
+     "party": "ZPM"
+    },
+    "turnout": 83.17
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:2",
+   "member": "Dr. R. Lalthangliana",
+   "listedAs": "Dr. R. Lalthangliana",
+   "last": {
+    "year": 2025,
+    "byElection": true,
+    "date": "2025-11-14",
+    "party": "MNF",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-by-mizoram-2-2025-11",
+    "votes": 6981,
+    "voteShare": 40.05,
+    "margin": 562,
+    "marginPct": 3.22,
+    "runnerUp": {
+     "name": "Vanlalsailova",
+     "party": "ZPM"
+    },
+    "turnout": 83.02
+   },
+   "sourceId": "eci-by-mizoram-2-2025-11"
+  },
+  {
+   "seat": "mizoram:3",
+   "member": "H. Lalzirliana",
+   "listedAs": "H. Lalzirliana",
+   "last": {
+    "year": 2023,
+    "party": "MNF",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 7167,
+    "voteShare": 34.9,
+    "margin": 1792,
+    "marginPct": 8.73,
+    "runnerUp": {
+     "name": "K. Lalthanzama",
+     "party": "INC"
+    },
+    "turnout": 85.81
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:4",
+   "member": "K. Laldawngliana",
+   "listedAs": "K. Laldawngliana",
+   "last": {
+    "year": 2023,
+    "party": "MNF",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 6610,
+    "voteShare": 41.69,
+    "margin": 13,
+    "marginPct": 0.08,
+    "runnerUp": {
+     "name": "Laltlanmawia",
+     "party": "ZPM"
+    },
+    "turnout": 85.71
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:5",
+   "member": "Lalfamkima",
+   "listedAs": "Lalfamkima",
+   "last": {
+    "year": 2023,
+    "party": "ZPM",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 8657,
+    "voteShare": 43.96,
+    "margin": 1169,
+    "marginPct": 5.94,
+    "runnerUp": {
+     "name": "K.Lalrinliana",
+     "party": "MNF"
+    },
+    "turnout": 81.73
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:6",
+   "member": "Lalrinsanga Ralte",
+   "listedAs": "Lalrinsanga Ralte",
+   "last": {
+    "year": 2023,
+    "party": "MNF",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 7242,
+    "voteShare": 39.74,
+    "margin": 906,
+    "marginPct": 4.97,
+    "runnerUp": {
+     "name": "Lalhmachhuana",
+     "party": "INC"
+    },
+    "turnout": 85.7
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:7",
+   "member": "Lalchhandama Ralte",
+   "listedAs": "Lalchhandama Ralte",
+   "last": {
+    "year": 2023,
+    "party": "MNF",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 6501,
+    "voteShare": 44.18,
+    "margin": 2019,
+    "marginPct": 13.72,
+    "runnerUp": {
+     "name": "Jms Dawngliana",
+     "party": "ZPM"
+    },
+    "turnout": 81.77
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:8",
+   "member": "Lalbiakzama",
+   "listedAs": "Lalbiakzama",
+   "last": {
+    "year": 2023,
+    "party": "ZPM",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 6637,
+    "voteShare": 43.26,
+    "margin": 1833,
+    "marginPct": 11.95,
+    "runnerUp": {
+     "name": "K. Lalhmangaiha",
+     "party": "MNF"
+    },
+    "turnout": 76.2
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:9",
+   "member": "Prof. Lalnilawma",
+   "listedAs": "Prof. Lalnilawma",
+   "last": {
+    "year": 2023,
+    "party": "ZPM",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 6991,
+    "voteShare": 47.45,
+    "margin": 1552,
+    "marginPct": 10.53,
+    "runnerUp": {
+     "name": "Lalrinenga Sailo",
+     "party": "MNF"
+    },
+    "turnout": 85.17
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:10",
+   "member": "Vanlalhlana",
+   "listedAs": "Vanlalhlana",
+   "last": {
+    "year": 2023,
+    "party": "ZPM",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 10772,
+    "voteShare": 51.27,
+    "margin": 5485,
+    "marginPct": 26.11,
+    "runnerUp": {
+     "name": "R.Lalzirliana",
+     "party": "MNF"
+    },
+    "turnout": 77.79
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:11",
+   "member": "Dr. Vanlalthlana",
+   "listedAs": "Dr. Vanlalthlana",
+   "last": {
+    "year": 2023,
+    "party": "ZPM",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 11040,
+    "voteShare": 55.94,
+    "margin": 6507,
+    "marginPct": 32.97,
+    "runnerUp": {
+     "name": "Vanlalsawma",
+     "party": "MNF"
+    },
+    "turnout": 80.14
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:12",
+   "member": "K. Sapdanga",
+   "listedAs": "K. Sapdanga",
+   "last": {
+    "year": 2023,
+    "party": "ZPM",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 6783,
+    "voteShare": 42.1,
+    "margin": 1870,
+    "marginPct": 11.61,
+    "runnerUp": {
+     "name": "C. Lalmuanpuia",
+     "party": "MNF"
+    },
+    "turnout": 78.32
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:13",
+   "member": "Lalthansanga",
+   "listedAs": "Lalthansanga",
+   "last": {
+    "year": 2023,
+    "party": "ZPM",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 10727,
+    "voteShare": 47.88,
+    "margin": 2101,
+    "marginPct": 9.38,
+    "runnerUp": {
+     "name": "Zoramthanga",
+     "party": "MNF"
+    },
+    "turnout": 77.14
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:14",
+   "member": "B. Lalchhanzova",
+   "listedAs": "B. Lalchhanzova",
+   "last": {
+    "year": 2023,
+    "party": "ZPM",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 7289,
+    "voteShare": 48.41,
+    "margin": 2756,
+    "marginPct": 18.3,
+    "runnerUp": {
+     "name": "B. Lalawmpuii",
+     "party": "MNF"
+    },
+    "turnout": 78.56
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:15",
+   "member": "TBC. Lalvenchhunga",
+   "listedAs": "Tbc Lalvenchhunga",
+   "last": {
+    "year": 2023,
+    "party": "ZPM",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 11872,
+    "voteShare": 49.68,
+    "margin": 4667,
+    "marginPct": 19.53,
+    "runnerUp": {
+     "name": "Zothantluanga",
+     "party": "MNF"
+    },
+    "turnout": 79.84
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:16",
+   "member": "Lalnghinglova Hmar",
+   "listedAs": "Lalnghinglova Hmar",
+   "last": {
+    "year": 2023,
+    "party": "ZPM",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 10770,
+    "voteShare": 58.49,
+    "margin": 4853,
+    "marginPct": 26.35,
+    "runnerUp": {
+     "name": "Lalruatkima",
+     "party": "MNF"
+    },
+    "turnout": 80.41
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:17",
+   "member": "V.L. Zaithanzama",
+   "listedAs": "V. L. Zaithanzama",
+   "last": {
+    "year": 2023,
+    "party": "ZPM",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 9202,
+    "voteShare": 49.46,
+    "margin": 4582,
+    "marginPct": 24.63,
+    "runnerUp": {
+     "name": "K. Lalsawmvela",
+     "party": "MNF"
+    },
+    "turnout": 78.58
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:18",
+   "member": "C. Lalsawivunga",
+   "listedAs": "C. Lalsawivunga",
+   "last": {
+    "year": 2023,
+    "party": "ZPM",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 9124,
+    "voteShare": 50.07,
+    "margin": 3625,
+    "marginPct": 19.89,
+    "runnerUp": {
+     "name": "K. Vanlalvena",
+     "party": "MNF"
+    },
+    "turnout": 79
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:19",
+   "member": "Lalchhuanthanga",
+   "listedAs": "Lalchhuanthanga",
+   "last": {
+    "year": 2023,
+    "party": "ZPM",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 9117,
+    "voteShare": 41.2,
+    "margin": 1639,
+    "marginPct": 7.41,
+    "runnerUp": {
+     "name": "Dr. Lalmalsawma Nghaka",
+     "party": "INC"
+    },
+    "turnout": 79.22
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:20",
+   "member": "Baryl Vanneihsangi",
+   "listedAs": "Baryl Vanneihsangi",
+   "last": {
+    "year": 2023,
+    "party": "ZPM",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 9370,
+    "voteShare": 47.67,
+    "margin": 1414,
+    "marginPct": 7.19,
+    "runnerUp": {
+     "name": "F. Lalnunmawia",
+     "party": "MNF"
+    },
+    "turnout": 86.85
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:21",
+   "member": "F. Rodingliana",
+   "listedAs": "F.Rodingliana",
+   "last": {
+    "year": 2023,
+    "party": "ZPM",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 6171,
+    "voteShare": 41.48,
+    "margin": 47,
+    "marginPct": 0.32,
+    "runnerUp": {
+     "name": "Dr. L. Thangmawia",
+     "party": "MNF"
+    },
+    "turnout": 79.27
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:22",
+   "member": "W. Chhuanawma",
+   "listedAs": "W Chhuanawma",
+   "last": {
+    "year": 2023,
+    "party": "ZPM",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 6988,
+    "voteShare": 47.03,
+    "margin": 909,
+    "marginPct": 6.12,
+    "runnerUp": {
+     "name": "Tawnluia",
+     "party": "MNF"
+    },
+    "turnout": 84.4
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:23",
+   "member": "H. Ginzalala",
+   "listedAs": "H. Ginzalala",
+   "last": {
+    "year": 2023,
+    "party": "ZPM",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 7134,
+    "voteShare": 43.63,
+    "margin": 710,
+    "marginPct": 4.34,
+    "runnerUp": {
+     "name": "Dr. Zr Thiamsanga",
+     "party": "MNF"
+    },
+    "turnout": 80.88
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:24",
+   "member": "Lt. Col. Clement Lalhmingthanga",
+   "listedAs": "Lt Col. Clement Lalhmingthanga",
+   "last": {
+    "year": 2023,
+    "party": "ZPM",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 7323,
+    "voteShare": 42.16,
+    "margin": 329,
+    "marginPct": 1.89,
+    "runnerUp": {
+     "name": "T.J Lalnuntluanga",
+     "party": "MNF"
+    },
+    "turnout": 80.67
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:25",
+   "member": "Ramthanmawia",
+   "listedAs": "Ramthanmawia",
+   "last": {
+    "year": 2023,
+    "party": "MNF",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 6075,
+    "voteShare": 47.11,
+    "margin": 160,
+    "marginPct": 1.24,
+    "runnerUp": {
+     "name": "Dr.C.Lalrammawia",
+     "party": "ZPM"
+    },
+    "turnout": 81.05
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:26",
+   "member": "Lalduhoma",
+   "listedAs": "Lalduhoma",
+   "last": {
+    "year": 2023,
+    "party": "ZPM",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 8314,
+    "voteShare": 45.86,
+    "margin": 2982,
+    "marginPct": 16.45,
+    "runnerUp": {
+     "name": "J. Malsawmzuala Vanchhawng",
+     "party": "MNF"
+    },
+    "turnout": 86.97
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:27",
+   "member": "P.C. Vanlalruata",
+   "listedAs": "P.C. Vanlalruata",
+   "last": {
+    "year": 2023,
+    "party": "ZPM",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 7136,
+    "voteShare": 47.58,
+    "margin": 2161,
+    "marginPct": 14.41,
+    "runnerUp": {
+     "name": "Er. Lalrinawma",
+     "party": "MNF"
+    },
+    "turnout": 87.93
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:28",
+   "member": "Lalmuanpuia Punte",
+   "listedAs": "Lalmuanpuia Punte",
+   "last": {
+    "year": 2023,
+    "party": "ZPM",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 6280,
+    "voteShare": 44.92,
+    "margin": 1255,
+    "marginPct": 8.98,
+    "runnerUp": {
+     "name": "Lalremruata Chhangte",
+     "party": "MNF"
+    },
+    "turnout": 83.32
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:29",
+   "member": "Jeje Lalpekhlua",
+   "listedAs": "Jeje Lalpekhlua",
+   "last": {
+    "year": 2023,
+    "party": "ZPM",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 5468,
+    "voteShare": 39.57,
+    "margin": 135,
+    "marginPct": 0.98,
+    "runnerUp": {
+     "name": "Dr. R. Lalthangliana",
+     "party": "MNF"
+    },
+    "turnout": 84.52
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:30",
+   "member": "V. Malsawmtluanga",
+   "listedAs": "V. Malsawmtluanga",
+   "last": {
+    "year": 2023,
+    "party": "ZPM",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 7369,
+    "voteShare": 48.02,
+    "margin": 1975,
+    "marginPct": 12.87,
+    "runnerUp": {
+     "name": "Dr. Vanlaltanpuia",
+     "party": "MNF"
+    },
+    "turnout": 85.88
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:31",
+   "member": "Lalrinpuii",
+   "listedAs": "Lalrinpuii",
+   "last": {
+    "year": 2023,
+    "party": "ZPM",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 5641,
+    "voteShare": 41.53,
+    "margin": 1646,
+    "marginPct": 12.12,
+    "runnerUp": {
+     "name": "Joseph Lalhimpuia",
+     "party": "INC"
+    },
+    "turnout": 83.2
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:32",
+   "member": "T. Lalhlimpuia",
+   "listedAs": "T. Lalhlimpuia",
+   "last": {
+    "year": 2023,
+    "party": "ZPM",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 5029,
+    "voteShare": 38.6,
+    "margin": 1282,
+    "marginPct": 9.84,
+    "runnerUp": {
+     "name": "C. Lalrinsanga",
+     "party": "MNF"
+    },
+    "turnout": 83.07
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:33",
+   "member": "Lalramliana Papuia",
+   "listedAs": "Lalramliana Papuia",
+   "last": {
+    "year": 2023,
+    "party": "ZPM",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 6531,
+    "voteShare": 40.81,
+    "margin": 1226,
+    "marginPct": 7.66,
+    "runnerUp": {
+     "name": "Dr K. Pachhunga",
+     "party": "MNF"
+    },
+    "turnout": 84.02
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:34",
+   "member": "R. Rohmingliana",
+   "listedAs": "R. Rohmingliana",
+   "last": {
+    "year": 2023,
+    "party": "MNF",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 4141,
+    "voteShare": 31.24,
+    "margin": 62,
+    "marginPct": 0.47,
+    "runnerUp": {
+     "name": "Zodintluanga Ralte",
+     "party": "INC"
+    },
+    "turnout": 88.65
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:35",
+   "member": "Prova Chakma",
+   "listedAs": "Prova Chakma",
+   "last": {
+    "year": 2023,
+    "party": "MNF",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 7167,
+    "voteShare": 48.62,
+    "margin": 711,
+    "marginPct": 4.82,
+    "runnerUp": {
+     "name": "Nihar Kanti Chakma",
+     "party": "INC"
+    },
+    "turnout": 87.77
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:36",
+   "member": "Rasik Mohan Chakma",
+   "listedAs": "Rasik Mohan Chakma",
+   "last": {
+    "year": 2023,
+    "party": "MNF",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 13346,
+    "voteShare": 44.55,
+    "margin": 651,
+    "marginPct": 2.17,
+    "runnerUp": {
+     "name": "Durjya Dhan Chakma",
+     "party": "BJP"
+    },
+    "turnout": 82.77
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:37",
+   "member": "C. Ngunlianchunga",
+   "listedAs": "C. Ngunlianchunga",
+   "last": {
+    "year": 2023,
+    "party": "INC",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 11296,
+    "voteShare": 45.3,
+    "margin": 432,
+    "marginPct": 1.73,
+    "runnerUp": {
+     "name": "V. Zirsanga",
+     "party": "MNF"
+    },
+    "turnout": 84.41
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:38",
+   "member": "Dr. Lorrain Lalpekliana Chinzah",
+   "listedAs": "Dr. Lorrain Lalpekliana Chinzah",
+   "last": {
+    "year": 2023,
+    "party": "ZPM",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 10072,
+    "voteShare": 49.66,
+    "margin": 2101,
+    "marginPct": 10.36,
+    "runnerUp": {
+     "name": "H. Biakzaua",
+     "party": "MNF"
+    },
+    "turnout": 78.19
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:39",
+   "member": "Dr. K. Beichhua",
+   "listedAs": "Dr. K. Beichhua",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 6740,
+    "voteShare": 35.83,
+    "margin": 616,
+    "marginPct": 3.27,
+    "runnerUp": {
+     "name": "H.C Lalmalsawma Zasai",
+     "party": "MNF"
+    },
+    "turnout": 77.74
+   },
+   "sourceId": "eci-mizoram-2023"
+  },
+  {
+   "seat": "mizoram:40",
+   "member": "K. Hrahmo",
+   "listedAs": "K. Hrahmo",
+   "last": {
+    "year": 2023,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-mizoram-2023",
+    "votes": 6064,
+    "voteShare": 37.8,
+    "margin": 1241,
+    "marginPct": 7.73,
+    "runnerUp": {
+     "name": "Kt Rokhaw",
+     "party": "MNF"
+    },
+    "turnout": 78.51
+   },
+   "sourceId": "eci-mizoram-2023"
+  }
+ ],
+ "unmatched": []
+}

@@ -1,0 +1,5079 @@
+{
+ "id": "elections-andhra-pradesh-assembly-16",
+ "house": "Andhra Pradesh Legislative Assembly",
+ "state": "andhra-pradesh",
+ "asOf": "2026-12-23",
+ "generalElections": [
+  2024,
+  2019
+ ],
+ "byElectionsSince": "2022-01",
+ "note": "The Commission compiles these reports from the index cards filled in for each seat, and says the returning officers' statutory forms are final.",
+ "sources": [
+  {
+   "id": "eci-andhra-pradesh-2019",
+   "title": "Andhra Pradesh Legislative Assembly, general election 2019: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2019/doc/11673",
+   "retrievedAt": "2026-12-23",
+   "sha256": "95760c908b66130d3b41fd0a83efcb88f1eda98916a8ced3de61df0023e086c1"
+  },
+  {
+   "id": "eci-andhra-pradesh-2024",
+   "title": "Andhra Pradesh Legislative Assembly, general election 2024: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2024/2",
+   "retrievedAt": "2026-12-23",
+   "sha256": "e25fb680fbb831d00c74d49f2468260979585aeedcdd817cd5dfa3cbf38262ca"
+  }
+ ],
+ "seats": [
+  {
+   "seat": "andhra-pradesh:1",
+   "member": "Ashok Bendalam",
+   "listedAs": "Ashok Bendalam",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 110612,
+    "voteShare": 58.58,
+    "margin": 39783,
+    "marginPct": 21.07,
+    "runnerUp": {
+     "name": "Piriya Vijaya",
+     "party": "YSRCP"
+    },
+    "turnout": 69.88
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 79992,
+     "voteShare": 46.39,
+     "margin": 7145,
+     "marginPct": 4.14,
+     "runnerUp": {
+      "name": "Piriya Sairaj",
+      "party": "YSRCP"
+     },
+     "turnout": 69.54
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:2",
+   "member": "Gouthu Sireesha",
+   "listedAs": "Gouthu Sireesha",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 101560,
+    "voteShare": 60.44,
+    "margin": 40350,
+    "marginPct": 24.01,
+    "runnerUp": {
+     "name": "Appalaraju Seediri",
+     "party": "YSRCP"
+    },
+    "turnout": 75.56
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 9,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 60356,
+     "voteShare": 40.05,
+     "turnout": 72.87
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:3",
+   "member": "Atchannaidu Kinjarapu",
+   "listedAs": "Atchannaidu Kinjarapu",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 107923,
+    "voteShare": 56.79,
+    "margin": 34435,
+    "marginPct": 18.12,
+    "runnerUp": {
+     "name": "Duvvada Srinivas",
+     "party": "YSRCP"
+    },
+    "turnout": 79.44
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 87658,
+     "voteShare": 49.64,
+     "margin": 8545,
+     "marginPct": 4.84,
+     "runnerUp": {
+      "name": "Perada Tilak",
+      "party": "YSRCP"
+     },
+     "turnout": 78.53
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:4",
+   "member": "Mamidi Govinda Rao",
+   "listedAs": "Mamidi Govinda Rao",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 89452,
+    "voteShare": 54.77,
+    "margin": 26527,
+    "marginPct": 16.24,
+    "runnerUp": {
+     "name": "Reddy Shanthi",
+     "party": "YSRCP"
+    },
+    "turnout": 71.9
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:5",
+   "member": "Gondu Shankara Rao",
+   "listedAs": "Gondu Shankar",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 117091,
+    "voteShare": 60.93,
+    "margin": 52521,
+    "marginPct": 27.33,
+    "runnerUp": {
+     "name": "Dharmana Prasada Rao",
+     "party": "YSRCP"
+    },
+    "turnout": 70
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:6",
+   "member": "Koona Ravi Kumar",
+   "listedAs": "Koona Ravi Kumar",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 88003,
+    "voteShare": 55.45,
+    "margin": 35032,
+    "marginPct": 22.07,
+    "runnerUp": {
+     "name": "Thammineni Seetaram",
+     "party": "YSRCP"
+    },
+    "turnout": 80.93
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 6,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 63906,
+     "voteShare": 42.58,
+     "turnout": 79.12
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:7",
+   "member": "Nadukuditi Eswara Rao",
+   "listedAs": "Eswara Rao Nadukuditi (N.E.R)",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 112770,
+    "voteShare": 54.59,
+    "margin": 29089,
+    "marginPct": 14.08,
+    "runnerUp": {
+     "name": "Gorle.Kiran Kumar",
+     "party": "YSRCP"
+    },
+    "turnout": 84.07
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:8",
+   "member": "Baggu Ramanamurthy",
+   "listedAs": "Baggu Ramanamurthy",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 99951,
+    "voteShare": 56.35,
+    "margin": 29371,
+    "marginPct": 16.56,
+    "runnerUp": {
+     "name": "Dharmana Krishnadas",
+     "party": "YSRCP"
+    },
+    "turnout": 81.7
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 9,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 67242,
+     "voteShare": 40.14,
+     "turnout": 79.6
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:9",
+   "member": "Kondru Murali Mohan",
+   "listedAs": "Kondru Murali Mohan",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 94385,
+    "voteShare": 53.48,
+    "margin": 20722,
+    "marginPct": 11.74,
+    "runnerUp": {
+     "name": "Dr. Tale Rajesh",
+     "party": "YSRCP"
+    },
+    "turnout": 77.28
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 6,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 66713,
+     "voteShare": 41.05,
+     "turnout": 73.88
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:10",
+   "member": "Jayakrishna Nimmaka",
+   "listedAs": "Jayakrishna Nimmaka",
+   "last": {
+    "year": 2024,
+    "party": "JSP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 75208,
+    "voteShare": 50.69,
+    "margin": 13291,
+    "marginPct": 8.96,
+    "runnerUp": {
+     "name": "Viswasarayi Kalavathi",
+     "party": "YSRCP"
+    },
+    "turnout": 75.83
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 7,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 54074,
+     "voteShare": 39.55,
+     "turnout": 73.91
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:11",
+   "member": "Jagadeeswari Thoyaka",
+   "listedAs": "Jagadeeswari Thoyaka",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 83355,
+    "voteShare": 53.68,
+    "margin": 23500,
+    "marginPct": 15.13,
+    "runnerUp": {
+     "name": "Pamula Pushpa Sreevani",
+     "party": "YSRCP"
+    },
+    "turnout": 79.79
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:12",
+   "member": "Bonela Vijaya Chandra",
+   "listedAs": "Bonela Vijaya Chandra",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 83905,
+    "voteShare": 55.33,
+    "margin": 24414,
+    "marginPct": 16.1,
+    "runnerUp": {
+     "name": "Alajangi Jogarao",
+     "party": "YSRCP"
+    },
+    "turnout": 79.59
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:13",
+   "member": "Gummidi Sandhyarani",
+   "listedAs": "Gummidi Sandhyarani",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 80211,
+    "voteShare": 50.65,
+    "margin": 13733,
+    "marginPct": 8.67,
+    "runnerUp": {
+     "name": "Rajanna Dora Peedika",
+     "party": "YSRCP"
+    },
+    "turnout": 77.29
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:14",
+   "member": "R.V.S.K.K. Ranga Rao alias Babynayana",
+   "listedAs": "R.V.S.K.K.Ranga Rao @ Babynayana",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 112366,
+    "voteShare": 59.45,
+    "margin": 44648,
+    "marginPct": 23.62,
+    "runnerUp": {
+     "name": "Venkata China Appala Naidu Sambangi",
+     "party": "YSRCP"
+    },
+    "turnout": 81.42
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:15",
+   "member": "Kala Venkatarao Kimidi",
+   "listedAs": "Kalavenkatarao Kimidi",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 88225,
+    "voteShare": 50.98,
+    "margin": 11971,
+    "marginPct": 6.92,
+    "runnerUp": {
+     "name": "Botcha Satyanarayana",
+     "party": "YSRCP"
+    },
+    "turnout": 84.04
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:16",
+   "member": "Kondapalli Srinivas",
+   "listedAs": "Kondapalli Srinivas",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 98051,
+    "voteShare": 54.99,
+    "margin": 25301,
+    "marginPct": 14.19,
+    "runnerUp": {
+     "name": "Appalanarasayya Botcha",
+     "party": "YSRCP"
+    },
+    "turnout": 86.35
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:17",
+   "member": "Lokam Naga Madhavi",
+   "listedAs": "Lokam Naga Madhavi",
+   "last": {
+    "year": 2024,
+    "party": "JSP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 109915,
+    "voteShare": 57.75,
+    "margin": 39829,
+    "marginPct": 20.93,
+    "runnerUp": {
+     "name": "Appalanaidu Baddukonda",
+     "party": "YSRCP"
+    },
+    "turnout": 88.7
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "JSP",
+     "position": 3,
+     "candidates": 12,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 7633,
+     "voteShare": 4.3,
+     "turnout": 87.99
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:18",
+   "member": "Aditi Vijayalakshmi Gajapathi Raju Pusapati",
+   "listedAs": "Aditi Vijayalakshmi Gajapathi Raju Pusapati",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 121241,
+    "voteShare": 64.21,
+    "margin": 60609,
+    "marginPct": 32.1,
+    "runnerUp": {
+     "name": "Kolagatla Veerabhadra Swamy",
+     "party": "YSRCP"
+    },
+    "turnout": 73.25
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 9,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 72432,
+     "voteShare": 44.05,
+     "turnout": 70.86
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:19",
+   "member": "Kolla Lalitha Kumari",
+   "listedAs": "Kolla Lalitha Kumari",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 111026,
+    "voteShare": 58.36,
+    "margin": 38790,
+    "marginPct": 20.39,
+    "runnerUp": {
+     "name": "Kadubandi Srinivasa Rao",
+     "party": "YSRCP"
+    },
+    "turnout": 85.18
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 9,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 80086,
+     "voteShare": 43.55,
+     "turnout": 86.18
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:20",
+   "member": "Ganta Srinivasa Rao",
+   "listedAs": "Ganta Srinivasa Rao",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 176230,
+    "voteShare": 63.34,
+    "margin": 92401,
+    "marginPct": 33.21,
+    "runnerUp": {
+     "name": "Muttamsetti (Avanthi) Srinivasa Rao",
+     "party": "YSRCP"
+    },
+    "turnout": 76.37
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:21",
+   "member": "Ramakrishna Babu Velagapudi",
+   "listedAs": "Ramakrishna Babu Velagapudi",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 132047,
+    "voteShare": 64.89,
+    "margin": 70877,
+    "marginPct": 34.83,
+    "runnerUp": {
+     "name": "M V V Satyanarayana",
+     "party": "YSRCP"
+    },
+    "turnout": 69.58
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 87073,
+     "voteShare": 50.1,
+     "margin": 26474,
+     "marginPct": 15.23,
+     "runnerUp": {
+      "name": "Akkaramani Vijaya Nirmala",
+      "party": "YSRCP"
+     },
+     "turnout": 63.79
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:22",
+   "member": "Ch. Vamsi Krishna Srinivas",
+   "listedAs": "Ch.Vamsi Krishna Srinivas",
+   "last": {
+    "year": 2024,
+    "party": "JSP",
+    "position": 1,
+    "candidates": 16,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 97868,
+    "voteShare": 70.24,
+    "margin": 64594,
+    "marginPct": 46.36,
+    "runnerUp": {
+     "name": "Ganesh Kumar Vasupalli",
+     "party": "YSRCP"
+    },
+    "turnout": 64.22
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:23",
+   "member": "Vishnu Kumar Raju Penmetsa",
+   "listedAs": "Vishnu Kumar Raju Penmetsa",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 108801,
+    "voteShare": 57.81,
+    "margin": 47534,
+    "marginPct": 25.26,
+    "runnerUp": {
+     "name": "Kannaparaju Kammila (K.K. Raju)",
+     "party": "YSRCP"
+    },
+    "turnout": 65.8
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 4,
+     "candidates": 16,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 18790,
+     "voteShare": 10.63,
+     "turnout": 63.08
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:24",
+   "member": "P. G. V. R. Naidu (Gana Babu)",
+   "listedAs": "P.G.V.R.Naidu(Ganababu)",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 90805,
+    "voteShare": 60.13,
+    "margin": 35184,
+    "marginPct": 23.3,
+    "runnerUp": {
+     "name": "Adari Anand Kumar",
+     "party": "YSRCP"
+    },
+    "turnout": 70.59
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 68699,
+     "voteShare": 50.96,
+     "margin": 18981,
+     "marginPct": 14.08,
+     "runnerUp": {
+      "name": "Vijay Prasad Malla",
+      "party": "YSRCP"
+     },
+     "turnout": 56.98
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:25",
+   "member": "Palla Srinivasa Rao",
+   "listedAs": "Palla Srinivasa Rao",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 157703,
+    "voteShare": 67.3,
+    "margin": 95235,
+    "marginPct": 40.64,
+    "runnerUp": {
+     "name": "Amarnath Gudivada",
+     "party": "YSRCP"
+    },
+    "turnout": 70.07
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 3,
+     "candidates": 12,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 56642,
+     "voteShare": 28.42,
+     "turnout": 64.28
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:26",
+   "member": "Surya Naga Sanyasi Raju Kalidindi",
+   "listedAs": "Surya Naga Sanyasi Raju Kalidindi",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 109651,
+    "voteShare": 59.03,
+    "margin": 42189,
+    "marginPct": 22.71,
+    "runnerUp": {
+     "name": "Karanam Dharmasri",
+     "party": "YSRCP"
+    },
+    "turnout": 85.17
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 9,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 66578,
+     "voteShare": 38.1,
+     "turnout": 82.88
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:27",
+   "member": "Bandaru Satyanarayana Murthy",
+   "listedAs": "Bandaru Satyanarayana Murthy",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 91869,
+    "voteShare": 55.6,
+    "margin": 28026,
+    "marginPct": 16.96,
+    "runnerUp": {
+     "name": "Anuradha Erli",
+     "party": "YSRCP"
+    },
+    "turnout": 87.16
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:28",
+   "member": "Regam Matyalingam",
+   "listedAs": "Regam Matyalingam",
+   "last": {
+    "year": 2024,
+    "party": "YSRCP",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 65658,
+    "voteShare": 36.71,
+    "margin": 31877,
+    "marginPct": 17.82,
+    "runnerUp": {
+     "name": "Rajarao Pangi",
+     "party": "BJP"
+    },
+    "turnout": 72.82
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:29",
+   "member": "Matsyarasa Visweswara Raju",
+   "listedAs": "Matsyarasa Visweswara Raju",
+   "last": {
+    "year": 2024,
+    "party": "YSRCP",
+    "position": 1,
+    "candidates": 16,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 68170,
+    "voteShare": 42.3,
+    "margin": 19338,
+    "marginPct": 12,
+    "runnerUp": {
+     "name": "Eswari Giddi",
+     "party": "TDP"
+    },
+    "turnout": 64.86
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:30",
+   "member": "Konathala Rama Krishna",
+   "listedAs": "Konathala Ramakrishna",
+   "last": {
+    "year": 2024,
+    "party": "JSP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 115126,
+    "voteShare": 66.63,
+    "margin": 65764,
+    "marginPct": 38.06,
+    "runnerUp": {
+     "name": "Bharath Kumar Malasala",
+     "party": "YSRCP"
+    },
+    "turnout": 80.45
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:31",
+   "member": "Panchakarla Ramesh Babu",
+   "listedAs": "Panchakarla Ramesh Babu",
+   "last": {
+    "year": 2024,
+    "party": "JSP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 149611,
+    "voteShare": 65.01,
+    "margin": 81870,
+    "marginPct": 35.57,
+    "runnerUp": {
+     "name": "Annamreddy Adeep Raj",
+     "party": "YSRCP"
+    },
+    "turnout": 74.72
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:32",
+   "member": "Sundarapu Vijay Kumar",
+   "listedAs": "Sundarapu Vijay Kumar",
+   "last": {
+    "year": 2024,
+    "party": "JSP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 109443,
+    "voteShare": 61,
+    "margin": 48956,
+    "marginPct": 27.28,
+    "runnerUp": {
+     "name": "Uppalapati Venkata Ramanamurthy Raju",
+     "party": "YSRCP"
+    },
+    "turnout": 86.52
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "JSP",
+     "position": 3,
+     "candidates": 12,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 19774,
+     "voteShare": 11.72,
+     "turnout": 85
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:33",
+   "member": "Anitha Vangalapudi",
+   "listedAs": "Anitha Vangalapudi",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 120042,
+    "voteShare": 57.86,
+    "margin": 43727,
+    "marginPct": 21.07,
+    "runnerUp": {
+     "name": "Jogulu Kambala",
+     "party": "YSRCP"
+    },
+    "turnout": 82.6
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:34",
+   "member": "Ayyannapatrudu Chintakayala",
+   "listedAs": "Ayyannapatrudu Chintakayala",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 99849,
+    "voteShare": 54.6,
+    "margin": 24676,
+    "marginPct": 13.49,
+    "runnerUp": {
+     "name": "Uma Sankara Ganesh Petla",
+     "party": "YSRCP"
+    },
+    "turnout": 86.11
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 8,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 70452,
+     "voteShare": 40.41,
+     "turnout": 82.79
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:35",
+   "member": "Divya Yanamala",
+   "listedAs": "Divya Yanamala",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 97206,
+    "voteShare": 51.31,
+    "margin": 15177,
+    "marginPct": 8.01,
+    "runnerUp": {
+     "name": "Dadisetti Raja",
+     "party": "YSRCP"
+    },
+    "turnout": 84.31
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:36",
+   "member": "Varupula Satyaprabha",
+   "listedAs": "Varupula Satya Prabha",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 103002,
+    "voteShare": 58.36,
+    "margin": 38768,
+    "marginPct": 21.97,
+    "runnerUp": {
+     "name": "Varupula Subbarao",
+     "party": "YSRCP"
+    },
+    "turnout": 81.2
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:37",
+   "member": "Konidala Pawan Kalyan",
+   "listedAs": "Konidala Pawan Kalyan",
+   "last": {
+    "year": 2024,
+    "party": "JSP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 134394,
+    "voteShare": 64.87,
+    "margin": 70279,
+    "marginPct": 33.92,
+    "runnerUp": {
+     "name": "Vanga Geetha Viswanath",
+     "party": "YSRCP"
+    },
+    "turnout": 87.58
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:38",
+   "member": "Pantam Venkateswara Rao (Pantam Nanaji)",
+   "listedAs": "Pantam Venkateswara Rao (Pantam Nanaji)",
+   "last": {
+    "year": 2024,
+    "party": "JSP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 134414,
+    "voteShare": 65.11,
+    "margin": 72040,
+    "marginPct": 34.9,
+    "runnerUp": {
+     "name": "Kurasala Kanna Babu",
+     "party": "YSRCP"
+    },
+    "turnout": 76.61
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "JSP",
+     "position": 3,
+     "candidates": 15,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 39247,
+     "voteShare": 21.27,
+     "turnout": 74.07
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:39",
+   "member": "China Rajappa Nimmakayala",
+   "listedAs": "China Rajappa Nimmakayala",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 105685,
+    "voteShare": 59.09,
+    "margin": 40451,
+    "marginPct": 22.62,
+    "runnerUp": {
+     "name": "Davuluri Dorababu",
+     "party": "YSRCP"
+    },
+    "turnout": 83.1
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 67393,
+     "voteShare": 41.36,
+     "margin": 4027,
+     "marginPct": 2.47,
+     "runnerUp": {
+      "name": "Thota Saraswathi Ane Vani",
+      "party": "YSRCP"
+     },
+     "turnout": 80.67
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:40",
+   "member": "Ramakrishna Reddy Nallamilli",
+   "listedAs": "Ramakrishna Reddy Nallamilli",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 105720,
+    "voteShare": 53.73,
+    "margin": 20850,
+    "marginPct": 10.6,
+    "runnerUp": {
+     "name": "Doctor.Sathi Suryanarayana Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 87.02
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 11,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 56564,
+     "voteShare": 30.3,
+     "turnout": 87.45
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:41",
+   "member": "Vanamadi Venkateswara Rao alias Kondababu",
+   "listedAs": "Vanamadi Venkateswara Rao @ Kondababu",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 113014,
+    "voteShare": 63.78,
+    "margin": 56572,
+    "marginPct": 31.93,
+    "runnerUp": {
+     "name": "Dwarampudi Chandrasekhara Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 73.31
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 15,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 59779,
+     "voteShare": 34.84,
+     "turnout": 67.09
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:42",
+   "member": "Vasamsetti Subash",
+   "listedAs": "Vasamsetti. Subash",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 97652,
+    "voteShare": 55.68,
+    "margin": 26291,
+    "marginPct": 14.99,
+    "runnerUp": {
+     "name": "Pilli Surya Prakash",
+     "party": "YSRCP"
+    },
+    "turnout": 86.25
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:43",
+   "member": "Datla Subbaraju (Buchibabu)",
+   "listedAs": "Datla Subbaraju (Buchibabu)",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 118687,
+    "voteShare": 57.25,
+    "margin": 38736,
+    "marginPct": 18.68,
+    "runnerUp": {
+     "name": "Ponnada Venkata Satish Kumar",
+     "party": "YSRCP"
+    },
+    "turnout": 84.46
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 11,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 72975,
+     "voteShare": 38,
+     "turnout": 83.64
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:44",
+   "member": "Aithabathula Anandarao",
+   "listedAs": "Aithabathula Anandarao",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 104022,
+    "voteShare": 58.56,
+    "margin": 38628,
+    "marginPct": 21.75,
+    "runnerUp": {
+     "name": "Viswarupu Pinipe",
+     "party": "YSRCP"
+    },
+    "turnout": 83.15
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 9,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 46349,
+     "voteShare": 27.36,
+     "turnout": 83.12
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:45",
+   "member": "Deva Varaprasad",
+   "listedAs": "Deva Varaprasad",
+   "last": {
+    "year": 2024,
+    "party": "JSP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 95514,
+    "voteShare": 60.13,
+    "margin": 39011,
+    "marginPct": 24.56,
+    "runnerUp": {
+     "name": "Gollapalli Surya Rao",
+     "party": "YSRCP"
+    },
+    "turnout": 80.22
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:46",
+   "member": "Giddi Satyanarayana",
+   "listedAs": "Giddi. Satyanarayana",
+   "last": {
+    "year": 2024,
+    "party": "JSP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 96108,
+    "voteShare": 57.14,
+    "margin": 33367,
+    "marginPct": 19.84,
+    "runnerUp": {
+     "name": "Vipparthi . Venugopalarao",
+     "party": "YSRCP"
+    },
+    "turnout": 84.63
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:47",
+   "member": "Bandaru Satyananda Rao",
+   "listedAs": "Bandaru Satyananda Rao",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 134286,
+    "voteShare": 61.7,
+    "margin": 56479,
+    "marginPct": 25.95,
+    "runnerUp": {
+     "name": "Chirla Jaggi Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 86.2
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 11,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 78607,
+     "voteShare": 38.54,
+     "turnout": 84.4
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:48",
+   "member": "V. Jogeswara Rao",
+   "listedAs": "Jogeswara Rao.V",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 116309,
+    "voteShare": 59.94,
+    "margin": 44435,
+    "marginPct": 22.9,
+    "runnerUp": {
+     "name": "Thota Trimurthulu",
+     "party": "YSRCP"
+    },
+    "turnout": 87.98
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 78029,
+     "voteShare": 41.85,
+     "margin": 10600,
+     "marginPct": 5.69,
+     "runnerUp": {
+      "name": "Pilli Subhas Chandra Bose",
+      "party": "YSRCP"
+     },
+     "turnout": 86.96
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:49",
+   "member": "Bathula Balaramakrishna",
+   "listedAs": "Bathula Balaramakrishna",
+   "last": {
+    "year": 2024,
+    "party": "JSP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 105995,
+    "voteShare": 55.51,
+    "margin": 34049,
+    "marginPct": 17.83,
+    "runnerUp": {
+     "name": "Jakkampudi Raja",
+     "party": "YSRCP"
+    },
+    "turnout": 88.17
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:50",
+   "member": "Adireddy Srinivas",
+   "listedAs": "Adireddy Srinivas",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 123291,
+    "voteShare": 67.69,
+    "margin": 71404,
+    "marginPct": 39.2,
+    "runnerUp": {
+     "name": "Margani Bharat Ram",
+     "party": "YSRCP"
+    },
+    "turnout": 68.07
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:51",
+   "member": "Gorantla Butchaiah Choudary",
+   "listedAs": "Gorantla Butchaiah Choudary",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 129060,
+    "voteShare": 63.87,
+    "margin": 64090,
+    "marginPct": 31.72,
+    "runnerUp": {
+     "name": "Gopalakrishna Chelluboyina(Venu)",
+     "party": "YSRCP"
+    },
+    "turnout": 74.03
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 74166,
+     "voteShare": 39.28,
+     "margin": 10404,
+     "marginPct": 5.51,
+     "runnerUp": {
+      "name": "Akula Veerraju",
+      "party": "YSRCP"
+     },
+     "turnout": 74.22
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:52",
+   "member": "Jyothula Nehru",
+   "listedAs": "Jyothula Nehru",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 113593,
+    "voteShare": 58.56,
+    "margin": 52676,
+    "marginPct": 27.16,
+    "runnerUp": {
+     "name": "Thota Narasimham",
+     "party": "YSRCP"
+    },
+    "turnout": 84.35
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 11,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 70131,
+     "voteShare": 38.72,
+     "turnout": 85.65
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:53",
+   "member": "Miriyala Sirisha Devi",
+   "listedAs": "Miriyala Sirisha Devi",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 90087,
+    "voteShare": 42.8,
+    "margin": 9139,
+    "marginPct": 4.34,
+    "runnerUp": {
+     "name": "Nagulapalli Dhanalakshmi",
+     "party": "YSRCP"
+    },
+    "turnout": 75.89
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:54",
+   "member": "Muppidi Venkateswara Rao",
+   "listedAs": "Muppidi Venkateswara Rao",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 92743,
+    "voteShare": 58.29,
+    "margin": 33946,
+    "marginPct": 21.33,
+    "runnerUp": {
+     "name": "Talari Venkata Rao",
+     "party": "YSRCP"
+    },
+    "turnout": 86.36
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:55",
+   "member": "Kandula Durgesh",
+   "listedAs": "Kandula Durgesh",
+   "last": {
+    "year": 2024,
+    "party": "JSP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 102699,
+    "voteShare": 56.27,
+    "margin": 33304,
+    "marginPct": 18.25,
+    "runnerUp": {
+     "name": "G.Srinivas Naidu",
+     "party": "YSRCP"
+    },
+    "turnout": 85.45
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:56",
+   "member": "Satyanarayana Pithani",
+   "listedAs": "Satyanarayana Pithani",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 85402,
+    "voteShare": 56.73,
+    "margin": 26554,
+    "marginPct": 17.64,
+    "runnerUp": {
+     "name": "Cherukuvada Sri Ranganadha Raju",
+     "party": "YSRCP"
+    },
+    "turnout": 83.58
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 13,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 53608,
+     "voteShare": 38.64,
+     "turnout": 79.6
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:57",
+   "member": "Dr. Nimmala Ramanaidu",
+   "listedAs": "Dr.Nimmala Ramanaidu",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 113114,
+    "voteShare": 69.3,
+    "margin": 67945,
+    "marginPct": 41.63,
+    "runnerUp": {
+     "name": "Gudala Sri Hari Gopala Rao (Gudala Gopi)",
+     "party": "YSRCP"
+    },
+    "turnout": 83.64
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 67549,
+     "voteShare": 43.18,
+     "margin": 17809,
+     "marginPct": 11.39,
+     "runnerUp": {
+      "name": "Dr. Satyanarayana Murty Chavatapalli @Dr.Babji",
+      "party": "YSRCP"
+     },
+     "turnout": 82.24
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:58",
+   "member": "Bommidi Nayakar",
+   "listedAs": "Bommidi Nayakar",
+   "last": {
+    "year": 2024,
+    "party": "JSP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 94116,
+    "voteShare": 64.72,
+    "margin": 49738,
+    "marginPct": 34.2,
+    "runnerUp": {
+     "name": "Mudunuri Prasada Raju",
+     "party": "YSRCP"
+    },
+    "turnout": 85.28
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:59",
+   "member": "Ramanjaneyulu Pulaparthi (Anji Babu)",
+   "listedAs": "Ramanjaneyulu Pulaparthi (Anjibabu)",
+   "last": {
+    "year": 2024,
+    "party": "JSP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 130424,
+    "voteShare": 63.94,
+    "margin": 66974,
+    "marginPct": 32.83,
+    "runnerUp": {
+     "name": "Grandhi Srinivas",
+     "party": "YSRCP"
+    },
+    "turnout": 80.56
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 3,
+     "candidates": 13,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 54037,
+     "voteShare": 28.14,
+     "turnout": 77.94
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:60",
+   "member": "Kanumuru Raghu Rama Krishna Raju",
+   "listedAs": "Kanumuru Raghu Rama Krishna Raju (R R R)",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 116902,
+    "voteShare": 59.8,
+    "margin": 56777,
+    "marginPct": 29.05,
+    "runnerUp": {
+     "name": "Penmetsa Venkata Lakshmi Narasimha Raju (P.V.L)",
+     "party": "YSRCP"
+    },
+    "turnout": 86.94
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:61",
+   "member": "Arimilli Radhakrishna",
+   "listedAs": "Arimilli Radha Krishna",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 129547,
+    "voteShare": 66.51,
+    "margin": 72121,
+    "marginPct": 37.03,
+    "runnerUp": {
+     "name": "Karumuri Venkata Nageswara Rao",
+     "party": "YSRCP"
+    },
+    "turnout": 82.99
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 12,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 73780,
+     "voteShare": 39.14,
+     "turnout": 81.17
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:62",
+   "member": "Bolisetty Srinivas",
+   "listedAs": "Bolisetty Srinivas",
+   "last": {
+    "year": 2024,
+    "party": "JSP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 116443,
+    "voteShare": 65.4,
+    "margin": 62492,
+    "marginPct": 35.1,
+    "runnerUp": {
+     "name": "Kottu Satyanarayana",
+     "party": "YSRCP"
+    },
+    "turnout": 82.69
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "JSP",
+     "position": 3,
+     "candidates": 13,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 36197,
+     "voteShare": 21.58,
+     "turnout": 80.35
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:63",
+   "member": "Dharmaraju Patsamatla",
+   "listedAs": "Dharmaraju Patsamatla",
+   "last": {
+    "year": 2024,
+    "party": "JSP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 108894,
+    "voteShare": 59.63,
+    "margin": 44945,
+    "marginPct": 24.61,
+    "runnerUp": {
+     "name": "Puppala Srinivasa Rao (Vasu Babu)",
+     "party": "YSRCP"
+    },
+    "turnout": 88.38
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:64",
+   "member": "Chintamaneni Prabhakar",
+   "listedAs": "Chintamaneni Prabhakar",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 107287,
+    "voteShare": 55.11,
+    "margin": 26266,
+    "marginPct": 13.49,
+    "runnerUp": {
+     "name": "Abbaya Chowdary Kotharu",
+     "party": "YSRCP"
+    },
+    "turnout": 86.86
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 12,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 78683,
+     "voteShare": 42.08,
+     "turnout": 84.86
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:65",
+   "member": "Badeti Radha Krishnayya (Chanti)",
+   "listedAs": "Badeti Radha Krishnayya (Chanti)",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 111562,
+    "voteShare": 67.09,
+    "margin": 62388,
+    "marginPct": 37.52,
+    "runnerUp": {
+     "name": "Alla Kali Krishna Srinivas (Alla Nani)",
+     "party": "YSRCP"
+    },
+    "turnout": 70.62
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:66",
+   "member": "Maddipati Venkata Raju",
+   "listedAs": "Maddipati Venkata Raju",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 114420,
+    "voteShare": 54.06,
+    "margin": 26784,
+    "marginPct": 12.65,
+    "runnerUp": {
+     "name": "Taneti Vanita",
+     "party": "YSRCP"
+    },
+    "turnout": 87.16
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:67",
+   "member": "Chirri Balaraju",
+   "listedAs": "Chirri Balaraju",
+   "last": {
+    "year": 2024,
+    "party": "JSP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 101453,
+    "voteShare": 46.33,
+    "margin": 7935,
+    "marginPct": 3.62,
+    "runnerUp": {
+     "name": "Tellam Rajya Lakshmi",
+     "party": "YSRCP"
+    },
+    "turnout": 86.2
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "JSP",
+     "position": 3,
+     "candidates": 11,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 13378,
+     "voteShare": 6.27,
+     "turnout": 86.88
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:68",
+   "member": "Roshan Kumar Songa",
+   "listedAs": "Roshan Kumar Songa",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 120126,
+    "voteShare": 53.3,
+    "margin": 27766,
+    "marginPct": 12.32,
+    "runnerUp": {
+     "name": "Kambham Vijaya Raju",
+     "party": "YSRCP"
+    },
+    "turnout": 82.52
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:69",
+   "member": "Kolikapudi Srinivasa Rao",
+   "listedAs": "Kolikapudi Srinivasa Rao",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 100719,
+    "voteShare": 54.91,
+    "margin": 21874,
+    "marginPct": 11.93,
+    "runnerUp": {
+     "name": "Nallagatla Swamy Das",
+     "party": "YSRCP"
+    },
+    "turnout": 88.51
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:70",
+   "member": "Kolusu Parthasarathy",
+   "listedAs": "Kolusu Partha Sarathy",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 108229,
+    "voteShare": 51.12,
+    "margin": 12378,
+    "marginPct": 5.85,
+    "runnerUp": {
+     "name": "Meka Venkata Pratap Apparao",
+     "party": "YSRCP"
+    },
+    "turnout": 88.57
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:71",
+   "member": "Yarlagadda Venkata Rao",
+   "listedAs": "Yarlagadda Venkata Rao",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 135552,
+    "voteShare": 56.59,
+    "margin": 37628,
+    "marginPct": 15.71,
+    "runnerUp": {
+     "name": "Vamsi Vallabhaneni",
+     "party": "YSRCP"
+    },
+    "turnout": 85.81
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:72",
+   "member": "Venigandla Ramu",
+   "listedAs": "Venigandla Ramu",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 109980,
+    "voteShare": 64.09,
+    "margin": 53040,
+    "marginPct": 30.91,
+    "runnerUp": {
+     "name": "Kodali Sri Venkateswara Rao (Nani)",
+     "party": "YSRCP"
+    },
+    "turnout": 83.97
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:73",
+   "member": "Kamineni Srinivas",
+   "listedAs": "Kamineni Srinivas",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 109280,
+    "voteShare": 60.38,
+    "margin": 45273,
+    "marginPct": 25.01,
+    "runnerUp": {
+     "name": "Dulam Nageswara Rao (Dnr)",
+     "party": "YSRCP"
+    },
+    "turnout": 88
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:74",
+   "member": "Kagitha Krishnaprasad",
+   "listedAs": "Kagitha Krishnaprasad",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 91394,
+    "voteShare": 60.95,
+    "margin": 38123,
+    "marginPct": 25.42,
+    "runnerUp": {
+     "name": "Uppala Ramesh(Ramu)",
+     "party": "YSRCP"
+    },
+    "turnout": 89.46
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 9,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 54081,
+     "voteShare": 37.08,
+     "turnout": 87.74
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:75",
+   "member": "Kollu Ravindra",
+   "listedAs": "Kollu. Ravindra",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 105044,
+    "voteShare": 63.73,
+    "margin": 50242,
+    "marginPct": 30.48,
+    "runnerUp": {
+     "name": "Perni Krishnamurthy (Kittu)",
+     "party": "YSRCP"
+    },
+    "turnout": 83.77
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 8,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 60290,
+     "voteShare": 40.44,
+     "turnout": 80.78
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:76",
+   "member": "Buddha Prasad Mandali",
+   "listedAs": "Buddhaprasad Mandali",
+   "last": {
+    "year": 2024,
+    "party": "JSP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 113460,
+    "voteShare": 60.85,
+    "margin": 46434,
+    "marginPct": 24.9,
+    "runnerUp": {
+     "name": "Ramesh Babu Simhadri",
+     "party": "YSRCP"
+    },
+    "turnout": 87.76
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 12,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 57720,
+     "voteShare": 31.31,
+     "turnout": 88.92
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:77",
+   "member": "Kumar Raja Varla",
+   "listedAs": "Kumar Raja Varla",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 94189,
+    "voteShare": 57.13,
+    "margin": 29690,
+    "marginPct": 18.01,
+    "runnerUp": {
+     "name": "Anil Kumar Kaile",
+     "party": "YSRCP"
+    },
+    "turnout": 89.26
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:78",
+   "member": "Bode Prasad",
+   "listedAs": "Bode Prasad",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 144912,
+    "voteShare": 61.26,
+    "margin": 59915,
+    "marginPct": 25.33,
+    "runnerUp": {
+     "name": "Jogi Ramesh",
+     "party": "YSRCP"
+    },
+    "turnout": 80.18
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 13,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 90168,
+     "voteShare": 42.15,
+     "turnout": 79.88
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:79",
+   "member": "Yalamanchili Satyanarayana Chowdary",
+   "listedAs": "Yalamanchili Satyanarayana Chowdary (Sujana Chowdary)",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 105669,
+    "voteShare": 61.49,
+    "margin": 47032,
+    "marginPct": 27.37,
+    "runnerUp": {
+     "name": "Asif Shaik",
+     "party": "YSRCP"
+    },
+    "turnout": 67.12
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:80",
+   "member": "Bonda Umamaheswararao",
+   "listedAs": "Bonda Umamaheswararao",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 20,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 130034,
+    "voteShare": 63.52,
+    "margin": 68886,
+    "marginPct": 33.65,
+    "runnerUp": {
+     "name": "Velampalli Srinivasa Rao",
+     "party": "YSRCP"
+    },
+    "turnout": 73.69
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 17,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 70696,
+     "voteShare": 39.71,
+     "turnout": 65.95
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:81",
+   "member": "Gadde Rama Mohan",
+   "listedAs": "Gadde Rama Mohan",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 118841,
+    "voteShare": 60.66,
+    "margin": 49640,
+    "marginPct": 25.34,
+    "runnerUp": {
+     "name": "Avinash Devineni",
+     "party": "YSRCP"
+    },
+    "turnout": 72.37
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 82990,
+     "voteShare": 44.4,
+     "margin": 15164,
+     "marginPct": 8.11,
+     "runnerUp": {
+      "name": "Boppana Bhava Kumar",
+      "party": "YSRCP"
+     },
+     "turnout": 67.79
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:82",
+   "member": "Vasantha Venkata Krishna Prasad",
+   "listedAs": "Vasantha Venkata Krishna Prasad",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 137338,
+    "voteShare": 56.61,
+    "margin": 42829,
+    "marginPct": 17.65,
+    "runnerUp": {
+     "name": "Tirapathirao Sarnala",
+     "party": "YSRCP"
+    },
+    "turnout": 86.09
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "YSRCP",
+     "position": 1,
+     "candidates": 18,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 114940,
+     "voteShare": 49.44,
+     "margin": 12653,
+     "marginPct": 5.44,
+     "runnerUp": {
+      "name": "Uma Maheswararao Devineni",
+      "party": "TDP"
+     },
+     "turnout": 82.88
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:83",
+   "member": "Tangirala Sowmya",
+   "listedAs": "Tangirala Sowmya",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 102201,
+    "voteShare": 56.16,
+    "margin": 27395,
+    "marginPct": 15.05,
+    "runnerUp": {
+     "name": "Monditoka Jagan Mohan Rao",
+     "party": "YSRCP"
+    },
+    "turnout": 88.55
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 9,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 76612,
+     "voteShare": 44.94,
+     "turnout": 87.4
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:84",
+   "member": "Rajagopal Sreeram (Tataiah)",
+   "listedAs": "Rajagopal Sreeram (Tataiah)",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 98479,
+    "voteShare": 52.98,
+    "margin": 15977,
+    "marginPct": 8.6,
+    "runnerUp": {
+     "name": "Udaya Bhanu Samineni",
+     "party": "YSRCP"
+    },
+    "turnout": 90.49
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 10,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 83187,
+     "voteShare": 47.23,
+     "turnout": 89.98
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:85",
+   "member": "Bhashyam Praveen",
+   "listedAs": "Bhashyam Praveen",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 112957,
+    "voteShare": 53.97,
+    "margin": 21089,
+    "marginPct": 10.08,
+    "runnerUp": {
+     "name": "Namburu Sankara Rao",
+     "party": "YSRCP"
+    },
+    "turnout": 89.98
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:86",
+   "member": "Tenali Sravan Kumar",
+   "listedAs": "Tenali Sravan Kumar",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 109585,
+    "voteShare": 59.52,
+    "margin": 39606,
+    "marginPct": 21.51,
+    "runnerUp": {
+     "name": "Sucharitha Mekathoti",
+     "party": "YSRCP"
+    },
+    "turnout": 88.58
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 11,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 82415,
+     "voteShare": 46.18,
+     "turnout": 89.12
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:87",
+   "member": "Nara Lokesh",
+   "listedAs": "Nara Lokesh",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 40,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 167710,
+    "voteShare": 66.07,
+    "margin": 91413,
+    "marginPct": 36.01,
+    "runnerUp": {
+     "name": "Murugudu Lavanya",
+     "party": "YSRCP"
+    },
+    "turnout": 86.76
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 32,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 103127,
+     "voteShare": 45.14,
+     "turnout": 85.07
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:88",
+   "member": "Dhulipalla Narendra Kumar",
+   "listedAs": "Dhulipalla Narendra Kumar",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 110410,
+    "voteShare": 56.95,
+    "margin": 32915,
+    "marginPct": 16.98,
+    "runnerUp": {
+     "name": "Ambati Murali Krishna",
+     "party": "YSRCP"
+    },
+    "turnout": 85.16
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 11,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 86458,
+     "voteShare": 45.3,
+     "turnout": 83.62
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:89",
+   "member": "Ananda Babu Nakka",
+   "listedAs": "Ananda Babu Nakka",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 94922,
+    "voteShare": 54.92,
+    "margin": 22021,
+    "marginPct": 12.74,
+    "runnerUp": {
+     "name": "Ashok Babu Varikuti",
+     "party": "YSRCP"
+    },
+    "turnout": 87.28
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 10,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 71672,
+     "voteShare": 41.76,
+     "turnout": 87.89
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:90",
+   "member": "Anagani Satya Prasad",
+   "listedAs": "Anagani Satya Prasad",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 111129,
+    "voteShare": 58.85,
+    "margin": 39947,
+    "marginPct": 21.15,
+    "runnerUp": {
+     "name": "Evuru Ganesh",
+     "party": "YSRCP"
+    },
+    "turnout": 82.46
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 89975,
+     "voteShare": 48.34,
+     "margin": 11555,
+     "marginPct": 6.21,
+     "runnerUp": {
+      "name": "Venkata Ramana Rao Mopidevi",
+      "party": "YSRCP"
+     },
+     "turnout": 83.19
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:91",
+   "member": "Nadendla Manohar",
+   "listedAs": "Nadendla Manohar",
+   "last": {
+    "year": 2024,
+    "party": "JSP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 123961,
+    "voteShare": 60.18,
+    "margin": 48112,
+    "marginPct": 23.36,
+    "runnerUp": {
+     "name": "Annabathuni Sivakumar",
+     "party": "YSRCP"
+    },
+    "turnout": 76.89
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "JSP",
+     "position": 3,
+     "candidates": 13,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 29905,
+     "voteShare": 14.53,
+     "turnout": 78.15
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:92",
+   "member": "Vegesana Narendra Varma Raju",
+   "listedAs": "Vegesana Narendra Varma Raju",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 90626,
+    "voteShare": 56.21,
+    "margin": 27768,
+    "marginPct": 17.22,
+    "runnerUp": {
+     "name": "Kona Raghupathi",
+     "party": "YSRCP"
+    },
+    "turnout": 83.89
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:93",
+   "member": "Burla Ramanjaneyulu",
+   "listedAs": "Burla Ramanjaneyulu",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 128665,
+    "voteShare": 58.09,
+    "margin": 42015,
+    "marginPct": 18.97,
+    "runnerUp": {
+     "name": "Balasani Kiran Kumar",
+     "party": "YSRCP"
+    },
+    "turnout": 82.56
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:94",
+   "member": "Galla Madhavi",
+   "listedAs": "Galla Madhavi",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 28,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 116067,
+    "voteShare": 61.58,
+    "margin": 51150,
+    "marginPct": 27.14,
+    "runnerUp": {
+     "name": "Rajini Vidadala",
+     "party": "YSRCP"
+    },
+    "turnout": 67.72
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:95",
+   "member": "Mohammed Naseer Ahmed",
+   "listedAs": "Mohammed Naseer Ahmed",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 100815,
+    "voteShare": 56.17,
+    "margin": 31962,
+    "marginPct": 17.81,
+    "runnerUp": {
+     "name": "Noori Fathima Shaik",
+     "party": "YSRCP"
+    },
+    "turnout": 71.57
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 27,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 54956,
+     "voteShare": 34.02,
+     "turnout": 70.25
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:96",
+   "member": "Prathipati Pulla Rao",
+   "listedAs": "Prathipati Pullarao",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 25,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 111062,
+    "voteShare": 56.84,
+    "margin": 33262,
+    "marginPct": 17.02,
+    "runnerUp": {
+     "name": "Kavati Siva Naga Manohar Naidu",
+     "party": "YSRCP"
+    },
+    "turnout": 86.13
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 19,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 86129,
+     "voteShare": 45.79,
+     "turnout": 83.99
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:97",
+   "member": "Dr. Chadalavada Aravinda Babu",
+   "listedAs": "Aravinda Babu Chadalavada",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 103167,
+    "voteShare": 53.98,
+    "margin": 19705,
+    "marginPct": 10.31,
+    "runnerUp": {
+     "name": "Gopireddy Srinivasa Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 82.04
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 15,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 68717,
+     "voteShare": 37.52,
+     "turnout": 82.59
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:98",
+   "member": "Kanna Lakshminarayana",
+   "listedAs": "Kanna Lakshminarayana",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 117965,
+    "voteShare": 55.5,
+    "margin": 27836,
+    "marginPct": 13.1,
+    "runnerUp": {
+     "name": "Ambati Rambabu",
+     "party": "YSRCP"
+    },
+    "turnout": 87.72
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:99",
+   "member": "G.V. Anzanneyllu",
+   "listedAs": "Anzanneyllu G.V",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 131438,
+    "voteShare": 55.06,
+    "margin": 30267,
+    "marginPct": 12.68,
+    "runnerUp": {
+     "name": "Bolla Brahma Naidu",
+     "party": "YSRCP"
+    },
+    "turnout": 90.15
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:100",
+   "member": "Yarapathineni Srinivasa Rao",
+   "listedAs": "Yarapathineni Srinivasa Rao",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 128201,
+    "voteShare": 55.01,
+    "margin": 29486,
+    "marginPct": 12.65,
+    "runnerUp": {
+     "name": "Kasu Mahesh Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 85.01
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 14,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 88591,
+     "voteShare": 39.36,
+     "turnout": 83.81
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:101",
+   "member": "Julakanti Brahmananda Reddy",
+   "listedAs": "Julakanti Brahmananda Reddy",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 122413,
+    "voteShare": 55.62,
+    "margin": 33318,
+    "marginPct": 15.14,
+    "runnerUp": {
+     "name": "Ramakrishnareddy. Pinnelli",
+     "party": "YSRCP"
+    },
+    "turnout": 83.84
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:102",
+   "member": "Chandra Sekhar Tatiparthi",
+   "listedAs": "Chandra Sekhar Tatiparthi",
+   "last": {
+    "year": 2024,
+    "party": "YSRCP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 91741,
+    "voteShare": 49.4,
+    "margin": 5200,
+    "marginPct": 2.8,
+    "runnerUp": {
+     "name": "Erixion Babu Guduri",
+     "party": "TDP"
+    },
+    "turnout": 89.53
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:103",
+   "member": "Dr. Buchepalli Siva Prasad Reddy",
+   "listedAs": "Buchepalli Siva Prasad Reddy",
+   "last": {
+    "year": 2024,
+    "party": "YSRCP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 101889,
+    "voteShare": 49.2,
+    "margin": 2456,
+    "marginPct": 1.19,
+    "runnerUp": {
+     "name": "Gottipati Lakshmi",
+     "party": "TDP"
+    },
+    "turnout": 91.4
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:104",
+   "member": "Yeluri Sambasiva Rao",
+   "listedAs": "Yeluri Sambasiva Rao",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 110575,
+    "voteShare": 54.67,
+    "margin": 24013,
+    "marginPct": 11.87,
+    "runnerUp": {
+     "name": "Yadam Balaji",
+     "party": "YSRCP"
+    },
+    "turnout": 88.01
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 97076,
+     "voteShare": 47.78,
+     "margin": 1647,
+     "marginPct": 0.81,
+     "runnerUp": {
+      "name": "Daggubati Venkateswara Rao",
+      "party": "YSRCP"
+     },
+     "turnout": 88.24
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:105",
+   "member": "Gottipati Ravi Kumar",
+   "listedAs": "Gottipati Ravi Kumar",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 116418,
+    "voteShare": 54.02,
+    "margin": 24890,
+    "marginPct": 11.55,
+    "runnerUp": {
+     "name": "Chinna Hanimireddy Panem",
+     "party": "YSRCP"
+    },
+    "turnout": 88.26
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 105545,
+     "voteShare": 50.86,
+     "margin": 12991,
+     "marginPct": 6.26,
+     "runnerUp": {
+      "name": "Bachina Chenchu Garataiah",
+      "party": "YSRCP"
+     },
+     "turnout": 89.45
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:106",
+   "member": "Madduluri Mala Kondaiah",
+   "listedAs": "Madduluri Mala Kondaiah",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 72700,
+    "voteShare": 42.68,
+    "margin": 20984,
+    "marginPct": 12.32,
+    "runnerUp": {
+     "name": "Karanam Venkatesh",
+     "party": "YSRCP"
+    },
+    "turnout": 83.85
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:107",
+   "member": "B.N. Vijay Kumar",
+   "listedAs": "Vijay Kumar B.N",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 105757,
+    "voteShare": 55.69,
+    "margin": 30385,
+    "marginPct": 16,
+    "runnerUp": {
+     "name": "Nagarjuna Merugu",
+     "party": "YSRCP"
+    },
+    "turnout": 88.42
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 12,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 80082,
+     "voteShare": 44.42,
+     "turnout": 85.22
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:108",
+   "member": "Damacharla Janardhana Rao",
+   "listedAs": "Damacharla Janardhana Rao",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 26,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 118800,
+    "voteShare": 56.76,
+    "margin": 34026,
+    "marginPct": 16.26,
+    "runnerUp": {
+     "name": "Balineni Srinivasa Reddy (Vasu)",
+     "party": "YSRCP"
+    },
+    "turnout": 87.07
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 12,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 78777,
+     "voteShare": 40.61,
+     "turnout": 84.53
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:109",
+   "member": "Inturi Nageswara Rao",
+   "listedAs": "Inturi Nageswara Rao",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 22,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 109173,
+    "voteShare": 52.8,
+    "margin": 18558,
+    "marginPct": 8.98,
+    "runnerUp": {
+     "name": "Madhu Sudhanrao Burra",
+     "party": "YSRCP"
+    },
+    "turnout": 90.3
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:110",
+   "member": "Dr. Dola Sree Bala Veeranjaneya Swamy",
+   "listedAs": "Doctor Dola Sree Bala Veeranjaneya Swamy",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 116674,
+    "voteShare": 54.53,
+    "margin": 24756,
+    "marginPct": 11.57,
+    "runnerUp": {
+     "name": "Audimulapu Suresh",
+     "party": "YSRCP"
+    },
+    "turnout": 89.25
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 98142,
+     "voteShare": 48.26,
+     "margin": 1024,
+     "marginPct": 0.5,
+     "runnerUp": {
+      "name": "Madasi Venkaiah",
+      "party": "YSRCP"
+     },
+     "turnout": 87.79
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:111",
+   "member": "Kandula Narayana Reddy",
+   "listedAs": "Kandula Narayana Reddy",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 27,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 99005,
+    "voteShare": 51.85,
+    "margin": 13979,
+    "marginPct": 7.32,
+    "runnerUp": {
+     "name": "Anna Rambabu",
+     "party": "YSRCP"
+    },
+    "turnout": 88.79
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 15,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 74013,
+     "voteShare": 41.65,
+     "turnout": 84.58
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:112",
+   "member": "Ashok Reddy Muthumula",
+   "listedAs": "Ashok Reddy Muthumula",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 21,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 98463,
+    "voteShare": 47.6,
+    "margin": 973,
+    "marginPct": 0.47,
+    "runnerUp": {
+     "name": "Kunduru Nagarjuna Reddy (Kp)",
+     "party": "YSRCP"
+    },
+    "turnout": 84.4
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 13,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 52076,
+     "voteShare": 26.56,
+     "turnout": 82.32
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:113",
+   "member": "Dr. Ugra Narasimha Reddy Mukku",
+   "listedAs": "Dr. Ugra Narasimha Reddy Mukku",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 107045,
+    "voteShare": 51.93,
+    "margin": 14604,
+    "marginPct": 7.08,
+    "runnerUp": {
+     "name": "Daddala Narayana",
+     "party": "YSRCP"
+    },
+    "turnout": 85.8
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 12,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 71827,
+     "voteShare": 37.26,
+     "turnout": 83.06
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:114",
+   "member": "Dagumati Venkata Krishnareddy",
+   "listedAs": "Dagumati Venkata Krishna Reddy",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 106536,
+    "voteShare": 53.27,
+    "margin": 30948,
+    "marginPct": 15.48,
+    "runnerUp": {
+     "name": "Ramireddy Pratap Kumar Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 83.8
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:115",
+   "member": "Anam Ramanarayana Reddy",
+   "listedAs": "Anam.Ramanarayana Reddy",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 91165,
+    "voteShare": 49.85,
+    "margin": 7576,
+    "marginPct": 4.14,
+    "runnerUp": {
+     "name": "Mekapati Vikram Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 84.88
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:116",
+   "member": "Prashanthi Reddy Vemireddy",
+   "listedAs": "Prashanthi Reddy Vemireddy",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 130623,
+    "voteShare": 60.68,
+    "margin": 54583,
+    "marginPct": 25.36,
+    "runnerUp": {
+     "name": "Nallapareddy Prasanna Kumar Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 80.5
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:117",
+   "member": "Narayana Ponguru",
+   "listedAs": "Narayana Ponguru",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 120551,
+    "voteShare": 68.99,
+    "margin": 72489,
+    "marginPct": 41.48,
+    "runnerUp": {
+     "name": "Khaleel Ahamad Md",
+     "party": "YSRCP"
+    },
+    "turnout": 72.95
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 12,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 73052,
+     "voteShare": 46.13,
+     "turnout": 66.31
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:118",
+   "member": "Kotamreddy Sridhar Reddy",
+   "listedAs": "Kotamreddy Sridhar Reddy",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 109975,
+    "voteShare": 56.53,
+    "margin": 34480,
+    "marginPct": 17.72,
+    "runnerUp": {
+     "name": "Adala Prabhakara Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 69.24
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "YSRCP",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 85724,
+     "voteShare": 51.61,
+     "margin": 20776,
+     "marginPct": 12.51,
+     "runnerUp": {
+      "name": "Abdul Aziz Shaik",
+      "party": "TDP"
+     },
+     "turnout": 65.23
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:119",
+   "member": "Chandra Mohan Reddy Somireddy",
+   "listedAs": "Chandra Mohan Reddy Somireddy",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 103278,
+    "voteShare": 52.77,
+    "margin": 16288,
+    "marginPct": 8.32,
+    "runnerUp": {
+     "name": "Kakani Govardhan Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 84.35
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 10,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 83299,
+     "voteShare": 43.98,
+     "turnout": 82.18
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:120",
+   "member": "Pasim Sunil Kumar",
+   "listedAs": "Pasim Sunil Kumar",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 102675,
+    "voteShare": 52.77,
+    "margin": 21192,
+    "marginPct": 10.89,
+    "runnerUp": {
+     "name": "Meriga Muralidhar",
+     "party": "YSRCP"
+    },
+    "turnout": 79.34
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 12,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 64301,
+     "voteShare": 34.9,
+     "turnout": 77.89
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:121",
+   "member": "Nelavala Vijayasree",
+   "listedAs": "Nelavala Vijayasree",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 111048,
+    "voteShare": 54.67,
+    "margin": 29115,
+    "marginPct": 14.33,
+    "runnerUp": {
+     "name": "Kiliveti Sanjeevaiah",
+     "party": "YSRCP"
+    },
+    "turnout": 83.7
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:122",
+   "member": "Kurugondla Ramakrishna",
+   "listedAs": "Kurugondla Ramakrishna",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 104398,
+    "voteShare": 52.31,
+    "margin": 16294,
+    "marginPct": 8.16,
+    "runnerUp": {
+     "name": "Nedurumalli Ram Kumar Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 81.91
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 11,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 70484,
+     "voteShare": 36.96,
+     "turnout": 79.36
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:123",
+   "member": "Kakarla Suresh",
+   "listedAs": "Kakarla Suresh",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 101537,
+    "voteShare": 50.54,
+    "margin": 9621,
+    "marginPct": 4.79,
+    "runnerUp": {
+     "name": "Mekapati Rajagopal Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 83.06
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:124",
+   "member": "Dr. Dasari Sudha",
+   "listedAs": "Dasari Sudha",
+   "last": {
+    "year": 2024,
+    "party": "YSRCP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 90410,
+    "voteShare": 51.7,
+    "margin": 18567,
+    "marginPct": 10.62,
+    "runnerUp": {
+     "name": "Bojja Roshanna",
+     "party": "BJP"
+    },
+    "turnout": 79.41
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:125",
+   "member": "Akepati Amarnath Reddy",
+   "listedAs": "Akepati Amarnath Reddy",
+   "last": {
+    "year": 2024,
+    "party": "YSRCP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 92609,
+    "voteShare": 50.18,
+    "margin": 7016,
+    "marginPct": 3.8,
+    "runnerUp": {
+     "name": "Bala Subramanyam Sugavasi",
+     "party": "TDP"
+    },
+    "turnout": 76.46
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:126",
+   "member": "Madhavi Reddappagari",
+   "listedAs": "Madhavi Reddappa Gari",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 90988,
+    "voteShare": 47.76,
+    "margin": 18860,
+    "marginPct": 9.9,
+    "runnerUp": {
+     "name": "Amzath Basha Shaik Bepari",
+     "party": "YSRCP"
+    },
+    "turnout": 67.18
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:127",
+   "member": "Arava Sreedhar",
+   "listedAs": "Arava Sreedhar",
+   "last": {
+    "year": 2024,
+    "party": "JSP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 78594,
+    "voteShare": 51.1,
+    "margin": 11101,
+    "marginPct": 7.22,
+    "runnerUp": {
+     "name": "Koramutla Sreenivasulu",
+     "party": "YSRCP"
+    },
+    "turnout": 75.18
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:128",
+   "member": "Mandipalli Ramprasad Reddy (Ramudu)",
+   "listedAs": "Mandipalli Ramprasad Reddy(Ramudu)",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 95925,
+    "voteShare": 47.99,
+    "margin": 2495,
+    "marginPct": 1.25,
+    "runnerUp": {
+     "name": "Gadikota Srikanth Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 78.26
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:129",
+   "member": "Y S Jagan Mohan Reddy",
+   "listedAs": "Ys Jagan Mohan Reddy",
+   "last": {
+    "year": 2024,
+    "party": "YSRCP",
+    "position": 1,
+    "candidates": 27,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 116315,
+    "voteShare": 61.38,
+    "margin": 61687,
+    "marginPct": 32.55,
+    "runnerUp": {
+     "name": "B.Tech Ravi",
+     "party": "TDP"
+    },
+    "turnout": 82.37
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "YSRCP",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 132356,
+     "voteShare": 73.48,
+     "margin": 90110,
+     "marginPct": 50.03,
+     "runnerUp": {
+      "name": "Satish Reddy Singa Reddy",
+      "party": "TDP"
+     },
+     "turnout": 80.5
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:130",
+   "member": "Krishna Chaitanya Reddy Putha",
+   "listedAs": "Krishna Chaitanya Reddy Putha",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 95207,
+    "voteShare": 55.29,
+    "margin": 25357,
+    "marginPct": 14.73,
+    "runnerUp": {
+     "name": "Pochimareddy Ravindranath Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 84.25
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:131",
+   "member": "Adinarayana Reddy Chadipirala",
+   "listedAs": "Adinarayana Reddy Chadipirala",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 109640,
+    "voteShare": 51.43,
+    "margin": 17191,
+    "marginPct": 8.06,
+    "runnerUp": {
+     "name": "Mule Sudheer Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 87.79
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:132",
+   "member": "Nandyala Varada Rajula Reddy",
+   "listedAs": "Nandyala Varada Rajula Reddy",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 106712,
+    "voteShare": 53.02,
+    "margin": 22744,
+    "marginPct": 11.3,
+    "runnerUp": {
+     "name": "Rachamallu Siva Prasad Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 81.13
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:133",
+   "member": "Putta Sudhakar Yadav",
+   "listedAs": "Putta Sudhakar Yadav",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 96181,
+    "voteShare": 53.22,
+    "margin": 20950,
+    "marginPct": 11.59,
+    "runnerUp": {
+     "name": "Raghurami Reddy Settipally",
+     "party": "YSRCP"
+    },
+    "turnout": 85.2
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 11,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 65505,
+     "voteShare": 38.69,
+     "turnout": 81.31
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:134",
+   "member": "Akhila Priya Bhuma",
+   "listedAs": "Akhila Priya Bhuma",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 98881,
+    "voteShare": 49.93,
+    "margin": 12037,
+    "marginPct": 6.08,
+    "runnerUp": {
+     "name": "Brijendra Reddy Gangula (Nani)",
+     "party": "YSRCP"
+    },
+    "turnout": 84.91
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 15,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 70292,
+     "voteShare": 37.85,
+     "turnout": 83.96
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:135",
+   "member": "Budda Rajasekhara Reddy",
+   "listedAs": "Budda Rajasekhara Reddy",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 81699,
+    "voteShare": 49.64,
+    "margin": 6385,
+    "marginPct": 3.88,
+    "runnerUp": {
+     "name": "Silpa Chakrapani Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 83.71
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 11,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 53538,
+     "voteShare": 35.07,
+     "turnout": 82.43
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:136",
+   "member": "G Jaya Surya",
+   "listedAs": "G Jayasurya",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 92004,
+    "voteShare": 49.24,
+    "margin": 9792,
+    "marginPct": 5.24,
+    "runnerUp": {
+     "name": "Dara Sudheer",
+     "party": "YSRCP"
+    },
+    "turnout": 85.57
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:137",
+   "member": "T.G. Bharath",
+   "listedAs": "T.G.Bharath",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 25,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 91690,
+    "voteShare": 51.34,
+    "margin": 18876,
+    "marginPct": 10.57,
+    "runnerUp": {
+     "name": "A. Md. Imtiaz I.A.S., (Retd)",
+     "party": "YSRCP"
+    },
+    "turnout": 65.05
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 28,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 67466,
+     "voteShare": 44.19,
+     "turnout": 58.97
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:138",
+   "member": "Gowru Charitha Reddy",
+   "listedAs": "Gowru Charitha Reddy",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 141272,
+    "voteShare": 56.45,
+    "margin": 40591,
+    "marginPct": 16.22,
+    "runnerUp": {
+     "name": "Katasani Ramabhupal Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 75.38
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 13,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 78619,
+     "voteShare": 36.45,
+     "turnout": 74.81
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:139",
+   "member": "Nasyam Mohammed Farook",
+   "listedAs": "Nasyam Mohammed Farook",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 28,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 103075,
+    "voteShare": 49.42,
+    "margin": 12333,
+    "marginPct": 5.91,
+    "runnerUp": {
+     "name": "Silpa Ravi Chandra Kishore Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 76
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:140",
+   "member": "B. C. Janardhan Reddy",
+   "listedAs": "B.C. Janardhan Reddy",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 28,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 110603,
+    "voteShare": 53.76,
+    "margin": 25566,
+    "marginPct": 12.43,
+    "runnerUp": {
+     "name": "Katasani Rami Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 85.12
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 15,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 86614,
+     "voteShare": 44.41,
+     "turnout": 83.43
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:141",
+   "member": "Kotla Jaya Surya Prakesh Reddy",
+   "listedAs": "Kotla Jaya Surya Prakash Reddy",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 16,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 93523,
+    "voteShare": 49.19,
+    "margin": 6049,
+    "marginPct": 3.18,
+    "runnerUp": {
+     "name": "Buggana Raja Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 83.45
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:142",
+   "member": "K. E. Shyam Kumar",
+   "listedAs": "K.E. Shyam Kumar",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 98849,
+    "voteShare": 51.58,
+    "margin": 14211,
+    "marginPct": 7.42,
+    "runnerUp": {
+     "name": "Kangati Sreedevi",
+     "party": "YSRCP"
+    },
+    "turnout": 85.53
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 9,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 58916,
+     "voteShare": 34.91,
+     "turnout": 81.57
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:143",
+   "member": "Boggula Dastagiri",
+   "listedAs": "Boggula Dastagiri",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 101703,
+    "voteShare": 51.49,
+    "margin": 21583,
+    "marginPct": 10.93,
+    "runnerUp": {
+     "name": "Audimulapu Sathish",
+     "party": "YSRCP"
+    },
+    "turnout": 80.04
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:144",
+   "member": "B. Jayanageswara Reddy",
+   "listedAs": "B. Jayanageswara Reddy",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 103089,
+    "voteShare": 50.76,
+    "margin": 15837,
+    "marginPct": 7.8,
+    "runnerUp": {
+     "name": "Butta Renuka",
+     "party": "YSRCP"
+    },
+    "turnout": 81.91
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 8,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 70888,
+     "voteShare": 39.14,
+     "turnout": 79.65
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:145",
+   "member": "Y. Balanagi Reddy",
+   "listedAs": "Y. Balanagi Reddy",
+   "last": {
+    "year": 2024,
+    "party": "YSRCP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 87662,
+    "voteShare": 49.72,
+    "margin": 12805,
+    "marginPct": 7.26,
+    "runnerUp": {
+     "name": "N. Raghavendra Reddy",
+     "party": "TDP"
+    },
+    "turnout": 84.61
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "YSRCP",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 86896,
+     "voteShare": 54.53,
+     "margin": 23879,
+     "marginPct": 14.99,
+     "runnerUp": {
+      "name": "Palakurthi Thikka Reddy",
+      "party": "TDP"
+     },
+     "turnout": 85.19
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:146",
+   "member": "Dr. Partha Sarathi Valmiki",
+   "listedAs": "Dr. Partha Sarathi Valmiki",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 89929,
+    "voteShare": 51.06,
+    "margin": 18164,
+    "marginPct": 10.31,
+    "runnerUp": {
+     "name": "Y. Sai Prasad Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 66.93
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:147",
+   "member": "B. Virupakshi",
+   "listedAs": "B. Virupakshi",
+   "last": {
+    "year": 2024,
+    "party": "YSRCP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 100264,
+    "voteShare": 47.65,
+    "margin": 2831,
+    "marginPct": 1.35,
+    "runnerUp": {
+     "name": "B. Veerabhadra Gowd",
+     "party": "TDP"
+    },
+    "turnout": 81.16
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:148",
+   "member": "Kalava Srinivasulu",
+   "listedAs": "Kalava Srinivasulu",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 130309,
+    "voteShare": 57.09,
+    "margin": 41659,
+    "marginPct": 18.25,
+    "runnerUp": {
+     "name": "Mettu Govinda Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 86.33
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 11,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 94994,
+     "voteShare": 43.96,
+     "turnout": 86.58
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:149",
+   "member": "Payyavula Keshav",
+   "listedAs": "Payyavula Keshav",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 102046,
+    "voteShare": 52.46,
+    "margin": 21704,
+    "marginPct": 11.16,
+    "runnerUp": {
+     "name": "Y. Visweswara Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 86.62
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 90209,
+     "voteShare": 48.3,
+     "margin": 2132,
+     "marginPct": 1.14,
+     "runnerUp": {
+      "name": "Y.Visweswara Reddy",
+      "party": "YSRCP"
+     },
+     "turnout": 86.49
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:150",
+   "member": "Gummanur Jayaram",
+   "listedAs": "Gummanur Jayaram",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 101700,
+    "voteShare": 49.19,
+    "margin": 6826,
+    "marginPct": 3.3,
+    "runnerUp": {
+     "name": "Y. Venkata Rama Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 76.27
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:151",
+   "member": "J.C. Ashmit Reddy",
+   "listedAs": "Ashmit Reddy J.C",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 113755,
+    "voteShare": 54.77,
+    "margin": 27731,
+    "marginPct": 13.35,
+    "runnerUp": {
+     "name": "Kethireddy Peddareddy",
+     "party": "YSRCP"
+    },
+    "turnout": 83.37
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 10,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 85400,
+     "voteShare": 45.46,
+     "turnout": 79.97
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:152",
+   "member": "Bandaru Sravani Sree",
+   "listedAs": "Bandaru Sravani Sree",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 102957,
+    "voteShare": 49.44,
+    "margin": 8788,
+    "marginPct": 4.22,
+    "runnerUp": {
+     "name": "M.Veeranjaneyulu",
+     "party": "YSRCP"
+    },
+    "turnout": 84.03
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 9,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 71802,
+     "voteShare": 36.36,
+     "turnout": 83.87
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:153",
+   "member": "Daggupati Prasad",
+   "listedAs": "Daggupati Prasad",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 103334,
+    "voteShare": 54.51,
+    "margin": 23023,
+    "marginPct": 12.14,
+    "runnerUp": {
+     "name": "Anantha Venkatarami Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 67.37
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:154",
+   "member": "Amilineni Surendra Babu",
+   "listedAs": "Amilineni Surendra Babu",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 118878,
+    "voteShare": 57.75,
+    "margin": 37734,
+    "marginPct": 18.33,
+    "runnerUp": {
+     "name": "Talari Rangaiah",
+     "party": "YSRCP"
+    },
+    "turnout": 89.14
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:155",
+   "member": "Paritala Sunithamma",
+   "listedAs": "Paritala Sunithamma",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 116140,
+    "voteShare": 53.48,
+    "margin": 23329,
+    "marginPct": 10.74,
+    "runnerUp": {
+     "name": "Thopudurthi Prakash Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 86.52
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:156",
+   "member": "M. S. Raju",
+   "listedAs": "M.S.Raju",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 79983,
+    "voteShare": 42.97,
+    "margin": 351,
+    "marginPct": 0.19,
+    "runnerUp": {
+     "name": "Iralakkappa.S.L",
+     "party": "YSRCP"
+    },
+    "turnout": 88.27
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:157",
+   "member": "Nandamuri Balakrishna",
+   "listedAs": "Nandamuri Balakrishna",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 107250,
+    "voteShare": 54.73,
+    "margin": 32597,
+    "marginPct": 16.63,
+    "runnerUp": {
+     "name": "Deepika T N",
+     "party": "YSRCP"
+    },
+    "turnout": 78.62
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 91704,
+     "voteShare": 51.47,
+     "margin": 17028,
+     "marginPct": 9.56,
+     "runnerUp": {
+      "name": "Shaik Mohammed Iqbal",
+      "party": "YSRCP"
+     },
+     "turnout": 77.69
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:158",
+   "member": "S. Savitha",
+   "listedAs": "S. Savitha",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 113832,
+    "voteShare": 54.83,
+    "margin": 33388,
+    "marginPct": 16.08,
+    "runnerUp": {
+     "name": "K.V. Usha Shricharan",
+     "party": "YSRCP"
+    },
+    "turnout": 87.9
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:159",
+   "member": "Palle Sindura Reddy",
+   "listedAs": "Palle Sindhura Reddy",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 91741,
+    "voteShare": 49.87,
+    "margin": 8760,
+    "marginPct": 4.76,
+    "runnerUp": {
+     "name": "Duddukunta Sreedhar Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 86.98
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:160",
+   "member": "Satya Kumar Yadav",
+   "listedAs": "Satya Kumar Yadav",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 106544,
+    "voteShare": 48.46,
+    "margin": 3734,
+    "marginPct": 1.7,
+    "runnerUp": {
+     "name": "Kethireddy Venkatarami Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 89.36
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:161",
+   "member": "Kandikunta Venkata Prasad",
+   "listedAs": "Kandikunta Venkata Prasad",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 103610,
+    "voteShare": 49.54,
+    "margin": 6265,
+    "marginPct": 3,
+    "runnerUp": {
+     "name": "Maqbool B.S.",
+     "party": "YSRCP"
+    },
+    "turnout": 82.45
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 11,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 75189,
+     "voteShare": 39.58,
+     "turnout": 79.13
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:162",
+   "member": "P. Dwarakanatha Reddy",
+   "listedAs": "P. Dwarakanatha Reddy",
+   "last": {
+    "year": 2024,
+    "party": "YSRCP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 94136,
+    "voteShare": 50.11,
+    "margin": 10103,
+    "marginPct": 5.38,
+    "runnerUp": {
+     "name": "D. Jayachandra Reddy",
+     "party": "TDP"
+    },
+    "turnout": 83.5
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "YSRCP",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 105444,
+     "voteShare": 59.48,
+     "margin": 46938,
+     "marginPct": 26.48,
+     "runnerUp": {
+      "name": "Gullola Shankar",
+      "party": "TDP"
+     },
+     "turnout": 84.42
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:163",
+   "member": "Nallari Kishan Kumar Reddy",
+   "listedAs": "Nallari Kishan Kumar Reddy",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 105582,
+    "voteShare": 54.5,
+    "margin": 25081,
+    "marginPct": 12.95,
+    "runnerUp": {
+     "name": "Chinthala Ramachandra Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 82.44
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 14,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 79426,
+     "voteShare": 44.51,
+     "turnout": 79.67
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:164",
+   "member": "M. Shajahan Basha (Jaha)",
+   "listedAs": "M.Shajahan Basha (Jaha)",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 97980,
+    "voteShare": 48.3,
+    "margin": 5509,
+    "marginPct": 2.72,
+    "runnerUp": {
+     "name": "Nisar Ahamad. S.",
+     "party": "YSRCP"
+    },
+    "turnout": 76.05
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:165",
+   "member": "Peddireddi Ramachandra Reddy",
+   "listedAs": "Peddireddi Ramachandra Reddy",
+   "last": {
+    "year": 2024,
+    "party": "YSRCP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 100793,
+    "voteShare": 48.07,
+    "margin": 6095,
+    "marginPct": 2.91,
+    "runnerUp": {
+     "name": "Challa Ramachandra Reddy",
+     "party": "TDP"
+    },
+    "turnout": 87.64
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "YSRCP",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 107431,
+     "voteShare": 54.85,
+     "margin": 43555,
+     "marginPct": 22.24,
+     "runnerUp": {
+      "name": "N.Anesha Reddy",
+      "party": "TDP"
+     },
+     "turnout": 85.29
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:166",
+   "member": "Pullivarthi Venkatamani Prasad (Nani)",
+   "listedAs": "Pulivarthi. Nani",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 24,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 143667,
+    "voteShare": 56.29,
+    "margin": 43852,
+    "marginPct": 17.18,
+    "runnerUp": {
+     "name": "Chevireddy Mohith Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 80.89
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 22,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 86035,
+     "voteShare": 37.7,
+     "turnout": 78.1
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:167",
+   "member": "Aranii Srenevasulu (JMC)",
+   "listedAs": "Aranii Srenevasulu(Jmc)",
+   "last": {
+    "year": 2024,
+    "party": "JSP",
+    "position": 1,
+    "candidates": 46,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 124107,
+    "voteShare": 64.06,
+    "margin": 61956,
+    "marginPct": 31.98,
+    "runnerUp": {
+     "name": "Abhinay Bhumana",
+     "party": "YSRCP"
+    },
+    "turnout": 64.03
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:168",
+   "member": "Bojjala Venkata Sudhir Reddy",
+   "listedAs": "Bojjala Venkata Sudhir Reddy",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 121565,
+    "voteShare": 58.08,
+    "margin": 43304,
+    "marginPct": 20.69,
+    "runnerUp": {
+     "name": "Biyyapu Madhusudhan Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 84.19
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 15,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 71400,
+     "voteShare": 36.43,
+     "turnout": 82.43
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:169",
+   "member": "K. Adimulam",
+   "listedAs": "K. Adimulam",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 85471,
+    "voteShare": 46.32,
+    "margin": 3739,
+    "marginPct": 2.03,
+    "runnerUp": {
+     "name": "Nukathoti Rajesh",
+     "party": "YSRCP"
+    },
+    "turnout": 85.64
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:170",
+   "member": "Gali Bhanu Prakash",
+   "listedAs": "Gali Bhanu Prakash",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 107797,
+    "voteShare": 60.38,
+    "margin": 45004,
+    "marginPct": 25.21,
+    "runnerUp": {
+     "name": "R.K. Roja",
+     "party": "YSRCP"
+    },
+    "turnout": 88.07
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 12,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 77625,
+     "voteShare": 46,
+     "turnout": 86.59
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:171",
+   "member": "Dr. V. M. Thomas",
+   "listedAs": "Dr. Vm. Thomas",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 101176,
+    "voteShare": 55.22,
+    "margin": 26011,
+    "marginPct": 14.2,
+    "runnerUp": {
+     "name": "K. Krupalakshmi",
+     "party": "YSRCP"
+    },
+    "turnout": 89.19
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:172",
+   "member": "Gurajala Jagan Mohan (GJM)",
+   "listedAs": "Gurajala Jagan Mohan (Gjm)",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 88066,
+    "voteShare": 52.49,
+    "margin": 14604,
+    "marginPct": 8.7,
+    "runnerUp": {
+     "name": "M.C. Vijayananda Reddy",
+     "party": "YSRCP"
+    },
+    "turnout": 82.37
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:173",
+   "member": "Dr. K. Murali Mohan",
+   "listedAs": "K.Murali Mohan",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 102137,
+    "voteShare": 52.37,
+    "margin": 15634,
+    "marginPct": 8.02,
+    "runnerUp": {
+     "name": "M.Suneel Kumar",
+     "party": "YSRCP"
+    },
+    "turnout": 87.82
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:174",
+   "member": "N. Amaranatha Reddy",
+   "listedAs": "Amaranatha Reddy. N",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 123232,
+    "voteShare": 52.09,
+    "margin": 20122,
+    "marginPct": 8.51,
+    "runnerUp": {
+     "name": "Venkate Gowda. N",
+     "party": "YSRCP"
+    },
+    "turnout": 88.22
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "TDP",
+     "position": 2,
+     "candidates": 10,
+     "sourceId": "eci-andhra-pradesh-2019",
+     "votes": 87625,
+     "voteShare": 40.02,
+     "turnout": 85.5
+    }
+   ],
+   "sourceId": "eci-andhra-pradesh-2024"
+  },
+  {
+   "seat": "andhra-pradesh:175",
+   "member": "Chandrababu Naidu Nara",
+   "listedAs": "Chandrababu Naidu Nara",
+   "last": {
+    "year": 2024,
+    "party": "TDP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-andhra-pradesh-2024",
+    "votes": 121929,
+    "voteShare": 59.96,
+    "margin": 48006,
+    "marginPct": 23.61,
+    "runnerUp": {
+     "name": "K.R.J. Bharath",
+     "party": "YSRCP"
+    },
+    "turnout": 89.99
+   },
+   "sourceId": "eci-andhra-pradesh-2024"
+  }
+ ],
+ "unmatched": []
+}

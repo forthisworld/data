@@ -121,7 +121,10 @@ async function read(state) {
     const seats = seatList.map(({ number, name }) => {
         const card = cards.get(number);
         // What happened since the list was made, or what it does not say.
-        const change = card && !card.vacant ? cfg.changes?.[number] : undefined;
+        const listed = card && !card.vacant ? cfg.changes?.[number] : undefined;
+        // One about a person (`for`) goes when the list has somebody else.
+        const change = listed?.for && peopleAlike(memberName(card.name, name), listed.for) < 0.8 ? undefined : listed;
+        if (listed && !change) console.warn(`  ${state} ${number} ${name}: the list no longer has ${listed.for}, so the change in lib/assemblies.mjs can go`);
         const holder = card && !card.vacant ? {
             name: change?.name ?? memberName(card.name, name), ...partyOf(change?.party ?? card.party),
             ...(change?.since ? { since: change.since, sinceSourceId: cite(change.source) } : {}),

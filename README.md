@@ -32,6 +32,7 @@ entry in Cursor's `mcp.json`. The site's `/connect` page has the details and sta
 | `public/geo/in/` | Map boundaries built from DataMeet by `npm run geo:build`, Lok Sabha seats by `npm run geo:pc`, assembly seats by `npm run geo:ac -- <state>`, toll roads from OpenStreetMap by `npm run geo:routes`; licences in its ATTRIBUTION.md |
 | `data/in/mplads/`, `public/data/mplads/` | MPLADS for the current Lok Sabha: per-seat totals (the record) and per-work lists for Karnataka, from MoSPI's eSAKSHI dashboard (`npm run data:mplads`) |
 | `data/in/representatives/` | Who holds each Lok Sabha seat (`npm run data:lok-sabha`) and each state assembly seat: Karnataka (`npm run data:karnataka-assembly`) and Tamil Nadu (`npm run data:tamil-nadu-assembly`) from their own sites, the others (`npm run data:assemblies`) from the National e-Vidhan Application, where most assemblies publish their member lists, or the assembly's own site; Arunachal Pradesh, Maharashtra and Telangana have no list a script can read, so theirs is the Election Commission's list of winners with the changes since then, each with its source; must be refreshed at least every six months |
+| `data/in/elections/` | How each sitting MP and MLA was elected: votes, lead, turnout, and earlier contests in the same seat, from the Election Commission's result files (`npm run data:elections`) |
 | `scripts/scrapers/` | Source adapters (NHAI TIS, data.gov.in, Gazette, MCA); they write overlays for review, never the published files |
 | `mcp-server/` | A local (stdio) MCP server over a clone's `data/`; contributions go to the site's `/api/contributions` |
 
@@ -39,8 +40,8 @@ entry in Cursor's `mcp.json`. The site's `/connect` page has the details and sta
 
 A page carries no data, only the address of `atlas.json`, which holds what every view needs. Everything that grows with
 the number of states is a file of its own, read when someone opens that state: its assembly
-(`public/record/in/assembly/<state>.json`), its seat shapes (`public/geo/in/ac/`) and its election histories
-(`public/data/elections/`). `npm run data:index` writes `public/record/` from `data/` before each build;
+and how its members were elected (`public/record/in/assembly/<state>.json`), and its seat shapes
+(`public/geo/in/ac/`). How MPs were elected is one more file. `npm run data:index` writes `public/record/` from `data/` before each build;
 `src/lib/atlas-files.ts` says what goes where. A new kind of data that is large, or that grows with states, seats or
 years, should follow the same rule. Documents and bulk tables do not belong in this repository.
 

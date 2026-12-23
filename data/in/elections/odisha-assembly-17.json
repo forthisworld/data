@@ -1,0 +1,4699 @@
+{
+ "id": "elections-odisha-assembly-17",
+ "house": "Odisha Legislative Assembly",
+ "state": "odisha",
+ "asOf": "2026-12-23",
+ "generalElections": [
+  2024,
+  2019
+ ],
+ "byElectionsSince": "2022-01",
+ "note": "The Commission compiles these reports from the index cards filled in for each seat, and says the returning officers' statutory forms are final.",
+ "sources": [
+  {
+   "id": "eci-by-odisha-1-2022-12",
+   "title": "Padampur (assembly), by-election of December 2022: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2022/doc/14777",
+   "retrievedAt": "2026-12-23",
+   "sha256": "5f07304d51076ff21681d3d655008100b59c708d4607df6431bf0738b60e9b3b"
+  },
+  {
+   "id": "eci-by-odisha-46-2022-11",
+   "title": "Dhamnagar (assembly), by-election of November 2022: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2022/doc/14777",
+   "retrievedAt": "2026-12-23",
+   "sha256": "dbfc15e0377f773f6a5784ff147d5b155c225a9a8f9f1e2701eaaba70f355960"
+  },
+  {
+   "id": "eci-by-odisha-7-2023-05",
+   "title": "Jharsuguda (assembly), by-election of May 2023: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2023/doc/15328",
+   "retrievedAt": "2026-12-23",
+   "sha256": "55fe9f21d9bd4c92e4f0cfbb08cebb9051270c09d8c2ab9639da758af329ff5e"
+  },
+  {
+   "id": "eci-by-odisha-71-2025-11",
+   "title": "Nuapada (assembly), by-election of November 2025: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2025/14",
+   "retrievedAt": "2026-12-23",
+   "sha256": "ece72201f9bb4c075eb3b96d23b639e62ae0ed15f9cd2b97e49c1d8707093afc"
+  },
+  {
+   "id": "eci-odisha-2019",
+   "title": "Odisha Legislative Assembly, general election 2019: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2019/doc/11679",
+   "retrievedAt": "2026-12-23",
+   "sha256": "04398d90f86a8d43e8cf3bdabc4f39b9523cbdc613f146887e6e99e4ceb0c442"
+  },
+  {
+   "id": "eci-odisha-2024",
+   "title": "Odisha Legislative Assembly, general election 2024: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2024/4",
+   "retrievedAt": "2026-12-23",
+   "sha256": "91b3aad22309915bb25ced1e9cb32791af6adcee476c88c67cced025329b749e"
+  }
+ ],
+ "seats": [
+  {
+   "seat": "odisha:1",
+   "member": "Barsha Singh Bariha",
+   "listedAs": "Barsha Singh Bariha",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-odisha-2024",
+    "votes": 91995,
+    "voteShare": 43.53,
+    "margin": 10993,
+    "marginPct": 5.2,
+    "runnerUp": {
+     "name": "Gobardhan Bhoy",
+     "party": "BJP"
+    },
+    "turnout": 78.14
+   },
+   "earlier": [
+    {
+     "year": 2022,
+     "byElection": true,
+     "date": "2022-12-08",
+     "party": "BJD",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-by-odisha-1-2022-12",
+     "votes": 120807,
+     "voteShare": 58,
+     "margin": 42679,
+     "marginPct": 20.49,
+     "runnerUp": {
+      "name": "Pradeep Purohit",
+      "party": "BJP"
+     },
+     "turnout": 80.86
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:2",
+   "member": "Sanat Kumar Gartia",
+   "listedAs": "Sanat Kumar Gartia",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-odisha-2024",
+    "votes": 93161,
+    "voteShare": 47.52,
+    "margin": 10066,
+    "marginPct": 5.13,
+    "runnerUp": {
+     "name": "Rita Sahu",
+     "party": "BJD"
+    },
+    "turnout": 81.09
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 6,
+     "sourceId": "eci-odisha-2019",
+     "votes": 53482,
+     "voteShare": 28.91,
+     "turnout": 79.69
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:3",
+   "member": "Ashwini Kumar Sarangi",
+   "listedAs": "Ashwini Kumar Sarangi",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-odisha-2024",
+    "votes": 77766,
+    "voteShare": 46.34,
+    "margin": 4772,
+    "marginPct": 2.84,
+    "runnerUp": {
+     "name": "Debesh Acharya",
+     "party": "BJD"
+    },
+    "turnout": 77
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 4,
+     "sourceId": "eci-odisha-2019",
+     "votes": 66681,
+     "voteShare": 41.25,
+     "turnout": 72.84
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:4",
+   "member": "Nihar Ranjan Mahanand",
+   "listedAs": "Nihar Ranjan Mahanand",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-odisha-2024",
+    "votes": 99487,
+    "voteShare": 55.17,
+    "margin": 28910,
+    "marginPct": 16.03,
+    "runnerUp": {
+     "name": "Snehangini Chhuria",
+     "party": "BJD"
+    },
+    "turnout": 80.17
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 3,
+     "candidates": 5,
+     "sourceId": "eci-odisha-2019",
+     "votes": 21511,
+     "voteShare": 12.54,
+     "turnout": 77.45
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:5",
+   "member": "Irasis Acharya",
+   "listedAs": "Irasis Acharya",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-odisha-2024",
+    "votes": 107508,
+    "voteShare": 54.65,
+    "margin": 27892,
+    "marginPct": 14.18,
+    "runnerUp": {
+     "name": "Susanta Singh",
+     "party": "BJD"
+    },
+    "turnout": 84.69
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 5,
+     "sourceId": "eci-odisha-2019",
+     "votes": 75434,
+     "voteShare": 40.55,
+     "turnout": 80.62
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:6",
+   "member": "Suresh Pujari",
+   "listedAs": "Suresh Pujari",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-odisha-2024",
+    "votes": 82199,
+    "voteShare": 48.85,
+    "margin": 26789,
+    "marginPct": 15.92,
+    "runnerUp": {
+     "name": "Alaka Mohanty",
+     "party": "BJD"
+    },
+    "turnout": 77.45
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:7",
+   "member": "Tankadhar Tripathy",
+   "listedAs": "Tankadhar Tripathy",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 91105,
+    "voteShare": 47.69,
+    "margin": 1333,
+    "marginPct": 0.7,
+    "runnerUp": {
+     "name": "Dipali Das",
+     "party": "BJD"
+    },
+    "turnout": 83.32
+   },
+   "earlier": [
+    {
+     "year": 2023,
+     "byElection": true,
+     "date": "2023-05-13",
+     "party": "BJP",
+     "position": 2,
+     "candidates": 9,
+     "sourceId": "eci-by-odisha-7-2023-05",
+     "votes": 58477,
+     "voteShare": 33.24,
+     "turnout": 79.27
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:8",
+   "member": "Bhabani Shankar Bhoi",
+   "listedAs": "Bhabani Shankar Bhoi",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 68928,
+    "voteShare": 42.67,
+    "margin": 17189,
+    "marginPct": 10.64,
+    "runnerUp": {
+     "name": "Binaya Kumar Toppo",
+     "party": "BJD"
+    },
+    "turnout": 74.45
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-odisha-2019",
+     "votes": 60264,
+     "voteShare": 39.31,
+     "margin": 16188,
+     "marginPct": 10.56,
+     "runnerUp": {
+      "name": "Stephen Wilson Soreng",
+      "party": "BJD"
+     },
+     "turnout": 74.1
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:9",
+   "member": "Jogesh Kumar Singh",
+   "listedAs": "Jogesh Kumar Singh",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 86398,
+    "voteShare": 48.15,
+    "margin": 9122,
+    "marginPct": 5.08,
+    "runnerUp": {
+     "name": "Kusum Tete",
+     "party": "BJP"
+    },
+    "turnout": 75.7
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJD",
+     "position": 2,
+     "candidates": 4,
+     "sourceId": "eci-odisha-2019",
+     "votes": 75754,
+     "voteShare": 43.45,
+     "turnout": 75.14
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:10",
+   "member": "Rohit Joseph Tirkey",
+   "listedAs": "Rohit Joseph Tirkey",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-odisha-2024",
+    "votes": 84116,
+    "voteShare": 44.53,
+    "margin": 6884,
+    "marginPct": 3.64,
+    "runnerUp": {
+     "name": "Shankar Oram",
+     "party": "BJP"
+    },
+    "turnout": 77.29
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 3,
+     "candidates": 8,
+     "sourceId": "eci-odisha-2019",
+     "votes": 44212,
+     "voteShare": 25.15,
+     "turnout": 74.96
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:11",
+   "member": "Durga Charan Tanti",
+   "listedAs": "Durga Charan Tanti",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 51189,
+    "voteShare": 43.72,
+    "margin": 5774,
+    "marginPct": 4.93,
+    "runnerUp": {
+     "name": "Archana Rekha Behera",
+     "party": "BJD"
+    },
+    "turnout": 63.91
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:12",
+   "member": "Sarada Prasad Nayak",
+   "listedAs": "Sarada Prasad Nayak",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-odisha-2024",
+    "votes": 64660,
+    "voteShare": 46.46,
+    "margin": 3552,
+    "marginPct": 2.55,
+    "runnerUp": {
+     "name": "Dilip Kumar Ray",
+     "party": "BJP"
+    },
+    "turnout": 64.64
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJD",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-odisha-2019",
+     "votes": 60705,
+     "voteShare": 47.29,
+     "margin": 10430,
+     "marginPct": 8.13,
+     "runnerUp": {
+      "name": "Nihar Ray",
+      "party": "BJP"
+     },
+     "turnout": 62.29
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:13",
+   "member": "Dr. C S Raazen Ekka",
+   "listedAs": "C.S. Raazen Ekka",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-odisha-2024",
+    "votes": 66869,
+    "voteShare": 36.74,
+    "margin": 10184,
+    "marginPct": 5.59,
+    "runnerUp": {
+     "name": "Anil Barwa",
+     "party": "BJD"
+    },
+    "turnout": 71.79
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-odisha-2019",
+     "votes": 53918,
+     "voteShare": 30.98,
+     "margin": 946,
+     "marginPct": 0.54,
+     "runnerUp": {
+      "name": "Mangala Kisan",
+      "party": "BJD"
+     },
+     "turnout": 68.79
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:14",
+   "member": "Laxman Munda",
+   "listedAs": "Laxman Munda",
+   "last": {
+    "year": 2024,
+    "party": "CPI(M)",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-odisha-2024",
+    "votes": 81008,
+    "voteShare": 43.45,
+    "margin": 23439,
+    "marginPct": 12.57,
+    "runnerUp": {
+     "name": "Bhimsen Choudhury",
+     "party": "BJD"
+    },
+    "turnout": 81.55
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "CPI(M)",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-odisha-2019",
+     "votes": 59939,
+     "voteShare": 34.67,
+     "margin": 12030,
+     "marginPct": 6.96,
+     "runnerUp": {
+      "name": "Ranjit Kishan",
+      "party": "BJD"
+     },
+     "turnout": 78.24
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:15",
+   "member": "Rabi Narayan Naik",
+   "listedAs": "Rabi Narayan Naik",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-odisha-2024",
+    "votes": 95716,
+    "voteShare": 51.83,
+    "margin": 32220,
+    "marginPct": 17.45,
+    "runnerUp": {
+     "name": "Rajendra Kumar Chhatria",
+     "party": "BJD"
+    },
+    "turnout": 82.92
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 7,
+     "sourceId": "eci-odisha-2019",
+     "votes": 69093,
+     "voteShare": 39.69,
+     "turnout": 80.37
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:16",
+   "member": "Sudarshan Haripal",
+   "listedAs": "Sudarshan Haripal",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-odisha-2024",
+    "votes": 73420,
+    "voteShare": 45.45,
+    "margin": 3212,
+    "marginPct": 1.99,
+    "runnerUp": {
+     "name": "Nauri Nayak",
+     "party": "BJP"
+    },
+    "turnout": 82
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:17",
+   "member": "Jayanarayan Mishra",
+   "listedAs": "Jayanarayan Mishra",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-odisha-2024",
+    "votes": 59827,
+    "voteShare": 45.52,
+    "margin": 4105,
+    "marginPct": 3.12,
+    "runnerUp": {
+     "name": "Rohit Pujari",
+     "party": "BJD"
+    },
+    "turnout": 63.71
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-odisha-2019",
+     "votes": 57349,
+     "voteShare": 44.53,
+     "margin": 4380,
+     "marginPct": 3.4,
+     "runnerUp": {
+      "name": "Dr. Raseswari Panigrahi",
+      "party": "BJD"
+     },
+     "turnout": 61.35
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:18",
+   "member": "Prasanna Acharya",
+   "listedAs": "Prasanna Acharya",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-odisha-2024",
+    "votes": 61716,
+    "voteShare": 38.23,
+    "margin": 4960,
+    "marginPct": 3.07,
+    "runnerUp": {
+     "name": "Debendra Mohapatra",
+     "party": "BJP"
+    },
+    "turnout": 79.66
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:19",
+   "member": "Romancha Ranjan Biswal",
+   "listedAs": "Romancha Ranjan Biswal",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 89074,
+    "voteShare": 45.02,
+    "margin": 15792,
+    "marginPct": 7.98,
+    "runnerUp": {
+     "name": "Subash Chandra Panigrahi",
+     "party": "BJP"
+    },
+    "turnout": 78.61
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJD",
+     "position": 2,
+     "candidates": 13,
+     "sourceId": "eci-odisha-2019",
+     "votes": 67249,
+     "voteShare": 37.56,
+     "turnout": 74.7
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:20",
+   "member": "Dr. Fakir Mohan Naik",
+   "listedAs": "Dr. Fakir Mohan Naik",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-odisha-2024",
+    "votes": 83818,
+    "voteShare": 43.49,
+    "margin": 9439,
+    "marginPct": 4.9,
+    "runnerUp": {
+     "name": "Madhaba Sardar",
+     "party": "BJD"
+    },
+    "turnout": 80.21
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:21",
+   "member": "Badri Narayan Patra",
+   "listedAs": "Badri Narayan Patra",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-odisha-2024",
+    "votes": 82516,
+    "voteShare": 43.96,
+    "margin": 13811,
+    "marginPct": 7.36,
+    "runnerUp": {
+     "name": "Soumya Ranjan Patnaik",
+     "party": "IND"
+    },
+    "turnout": 80.98
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJD",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-odisha-2019",
+     "votes": 86816,
+     "voteShare": 49.98,
+     "margin": 32688,
+     "marginPct": 18.82,
+     "runnerUp": {
+      "name": "Niranjan Patnaik",
+      "party": "INC"
+     },
+     "turnout": 78.78
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:22",
+   "member": "Abhimanyu Sethi",
+   "listedAs": "Abhimanyu Sethi",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-odisha-2024",
+    "votes": 71651,
+    "voteShare": 39.67,
+    "margin": 10966,
+    "marginPct": 6.07,
+    "runnerUp": {
+     "name": "Jayadev Jena",
+     "party": "INC"
+    },
+    "turnout": 76.63
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:23",
+   "member": "Akhila Chandra Naik",
+   "listedAs": "Akhila Chandra Naik",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-odisha-2024",
+    "votes": 97041,
+    "voteShare": 55.72,
+    "margin": 37979,
+    "marginPct": 21.81,
+    "runnerUp": {
+     "name": "Jagannath Naik",
+     "party": "BJD"
+    },
+    "turnout": 81.22
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "IND",
+     "position": 4,
+     "candidates": 8,
+     "sourceId": "eci-odisha-2019",
+     "votes": 8074,
+     "voteShare": 5.02,
+     "turnout": 78.66
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:24",
+   "member": "Mohan Charan Majhi",
+   "listedAs": "Mohan Charan Majhi",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-odisha-2024",
+    "votes": 87815,
+    "voteShare": 47.05,
+    "margin": 11577,
+    "marginPct": 6.2,
+    "runnerUp": {
+     "name": "Mina Majhi",
+     "party": "BJD"
+    },
+    "turnout": 80.48
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-odisha-2019",
+     "votes": 72760,
+     "voteShare": 42.1,
+     "margin": 1124,
+     "marginPct": 0.65,
+     "runnerUp": {
+      "name": "Madhaba Sardar",
+      "party": "BJD"
+     },
+     "turnout": 76.3
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:25",
+   "member": "Sanatan Mahakud",
+   "listedAs": "Sanatan Mahakud",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-odisha-2024",
+    "votes": 103120,
+    "voteShare": 56.45,
+    "margin": 39994,
+    "marginPct": 21.89,
+    "runnerUp": {
+     "name": "Murali Manohar Sharma",
+     "party": "BJP"
+    },
+    "turnout": 77.58
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:26",
+   "member": "Ganesh Ram Singhkhuntia",
+   "listedAs": "Ganesh Ram Singkhuntia",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-odisha-2024",
+    "votes": 85384,
+    "voteShare": 50.25,
+    "margin": 34667,
+    "marginPct": 20.4,
+    "runnerUp": {
+     "name": "Chakradhar Hembram",
+     "party": "BJD"
+    },
+    "turnout": 77.57
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-odisha-2019",
+     "votes": 58708,
+     "voteShare": 36.67,
+     "margin": 8552,
+     "marginPct": 5.34,
+     "runnerUp": {
+      "name": "Golakbihari Nayak",
+      "party": "BJD"
+     },
+     "turnout": 76.24
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:27",
+   "member": "Bhadav Hansdah",
+   "listedAs": "Bhadav Hansdah",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-odisha-2024",
+    "votes": 59387,
+    "voteShare": 37.79,
+    "margin": 13652,
+    "marginPct": 8.69,
+    "runnerUp": {
+     "name": "Debashis Marndi",
+     "party": "BJD"
+    },
+    "turnout": 74.97
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:28",
+   "member": "Jalen Naik",
+   "listedAs": "Jalen Naik",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-odisha-2024",
+    "votes": 62724,
+    "voteShare": 36.94,
+    "margin": 7693,
+    "marginPct": 4.53,
+    "runnerUp": {
+     "name": "Raisen Murmu",
+     "party": "BJD"
+    },
+    "turnout": 73.57
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:29",
+   "member": "Sanjali Murmu",
+   "listedAs": "Sanjali Murmu",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 16,
+    "sourceId": "eci-odisha-2024",
+    "votes": 87801,
+    "voteShare": 49.94,
+    "margin": 34476,
+    "marginPct": 19.61,
+    "runnerUp": {
+     "name": "Ranjita Marndi",
+     "party": "BJD"
+    },
+    "turnout": 78.39
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:30",
+   "member": "Padmacharan Haiburu",
+   "listedAs": "Padma Charan Haiburu",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-odisha-2024",
+    "votes": 65357,
+    "voteShare": 43.48,
+    "margin": 29499,
+    "marginPct": 19.62,
+    "runnerUp": {
+     "name": "Basanti Hembram",
+     "party": "BJD"
+    },
+    "turnout": 75.01
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 10,
+     "sourceId": "eci-odisha-2019",
+     "votes": 51301,
+     "voteShare": 36.43,
+     "turnout": 75.41
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:31",
+   "member": "Bhaskar Madhei",
+   "listedAs": "Bhaskar Madhei",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-odisha-2024",
+    "votes": 66401,
+    "voteShare": 42,
+    "margin": 6517,
+    "marginPct": 4.12,
+    "runnerUp": {
+     "name": "Srinath Soren",
+     "party": "BJD"
+    },
+    "turnout": 77.84
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-odisha-2019",
+     "votes": 69725,
+     "voteShare": 45.48,
+     "margin": 1433,
+     "marginPct": 0.93,
+     "runnerUp": {
+      "name": "Srinath Soren",
+      "party": "BJD"
+     },
+     "turnout": 79.57
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:32",
+   "member": "Sanatana Bijuli",
+   "listedAs": "Sanatan Bijuli",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-odisha-2024",
+    "votes": 83276,
+    "voteShare": 54.62,
+    "margin": 37387,
+    "marginPct": 24.52,
+    "runnerUp": {
+     "name": "Anasuya Patra",
+     "party": "BJD"
+    },
+    "turnout": 76.18
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-odisha-2019",
+     "votes": 69072,
+     "voteShare": 46.99,
+     "margin": 11119,
+     "marginPct": 7.56,
+     "runnerUp": {
+      "name": "Brundaban Das",
+      "party": "BJD"
+     },
+     "turnout": 77.29
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:33",
+   "member": "Prakash Soren",
+   "listedAs": "Prakash Soren",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 78272,
+    "voteShare": 48.39,
+    "margin": 29385,
+    "marginPct": 18.17,
+    "runnerUp": {
+     "name": "Sananda Marndi",
+     "party": "BJD"
+    },
+    "turnout": 71.78
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-odisha-2019",
+     "votes": 72225,
+     "voteShare": 45.08,
+     "margin": 19411,
+     "marginPct": 12.11,
+     "runnerUp": {
+      "name": "Sarojini Hembram",
+      "party": "BJD"
+     },
+     "turnout": 74.13
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:34",
+   "member": "Dr. Krushna Chandra Mahapatra",
+   "listedAs": "Dr. Krushna Chandra Mahapatra",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-odisha-2024",
+    "votes": 77980,
+    "voteShare": 43.33,
+    "margin": 33270,
+    "marginPct": 18.49,
+    "runnerUp": {
+     "name": "Preetinanda Kanungo",
+     "party": "BJD"
+    },
+    "turnout": 76.89
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 13,
+     "sourceId": "eci-odisha-2019",
+     "votes": 61847,
+     "voteShare": 34.49,
+     "turnout": 79.85
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:35",
+   "member": "Aswini Kumar Patra",
+   "listedAs": "Aswini Kumar Patra",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 83105,
+    "voteShare": 42.38,
+    "margin": 319,
+    "marginPct": 0.16,
+    "runnerUp": {
+     "name": "Brajamohan Pradhan",
+     "party": "BJP"
+    },
+    "turnout": 77.03
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJD",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-odisha-2019",
+     "votes": 85435,
+     "voteShare": 48.38,
+     "margin": 35443,
+     "marginPct": 20.07,
+     "runnerUp": {
+      "name": "Jaynarayan Mohanty",
+      "party": "BJP"
+     },
+     "turnout": 74.41
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:36",
+   "member": "Goutam Buddha Das",
+   "listedAs": "Goutam Buddha Das",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-odisha-2024",
+    "votes": 70198,
+    "voteShare": 39.89,
+    "margin": 6564,
+    "marginPct": 3.73,
+    "runnerUp": {
+     "name": "Satya Shiba Das",
+     "party": "INC"
+    },
+    "turnout": 75.23
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:37",
+   "member": "Subasini Jena",
+   "listedAs": "Subasini Jena",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-odisha-2024",
+    "votes": 83314,
+    "voteShare": 43.66,
+    "margin": 20377,
+    "marginPct": 10.68,
+    "runnerUp": {
+     "name": "Bijan Nayak",
+     "party": "INC"
+    },
+    "turnout": 77.51
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:38",
+   "member": "Manas Kumar Dutta",
+   "listedAs": "Manas Kumar Dutta",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-odisha-2024",
+    "votes": 89360,
+    "voteShare": 50.9,
+    "margin": 28626,
+    "marginPct": 16.31,
+    "runnerUp": {
+     "name": "Swarup Kumar Das",
+     "party": "BJD"
+    },
+    "turnout": 76.38
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:39",
+   "member": "Gobinda Chandra Das",
+   "listedAs": "Gobinda Chandra Das",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-odisha-2024",
+    "votes": 92620,
+    "voteShare": 51.39,
+    "margin": 24168,
+    "marginPct": 13.41,
+    "runnerUp": {
+     "name": "Bidyasmita Mahalik",
+     "party": "BJD"
+    },
+    "turnout": 78.7
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 7,
+     "sourceId": "eci-odisha-2019",
+     "votes": 74979,
+     "voteShare": 45.02,
+     "turnout": 74.35
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:40",
+   "member": "Santosh Khatua",
+   "listedAs": "Santosh Khatua",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-odisha-2024",
+    "votes": 87928,
+    "voteShare": 52.2,
+    "margin": 19839,
+    "marginPct": 11.78,
+    "runnerUp": {
+     "name": "Sukanta Kumar Nayak",
+     "party": "BJD"
+    },
+    "turnout": 77.83
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJD",
+     "position": 2,
+     "candidates": 9,
+     "sourceId": "eci-odisha-2019",
+     "votes": 67940,
+     "voteShare": 43.33,
+     "turnout": 77.06
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:41",
+   "member": "Madhab Dhada",
+   "listedAs": "Madhab Dhada",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 63642,
+    "voteShare": 39.07,
+    "margin": 802,
+    "marginPct": 0.49,
+    "runnerUp": {
+     "name": "Parshuram Dhada",
+     "party": "BJP"
+    },
+    "turnout": 71.43
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:42",
+   "member": "Padmalochan Panda",
+   "listedAs": "Padma Lochan Panda",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-odisha-2024",
+    "votes": 90676,
+    "voteShare": 49.54,
+    "margin": 13183,
+    "marginPct": 7.2,
+    "runnerUp": {
+     "name": "Subasini Sahoo",
+     "party": "BJD"
+    },
+    "turnout": 71.15
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 5,
+     "sourceId": "eci-odisha-2019",
+     "votes": 75124,
+     "voteShare": 42.82,
+     "turnout": 72.55
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:43",
+   "member": "Sanjib Kumar Mallick",
+   "listedAs": "Sanjib Kumar Mallick",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-odisha-2024",
+    "votes": 72447,
+    "voteShare": 39.07,
+    "margin": 1551,
+    "marginPct": 0.84,
+    "runnerUp": {
+     "name": "Niranjan Patnaik",
+     "party": "INC"
+    },
+    "turnout": 77.13
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:44",
+   "member": "Sitansu Sekhar Mohapatra",
+   "listedAs": "Sitansu Sekhar Mohapatra",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 82282,
+    "voteShare": 42.29,
+    "margin": 16068,
+    "marginPct": 8.26,
+    "runnerUp": {
+     "name": "Prafulla Samal",
+     "party": "BJD"
+    },
+    "turnout": 70.93
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:45",
+   "member": "Ashok Kumar Das",
+   "listedAs": "Ashok Kumar Das",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-odisha-2024",
+    "votes": 77843,
+    "voteShare": 39.11,
+    "margin": 631,
+    "marginPct": 0.32,
+    "runnerUp": {
+     "name": "Bishnubrata Routray",
+     "party": "BJD"
+    },
+    "turnout": 72.96
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 2,
+     "candidates": 6,
+     "sourceId": "eci-odisha-2019",
+     "votes": 69382,
+     "voteShare": 37.23,
+     "turnout": 74
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:46",
+   "member": "Suryabanshi Suraj",
+   "listedAs": "Suryabanshi Suraj",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 90555,
+    "voteShare": 50.31,
+    "margin": 8095,
+    "marginPct": 4.5,
+    "runnerUp": {
+     "name": "Dr. Sanjaya Kumar Das",
+     "party": "BJD"
+    },
+    "turnout": 72.68
+   },
+   "earlier": [
+    {
+     "year": 2022,
+     "byElection": true,
+     "date": "2022-11-06",
+     "party": "BJP",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-by-odisha-46-2022-11",
+     "votes": 80351,
+     "voteShare": 49.09,
+     "margin": 9881,
+     "marginPct": 6.04,
+     "runnerUp": {
+      "name": "Abanti Das",
+      "party": "BJD"
+     },
+     "turnout": 69.08
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:47",
+   "member": "Dr. Byomakesh Ray",
+   "listedAs": "Byomakesh Ray",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-odisha-2024",
+    "votes": 83063,
+    "voteShare": 42.72,
+    "margin": 1916,
+    "marginPct": 0.99,
+    "runnerUp": {
+     "name": "Manmohan Samal",
+     "party": "BJP"
+    },
+    "turnout": 76.73
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJD",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-odisha-2019",
+     "votes": 77313,
+     "voteShare": 43.11,
+     "margin": 8080,
+     "marginPct": 4.51,
+     "runnerUp": {
+      "name": "Manmohan Samal",
+      "party": "BJP"
+     },
+     "turnout": 75.09
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:48",
+   "member": "Pramila Mallik",
+   "listedAs": "Pramila Mallik",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-odisha-2024",
+    "votes": 74185,
+    "voteShare": 48.84,
+    "margin": 2856,
+    "marginPct": 1.88,
+    "runnerUp": {
+     "name": "Babita Mallick",
+     "party": "BJP"
+    },
+    "turnout": 66.14
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJD",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-odisha-2019",
+     "votes": 79087,
+     "voteShare": 55.18,
+     "margin": 21226,
+     "marginPct": 14.81,
+     "runnerUp": {
+      "name": "Babita Mallick",
+      "party": "BJP"
+     },
+     "turnout": 66.14
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:49",
+   "member": "Biswaranjan Mallick",
+   "listedAs": "Biswaranjan Mallick",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 101966,
+    "voteShare": 63.77,
+    "margin": 51465,
+    "marginPct": 32.19,
+    "runnerUp": {
+     "name": "Umesh Chandra Jena",
+     "party": "BJP"
+    },
+    "turnout": 70.39
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 7,
+     "sourceId": "eci-odisha-2019",
+     "votes": 68497,
+     "voteShare": 45.58,
+     "turnout": 69.72
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:50",
+   "member": "Amar Kumar Nayak",
+   "listedAs": "Amar Kumar Nayak",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-odisha-2024",
+    "votes": 71926,
+    "voteShare": 49.38,
+    "margin": 6310,
+    "marginPct": 4.33,
+    "runnerUp": {
+     "name": "Varsha Priyadarshini",
+     "party": "BJD"
+    },
+    "turnout": 74.95
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 7,
+     "sourceId": "eci-odisha-2019",
+     "votes": 62599,
+     "voteShare": 45.55,
+     "turnout": 74.46
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:51",
+   "member": "Himanshu Sekhar Sahoo",
+   "listedAs": "Himanshu Sekhar Sahoo F-Late Ramesh Chandra Sahoo",
+   "last": {
+    "year": 2024,
+    "party": "IND",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-odisha-2024",
+    "votes": 79759,
+    "voteShare": 42.88,
+    "margin": 4150,
+    "marginPct": 2.23,
+    "runnerUp": {
+     "name": "Pranab Kumar Balabantaray",
+     "party": "BJD"
+    },
+    "turnout": 80.12
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:52",
+   "member": "Sujata Sahu",
+   "listedAs": "Sujata Sahu",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-odisha-2024",
+    "votes": 86049,
+    "voteShare": 47.92,
+    "margin": 2564,
+    "marginPct": 1.43,
+    "runnerUp": {
+     "name": "Goutam Ray",
+     "party": "BJP"
+    },
+    "turnout": 73.41
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:53",
+   "member": "Akash Das Nayak",
+   "listedAs": "Akash Dasnayak",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-odisha-2024",
+    "votes": 79658,
+    "voteShare": 48.01,
+    "margin": 5646,
+    "marginPct": 3.4,
+    "runnerUp": {
+     "name": "Sandhyarani Das",
+     "party": "BJD"
+    },
+    "turnout": 79.16
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:54",
+   "member": "Pradeep Bal Samanta",
+   "listedAs": "Pradeep Bal Samanta",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-odisha-2024",
+    "votes": 86733,
+    "voteShare": 50.56,
+    "margin": 9577,
+    "marginPct": 5.58,
+    "runnerUp": {
+     "name": "Pritiranjan Gharai",
+     "party": "BJD"
+    },
+    "turnout": 81.28
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 11,
+     "sourceId": "eci-odisha-2019",
+     "votes": 60780,
+     "voteShare": 37.79,
+     "turnout": 79.78
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:55",
+   "member": "Krushna Chandra Patra",
+   "listedAs": "Krushna Chandra Patra",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 106529,
+    "voteShare": 52.57,
+    "margin": 20439,
+    "marginPct": 10.09,
+    "runnerUp": {
+     "name": "Sudhir Kumar Samal",
+     "party": "BJD"
+    },
+    "turnout": 74.51
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 11,
+     "sourceId": "eci-odisha-2019",
+     "votes": 68896,
+     "voteShare": 36.11,
+     "turnout": 74.9
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:56",
+   "member": "Simarani Nayak",
+   "listedAs": "Simarani Nayak",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-odisha-2024",
+    "votes": 97795,
+    "voteShare": 49.62,
+    "margin": 11827,
+    "marginPct": 6,
+    "runnerUp": {
+     "name": "Mahesh Sahoo",
+     "party": "BJD"
+    },
+    "turnout": 74.78
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJD",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-odisha-2019",
+     "votes": 93980,
+     "voteShare": 50.93,
+     "margin": 18905,
+     "marginPct": 10.25,
+     "runnerUp": {
+      "name": "Ashok Kumar Nayak",
+      "party": "BJP"
+     },
+     "turnout": 72.58
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:57",
+   "member": "Satrughan Jena",
+   "listedAs": "Satrughan Jena",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-odisha-2024",
+    "votes": 84589,
+    "voteShare": 49,
+    "margin": 4662,
+    "marginPct": 2.7,
+    "runnerUp": {
+     "name": "Prafulla Kumar Mallik",
+     "party": "BJD"
+    },
+    "turnout": 78.48
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 7,
+     "sourceId": "eci-odisha-2019",
+     "votes": 65186,
+     "voteShare": 41.16,
+     "turnout": 73.71
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:58",
+   "member": "Bibhuti Bhusan Pradhan",
+   "listedAs": "Bibhuti Bhusan Pradhan",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-odisha-2024",
+    "votes": 100595,
+    "voteShare": 56.94,
+    "margin": 32162,
+    "marginPct": 18.2,
+    "runnerUp": {
+     "name": "Dr. Nrusingha Charan Sahu",
+     "party": "BJD"
+    },
+    "turnout": 80.43
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 6,
+     "sourceId": "eci-odisha-2019",
+     "votes": 78007,
+     "voteShare": 46.49,
+     "turnout": 78.5
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:59",
+   "member": "Ashok Mohanty",
+   "listedAs": "Ashok Mohanty",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 71560,
+    "voteShare": 48.64,
+    "margin": 7563,
+    "marginPct": 5.14,
+    "runnerUp": {
+     "name": "Mukesh Kumar Pal",
+     "party": "BJD"
+    },
+    "turnout": 82.36
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 10,
+     "sourceId": "eci-odisha-2019",
+     "votes": 53136,
+     "voteShare": 38.61,
+     "turnout": 80.94
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:60",
+   "member": "Braja Kishore Pradhan",
+   "listedAs": "Braja Kishore Pradhan",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-odisha-2024",
+    "votes": 75621,
+    "voteShare": 58.82,
+    "margin": 32122,
+    "marginPct": 24.99,
+    "runnerUp": {
+     "name": "Kalandi Charan Samal",
+     "party": "BJP"
+    },
+    "turnout": 78.22
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJD",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-odisha-2019",
+     "votes": 70044,
+     "voteShare": 54.89,
+     "margin": 24102,
+     "marginPct": 18.89,
+     "runnerUp": {
+      "name": "Kalandi Charan Samal",
+      "party": "BJP"
+     },
+     "turnout": 71.41
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:61",
+   "member": "Pratap Chandra Pradhan",
+   "listedAs": "Pratap Chandra Pradhan",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 88868,
+    "voteShare": 52.03,
+    "margin": 17433,
+    "marginPct": 10.21,
+    "runnerUp": {
+     "name": "Sanjukta Singh",
+     "party": "BJD"
+    },
+    "turnout": 79.22
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 10,
+     "sourceId": "eci-odisha-2019",
+     "votes": 56565,
+     "voteShare": 35.78,
+     "turnout": 72.5
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:62",
+   "member": "Agasti Behera",
+   "listedAs": "Agasti Behera",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-odisha-2024",
+    "votes": 93629,
+    "voteShare": 52.58,
+    "margin": 15063,
+    "marginPct": 8.46,
+    "runnerUp": {
+     "name": "Susanta Kumar Behera",
+     "party": "BJD"
+    },
+    "turnout": 84.23
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 8,
+     "sourceId": "eci-odisha-2019",
+     "votes": 68117,
+     "voteShare": 41.27,
+     "turnout": 79.56
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:63",
+   "member": "Nalini Kanta Pradhan",
+   "listedAs": "Nalini Kanta Pradhan",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-odisha-2024",
+    "votes": 93957,
+    "voteShare": 52.35,
+    "margin": 16153,
+    "marginPct": 9,
+    "runnerUp": {
+     "name": "Sanjeeb Kumar Sahoo",
+     "party": "BJP"
+    },
+    "turnout": 85.56
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:64",
+   "member": "Raghunath Jagadala",
+   "listedAs": "Raghunath Jagadala",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-odisha-2024",
+    "votes": 85680,
+    "voteShare": 48.19,
+    "margin": 21946,
+    "marginPct": 12.34,
+    "runnerUp": {
+     "name": "Padmanabha Behera",
+     "party": "BJD"
+    },
+    "turnout": 82.29
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 9,
+     "sourceId": "eci-odisha-2019",
+     "votes": 52145,
+     "voteShare": 31.25,
+     "turnout": 79.83
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:65",
+   "member": "Niranjan Pujari",
+   "listedAs": "Niranjan Pujari",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 98202,
+    "voteShare": 46.03,
+    "margin": 15239,
+    "marginPct": 7.14,
+    "runnerUp": {
+     "name": "Pramod Kumar Mahapatra",
+     "party": "BJP"
+    },
+    "turnout": 83.34
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJD",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-odisha-2019",
+     "votes": 99073,
+     "voteShare": 48.78,
+     "margin": 25726,
+     "marginPct": 12.67,
+     "runnerUp": {
+      "name": "Ashok Kumar Pujari",
+      "party": "BJP"
+     },
+     "turnout": 81.12
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:66",
+   "member": "Dr. Mukesh Mahaling",
+   "listedAs": "Mukesh Mahaling",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-odisha-2024",
+    "votes": 83313,
+    "voteShare": 44.32,
+    "margin": 18190,
+    "marginPct": 9.68,
+    "runnerUp": {
+     "name": "Nihar Ranjan Behera",
+     "party": "BJD"
+    },
+    "turnout": 76.47
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-odisha-2019",
+     "votes": 71261,
+     "voteShare": 39.82,
+     "margin": 13668,
+     "marginPct": 7.64,
+     "runnerUp": {
+      "name": "Pradeep Kumar Behera",
+      "party": "BJD"
+     },
+     "turnout": 76.45
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:67",
+   "member": "Kanak Vardhan Singh Deo",
+   "listedAs": "Kanak Vardhan Singh Deo",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 93823,
+    "voteShare": 41.64,
+    "margin": 1357,
+    "marginPct": 0.6,
+    "runnerUp": {
+     "name": "Saroj Kumar Meher",
+     "party": "BJD"
+    },
+    "turnout": 73.57
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 4,
+     "sourceId": "eci-odisha-2019",
+     "votes": 77374,
+     "voteShare": 37.97,
+     "turnout": 72.74
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:68",
+   "member": "Kalikesh Narayan Singh Deo",
+   "listedAs": "Kalikesh Narayan Singh Deo",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-odisha-2024",
+    "votes": 85265,
+    "voteShare": 45.69,
+    "margin": 13409,
+    "marginPct": 7.19,
+    "runnerUp": {
+     "name": "Samarendra Mishra",
+     "party": "INC"
+    },
+    "turnout": 76.68
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:69",
+   "member": "Nabin Kumar Jain",
+   "listedAs": "Nabin Kumar Jain",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-odisha-2024",
+    "votes": 97854,
+    "voteShare": 48.3,
+    "margin": 17399,
+    "marginPct": 8.59,
+    "runnerUp": {
+     "name": "Tukuni Sahu",
+     "party": "BJD"
+    },
+    "turnout": 78.58
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:70",
+   "member": "Laxman Bag",
+   "listedAs": "Laxman Bag",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-odisha-2024",
+    "votes": 90876,
+    "voteShare": 44.57,
+    "margin": 16344,
+    "marginPct": 8.02,
+    "runnerUp": {
+     "name": "Naveen Patnaik",
+     "party": "BJD"
+    },
+    "turnout": 73.28
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 6,
+     "sourceId": "eci-odisha-2019",
+     "votes": 64118,
+     "voteShare": 33.53,
+     "turnout": 68.33
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:71",
+   "member": "Jay Dholakia",
+   "listedAs": "Jay Dholakia",
+   "last": {
+    "year": 2025,
+    "byElection": true,
+    "date": "2025-11-14",
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-by-odisha-71-2025-11",
+    "votes": 123869,
+    "voteShare": 58.27,
+    "margin": 83748,
+    "marginPct": 39.39,
+    "runnerUp": {
+     "name": "Ghasi Ram Majhi",
+     "party": "INC"
+    },
+    "turnout": 83.49
+   },
+   "sourceId": "eci-by-odisha-71-2025-11"
+  },
+  {
+   "seat": "odisha:72",
+   "member": "Adhiraj Mohan Panigrahi",
+   "listedAs": "Adhiraj Mohan Panigrahi",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-odisha-2024",
+    "votes": 93246,
+    "voteShare": 46.89,
+    "margin": 9618,
+    "marginPct": 4.84,
+    "runnerUp": {
+     "name": "Hitesh Kumar Bagartti",
+     "party": "BJP"
+    },
+    "turnout": 78.56
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-odisha-2019",
+     "votes": 59308,
+     "voteShare": 33.52,
+     "margin": 2857,
+     "marginPct": 1.61,
+     "runnerUp": {
+      "name": "Lambodar Nial",
+      "party": "BJD"
+     },
+     "turnout": 74.18
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:73",
+   "member": "Nityananda Gond",
+   "listedAs": "Nityananda Gond",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-odisha-2024",
+    "votes": 70170,
+    "voteShare": 43.35,
+    "margin": 10373,
+    "marginPct": 6.41,
+    "runnerUp": {
+     "name": "Nabina Nayak",
+     "party": "BJD"
+    },
+    "turnout": 82.31
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-odisha-2019",
+     "votes": 59895,
+     "voteShare": 39.12,
+     "margin": 9922,
+     "marginPct": 6.48,
+     "runnerUp": {
+      "name": "Subash Gond",
+      "party": "BJD"
+     },
+     "turnout": 78.95
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:74",
+   "member": "Narsing Bhatra",
+   "listedAs": "Narsing Bhatra",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-odisha-2024",
+    "votes": 76748,
+    "voteShare": 42.33,
+    "margin": 3278,
+    "marginPct": 1.81,
+    "runnerUp": {
+     "name": "Ramesh Chandra Majhi",
+     "party": "BJD"
+    },
+    "turnout": 83.5
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:75",
+   "member": "Gouri Shankar Majhi",
+   "listedAs": "Gouri Shankar Majhi",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-odisha-2024",
+    "votes": 90895,
+    "voteShare": 45.35,
+    "margin": 25094,
+    "marginPct": 12.52,
+    "runnerUp": {
+     "name": "Kausalya Pradhani",
+     "party": "BJD"
+    },
+    "turnout": 85.59
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 4,
+     "sourceId": "eci-odisha-2019",
+     "votes": 58023,
+     "voteShare": 30.9,
+     "turnout": 81.13
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:76",
+   "member": "Manohar Randhari",
+   "listedAs": "Manohar Randhari",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-odisha-2024",
+    "votes": 77511,
+    "voteShare": 44.95,
+    "margin": 21455,
+    "marginPct": 12.44,
+    "runnerUp": {
+     "name": "Lipika Majhi",
+     "party": "INC"
+    },
+    "turnout": 84.13
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJD",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-odisha-2019",
+     "votes": 73264,
+     "voteShare": 44.43,
+     "margin": 7363,
+     "marginPct": 4.47,
+     "runnerUp": {
+      "name": "Bhujabal Majhi",
+      "party": "INC"
+     },
+     "turnout": 83
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:77",
+   "member": "Pradip Kumar Dishari",
+   "listedAs": "Pradip Kumar Dishari",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 60254,
+    "voteShare": 34.09,
+    "margin": 6501,
+    "marginPct": 3.68,
+    "runnerUp": {
+     "name": "Balabhadra Majhi",
+     "party": "INC"
+    },
+    "turnout": 76.73
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJD",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-odisha-2019",
+     "votes": 62413,
+     "voteShare": 38.28,
+     "margin": 14308,
+     "marginPct": 8.77,
+     "runnerUp": {
+      "name": "Sibaji Majhi",
+      "party": "INC"
+     },
+     "turnout": 75.57
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:78",
+   "member": "Dibya Sankar Mishra",
+   "listedAs": "Dibya Shankar Mishra",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-odisha-2024",
+    "votes": 77037,
+    "voteShare": 38.64,
+    "margin": 1338,
+    "marginPct": 0.67,
+    "runnerUp": {
+     "name": "Manoj Kumar Meher",
+     "party": "BJP"
+    },
+    "turnout": 80.84
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJD",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-odisha-2019",
+     "votes": 83789,
+     "voteShare": 45.83,
+     "margin": 27859,
+     "marginPct": 15.24,
+     "runnerUp": {
+      "name": "Manoj Kumar Meher",
+      "party": "BJP"
+     },
+     "turnout": 78.55
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:79",
+   "member": "Sudhir Ranjan Pattjoshi",
+   "listedAs": "Sudhir Ranjan Pattjoshi",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-odisha-2024",
+    "votes": 87890,
+    "voteShare": 41.84,
+    "margin": 18927,
+    "marginPct": 9.01,
+    "runnerUp": {
+     "name": "Puspendra Singh Deo",
+     "party": "BJD"
+    },
+    "turnout": 80.21
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:80",
+   "member": "Sagar Charan Das",
+   "listedAs": "Sagar Charan Das",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-odisha-2024",
+    "votes": 67085,
+    "voteShare": 37.39,
+    "margin": 13741,
+    "marginPct": 7.66,
+    "runnerUp": {
+     "name": "Pradipta Kumar Naik",
+     "party": "BJP"
+    },
+    "turnout": 76.54
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 3,
+     "candidates": 7,
+     "sourceId": "eci-odisha-2019",
+     "votes": 35494,
+     "voteShare": 21.56,
+     "turnout": 71.81
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:81",
+   "member": "Manorama Mohanty",
+   "listedAs": "Manorama Mohanty",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-odisha-2024",
+    "votes": 67532,
+    "voteShare": 36.47,
+    "margin": 5205,
+    "marginPct": 2.81,
+    "runnerUp": {
+     "name": "Bhakta Charan Das",
+     "party": "INC"
+    },
+    "turnout": 79.78
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:82",
+   "member": "Chakramani Kanhar",
+   "listedAs": "Chakramani Kanhar",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-odisha-2024",
+    "votes": 43586,
+    "voteShare": 35.88,
+    "margin": 1671,
+    "marginPct": 1.38,
+    "runnerUp": {
+     "name": "Upendra Pradhan",
+     "party": "INC"
+    },
+    "turnout": 73.39
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJD",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-odisha-2019",
+     "votes": 43175,
+     "voteShare": 39.23,
+     "margin": 6910,
+     "marginPct": 6.28,
+     "runnerUp": {
+      "name": "Siman Mallick",
+      "party": "INC"
+     },
+     "turnout": 70.64
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:83",
+   "member": "Prafulla Chandra Pradhan",
+   "listedAs": "Prafulla Chandra Pradhan",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 53530,
+    "voteShare": 37.06,
+    "margin": 7857,
+    "marginPct": 5.44,
+    "runnerUp": {
+     "name": "Managobinda Pradhan",
+     "party": "BJP"
+    },
+    "turnout": 69.24
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:84",
+   "member": "Uma Charan Mallick",
+   "listedAs": "Uma Charan Mallick",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-odisha-2024",
+    "votes": 53900,
+    "voteShare": 36.81,
+    "margin": 2858,
+    "marginPct": 1.95,
+    "runnerUp": {
+     "name": "Jayashree Kanhar",
+     "party": "BJD"
+    },
+    "turnout": 73.15
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:85",
+   "member": "Kanhai Charan Danga",
+   "listedAs": "Kanhai Charan Danga",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-odisha-2024",
+    "votes": 68356,
+    "voteShare": 48.28,
+    "margin": 7149,
+    "marginPct": 5.05,
+    "runnerUp": {
+     "name": "Mahidhar Rana",
+     "party": "BJD"
+    },
+    "turnout": 83.74
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 6,
+     "sourceId": "eci-odisha-2019",
+     "votes": 39449,
+     "voteShare": 30.24,
+     "turnout": 79.76
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:86",
+   "member": "Saroj Kumar Pradhan",
+   "listedAs": "Saroj Kumar Pradhan",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-odisha-2024",
+    "votes": 62494,
+    "voteShare": 46.36,
+    "margin": 2765,
+    "marginPct": 2.05,
+    "runnerUp": {
+     "name": "Pradip Kumar Amat",
+     "party": "BJD"
+    },
+    "turnout": 80.94
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:87",
+   "member": "Bijaya Kumar Dalabehera",
+   "listedAs": "Bijaya Kumar Dalabehera",
+   "last": {
+    "year": 2024,
+    "party": "IND",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-odisha-2024",
+    "votes": 86018,
+    "voteShare": 46.51,
+    "margin": 23479,
+    "marginPct": 12.7,
+    "runnerUp": {
+     "name": "Debiprasad Mishra",
+     "party": "BJD"
+    },
+    "turnout": 74.59
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 10,
+     "sourceId": "eci-odisha-2019",
+     "votes": 72545,
+     "voteShare": 41.72,
+     "turnout": 73.74
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:88",
+   "member": "Devi Ranjan Tripathy",
+   "listedAs": "Devi Ranjan Tripathy",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 69214,
+    "voteShare": 41.31,
+    "margin": 17026,
+    "marginPct": 10.16,
+    "runnerUp": {
+     "name": "Tusara Kanta Chakrabarty",
+     "party": "BJP"
+    },
+    "turnout": 76.33
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJD",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-odisha-2019",
+     "votes": 74599,
+     "voteShare": 46.44,
+     "margin": 24118,
+     "marginPct": 15.01,
+     "runnerUp": {
+      "name": "Debasis Patnaik",
+      "party": "INC"
+     },
+     "turnout": 76.57
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:89",
+   "member": "Ranendra Pratap Swain",
+   "listedAs": "Ranendra Pratap Swain",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-odisha-2024",
+    "votes": 86006,
+    "voteShare": 49.46,
+    "margin": 3584,
+    "marginPct": 2.06,
+    "runnerUp": {
+     "name": "Abhaya Kumar Barik",
+     "party": "BJP"
+    },
+    "turnout": 81.23
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJD",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-odisha-2019",
+     "votes": 98114,
+     "voteShare": 60.39,
+     "margin": 57995,
+     "marginPct": 35.69,
+     "runnerUp": {
+      "name": "Brajendra Kumar Ray",
+      "party": "BJP"
+     },
+     "turnout": 79.73
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:90",
+   "member": "Sofia Firdous",
+   "listedAs": "Sofia Firdous",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-odisha-2024",
+    "votes": 53339,
+    "voteShare": 37.86,
+    "margin": 8001,
+    "marginPct": 5.68,
+    "runnerUp": {
+     "name": "Purna Chandra Mahapatra",
+     "party": "BJP"
+    },
+    "turnout": 57.61
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:91",
+   "member": "Souvic Biswal",
+   "listedAs": "Souvic Biswal",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-odisha-2024",
+    "votes": 72325,
+    "voteShare": 51.71,
+    "margin": 17816,
+    "marginPct": 12.74,
+    "runnerUp": {
+     "name": "Nayan Kishore Mohanty",
+     "party": "BJP"
+    },
+    "turnout": 59.8
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJD",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-odisha-2019",
+     "votes": 66386,
+     "voteShare": 48.41,
+     "margin": 22103,
+     "marginPct": 16.12,
+     "runnerUp": {
+      "name": "Nayan Kishore Mohanty",
+      "party": "BJP"
+     },
+     "turnout": 59.54
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:92",
+   "member": "Chhabi Malik",
+   "listedAs": "Chhabi Malik",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-odisha-2024",
+    "votes": 90191,
+    "voteShare": 47.71,
+    "margin": 1452,
+    "marginPct": 0.77,
+    "runnerUp": {
+     "name": "Dr. Pramod Kumar Mallick",
+     "party": "BJD"
+    },
+    "turnout": 75.93
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 8,
+     "sourceId": "eci-odisha-2019",
+     "votes": 66310,
+     "voteShare": 37.84,
+     "turnout": 72.42
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:93",
+   "member": "Prakash Chandra Sethi",
+   "listedAs": "Prakash Chandra Sethi",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-odisha-2024",
+    "votes": 79542,
+    "voteShare": 48.49,
+    "margin": 3809,
+    "marginPct": 2.32,
+    "runnerUp": {
+     "name": "Chandra Sarathi Behera",
+     "party": "BJD"
+    },
+    "turnout": 71.63
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:94",
+   "member": "Prasanta Behera",
+   "listedAs": "Prasanta Behera",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-odisha-2024",
+    "votes": 87701,
+    "voteShare": 45.75,
+    "margin": 7594,
+    "marginPct": 3.96,
+    "runnerUp": {
+     "name": "Arindam Roy",
+     "party": "BJP"
+    },
+    "turnout": 76.98
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJD",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-odisha-2019",
+     "votes": 104154,
+     "voteShare": 56.26,
+     "margin": 32210,
+     "marginPct": 17.4,
+     "runnerUp": {
+      "name": "Prakash Chandra Behera",
+      "party": "BJP"
+     },
+     "turnout": 77.11
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:95",
+   "member": "Sarada Prasad Padhan",
+   "listedAs": "Sarada Prasad Padhan",
+   "last": {
+    "year": 2024,
+    "party": "IND",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-odisha-2024",
+    "votes": 88632,
+    "voteShare": 42.86,
+    "margin": 7423,
+    "marginPct": 3.59,
+    "runnerUp": {
+     "name": "Ankit Pratap Jena",
+     "party": "BJD"
+    },
+    "turnout": 76.16
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 10,
+     "sourceId": "eci-odisha-2019",
+     "votes": 76469,
+     "voteShare": 38.31,
+     "turnout": 76.1
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:96",
+   "member": "Arvind Mohapatra",
+   "listedAs": "Arvind Mohapatra",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 90905,
+    "voteShare": 49.64,
+    "margin": 13822,
+    "marginPct": 7.55,
+    "runnerUp": {
+     "name": "Tejeswar Parida",
+     "party": "BJP"
+    },
+    "turnout": 72.55
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:97",
+   "member": "Ganeswar Behera",
+   "listedAs": "Ganeswar Behera",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 90173,
+    "voteShare": 58.49,
+    "margin": 35418,
+    "marginPct": 22.97,
+    "runnerUp": {
+     "name": "Geetanjali Sethi",
+     "party": "BJP"
+    },
+    "turnout": 66.91
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 2,
+     "candidates": 9,
+     "sourceId": "eci-odisha-2019",
+     "votes": 59547,
+     "voteShare": 39.34,
+     "turnout": 69.59
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:98",
+   "member": "Pratap Keshari Deb",
+   "listedAs": "Pratap Keshari Deb",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-odisha-2024",
+    "votes": 73678,
+    "voteShare": 42.37,
+    "margin": 19628,
+    "marginPct": 11.29,
+    "runnerUp": {
+     "name": "Debasmita Sharma",
+     "party": "INC"
+    },
+    "turnout": 63.01
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJD",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-odisha-2019",
+     "votes": 99837,
+     "voteShare": 57.67,
+     "margin": 55851,
+     "marginPct": 32.26,
+     "runnerUp": {
+      "name": "Devendra Sharma",
+      "party": "INC"
+     },
+     "turnout": 65.98
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:99",
+   "member": "Dhruba Charan Sahoo",
+   "listedAs": "Dhruba Charan Sahoo",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-odisha-2024",
+    "votes": 81237,
+    "voteShare": 46.46,
+    "margin": 18241,
+    "marginPct": 10.43,
+    "runnerUp": {
+     "name": "Lalit Kumar Behera",
+     "party": "BJP"
+    },
+    "turnout": 66.55
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJD",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-odisha-2019",
+     "votes": 78926,
+     "voteShare": 45.81,
+     "margin": 18408,
+     "marginPct": 10.68,
+     "runnerUp": {
+      "name": "Anshuman Mohanty",
+      "party": "INC"
+     },
+     "turnout": 70.48
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:100",
+   "member": "Dr. Durga Prasan Nayak",
+   "listedAs": "Durga Prasan Nayak",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-odisha-2024",
+    "votes": 109653,
+    "voteShare": 57.23,
+    "margin": 33526,
+    "marginPct": 17.5,
+    "runnerUp": {
+     "name": "Atanu Sabyasachi Nayak",
+     "party": "BJD"
+    },
+    "turnout": 75.55
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:101",
+   "member": "Sampad Chandra Swain",
+   "listedAs": "Sampad Chandra Swain",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 84518,
+    "voteShare": 51.55,
+    "margin": 15787,
+    "marginPct": 9.63,
+    "runnerUp": {
+     "name": "Geetanjali Routray",
+     "party": "BJD"
+    },
+    "turnout": 74.3
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 3,
+     "candidates": 9,
+     "sourceId": "eci-odisha-2019",
+     "votes": 35037,
+     "voteShare": 22.43,
+     "turnout": 73.73
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:102",
+   "member": "Dr. Ramakanta Bhoi",
+   "listedAs": "Ramakanta Bhoi",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 83740,
+    "voteShare": 45.48,
+    "margin": 28495,
+    "marginPct": 15.48,
+    "runnerUp": {
+     "name": "Rajkishore Behera",
+     "party": "BJP"
+    },
+    "turnout": 73.67
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 4,
+     "sourceId": "eci-odisha-2019",
+     "votes": 53581,
+     "voteShare": 30.9,
+     "turnout": 73
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:103",
+   "member": "Sarada Prasanna Jena",
+   "listedAs": "Sarada Prasanna Jena",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-odisha-2024",
+    "votes": 93517,
+    "voteShare": 46.04,
+    "margin": 25959,
+    "marginPct": 12.78,
+    "runnerUp": {
+     "name": "Satya Sarathi Mohanty",
+     "party": "BJP"
+    },
+    "turnout": 75.05
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:104",
+   "member": "Amarendra Das",
+   "listedAs": "Amarendra Das",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-odisha-2024",
+    "votes": 92555,
+    "voteShare": 54.34,
+    "margin": 22138,
+    "marginPct": 13,
+    "runnerUp": {
+     "name": "Prasanta Kumar Muduli",
+     "party": "BJD"
+    },
+    "turnout": 77.08
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:105",
+   "member": "Tusharkanti Behera",
+   "listedAs": "Tusharkanti Behera",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-odisha-2024",
+    "votes": 84010,
+    "voteShare": 47.05,
+    "margin": 23151,
+    "marginPct": 12.97,
+    "runnerUp": {
+     "name": "Baidhar Malik",
+     "party": "BJP"
+    },
+    "turnout": 73.06
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJD",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-odisha-2019",
+     "votes": 91897,
+     "voteShare": 53.68,
+     "margin": 45691,
+     "marginPct": 26.69,
+     "runnerUp": {
+      "name": "Biswa Bhushan Das",
+      "party": "INC"
+     },
+     "turnout": 70.6
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:106",
+   "member": "Pravati Parida",
+   "listedAs": "Pravati Parida",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-odisha-2024",
+    "votes": 95430,
+    "voteShare": 48.45,
+    "margin": 4588,
+    "marginPct": 2.33,
+    "runnerUp": {
+     "name": "Dillip Kumar Nayak",
+     "party": "BJD"
+    },
+    "turnout": 79.44
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 7,
+     "sourceId": "eci-odisha-2019",
+     "votes": 59152,
+     "voteShare": 31.77,
+     "turnout": 77.27
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:107",
+   "member": "Sunil Kumar Mohanty",
+   "listedAs": "Sunil Kumar Mohanty",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-odisha-2024",
+    "votes": 74709,
+    "voteShare": 45.84,
+    "margin": 5178,
+    "marginPct": 3.18,
+    "runnerUp": {
+     "name": "Jayanta Kumar Sarangi",
+     "party": "BJP"
+    },
+    "turnout": 67.83
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:108",
+   "member": "Upasna Mohapatra",
+   "listedAs": "Upasna Mohapatra",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-odisha-2024",
+    "votes": 95783,
+    "voteShare": 51.53,
+    "margin": 9830,
+    "marginPct": 5.29,
+    "runnerUp": {
+     "name": "Umakanta Samantaray",
+     "party": "BJD"
+    },
+    "turnout": 81.03
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:109",
+   "member": "Om Prakash Mishra",
+   "listedAs": "Om Prakash Mishra",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-odisha-2024",
+    "votes": 87294,
+    "voteShare": 53.33,
+    "margin": 17708,
+    "marginPct": 10.82,
+    "runnerUp": {
+     "name": "Sanjay Kumar Das Burma",
+     "party": "BJD"
+    },
+    "turnout": 76.01
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 5,
+     "sourceId": "eci-odisha-2019",
+     "votes": 62725,
+     "voteShare": 40.07,
+     "turnout": 75.03
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:110",
+   "member": "Ashrit Pattanayak",
+   "listedAs": "Ashrit Pattanayak",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-odisha-2024",
+    "votes": 99310,
+    "voteShare": 51.55,
+    "margin": 15162,
+    "marginPct": 7.87,
+    "runnerUp": {
+     "name": "Rudra Pratap Maharathy",
+     "party": "BJD"
+    },
+    "turnout": 80.84
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 6,
+     "sourceId": "eci-odisha-2019",
+     "votes": 72731,
+     "voteShare": 41.62,
+     "turnout": 76.37
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:111",
+   "member": "Naba Kishor Mallick",
+   "listedAs": "Naba Kishor Mallick",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 76790,
+    "voteShare": 52.02,
+    "margin": 21473,
+    "marginPct": 14.55,
+    "runnerUp": {
+     "name": "Arabinda Dhali",
+     "party": "BJP"
+    },
+    "turnout": 80.52
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "IND",
+     "position": 2,
+     "candidates": 8,
+     "sourceId": "eci-odisha-2019",
+     "votes": 44300,
+     "voteShare": 31.45,
+     "turnout": 75.55
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:112",
+   "member": "Ananta Narayan Jena",
+   "listedAs": "Ananta Narayan Jena",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-odisha-2024",
+    "votes": 53759,
+    "voteShare": 47.68,
+    "margin": 37,
+    "marginPct": 0.03,
+    "runnerUp": {
+     "name": "Jagannath Pradhan",
+     "party": "BJP"
+    },
+    "turnout": 51.43
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJD",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-odisha-2019",
+     "votes": 54022,
+     "voteShare": 53.4,
+     "margin": 11442,
+     "marginPct": 11.31,
+     "runnerUp": {
+      "name": "Jagannath Pradahan",
+      "party": "BJP"
+     },
+     "turnout": 42.38
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:113",
+   "member": "Susant Kumar Rout",
+   "listedAs": "Susant Kumar Rout",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-odisha-2024",
+    "votes": 78179,
+    "voteShare": 50.63,
+    "margin": 11343,
+    "marginPct": 7.35,
+    "runnerUp": {
+     "name": "Priyadarshi Mishra",
+     "party": "BJP"
+    },
+    "turnout": 54.02
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJD",
+     "position": 1,
+     "candidates": 16,
+     "sourceId": "eci-odisha-2019",
+     "votes": 71193,
+     "voteShare": 54.84,
+     "margin": 25414,
+     "marginPct": 19.58,
+     "runnerUp": {
+      "name": "Aparajita Mohanty",
+      "party": "BJP"
+     },
+     "turnout": 43.56
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:114",
+   "member": "Babu Singh",
+   "listedAs": "Babu Singh",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-odisha-2024",
+    "votes": 74884,
+    "voteShare": 49.03,
+    "margin": 5023,
+    "marginPct": 3.29,
+    "runnerUp": {
+     "name": "Ashok Chandra Panda",
+     "party": "BJD"
+    },
+    "turnout": 56.71
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 14,
+     "sourceId": "eci-odisha-2019",
+     "votes": 46363,
+     "voteShare": 35.27,
+     "turnout": 46.77
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:115",
+   "member": "Bibhuti Bhusana Balabantaray",
+   "listedAs": "Bibhuti Bhusan Balabantaray",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-odisha-2024",
+    "votes": 68162,
+    "voteShare": 39.06,
+    "margin": 25221,
+    "marginPct": 14.45,
+    "runnerUp": {
+     "name": "Biswaranjan Badajena",
+     "party": "BJP"
+    },
+    "turnout": 70.63
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJD",
+     "position": 2,
+     "candidates": 7,
+     "sourceId": "eci-odisha-2019",
+     "votes": 61356,
+     "voteShare": 38.23,
+     "turnout": 67.46
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:116",
+   "member": "Pradip Kumar Sahu",
+   "listedAs": "Pradip Kumar Sahu",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-odisha-2024",
+    "votes": 90964,
+    "voteShare": 57.45,
+    "margin": 47814,
+    "marginPct": 30.2,
+    "runnerUp": {
+     "name": "Prakasha Chandra Bijuli",
+     "party": "BJP"
+    },
+    "turnout": 71.96
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:117",
+   "member": "Prasanta Kumar Jagadev",
+   "listedAs": "Prasanta Kumar Jagadev",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-odisha-2024",
+    "votes": 80564,
+    "voteShare": 44.3,
+    "margin": 8598,
+    "marginPct": 4.73,
+    "runnerUp": {
+     "name": "Rajendra Kumar Sahoo",
+     "party": "BJD"
+    },
+    "turnout": 72.72
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:118",
+   "member": "Prithiviraj Harichandan",
+   "listedAs": "Prithiviraj Harichandan",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 83264,
+    "voteShare": 49.51,
+    "margin": 4566,
+    "marginPct": 2.72,
+    "runnerUp": {
+     "name": "Raghunath Sahu",
+     "party": "BJD"
+    },
+    "turnout": 71.84
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 9,
+     "sourceId": "eci-odisha-2019",
+     "votes": 69277,
+     "voteShare": 43.48,
+     "turnout": 70.84
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:119",
+   "member": "Surama Padhy",
+   "listedAs": "Surama Padhy",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 81439,
+    "voteShare": 52.27,
+    "margin": 15544,
+    "marginPct": 9.98,
+    "runnerUp": {
+     "name": "Satyanarayan Pradhan",
+     "party": "BJD"
+    },
+    "turnout": 74.34
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 10,
+     "sourceId": "eci-odisha-2019",
+     "votes": 65598,
+     "voteShare": 43.82,
+     "turnout": 70.51
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:120",
+   "member": "Dusmanta Kumar Swain",
+   "listedAs": "Dusmanta Kumar Swain",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-odisha-2024",
+    "votes": 75557,
+    "voteShare": 50.72,
+    "margin": 7343,
+    "marginPct": 4.93,
+    "runnerUp": {
+     "name": "Sabitri Pradhan",
+     "party": "BJD"
+    },
+    "turnout": 80.12
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "IND",
+     "position": 2,
+     "candidates": 4,
+     "sourceId": "eci-odisha-2019",
+     "votes": 18608,
+     "voteShare": 13.83,
+     "turnout": 73.67
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:121",
+   "member": "Ramesh Chandra Behera",
+   "listedAs": "Ramesh Chandra Behera",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 62039,
+    "voteShare": 44.4,
+    "margin": 6296,
+    "marginPct": 4.51,
+    "runnerUp": {
+     "name": "Raghab Malik",
+     "party": "BJP"
+    },
+    "turnout": 73.26
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJD",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-odisha-2019",
+     "votes": 75006,
+     "voteShare": 58.44,
+     "margin": 35291,
+     "marginPct": 27.5,
+     "runnerUp": {
+      "name": "Purna Chandra Nayak",
+      "party": "BJP"
+     },
+     "turnout": 67.62
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:122",
+   "member": "Dr. Arun Kumar Sahoo",
+   "listedAs": "Aruna Kumar Sahoo",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-odisha-2024",
+    "votes": 81959,
+    "voteShare": 48.74,
+    "margin": 439,
+    "marginPct": 0.26,
+    "runnerUp": {
+     "name": "Pratyusha Rajeshwari Singh",
+     "party": "BJP"
+    },
+    "turnout": 75.49
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJD",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-odisha-2019",
+     "votes": 81592,
+     "voteShare": 52.41,
+     "margin": 14855,
+     "marginPct": 9.54,
+     "runnerUp": {
+      "name": "Irani Ray",
+      "party": "BJP"
+     },
+     "turnout": 69.17
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:123",
+   "member": "Pradyumna Kumar Nayak",
+   "listedAs": "Pradyumna Kumar Nayak",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 83822,
+    "voteShare": 51.06,
+    "margin": 16324,
+    "marginPct": 9.94,
+    "runnerUp": {
+     "name": "Bikram Keshari Arukha",
+     "party": "BJD"
+    },
+    "turnout": 68.43
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 6,
+     "sourceId": "eci-odisha-2019",
+     "votes": 67776,
+     "voteShare": 42.81,
+     "turnout": 68.72
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:124",
+   "member": "Gokulananda Mallik",
+   "listedAs": "Gokulananda Mallik",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-odisha-2024",
+    "votes": 85737,
+    "voteShare": 53.33,
+    "margin": 20946,
+    "marginPct": 13.03,
+    "runnerUp": {
+     "name": "Srikanta Sahu",
+     "party": "BJD"
+    },
+    "turnout": 64.5
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 9,
+     "sourceId": "eci-odisha-2019",
+     "votes": 67724,
+     "voteShare": 42.41,
+     "turnout": 66.93
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:125",
+   "member": "Pratap Chandra Nayak",
+   "listedAs": "Pratap Chandra Nayak",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-odisha-2024",
+    "votes": 80995,
+    "voteShare": 55.79,
+    "margin": 30173,
+    "marginPct": 20.78,
+    "runnerUp": {
+     "name": "Latika Pradhan",
+     "party": "BJD"
+    },
+    "turnout": 60.93
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:126",
+   "member": "Purna Chandra Sethy",
+   "listedAs": "Purna Chandra Sethy",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-odisha-2024",
+    "votes": 80230,
+    "voteShare": 53.82,
+    "margin": 23057,
+    "marginPct": 15.47,
+    "runnerUp": {
+     "name": "Suryamani Baidya",
+     "party": "BJD"
+    },
+    "turnout": 63.96
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:127",
+   "member": "Krushna Chandra Nayak",
+   "listedAs": "Krushna Chandra Nayak",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-odisha-2024",
+    "votes": 74983,
+    "voteShare": 48,
+    "margin": 11438,
+    "marginPct": 7.32,
+    "runnerUp": {
+     "name": "Subash Chandra Behera",
+     "party": "BJD"
+    },
+    "turnout": 65.97
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:128",
+   "member": "Saroj Kumar Padhi",
+   "listedAs": "Saroj Kumar Padhi",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-odisha-2024",
+    "votes": 59083,
+    "voteShare": 49.21,
+    "margin": 8059,
+    "marginPct": 6.71,
+    "runnerUp": {
+     "name": "Manjula Swain",
+     "party": "BJD"
+    },
+    "turnout": 59.05
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:129",
+   "member": "Nilamani Bisoyi",
+   "listedAs": "Nilamani Bisoyi",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-odisha-2024",
+    "votes": 83625,
+    "voteShare": 54.71,
+    "margin": 28224,
+    "marginPct": 18.47,
+    "runnerUp": {
+     "name": "Sanghamitra Swain",
+     "party": "BJD"
+    },
+    "turnout": 64.87
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 5,
+     "sourceId": "eci-odisha-2019",
+     "votes": 62505,
+     "voteShare": 41.09,
+     "turnout": 67.9
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:130",
+   "member": "Ramesh Chandra Jena",
+   "listedAs": "Ramesh Chandra Jena",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-odisha-2024",
+    "votes": 65867,
+    "voteShare": 44.65,
+    "margin": 10662,
+    "marginPct": 7.23,
+    "runnerUp": {
+     "name": "Sulakshana Geetanjali Devi",
+     "party": "BJD"
+    },
+    "turnout": 63.76
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-odisha-2019",
+     "votes": 75021,
+     "voteShare": 50.74,
+     "margin": 23727,
+     "marginPct": 16.05,
+     "runnerUp": {
+      "name": "Nandini Devi",
+      "party": "BJD"
+     },
+     "turnout": 68.35
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:131",
+   "member": "Naveen Patnaik",
+   "listedAs": "Naveen Patnaik",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-odisha-2024",
+    "votes": 66459,
+    "voteShare": 46.85,
+    "margin": 4636,
+    "marginPct": 3.27,
+    "runnerUp": {
+     "name": "Sisir Kumar Mishra",
+     "party": "BJP"
+    },
+    "turnout": 61.02
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJD",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-odisha-2019",
+     "votes": 94065,
+     "voteShare": 66.32,
+     "margin": 60160,
+     "marginPct": 42.42,
+     "runnerUp": {
+      "name": "Pitambar Acharya",
+      "party": "BJP"
+     },
+     "turnout": 64.31
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:132",
+   "member": "Bibhuti Bhusan Jena",
+   "listedAs": "Bibhuti Bhushan Jena",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-odisha-2024",
+    "votes": 72071,
+    "voteShare": 50.11,
+    "margin": 9062,
+    "marginPct": 6.3,
+    "runnerUp": {
+     "name": "Bikram Kumar Panda",
+     "party": "BJD"
+    },
+    "turnout": 63.28
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 7,
+     "sourceId": "eci-odisha-2019",
+     "votes": 58955,
+     "voteShare": 43.71,
+     "turnout": 62.91
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:133",
+   "member": "Kundala Anil Kumar",
+   "listedAs": "K. Anil Kumar",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-odisha-2024",
+    "votes": 54997,
+    "voteShare": 43.93,
+    "margin": 18709,
+    "marginPct": 14.95,
+    "runnerUp": {
+     "name": "Dr. Ramesh Chandra Chyau Patnaik",
+     "party": "BJD"
+    },
+    "turnout": 55.64
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:134",
+   "member": "Sidhant Mohapatra",
+   "listedAs": "Sidhant Mohapatra",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-odisha-2024",
+    "votes": 72908,
+    "voteShare": 49.21,
+    "margin": 16847,
+    "marginPct": 11.37,
+    "runnerUp": {
+     "name": "Biplab Patro",
+     "party": "BJD"
+    },
+    "turnout": 65.57
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:135",
+   "member": "Manoranjan Dyan Samantara",
+   "listedAs": "Manoranjan Dyan Samantara",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 69839,
+    "voteShare": 49.67,
+    "margin": 6522,
+    "marginPct": 4.64,
+    "runnerUp": {
+     "name": "Chinmayananda Srirup Deb",
+     "party": "BJD"
+    },
+    "turnout": 65.02
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 7,
+     "sourceId": "eci-odisha-2019",
+     "votes": 52718,
+     "voteShare": 39.39,
+     "turnout": 63.99
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:136",
+   "member": "Dasarathi Gomango",
+   "listedAs": "Dasarathi Gamango",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-odisha-2024",
+    "votes": 62117,
+    "voteShare": 34.64,
+    "margin": 4059,
+    "marginPct": 2.26,
+    "runnerUp": {
+     "name": "Prasanta Kumar Mallik",
+     "party": "BJP"
+    },
+    "turnout": 72.88
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-odisha-2019",
+     "votes": 53705,
+     "voteShare": 32.75,
+     "margin": 2354,
+     "marginPct": 1.44,
+     "runnerUp": {
+      "name": "Purnabasi Nayak",
+      "party": "BJD"
+     },
+     "turnout": 75.66
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:137",
+   "member": "Rupesh Kumar Panigrahi",
+   "listedAs": "Rupesh Kumar Panigrahi",
+   "last": {
+    "year": 2024,
+    "party": "BJD",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-odisha-2024",
+    "votes": 56027,
+    "voteShare": 37.58,
+    "margin": 3998,
+    "marginPct": 2.68,
+    "runnerUp": {
+     "name": "Koduru Narayana Rao",
+     "party": "BJP"
+    },
+    "turnout": 68.43
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:138",
+   "member": "Satyajeet Gomango",
+   "listedAs": "Satyajeet Gomango",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-odisha-2024",
+    "votes": 77637,
+    "voteShare": 47.8,
+    "margin": 29885,
+    "marginPct": 18.4,
+    "runnerUp": {
+     "name": "Raghunath Gomango",
+     "party": "BJD"
+    },
+    "turnout": 72.49
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:139",
+   "member": "Nilamadhab Hikaka",
+   "listedAs": "Nilamadhab Hikaka",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 68446,
+    "voteShare": 37.25,
+    "margin": 9403,
+    "marginPct": 5.12,
+    "runnerUp": {
+     "name": "Jagannath Saraka",
+     "party": "BJD"
+    },
+    "turnout": 78.44
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 2,
+     "candidates": 5,
+     "sourceId": "eci-odisha-2019",
+     "votes": 52818,
+     "voteShare": 30.56,
+     "turnout": 78.69
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:140",
+   "member": "Kadraka Appalaswamy",
+   "listedAs": "Kadraka Appala Swamy",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-odisha-2024",
+    "votes": 87482,
+    "voteShare": 45.81,
+    "margin": 29186,
+    "marginPct": 15.28,
+    "runnerUp": {
+     "name": "Anusaya Majhi",
+     "party": "BJD"
+    },
+    "turnout": 74.88
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 3,
+     "candidates": 5,
+     "sourceId": "eci-odisha-2019",
+     "votes": 39657,
+     "voteShare": 22.67,
+     "turnout": 73.73
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:141",
+   "member": "Pabitra Saunta",
+   "listedAs": "Pabitra Saunta",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-odisha-2024",
+    "votes": 59447,
+    "voteShare": 41.77,
+    "margin": 21262,
+    "marginPct": 14.94,
+    "runnerUp": {
+     "name": "Prabhu Jani",
+     "party": "BJD"
+    },
+    "turnout": 81.89
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:142",
+   "member": "Rupu Bhatra",
+   "listedAs": "Rupu Bhatra",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-odisha-2024",
+    "votes": 75275,
+    "voteShare": 42.13,
+    "margin": 26264,
+    "marginPct": 14.7,
+    "runnerUp": {
+     "name": "Chandra Sekhar Majhi",
+     "party": "BJD"
+    },
+    "turnout": 85.48
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:143",
+   "member": "Tara Prasad Bahinipati",
+   "listedAs": "Tara Prsada Bahinipati",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-odisha-2024",
+    "votes": 69592,
+    "voteShare": 41.89,
+    "margin": 13111,
+    "marginPct": 7.89,
+    "runnerUp": {
+     "name": "Indira Nanda",
+     "party": "BJD"
+    },
+    "turnout": 77.36
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-odisha-2019",
+     "votes": 59785,
+     "voteShare": 37.87,
+     "margin": 5451,
+     "marginPct": 3.45,
+     "runnerUp": {
+      "name": "Rabi Narayan Nanda",
+      "party": "BJD"
+     },
+     "turnout": 74.58
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:144",
+   "member": "Raghuram Machha",
+   "listedAs": "Raghuram Machha",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-odisha-2024",
+    "votes": 46805,
+    "voteShare": 31.82,
+    "margin": 2524,
+    "marginPct": 1.72,
+    "runnerUp": {
+     "name": "Raghu Ram Padal",
+     "party": "BJD"
+    },
+    "turnout": 76.41
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:145",
+   "member": "Rama Chandra Kadam",
+   "listedAs": "Rama Chandra Kadam",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-odisha-2024",
+    "votes": 52202,
+    "voteShare": 33.7,
+    "margin": 1919,
+    "marginPct": 1.24,
+    "runnerUp": {
+     "name": "Prafulla Kumar Pangi",
+     "party": "BJD"
+    },
+    "turnout": 82.75
+   },
+   "earlier": [
+    {
+     "year": 2019,
+     "party": "INC",
+     "position": 2,
+     "candidates": 6,
+     "sourceId": "eci-odisha-2019",
+     "votes": 46989,
+     "voteShare": 32.23,
+     "turnout": 76.26
+    }
+   ],
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:146",
+   "member": "Narasinga Madkami",
+   "listedAs": "Narasinga Madkami",
+   "last": {
+    "year": 2024,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-odisha-2024",
+    "votes": 78679,
+    "voteShare": 41.76,
+    "margin": 14890,
+    "marginPct": 7.9,
+    "runnerUp": {
+     "name": "Mala Madhi",
+     "party": "INC"
+    },
+    "turnout": 76.26
+   },
+   "sourceId": "eci-odisha-2024"
+  },
+  {
+   "seat": "odisha:147",
+   "member": "Mangu Khilla",
+   "listedAs": "Mangu Khilla",
+   "last": {
+    "year": 2024,
+    "party": "INC",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-odisha-2024",
+    "votes": 55550,
+    "voteShare": 35.34,
+    "margin": 9159,
+    "marginPct": 5.83,
+    "runnerUp": {
+     "name": "Dambaru Sisa",
+     "party": "BJP"
+    },
+    "turnout": 76.45
+   },
+   "sourceId": "eci-odisha-2024"
+  }
+ ],
+ "unmatched": []
+}

@@ -1,0 +1,7907 @@
+{
+ "id": "elections-bihar-assembly-18",
+ "house": "Bihar Legislative Assembly",
+ "state": "bihar",
+ "asOf": "2026-12-23",
+ "generalElections": [
+  2025,
+  2020
+ ],
+ "byElectionsSince": "2022-01",
+ "note": "The Commission compiles these reports from the index cards filled in for each seat, and says the returning officers' statutory forms are final.",
+ "sources": [
+  {
+   "id": "eci-bihar-2020",
+   "title": "Bihar Legislative Assembly, general election 2020: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2020/doc/12787",
+   "retrievedAt": "2026-12-23",
+   "sha256": "3b4a4f0d88d5720f8d1b3b74c76671ae1313f123b910c06d1e46b3d5a109d35a"
+  },
+  {
+   "id": "eci-bihar-2025",
+   "title": "Bihar Legislative Assembly, general election 2025: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2025/16",
+   "retrievedAt": "2026-12-23",
+   "sha256": "788f996b9e066bdf71fb9d7ce3c93387ce1f8070c9aca10055a05eaa891c993a"
+  },
+  {
+   "id": "eci-by-bihar-182-2026-08",
+   "title": "Bankipur (assembly), by-election of July 2026: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2026/37",
+   "retrievedAt": "2026-12-23",
+   "sha256": "08220ac6c52db4e1c6ca92f43f63760d48b80bcbe44fd1839a2dde3ec2afb319"
+  },
+  {
+   "id": "eci-by-bihar-196-2024-11",
+   "title": "Tarari (assembly), by-election of November 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/31",
+   "retrievedAt": "2026-12-23",
+   "sha256": "0baf59ebbc5a01974d4e3e020d585d87f3588d0403b67fd80d85a2b000e6bf15"
+  },
+  {
+   "id": "eci-by-bihar-203-2024-11",
+   "title": "Ramgarh (assembly), by-election of November 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/31",
+   "retrievedAt": "2026-12-23",
+   "sha256": "a1cb6ea2a4aa24986df8bd68e2f4b7a9a7eb514ef29bbd2ac489942dd2bb2b93"
+  },
+  {
+   "id": "eci-by-bihar-227-2024-11",
+   "title": "Imamganj (assembly), by-election of November 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/31",
+   "retrievedAt": "2026-12-23",
+   "sha256": "c64f40ba09bd2d721e8334b1058129da59d5babb40a3de02aaeb84f915ad4f3d"
+  },
+  {
+   "id": "eci-by-bihar-232-2024-11",
+   "title": "Belaganj (assembly), by-election of November 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/31",
+   "retrievedAt": "2026-12-23",
+   "sha256": "6fce5b0e3b9477c5838b96320b8addd1203b797658b59c53407b4e8d16a8583d"
+  },
+  {
+   "id": "eci-by-bihar-60-2024-07",
+   "title": "Rupauli (assembly), by-election of July 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/31",
+   "retrievedAt": "2026-12-23",
+   "sha256": "d59fc2512e25547a984245a2ba78e7df7549ac237f00cec1232629f1e1c69007"
+  },
+  {
+   "id": "eci-by-bihar-91-2022-04",
+   "title": "Bochahan (assembly), by-election of April 2022: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2022/doc/14395",
+   "retrievedAt": "2026-12-23",
+   "sha256": "58a810b554db5547f1e0ea2e945e019edb027c9230759b343997ffa5e5f492d5"
+  },
+  {
+   "id": "eci-by-bihar-93-2022-12",
+   "title": "Kurhani (assembly), by-election of December 2022: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2022/doc/14777",
+   "retrievedAt": "2026-12-23",
+   "sha256": "280ae07bdb3b20155133809732d0cee54e0770ece66148affa9cea3ffb8a61a0"
+  }
+ ],
+ "seats": [
+  {
+   "seat": "bihar:1",
+   "member": "Surendra Prasad",
+   "listedAs": "Surendra Prasad",
+   "last": {
+    "year": 2025,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-bihar-2025",
+    "votes": 107730,
+    "voteShare": 46.11,
+    "margin": 1675,
+    "marginPct": 0.72,
+    "runnerUp": {
+     "name": "Dhirendra Pratap Singh Alias Rinku Singh",
+     "party": "JD(U)"
+    },
+    "turnout": 70.49
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:2",
+   "member": "Nand Kishor Ram",
+   "listedAs": "Nand Kishor Ram",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-bihar-2025",
+    "votes": 115214,
+    "voteShare": 54.13,
+    "margin": 35680,
+    "marginPct": 16.76,
+    "runnerUp": {
+     "name": "Subodh Kumar",
+     "party": "RJD"
+    },
+    "turnout": 71
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:3",
+   "member": "Sanjay Kumar Pandey",
+   "listedAs": "Sanjay Kumar Pandey",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-bihar-2025",
+    "votes": 100044,
+    "voteShare": 50.86,
+    "margin": 26458,
+    "marginPct": 13.45,
+    "runnerUp": {
+     "name": "Deepak Yadav",
+     "party": "RJD"
+    },
+    "turnout": 70.86
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:4",
+   "member": "Ram Singh",
+   "listedAs": "Ram Singh",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-bihar-2025",
+    "votes": 106875,
+    "voteShare": 47.39,
+    "margin": 6313,
+    "marginPct": 2.8,
+    "runnerUp": {
+     "name": "Jayesh Mangalam Singh",
+     "party": "INC"
+    },
+    "turnout": 70.88
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-bihar-2020",
+     "votes": 90013,
+     "voteShare": 49.51,
+     "margin": 30020,
+     "marginPct": 16.51,
+     "runnerUp": {
+      "name": "Jayesh Manglam Singh",
+      "party": "INC"
+     },
+     "turnout": 59.56
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:5",
+   "member": "Vinay Bihari",
+   "listedAs": "Vinay Bihari",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-bihar-2025",
+    "votes": 96510,
+    "voteShare": 50.36,
+    "margin": 26966,
+    "marginPct": 14.07,
+    "runnerUp": {
+     "name": "Ran Kaushal Pratap Singh",
+     "party": "VIP"
+    },
+    "turnout": 76
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-bihar-2020",
+     "votes": 77927,
+     "voteShare": 49.48,
+     "margin": 29004,
+     "marginPct": 18.42,
+     "runnerUp": {
+      "name": "Shambhu Tiwari",
+      "party": "RJD"
+     },
+     "turnout": 61.45
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:6",
+   "member": "Narayan Prasad",
+   "listedAs": "Narayan Prasad",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-bihar-2025",
+    "votes": 101952,
+    "voteShare": 49.05,
+    "margin": 22072,
+    "marginPct": 10.62,
+    "runnerUp": {
+     "name": "Amit Kumar",
+     "party": "INC"
+    },
+    "turnout": 72.51
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-bihar-2020",
+     "votes": 78657,
+     "voteShare": 46.97,
+     "margin": 25896,
+     "marginPct": 15.46,
+     "runnerUp": {
+      "name": "Sheikh Mohammad Kamran",
+      "party": "INC"
+     },
+     "turnout": 60.29
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:7",
+   "member": "Abhishek Ranjan",
+   "listedAs": "Abhishek Ranjan",
+   "last": {
+    "year": 2025,
+    "party": "INC",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-bihar-2025",
+    "votes": 87538,
+    "voteShare": 40.07,
+    "margin": 602,
+    "marginPct": 0.28,
+    "runnerUp": {
+     "name": "Umakant Singh",
+     "party": "BJP"
+    },
+    "turnout": 74.17
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "INC",
+     "position": 2,
+     "candidates": 13,
+     "sourceId": "eci-bihar-2020",
+     "votes": 70359,
+     "voteShare": 40.03,
+     "turnout": 63.82
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:8",
+   "member": "Renu Devi",
+   "listedAs": "Renu Devi",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-bihar-2025",
+    "votes": 91907,
+    "voteShare": 46.78,
+    "margin": 22373,
+    "marginPct": 11.39,
+    "runnerUp": {
+     "name": "Washi Ahmad",
+     "party": "INC"
+    },
+    "turnout": 67.26
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-bihar-2020",
+     "votes": 84496,
+     "voteShare": 52.83,
+     "margin": 18079,
+     "marginPct": 11.3,
+     "runnerUp": {
+      "name": "Madan Mohan Tiwari",
+      "party": "INC"
+     },
+     "turnout": 56.26
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:9",
+   "member": "Sammridh Varma",
+   "listedAs": "Sammridh Varma",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-bihar-2025",
+    "votes": 97173,
+    "voteShare": 46.11,
+    "margin": 47144,
+    "marginPct": 22.37,
+    "runnerUp": {
+     "name": "Khurshid Firoz Ahmad",
+     "party": "IND"
+    },
+    "turnout": 75.75
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:10",
+   "member": "Pramod Kumar Sinha",
+   "listedAs": "Pramod Kumar Sinha",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-bihar-2025",
+    "votes": 106765,
+    "voteShare": 49.55,
+    "margin": 17878,
+    "marginPct": 8.3,
+    "runnerUp": {
+     "name": "Shyam Bihari Prasad",
+     "party": "INC"
+    },
+    "turnout": 75.3
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-bihar-2020",
+     "votes": 80979,
+     "voteShare": 45.6,
+     "margin": 36923,
+     "marginPct": 20.79,
+     "runnerUp": {
+      "name": "Rambabu Prashad Yadav",
+      "party": "INC"
+     },
+     "turnout": 63.87
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:11",
+   "member": "Rajesh Kumar alias Bablu Gupta",
+   "listedAs": "Rajesh Kumar Alias Bablu Gupta",
+   "last": {
+    "year": 2025,
+    "party": "LJSP(RV)",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-bihar-2025",
+    "votes": 98875,
+    "voteShare": 49.74,
+    "margin": 58191,
+    "marginPct": 29.27,
+    "runnerUp": {
+     "name": "Shyam Kishor Chaudhary",
+     "party": "Janshakti Janta Dal"
+    },
+    "turnout": 70.07
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:12",
+   "member": "Vishal Kumar",
+   "listedAs": "Vishal Kumar",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-bihar-2025",
+    "votes": 104450,
+    "voteShare": 46.7,
+    "margin": 1443,
+    "marginPct": 0.65,
+    "runnerUp": {
+     "name": "Shamim Ahmad",
+     "party": "RJD"
+    },
+    "turnout": 74.22
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:13",
+   "member": "Krishnanandan Paswan",
+   "listedAs": "Krishnanandan Paswan",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-bihar-2025",
+    "votes": 96864,
+    "voteShare": 47.74,
+    "margin": 7095,
+    "marginPct": 3.5,
+    "runnerUp": {
+     "name": "Rajendra Kumar",
+     "party": "RJD"
+    },
+    "turnout": 73.94
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-bihar-2020",
+     "votes": 84615,
+     "voteShare": 49.71,
+     "margin": 15685,
+     "marginPct": 9.22,
+     "runnerUp": {
+      "name": "Kumar Nagendra Bihari",
+      "party": "RJD"
+     },
+     "turnout": 63.53
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:14",
+   "member": "Raju Tiwari",
+   "listedAs": "Raju Tiwari",
+   "last": {
+    "year": 2025,
+    "party": "LJSP(RV)",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-bihar-2025",
+    "votes": 96034,
+    "voteShare": 52.55,
+    "margin": 32683,
+    "marginPct": 17.88,
+    "runnerUp": {
+     "name": "Shashi Bhushan Rai Alias Gappu Rai",
+     "party": "INC"
+    },
+    "turnout": 69.03
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "LJP",
+     "position": 3,
+     "candidates": 11,
+     "sourceId": "eci-bihar-2020",
+     "votes": 31461,
+     "voteShare": 20.65,
+     "turnout": 56.95
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:15",
+   "member": "Shalini Mishra",
+   "listedAs": "Shalini Mishra",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 78192,
+    "voteShare": 44.26,
+    "margin": 16340,
+    "marginPct": 9.25,
+    "runnerUp": {
+     "name": "Varun Vijay",
+     "party": "VIP"
+    },
+    "turnout": 67.7
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 17,
+     "sourceId": "eci-bihar-2020",
+     "votes": 40219,
+     "voteShare": 26.59,
+     "margin": 9227,
+     "marginPct": 6.1,
+     "runnerUp": {
+      "name": "Santosh Kushwha",
+      "party": "RJD"
+     },
+     "turnout": 56.5
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:16",
+   "member": "Sachindra Prasad Singh",
+   "listedAs": "Sachindra Prasad Singh",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-bihar-2025",
+    "votes": 89057,
+    "voteShare": 47.82,
+    "margin": 15568,
+    "marginPct": 8.36,
+    "runnerUp": {
+     "name": "Manoj Kumar Yadav",
+     "party": "RJD"
+    },
+    "turnout": 72.64
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 9,
+     "sourceId": "eci-bihar-2020",
+     "votes": 71626,
+     "voteShare": 44.61,
+     "turnout": 62.52
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:17",
+   "member": "Shyam Babu Prasad Yadav",
+   "listedAs": "Shyam Babu Prasad Yadav",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-bihar-2025",
+    "votes": 110422,
+    "voteShare": 45.13,
+    "margin": 10745,
+    "marginPct": 4.39,
+    "runnerUp": {
+     "name": "Rajmangal Prasad",
+     "party": "CPI(M)"
+    },
+    "turnout": 72.75
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-bihar-2020",
+     "votes": 88587,
+     "voteShare": 44.18,
+     "margin": 8177,
+     "marginPct": 4.08,
+     "runnerUp": {
+      "name": "Rajmangal Prasad",
+      "party": "CPI(M)"
+     },
+     "turnout": 59.07
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:18",
+   "member": "Rana Randhir",
+   "listedAs": "Rana Randhir",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-bihar-2025",
+    "votes": 86002,
+    "voteShare": 46.78,
+    "margin": 5492,
+    "marginPct": 2.99,
+    "runnerUp": {
+     "name": "Sandhya Rani",
+     "party": "RJD"
+    },
+    "turnout": 69.24
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-bihar-2020",
+     "votes": 73179,
+     "voteShare": 47.69,
+     "margin": 5878,
+     "marginPct": 3.83,
+     "runnerUp": {
+      "name": "Madan Prasad",
+      "party": "RJD"
+     },
+     "turnout": 59.47
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:19",
+   "member": "Pramod Kumar",
+   "listedAs": "Pramod Kumar",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-bihar-2025",
+    "votes": 106080,
+    "voteShare": 49.5,
+    "margin": 13563,
+    "marginPct": 6.33,
+    "runnerUp": {
+     "name": "Dewa Gupta",
+     "party": "RJD"
+    },
+    "turnout": 73.23
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-bihar-2020",
+     "votes": 92733,
+     "voteShare": 49.44,
+     "margin": 14645,
+     "marginPct": 7.81,
+     "runnerUp": {
+      "name": "Om Prakash Chaudhary",
+      "party": "RJD"
+     },
+     "turnout": 59.67
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:20",
+   "member": "Lal Babu Prasad Gupta",
+   "listedAs": "Lal Babu Prasad Gupta",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-bihar-2025",
+    "votes": 90572,
+    "voteShare": 45.65,
+    "margin": 39360,
+    "marginPct": 19.84,
+    "runnerUp": {
+     "name": "Lakshmi Narayan Prasad Yadav",
+     "party": "RJD"
+    },
+    "turnout": 68.59
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 24,
+     "sourceId": "eci-bihar-2020",
+     "votes": 62904,
+     "voteShare": 37.62,
+     "margin": 16874,
+     "marginPct": 10.09,
+     "runnerUp": {
+      "name": "Achchhelal Prasad",
+      "party": "RJD"
+     },
+     "turnout": 56.63
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:21",
+   "member": "Faisal Rahman",
+   "listedAs": "Faisal Rahman",
+   "last": {
+    "year": 2025,
+    "party": "RJD",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 112727,
+    "voteShare": 45.72,
+    "margin": 178,
+    "marginPct": 0.07,
+    "runnerUp": {
+     "name": "Pawan Kumar Jaiswal",
+     "party": "BJP"
+    },
+    "turnout": 73.42
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "RJD",
+     "position": 2,
+     "candidates": 9,
+     "sourceId": "eci-bihar-2020",
+     "votes": 89678,
+     "voteShare": 43.15,
+     "turnout": 64.73
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:22",
+   "member": "Shweta Gupta",
+   "listedAs": "Shweta Gupta",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-bihar-2025",
+    "votes": 97269,
+    "voteShare": 46.29,
+    "margin": 31398,
+    "marginPct": 14.94,
+    "runnerUp": {
+     "name": "Navneet Kumar",
+     "party": "RJD"
+    },
+    "turnout": 68.92
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:23",
+   "member": "Baidyanath Prasad",
+   "listedAs": "Baidyanath Prasad",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 117393,
+    "voteShare": 54.11,
+    "margin": 33125,
+    "marginPct": 15.27,
+    "runnerUp": {
+     "name": "Amit Kumar ‘tunna’",
+     "party": "INC"
+    },
+    "turnout": 68.38
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:24",
+   "member": "Anil Kumar",
+   "listedAs": "Anil Kumar",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-bihar-2025",
+    "votes": 123698,
+    "voteShare": 57.47,
+    "margin": 51769,
+    "marginPct": 24.05,
+    "runnerUp": {
+     "name": "Navin Kumar",
+     "party": "INC"
+    },
+    "turnout": 67.65
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-bihar-2020",
+     "votes": 92648,
+     "voteShare": 54.15,
+     "margin": 46818,
+     "marginPct": 27.36,
+     "runnerUp": {
+      "name": "Sanjay Ram",
+      "party": "INC"
+     },
+     "turnout": 55.69
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:25",
+   "member": "Gayetri Devi",
+   "listedAs": "Gayetri Devi",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-bihar-2025",
+    "votes": 82644,
+    "voteShare": 39.36,
+    "margin": 17189,
+    "marginPct": 8.19,
+    "runnerUp": {
+     "name": "Ritu Jaiswal",
+     "party": "IND"
+    },
+    "turnout": 64.63
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-bihar-2020",
+     "votes": 73420,
+     "voteShare": 42.52,
+     "margin": 1569,
+     "marginPct": 0.91,
+     "runnerUp": {
+      "name": "Ritu Kumar",
+      "party": "RJD"
+     },
+     "turnout": 54.38
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:26",
+   "member": "Prof. Nagendra Raut",
+   "listedAs": "Prof. Nagendra Raut",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-bihar-2025",
+    "votes": 104157,
+    "voteShare": 50.04,
+    "margin": 23667,
+    "marginPct": 11.37,
+    "runnerUp": {
+     "name": "Syed Abu Dojana",
+     "party": "RJD"
+    },
+    "turnout": 65.84
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:27",
+   "member": "Rameshwar Kumar Mehto",
+   "listedAs": "Rameshwar Kumar Mehto",
+   "last": {
+    "year": 2025,
+    "party": "RLM",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 99144,
+    "voteShare": 45.02,
+    "margin": 3395,
+    "marginPct": 1.54,
+    "runnerUp": {
+     "name": "Mukesh Kumar Yadav",
+     "party": "RJD"
+    },
+    "turnout": 66.14
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:28",
+   "member": "Sunil Kumar Pintu",
+   "listedAs": "Sunil Kumar Pintu",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 104226,
+    "voteShare": 48.11,
+    "margin": 5562,
+    "marginPct": 2.57,
+    "runnerUp": {
+     "name": "Sunil Kumar",
+     "party": "RJD"
+    },
+    "turnout": 70.86
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:29",
+   "member": "Pankaj Kumar Mishra",
+   "listedAs": "Pankaj Kumar Mishra",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-bihar-2025",
+    "votes": 93672,
+    "voteShare": 48.5,
+    "margin": 19737,
+    "marginPct": 10.22,
+    "runnerUp": {
+     "name": "Chandan Kumar",
+     "party": "RJD"
+    },
+    "turnout": 67.18
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-bihar-2020",
+     "votes": 73205,
+     "voteShare": 47.96,
+     "margin": 24629,
+     "marginPct": 16.14,
+     "runnerUp": {
+      "name": "Mangita Devi",
+      "party": "RJD"
+     },
+     "turnout": 53.11
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:30",
+   "member": "Amit Kumar",
+   "listedAs": "Amit Kumar",
+   "last": {
+    "year": 2025,
+    "party": "LJSP(RV)",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-bihar-2025",
+    "votes": 82076,
+    "voteShare": 44.83,
+    "margin": 22685,
+    "marginPct": 12.39,
+    "runnerUp": {
+     "name": "Sanjay Kumar Gupta",
+     "party": "RJD"
+    },
+    "turnout": 69.94
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:31",
+   "member": "Sudhanshu Shekhar",
+   "listedAs": "Sudhanshu Shekhar",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 85486,
+    "voteShare": 46.6,
+    "margin": 36236,
+    "marginPct": 19.75,
+    "runnerUp": {
+     "name": "Rakesh Kumar Pandey",
+     "party": "CPI"
+    },
+    "turnout": 66.43
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 17,
+     "sourceId": "eci-bihar-2020",
+     "votes": 60393,
+     "voteShare": 36.1,
+     "margin": 17593,
+     "marginPct": 10.52,
+     "runnerUp": {
+      "name": "Ram Naresh Pandey",
+      "party": "CPI"
+     },
+     "turnout": 57.52
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:32",
+   "member": "Vinod Narayan Jha",
+   "listedAs": "Vinod Narayan Jha",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-bihar-2025",
+    "votes": 87153,
+    "voteShare": 49.74,
+    "margin": 23932,
+    "marginPct": 13.66,
+    "runnerUp": {
+     "name": "Nalini Ranjan Jha Alias Rupan Jha",
+     "party": "INC"
+    },
+    "turnout": 60.38
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-bihar-2020",
+     "votes": 78862,
+     "voteShare": 50.63,
+     "margin": 32652,
+     "marginPct": 20.96,
+     "runnerUp": {
+      "name": "Bhawana Jha",
+      "party": "INC"
+     },
+     "turnout": 51.98
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:33",
+   "member": "Arun Shankar Prasad",
+   "listedAs": "Arun Shankar Prasad",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-bihar-2025",
+    "votes": 101151,
+    "voteShare": 49.36,
+    "margin": 13126,
+    "marginPct": 6.4,
+    "runnerUp": {
+     "name": "Braj Kishor Yadav",
+     "party": "RJD"
+    },
+    "turnout": 69.8
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 22,
+     "sourceId": "eci-bihar-2020",
+     "votes": 83161,
+     "voteShare": 44.51,
+     "margin": 22689,
+     "marginPct": 12.14,
+     "runnerUp": {
+      "name": "Sitaram Yadav",
+      "party": "RJD"
+     },
+     "turnout": 61.11
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:34",
+   "member": "Mina Kumari",
+   "listedAs": "Mina Kumari",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-bihar-2025",
+    "votes": 98221,
+    "voteShare": 47.61,
+    "margin": 17568,
+    "marginPct": 8.51,
+    "runnerUp": {
+     "name": "Arun Kumar Singh",
+     "party": "RJD"
+    },
+    "turnout": 66.97
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-bihar-2020",
+     "votes": 77367,
+     "voteShare": 40.39,
+     "margin": 11488,
+     "marginPct": 6,
+     "runnerUp": {
+      "name": "Umakant Yadav",
+      "party": "RJD"
+     },
+     "turnout": 60.95
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:35",
+   "member": "Asif Ahmad",
+   "listedAs": "Asif Ahmad",
+   "last": {
+    "year": 2025,
+    "party": "RJD",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-bihar-2025",
+    "votes": 100771,
+    "voteShare": 48.62,
+    "margin": 8107,
+    "marginPct": 3.91,
+    "runnerUp": {
+     "name": "Haribhushan Thakur",
+     "party": "BJP"
+    },
+    "turnout": 63.03
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:36",
+   "member": "Madhaw Anand",
+   "listedAs": "Madhaw Anand",
+   "last": {
+    "year": 2025,
+    "party": "RLM",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-bihar-2025",
+    "votes": 97956,
+    "voteShare": 46.38,
+    "margin": 20552,
+    "marginPct": 9.73,
+    "runnerUp": {
+     "name": "Samir Kumar Mahaseth",
+     "party": "RJD"
+    },
+    "turnout": 62.24
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:37",
+   "member": "Sujeet Kumar",
+   "listedAs": "Sujeet Kumar",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-bihar-2025",
+    "votes": 108362,
+    "voteShare": 56.79,
+    "margin": 42185,
+    "marginPct": 22.11,
+    "runnerUp": {
+     "name": "Bishnu Deo Mochi",
+     "party": "RJD"
+    },
+    "turnout": 60.9
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:38",
+   "member": "Nitish Mishra",
+   "listedAs": "Nitish Mishra",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 107958,
+    "voteShare": 55.89,
+    "margin": 54849,
+    "marginPct": 28.4,
+    "runnerUp": {
+     "name": "Ram Narayan Yadav",
+     "party": "CPI"
+    },
+    "turnout": 60.33
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 18,
+     "sourceId": "eci-bihar-2020",
+     "votes": 94854,
+     "voteShare": 52.47,
+     "margin": 41788,
+     "marginPct": 23.12,
+     "runnerUp": {
+      "name": "Ram Narayan Yadav",
+      "party": "CPI"
+     },
+     "turnout": 56.85
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:39",
+   "member": "Sheela Kumari",
+   "listedAs": "Sheela Kumari",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 93677,
+    "voteShare": 45.65,
+    "margin": 14099,
+    "marginPct": 6.87,
+    "runnerUp": {
+     "name": "Subodh Mandal",
+     "party": "INC"
+    },
+    "turnout": 64.01
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-bihar-2020",
+     "votes": 75116,
+     "voteShare": 41.26,
+     "margin": 10966,
+     "marginPct": 6.02,
+     "runnerUp": {
+      "name": "Kripanath Pathak",
+      "party": "INC"
+     },
+     "turnout": 55.98
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:40",
+   "member": "Satish Kumar Sah",
+   "listedAs": "Satish Kumar Sah",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 111761,
+    "voteShare": 48.43,
+    "margin": 25511,
+    "marginPct": 11.05,
+    "runnerUp": {
+     "name": "Bharat Bhushan Mandal",
+     "party": "RJD"
+    },
+    "turnout": 68.49
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:41",
+   "member": "Aniruddha Prasad Yadav",
+   "listedAs": "Aniruddha Prasad Yadav",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-bihar-2025",
+    "votes": 118904,
+    "voteShare": 53.28,
+    "margin": 37310,
+    "marginPct": 16.72,
+    "runnerUp": {
+     "name": "Baidyanath Mehta",
+     "party": "RJD"
+    },
+    "turnout": 73.39
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-bihar-2020",
+     "votes": 92439,
+     "voteShare": 49.33,
+     "margin": 43922,
+     "marginPct": 23.44,
+     "runnerUp": {
+      "name": "Yadubansh Kumar Yadav",
+      "party": "RJD"
+     },
+     "turnout": 63.1
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:42",
+   "member": "Rambilash Kamat",
+   "listedAs": "Rambilash Kamat",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 107041,
+    "voteShare": 48,
+    "margin": 37776,
+    "marginPct": 16.94,
+    "runnerUp": {
+     "name": "Anil Kumar",
+     "party": "CPI(ML)(L)"
+    },
+    "turnout": 73.08
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 18,
+     "sourceId": "eci-bihar-2020",
+     "votes": 82388,
+     "voteShare": 45.35,
+     "margin": 19245,
+     "marginPct": 10.59,
+     "runnerUp": {
+      "name": "Vishwa Mohan Kumar",
+      "party": "RJD"
+     },
+     "turnout": 62.83
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:43",
+   "member": "Bijendra Prasad Yadav",
+   "listedAs": "Bijendra Prasad Yadav",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-bihar-2025",
+    "votes": 109085,
+    "voteShare": 52.16,
+    "margin": 30803,
+    "marginPct": 14.73,
+    "runnerUp": {
+     "name": "Minnatullah Rahmani",
+     "party": "INC"
+    },
+    "turnout": 71.24
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-bihar-2020",
+     "votes": 86174,
+     "voteShare": 50.2,
+     "margin": 28099,
+     "marginPct": 16.37,
+     "runnerUp": {
+      "name": "Minnatullah Rahmani",
+      "party": "INC"
+     },
+     "turnout": 59.45
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:44",
+   "member": "Sonam Rani",
+   "listedAs": "Sonam Rani",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-bihar-2025",
+    "votes": 105262,
+    "voteShare": 47.48,
+    "margin": 5683,
+    "marginPct": 2.56,
+    "runnerUp": {
+     "name": "Santosh Kumar",
+     "party": "RJD"
+    },
+    "turnout": 72.84
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:45",
+   "member": "Niraj Kumar Singh",
+   "listedAs": "Niraj Kumar Singh",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 122491,
+    "voteShare": 49.18,
+    "margin": 16178,
+    "marginPct": 6.5,
+    "runnerUp": {
+     "name": "Dr. Vipin Kumar Singh",
+     "party": "RJD"
+    },
+    "turnout": 74.68
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 22,
+     "sourceId": "eci-bihar-2020",
+     "votes": 93755,
+     "voteShare": 46.39,
+     "margin": 20635,
+     "marginPct": 10.21,
+     "runnerUp": {
+      "name": "Vipin Kumar Singh",
+      "party": "RJD"
+     },
+     "turnout": 65.18
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:46",
+   "member": "Devanti Yadav",
+   "listedAs": "Devanti Yadav",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-bihar-2025",
+    "votes": 120557,
+    "voteShare": 49.89,
+    "margin": 25353,
+    "marginPct": 10.49,
+    "runnerUp": {
+     "name": "Manish Yadav",
+     "party": "RJD"
+    },
+    "turnout": 71.79
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:47",
+   "member": "Avinash Manglam",
+   "listedAs": "Avinash Manglam",
+   "last": {
+    "year": 2025,
+    "party": "RJD",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-bihar-2025",
+    "votes": 111590,
+    "voteShare": 48.44,
+    "margin": 8530,
+    "marginPct": 3.7,
+    "runnerUp": {
+     "name": "Achmit Rishidev",
+     "party": "JD(U)"
+    },
+    "turnout": 67.25
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "RJD",
+     "position": 2,
+     "candidates": 12,
+     "sourceId": "eci-bihar-2020",
+     "votes": 79597,
+     "voteShare": 42.88,
+     "turnout": 55.25
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:48",
+   "member": "Manoj Bishwas",
+   "listedAs": "Manoj Bishwas",
+   "last": {
+    "year": 2025,
+    "party": "INC",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 120114,
+    "voteShare": 47.77,
+    "margin": 221,
+    "marginPct": 0.09,
+    "runnerUp": {
+     "name": "Vidya Sagar Keshari",
+     "party": "BJP"
+    },
+    "turnout": 69.82
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:49",
+   "member": "Md. Abidur Rahman",
+   "listedAs": "Abidur Rahman",
+   "last": {
+    "year": 2025,
+    "party": "INC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 91529,
+    "voteShare": 37.81,
+    "margin": 12741,
+    "marginPct": 5.26,
+    "runnerUp": {
+     "name": "Shagufta Azim",
+     "party": "JD(U)"
+    },
+    "turnout": 72.34
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "INC",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-bihar-2020",
+     "votes": 103054,
+     "voteShare": 54.84,
+     "margin": 47936,
+     "marginPct": 25.51,
+     "runnerUp": {
+      "name": "Shagufta Azim",
+      "party": "JD(U)"
+     },
+     "turnout": 58.91
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:50",
+   "member": "Mohammad Murshid Alam",
+   "listedAs": "Mohammad Murshid Alam",
+   "last": {
+    "year": 2025,
+    "party": "AIMIM",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-bihar-2025",
+    "votes": 83737,
+    "voteShare": 38.52,
+    "margin": 28803,
+    "marginPct": 13.25,
+    "runnerUp": {
+     "name": "Manzar Alam",
+     "party": "JD(U)"
+    },
+    "turnout": 71.55
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:51",
+   "member": "Vijay Kumar Mandal",
+   "listedAs": "Vijay Kumar Mandal",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-bihar-2025",
+    "votes": 111342,
+    "voteShare": 50.56,
+    "margin": 19322,
+    "marginPct": 8.77,
+    "runnerUp": {
+     "name": "Hari Narayan Pramanik",
+     "party": "VIP"
+    },
+    "turnout": 72.74
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-bihar-2020",
+     "votes": 84128,
+     "voteShare": 46.92,
+     "margin": 13610,
+     "marginPct": 7.59,
+     "runnerUp": {
+      "name": "Shatrughan Prasad Suman",
+      "party": "RJD"
+     },
+     "turnout": 62.24
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:52",
+   "member": "Md. Tauseef Alam",
+   "listedAs": "Md Tauseef Alam",
+   "last": {
+    "year": 2025,
+    "party": "AIMIM",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-bihar-2025",
+    "votes": 87315,
+    "voteShare": 40.21,
+    "margin": 28726,
+    "marginPct": 13.23,
+    "runnerUp": {
+     "name": "Mohammed Masawar Alam",
+     "party": "INC"
+    },
+    "turnout": 74.59
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "INC",
+     "position": 3,
+     "candidates": 9,
+     "sourceId": "eci-bihar-2020",
+     "votes": 30204,
+     "voteShare": 17.51,
+     "turnout": 58.96
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:53",
+   "member": "Gopal Kumar Agarwal",
+   "listedAs": "Gopal Kumar Agarwal",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 85243,
+    "voteShare": 34.71,
+    "margin": 8822,
+    "marginPct": 3.59,
+    "runnerUp": {
+     "name": "Ghulam Hasnain",
+     "party": "AIMIM"
+    },
+    "turnout": 81.55
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "IND",
+     "position": 2,
+     "candidates": 10,
+     "sourceId": "eci-bihar-2020",
+     "votes": 56022,
+     "voteShare": 29.08,
+     "turnout": 66.14
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:54",
+   "member": "Md. Qamrul Hoda",
+   "listedAs": "Md. Qamrul Hoda",
+   "last": {
+    "year": 2025,
+    "party": "INC",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 89669,
+    "voteShare": 39.49,
+    "margin": 12794,
+    "marginPct": 5.64,
+    "runnerUp": {
+     "name": "Sweety Singh",
+     "party": "BJP"
+    },
+    "turnout": 80.18
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "AIMIM",
+     "position": 3,
+     "candidates": 20,
+     "sourceId": "eci-bihar-2020",
+     "votes": 41904,
+     "voteShare": 23.46,
+     "turnout": 60.84
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:55",
+   "member": "Md. Sarwar Alam",
+   "listedAs": "Md. Sarwar Alam",
+   "last": {
+    "year": 2025,
+    "party": "AIMIM",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-bihar-2025",
+    "votes": 81860,
+    "voteShare": 42.34,
+    "margin": 23021,
+    "marginPct": 11.91,
+    "runnerUp": {
+     "name": "Mujahid Alam",
+     "party": "RJD"
+    },
+    "turnout": 77.12
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:56",
+   "member": "Akhtarul Iman",
+   "listedAs": "Akhtarul Iman",
+   "last": {
+    "year": 2025,
+    "party": "AIMIM",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-bihar-2025",
+    "votes": 100836,
+    "voteShare": 43.5,
+    "margin": 38928,
+    "marginPct": 16.79,
+    "runnerUp": {
+     "name": "Saba Zafar",
+     "party": "JD(U)"
+    },
+    "turnout": 74.09
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "AIMIM",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-bihar-2020",
+     "votes": 94459,
+     "voteShare": 51.17,
+     "margin": 52515,
+     "marginPct": 28.45,
+     "runnerUp": {
+      "name": "Saba Zafar",
+      "party": "JD(U)"
+     },
+     "turnout": 58.81
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:57",
+   "member": "Md. Ghulam Sarwar",
+   "listedAs": "Ghulam Sarwar",
+   "last": {
+    "year": 2025,
+    "party": "AIMIM",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-bihar-2025",
+    "votes": 92766,
+    "voteShare": 41.37,
+    "margin": 27251,
+    "marginPct": 12.15,
+    "runnerUp": {
+     "name": "Vinod Kumar",
+     "party": "BJP"
+    },
+    "turnout": 78.17
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:58",
+   "member": "Nitesh Kumar Singh",
+   "listedAs": "Nitesh Kumar Singh",
+   "last": {
+    "year": 2025,
+    "party": "LJSP(RV)",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 86877,
+    "voteShare": 36.81,
+    "margin": 12875,
+    "marginPct": 5.46,
+    "runnerUp": {
+     "name": "Md. Irfan Alam",
+     "party": "INC"
+    },
+    "turnout": 81.96
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:59",
+   "member": "Krishna Kumar Rishi",
+   "listedAs": "Krishna Kumar Rishi",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-bihar-2025",
+    "votes": 122494,
+    "voteShare": 57.26,
+    "margin": 45296,
+    "marginPct": 21.17,
+    "runnerUp": {
+     "name": "Deo Narayan Rajak",
+     "party": "INC"
+    },
+    "turnout": 70.81
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-bihar-2020",
+     "votes": 93594,
+     "voteShare": 51.74,
+     "margin": 27743,
+     "marginPct": 15.34,
+     "runnerUp": {
+      "name": "Upendra Sharma",
+      "party": "RJD"
+     },
+     "turnout": 58.81
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:60",
+   "member": "Kaladhar Prasad Mandal",
+   "listedAs": "Kaladhar Prasad Mandal",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-bihar-2025",
+    "votes": 124826,
+    "voteShare": 55.45,
+    "margin": 73572,
+    "marginPct": 32.68,
+    "runnerUp": {
+     "name": "Bima Bharti",
+     "party": "RJD"
+    },
+    "turnout": 75.37
+   },
+   "earlier": [
+    {
+     "year": 2024,
+     "byElection": true,
+     "date": "2024-07-13",
+     "party": "JD(U)",
+     "position": 2,
+     "candidates": 11,
+     "sourceId": "eci-by-bihar-60-2024-07",
+     "votes": 59824,
+     "voteShare": 35.13,
+     "turnout": 54.26
+    },
+    {
+     "year": 2020,
+     "party": "IND",
+     "position": 4,
+     "candidates": 15,
+     "sourceId": "eci-bihar-2020",
+     "votes": 6197,
+     "voteShare": 3.33,
+     "turnout": 60.69
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:61",
+   "member": "Leshi Singh",
+   "listedAs": "Leshi Singh",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-bihar-2025",
+    "votes": 138750,
+    "voteShare": 57.32,
+    "margin": 55159,
+    "marginPct": 22.79,
+    "runnerUp": {
+     "name": "Santosh Kumar",
+     "party": "RJD"
+    },
+    "turnout": 76.86
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 18,
+     "sourceId": "eci-bihar-2020",
+     "votes": 97057,
+     "voteShare": 48.5,
+     "margin": 33594,
+     "marginPct": 16.79,
+     "runnerUp": {
+      "name": "Dilip Kumar Yadav",
+      "party": "RJD"
+     },
+     "turnout": 63.38
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:62",
+   "member": "Vijay Kumar Khemka",
+   "listedAs": "Vijay Kumar Khemka",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-bihar-2025",
+    "votes": 127614,
+    "voteShare": 54.79,
+    "margin": 33222,
+    "marginPct": 14.26,
+    "runnerUp": {
+     "name": "Jitendra Kumar",
+     "party": "INC"
+    },
+    "turnout": 80.07
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 23,
+     "sourceId": "eci-bihar-2020",
+     "votes": 97757,
+     "voteShare": 52.78,
+     "margin": 32154,
+     "marginPct": 17.36,
+     "runnerUp": {
+      "name": "Indu Sinha",
+      "party": "INC"
+     },
+     "turnout": 59.21
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:63",
+   "member": "Tarkishore Prasad",
+   "listedAs": "Tarkishore Prasad",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-bihar-2025",
+    "votes": 100255,
+    "voteShare": 50.52,
+    "margin": 22154,
+    "marginPct": 11.16,
+    "runnerUp": {
+     "name": "Saurav Kumar Agarwal",
+     "party": "VIP"
+    },
+    "turnout": 75.74
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 19,
+     "sourceId": "eci-bihar-2020",
+     "votes": 82669,
+     "voteShare": 48.47,
+     "margin": 10519,
+     "marginPct": 6.17,
+     "runnerUp": {
+      "name": "Dr. Ram Prakash Mahto",
+      "party": "RJD"
+     },
+     "turnout": 62.29
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:64",
+   "member": "Dulal Chandra Goswami",
+   "listedAs": "Dulal Chandra Goswami",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 16,
+    "sourceId": "eci-bihar-2025",
+    "votes": 99274,
+    "voteShare": 46.57,
+    "margin": 18368,
+    "marginPct": 8.62,
+    "runnerUp": {
+     "name": "Shakeel Ahmad Khan",
+     "party": "INC"
+    },
+    "turnout": 75.95
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:65",
+   "member": "Sangita Devi",
+   "listedAs": "Sangita Devi",
+   "last": {
+    "year": 2025,
+    "party": "LJSP(RV)",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-bihar-2025",
+    "votes": 80459,
+    "voteShare": 29.04,
+    "margin": 389,
+    "marginPct": 0.14,
+    "runnerUp": {
+     "name": "Mohammad Adil Hasan",
+     "party": "AIMIM"
+    },
+    "turnout": 79.5
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "LJP",
+     "position": 3,
+     "candidates": 14,
+     "sourceId": "eci-bihar-2020",
+     "votes": 8949,
+     "voteShare": 4.38,
+     "turnout": 61.3
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:66",
+   "member": "Nisha Singh",
+   "listedAs": "Nisha Singh",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 108565,
+    "voteShare": 42.65,
+    "margin": 7752,
+    "marginPct": 3.05,
+    "runnerUp": {
+     "name": "Ishrat Parween",
+     "party": "RJD"
+    },
+    "turnout": 81.16
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-bihar-2020",
+     "votes": 79974,
+     "voteShare": 39.97,
+     "margin": 2972,
+     "marginPct": 1.49,
+     "runnerUp": {
+      "name": "Tauquir Alam",
+      "party": "INC"
+     },
+     "turnout": 65.46
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:67",
+   "member": "Manohar Prasad Singh",
+   "listedAs": "Manohar Prasad Singh",
+   "last": {
+    "year": 2025,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-bihar-2025",
+    "votes": 114754,
+    "voteShare": 48.16,
+    "margin": 15168,
+    "marginPct": 6.37,
+    "runnerUp": {
+     "name": "Shambhu Kumar Suman",
+     "party": "JD(U)"
+    },
+    "turnout": 80.04
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "INC",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-bihar-2020",
+     "votes": 83032,
+     "voteShare": 45.81,
+     "margin": 21209,
+     "marginPct": 11.7,
+     "runnerUp": {
+      "name": "Shambhu Kumar Suman",
+      "party": "JD(U)"
+     },
+     "turnout": 63.1
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:68",
+   "member": "Bijay Singh",
+   "listedAs": "Bijay Singh",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-bihar-2025",
+    "votes": 107842,
+    "voteShare": 47.18,
+    "margin": 10984,
+    "marginPct": 4.81,
+    "runnerUp": {
+     "name": "Tauquir Alam",
+     "party": "INC"
+    },
+    "turnout": 81.71
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-bihar-2020",
+     "votes": 81752,
+     "voteShare": 44.71,
+     "margin": 10438,
+     "marginPct": 5.71,
+     "runnerUp": {
+      "name": "Neeraj Kumar",
+      "party": "RJD"
+     },
+     "turnout": 67.23
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:69",
+   "member": "Kavita Devi",
+   "listedAs": "Kavita Devi",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-bihar-2025",
+    "votes": 123495,
+    "voteShare": 51.82,
+    "margin": 22257,
+    "marginPct": 9.34,
+    "runnerUp": {
+     "name": "Punam Kumari @ Punam Paswan",
+     "party": "INC"
+    },
+    "turnout": 79.74
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-bihar-2020",
+     "votes": 104625,
+     "voteShare": 53.31,
+     "margin": 28943,
+     "marginPct": 14.75,
+     "runnerUp": {
+      "name": "Punam Kumari Alias Punam Paswan",
+      "party": "INC"
+     },
+     "turnout": 67.39
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:70",
+   "member": "Narendra Narayan Yadav",
+   "listedAs": "Narendra Narayan Yadav",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 138401,
+    "voteShare": 53.98,
+    "margin": 55465,
+    "marginPct": 21.63,
+    "runnerUp": {
+     "name": "Nabin Kumar",
+     "party": "VIP"
+    },
+    "turnout": 71.16
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-bihar-2020",
+     "votes": 102517,
+     "voteShare": 48.17,
+     "margin": 28680,
+     "marginPct": 13.48,
+     "runnerUp": {
+      "name": "Nabin Kumar",
+      "party": "RJD"
+     },
+     "turnout": 61.76
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:71",
+   "member": "Niranjan Kumar Mehta",
+   "listedAs": "Niranjan Kumar Mehta",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-bihar-2025",
+    "votes": 116622,
+    "voteShare": 52.12,
+    "margin": 31622,
+    "marginPct": 14.13,
+    "runnerUp": {
+     "name": "Renu Kumari",
+     "party": "RJD"
+    },
+    "turnout": 68.33
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:72",
+   "member": "Ramesh Rishi",
+   "listedAs": "Ramesh Rishi",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-bihar-2025",
+    "votes": 106416,
+    "voteShare": 46.43,
+    "margin": 2982,
+    "marginPct": 1.3,
+    "runnerUp": {
+     "name": "Chandrahas Chaupal",
+     "party": "RJD"
+    },
+    "turnout": 69.48
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:73",
+   "member": "Chandra Shekhar",
+   "listedAs": "Chandra Shekhar",
+   "last": {
+    "year": 2025,
+    "party": "RJD",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-bihar-2025",
+    "votes": 108464,
+    "voteShare": 45.27,
+    "margin": 7809,
+    "marginPct": 3.26,
+    "runnerUp": {
+     "name": "Kavita Kumari Saha",
+     "party": "JD(U)"
+    },
+    "turnout": 69.33
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "RJD",
+     "position": 1,
+     "candidates": 18,
+     "sourceId": "eci-bihar-2020",
+     "votes": 81116,
+     "voteShare": 39.52,
+     "margin": 16046,
+     "marginPct": 7.82,
+     "runnerUp": {
+      "name": "Nikhil Mandal",
+      "party": "JD(U)"
+     },
+     "turnout": 62.06
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:74",
+   "member": "Ratnesh Sada",
+   "listedAs": "Ratnesh Sada",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-bihar-2025",
+    "votes": 97833,
+    "voteShare": 47.39,
+    "margin": 13454,
+    "marginPct": 6.52,
+    "runnerUp": {
+     "name": "Sarita Devi",
+     "party": "INC"
+    },
+    "turnout": 68.35
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 16,
+     "sourceId": "eci-bihar-2020",
+     "votes": 67678,
+     "voteShare": 40.2,
+     "margin": 13466,
+     "marginPct": 8,
+     "runnerUp": {
+      "name": "Tarni Rishideo",
+      "party": "INC"
+     },
+     "turnout": 53.73
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:75",
+   "member": "Indrajeet Prasad Gupta",
+   "listedAs": "Indrajeet Prasad Gupta",
+   "last": {
+    "year": 2025,
+    "party": "IIP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 115036,
+    "voteShare": 44.28,
+    "margin": 2038,
+    "marginPct": 0.78,
+    "runnerUp": {
+     "name": "Alok Ranjan",
+     "party": "BJP"
+    },
+    "turnout": 70.07
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:76",
+   "member": "Sanjay Kumar Singh",
+   "listedAs": "Sanjay Kumar Singh",
+   "last": {
+    "year": 2025,
+    "party": "LJSP(RV)",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-bihar-2025",
+    "votes": 109699,
+    "voteShare": 46.94,
+    "margin": 7930,
+    "marginPct": 3.39,
+    "runnerUp": {
+     "name": "Yusuf Salahuddin",
+     "party": "RJD"
+    },
+    "turnout": 69.36
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:77",
+   "member": "Gautam Krishna",
+   "listedAs": "Gautam Krishna",
+   "last": {
+    "year": 2025,
+    "party": "RJD",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-bihar-2025",
+    "votes": 93752,
+    "voteShare": 46.19,
+    "margin": 3740,
+    "marginPct": 1.84,
+    "runnerUp": {
+     "name": "Gunjeshwar Sah",
+     "party": "JD(U)"
+    },
+    "turnout": 70.45
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "RJD",
+     "position": 2,
+     "candidates": 15,
+     "sourceId": "eci-bihar-2020",
+     "votes": 64686,
+     "voteShare": 36.9,
+     "turnout": 58.76
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:78",
+   "member": "Atirek Kumar",
+   "listedAs": "Atirek Kumar",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 85685,
+    "voteShare": 52.25,
+    "margin": 36441,
+    "marginPct": 22.22,
+    "runnerUp": {
+     "name": "Ganesh Bharti",
+     "party": "IND"
+    },
+    "turnout": 63.09
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:79",
+   "member": "Sujit Kumar",
+   "listedAs": "Sujit Kumar",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-bihar-2025",
+    "votes": 77682,
+    "voteShare": 46.18,
+    "margin": 5669,
+    "marginPct": 3.37,
+    "runnerUp": {
+     "name": "Afzal Ali Khan",
+     "party": "RJD"
+    },
+    "turnout": 64.27
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:80",
+   "member": "Binay Kumar Choudhary",
+   "listedAs": "Binay Kumar Choudhary",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-bihar-2025",
+    "votes": 84207,
+    "voteShare": 44.7,
+    "margin": 13603,
+    "marginPct": 7.22,
+    "runnerUp": {
+     "name": "Mithilesh Kumar Choudhary",
+     "party": "INC"
+    },
+    "turnout": 62.68
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-bihar-2020",
+     "votes": 61416,
+     "voteShare": 37.58,
+     "margin": 6590,
+     "marginPct": 4.03,
+     "runnerUp": {
+      "name": "Mithilesh Kumar Choudhary",
+      "party": "INC"
+     },
+     "turnout": 56.51
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:81",
+   "member": "Shu Shree Maithili Thakur",
+   "listedAs": "Maithili Thakur",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-bihar-2025",
+    "votes": 84915,
+    "voteShare": 49.05,
+    "margin": 11730,
+    "marginPct": 6.78,
+    "runnerUp": {
+     "name": "Binod Mishra",
+     "party": "RJD"
+    },
+    "turnout": 60.59
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:82",
+   "member": "Rajesh Kumar Mandal",
+   "listedAs": "Rajesh Kumar Mandal",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 80624,
+    "voteShare": 44.05,
+    "margin": 18392,
+    "marginPct": 10.05,
+    "runnerUp": {
+     "name": "Lalit Kumar Yadav",
+     "party": "RJD"
+    },
+    "turnout": 63.06
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:83",
+   "member": "Sanjay Saraogi",
+   "listedAs": "Sanjay Saraogi",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 97453,
+    "voteShare": 49.66,
+    "margin": 24593,
+    "marginPct": 12.53,
+    "runnerUp": {
+     "name": "Umesh Sahani",
+     "party": "VIP"
+    },
+    "turnout": 60.29
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 19,
+     "sourceId": "eci-bihar-2020",
+     "votes": 84144,
+     "voteShare": 49.32,
+     "margin": 10639,
+     "marginPct": 6.24,
+     "runnerUp": {
+      "name": "Amar Nath Gami",
+      "party": "RJD"
+     },
+     "turnout": 55.79
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:84",
+   "member": "Dr. Ram Chandra Prasad",
+   "listedAs": "Ram Chandra Prasad",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 77222,
+    "voteShare": 45.68,
+    "margin": 11839,
+    "marginPct": 7,
+    "runnerUp": {
+     "name": "Shyam Bharti",
+     "party": "CPI(M)"
+    },
+    "turnout": 66.67
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-bihar-2020",
+     "votes": 67030,
+     "voteShare": 46.86,
+     "margin": 10252,
+     "marginPct": 7.17,
+     "runnerUp": {
+      "name": "Bhola Yadav",
+      "party": "RJD"
+     },
+     "turnout": 59.1
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:85",
+   "member": "Madan Sahni",
+   "listedAs": "Madan Sahni",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 17,
+    "sourceId": "eci-bihar-2025",
+    "votes": 96300,
+    "voteShare": 45.24,
+    "margin": 12011,
+    "marginPct": 5.64,
+    "runnerUp": {
+     "name": "Bhola Yadav",
+     "party": "RJD"
+    },
+    "turnout": 70.52
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-bihar-2020",
+     "votes": 68538,
+     "voteShare": 38.5,
+     "margin": 2629,
+     "marginPct": 1.48,
+     "runnerUp": {
+      "name": "Ramesh Choudhary",
+      "party": "RJD"
+     },
+     "turnout": 59.34
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:86",
+   "member": "Murari Mohan Jha",
+   "listedAs": "Murari Mohan Jha",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 89123,
+    "voteShare": 46.28,
+    "margin": 7305,
+    "marginPct": 3.79,
+    "runnerUp": {
+     "name": "Faraz Fatmi",
+     "party": "RJD"
+    },
+    "turnout": 64.42
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-bihar-2020",
+     "votes": 76372,
+     "voteShare": 46.75,
+     "margin": 5126,
+     "marginPct": 3.14,
+     "runnerUp": {
+      "name": "Abdul Bari Siddiqui",
+      "party": "RJD"
+     },
+     "turnout": 56.4
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:87",
+   "member": "Jibesh Kumar",
+   "listedAs": "Jibesh Kumar",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-bihar-2025",
+    "votes": 100496,
+    "voteShare": 50.16,
+    "margin": 21862,
+    "marginPct": 10.91,
+    "runnerUp": {
+     "name": "Rishi Mishra",
+     "party": "INC"
+    },
+    "turnout": 63.65
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-bihar-2020",
+     "votes": 87376,
+     "voteShare": 51.66,
+     "margin": 21796,
+     "marginPct": 12.89,
+     "runnerUp": {
+      "name": "Maskoor Ahmad Usmani",
+      "party": "INC"
+     },
+     "turnout": 54.14
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:88",
+   "member": "Komal Singh",
+   "listedAs": "Komal Singh",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-bihar-2025",
+    "votes": 108104,
+    "voteShare": 48.31,
+    "margin": 23417,
+    "marginPct": 10.46,
+    "runnerUp": {
+     "name": "Niranjan Roy",
+     "party": "RJD"
+    },
+    "turnout": 69.43
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "LJP",
+     "position": 3,
+     "candidates": 31,
+     "sourceId": "eci-bihar-2020",
+     "votes": 36851,
+     "voteShare": 20.29,
+     "turnout": 57.45
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:89",
+   "member": "Rama Nishad",
+   "listedAs": "Rama Nishad",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-bihar-2025",
+    "votes": 104085,
+    "voteShare": 50.06,
+    "margin": 57206,
+    "marginPct": 27.51,
+    "runnerUp": {
+     "name": "Bhogendra Sahni",
+     "party": "VIP"
+    },
+    "turnout": 66.71
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:90",
+   "member": "Ajay Kumar",
+   "listedAs": "Ajay Kumar",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-bihar-2025",
+    "votes": 113411,
+    "voteShare": 51.59,
+    "margin": 34238,
+    "marginPct": 15.57,
+    "runnerUp": {
+     "name": "Rajeev Kumar Urf Munna Yadav",
+     "party": "RJD"
+    },
+    "turnout": 77.71
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "LJP",
+     "position": 3,
+     "candidates": 20,
+     "sourceId": "eci-bihar-2020",
+     "votes": 43496,
+     "voteShare": 24.28,
+     "turnout": 65.26
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:91",
+   "member": "Baby Kumari",
+   "listedAs": "Baby Kumari",
+   "last": {
+    "year": 2025,
+    "party": "LJSP(RV)",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-bihar-2025",
+    "votes": 108186,
+    "voteShare": 49.43,
+    "margin": 20316,
+    "marginPct": 9.28,
+    "runnerUp": {
+     "name": "Amar Kumar Paswan",
+     "party": "RJD"
+    },
+    "turnout": 76.51
+   },
+   "earlier": [
+    {
+     "year": 2022,
+     "byElection": true,
+     "date": "2022-04-16",
+     "party": "BJP",
+     "position": 2,
+     "candidates": 13,
+     "sourceId": "eci-by-bihar-91-2022-04",
+     "votes": 45909,
+     "voteShare": 26.98,
+     "turnout": 58.49
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:92",
+   "member": "Aditya Kumar",
+   "listedAs": "Aditya Kumar",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-bihar-2025",
+    "votes": 98723,
+    "voteShare": 47.9,
+    "margin": 15050,
+    "marginPct": 7.3,
+    "runnerUp": {
+     "name": "Umesh Kumar Ram",
+     "party": "INC"
+    },
+    "turnout": 75.39
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:93",
+   "member": "Kedar Prasad Gupta",
+   "listedAs": "Kedar Pd Gupta",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 20,
+    "sourceId": "eci-bihar-2025",
+    "votes": 107811,
+    "voteShare": 46.49,
+    "margin": 9718,
+    "marginPct": 4.19,
+    "runnerUp": {
+     "name": "Sunil Kumar Suman",
+     "party": "RJD"
+    },
+    "turnout": 75.72
+   },
+   "earlier": [
+    {
+     "year": 2022,
+     "byElection": true,
+     "date": "2022-12-08",
+     "party": "BJP",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-by-bihar-93-2022-12",
+     "votes": 76722,
+     "voteShare": 42.38,
+     "margin": 3649,
+     "marginPct": 2.02,
+     "runnerUp": {
+      "name": "Manoj Ku. Singh",
+      "party": "JD(U)"
+     },
+     "turnout": 58.07
+    },
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 19,
+     "sourceId": "eci-bihar-2020",
+     "votes": 77837,
+     "voteShare": 39.86,
+     "turnout": 64.18
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:94",
+   "member": "Ranjan Kumar",
+   "listedAs": "Ranjan Kumar",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 20,
+    "sourceId": "eci-bihar-2025",
+    "votes": 100477,
+    "voteShare": 53.43,
+    "margin": 32657,
+    "marginPct": 17.36,
+    "runnerUp": {
+     "name": "Bijendra Chaudhary",
+     "party": "INC"
+    },
+    "turnout": 59.35
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:95",
+   "member": "Ajit Kumar",
+   "listedAs": "Ajit Kumar",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 117299,
+    "voteShare": 50.43,
+    "margin": 25795,
+    "marginPct": 11.09,
+    "runnerUp": {
+     "name": "Mohammad Israil Mansuri",
+     "party": "RJD"
+    },
+    "turnout": 72.83
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "IND",
+     "position": 2,
+     "candidates": 22,
+     "sourceId": "eci-bihar-2020",
+     "votes": 54144,
+     "voteShare": 27.63,
+     "turnout": 63.28
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:96",
+   "member": "Arun Kumar Singh",
+   "listedAs": "Arun Kumar Singh",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-bihar-2025",
+    "votes": 96879,
+    "voteShare": 47.14,
+    "margin": 29052,
+    "marginPct": 14.14,
+    "runnerUp": {
+     "name": "Rakesh Kumar",
+     "party": "VIP"
+    },
+    "turnout": 73.82
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-bihar-2020",
+     "votes": 87407,
+     "voteShare": 49.47,
+     "margin": 43654,
+     "marginPct": 24.71,
+     "runnerUp": {
+      "name": "Nand Kumar Rai",
+      "party": "RJD"
+     },
+     "turnout": 61.12
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:97",
+   "member": "Shankar Prasad",
+   "listedAs": "Shankar Prasad",
+   "last": {
+    "year": 2025,
+    "party": "RJD",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 95272,
+    "voteShare": 41.76,
+    "margin": 28827,
+    "marginPct": 12.63,
+    "runnerUp": {
+     "name": "Madan Chaudhary",
+     "party": "RLM"
+    },
+    "turnout": 72.87
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "IND",
+     "position": 2,
+     "candidates": 19,
+     "sourceId": "eci-bihar-2020",
+     "votes": 62694,
+     "voteShare": 33.15,
+     "turnout": 60.24
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:98",
+   "member": "Raju Kumar Singh",
+   "listedAs": "Raju Kumar Singh",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 106322,
+    "voteShare": 48.43,
+    "margin": 13522,
+    "marginPct": 6.16,
+    "runnerUp": {
+     "name": "Prithwinath Ray",
+     "party": "RJD"
+    },
+    "turnout": 72.81
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "VIP",
+     "position": 1,
+     "candidates": 20,
+     "sourceId": "eci-bihar-2020",
+     "votes": 81203,
+     "voteShare": 44.25,
+     "margin": 15333,
+     "marginPct": 8.36,
+     "runnerUp": {
+      "name": "Ramvichar Rai",
+      "party": "RJD"
+     },
+     "turnout": 59.56
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:99",
+   "member": "Mithilesh Tiwari",
+   "listedAs": "Mithilesh Tiwari",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-bihar-2025",
+    "votes": 104133,
+    "voteShare": 49.05,
+    "margin": 16953,
+    "marginPct": 7.99,
+    "runnerUp": {
+     "name": "Prem Shankar Prasad",
+     "party": "RJD"
+    },
+    "turnout": 68.84
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 13,
+     "sourceId": "eci-bihar-2020",
+     "votes": 56694,
+     "voteShare": 30.95,
+     "turnout": 57.71
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:100",
+   "member": "Manjeet Kumar Singh",
+   "listedAs": "Manjeet Kumar Singh",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-bihar-2025",
+    "votes": 88657,
+    "voteShare": 45.66,
+    "margin": 12374,
+    "marginPct": 6.37,
+    "runnerUp": {
+     "name": "Dilip Kumar Singh",
+     "party": "RJD"
+    },
+    "turnout": 68.33
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:101",
+   "member": "Subhash Singh",
+   "listedAs": "Subhash Singh",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-bihar-2025",
+    "votes": 96892,
+    "voteShare": 48.72,
+    "margin": 28972,
+    "marginPct": 14.57,
+    "runnerUp": {
+     "name": "Om Prakash Garg",
+     "party": "INC"
+    },
+    "turnout": 66.95
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:102",
+   "member": "Amrendra Kumar Pandey",
+   "listedAs": "Amrendra Kumar Pandey",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-bihar-2025",
+    "votes": 101425,
+    "voteShare": 50.21,
+    "margin": 24491,
+    "marginPct": 12.12,
+    "runnerUp": {
+     "name": "Harinarayan Singh",
+     "party": "INC"
+    },
+    "turnout": 67.31
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-bihar-2020",
+     "votes": 74359,
+     "voteShare": 41.19,
+     "margin": 20630,
+     "marginPct": 11.43,
+     "runnerUp": {
+      "name": "Kali Prasad Pandey",
+      "party": "INC"
+     },
+     "turnout": 55.85
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:103",
+   "member": "Sunil Kumar",
+   "listedAs": "Sunil Kumar",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-bihar-2025",
+    "votes": 101469,
+    "voteShare": 47.61,
+    "margin": 16163,
+    "marginPct": 7.58,
+    "runnerUp": {
+     "name": "Dhananjay",
+     "party": "CPI(ML)(L)"
+    },
+    "turnout": 63.13
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-bihar-2020",
+     "votes": 74067,
+     "voteShare": 40.5,
+     "margin": 462,
+     "marginPct": 0.25,
+     "runnerUp": {
+      "name": "Jitendra Paswan",
+      "party": "CPI(ML)(L)"
+     },
+     "turnout": 53.98
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:104",
+   "member": "Ramsewak Singh",
+   "listedAs": "Ramsewak Singh",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 92121,
+    "voteShare": 46.99,
+    "margin": 12348,
+    "marginPct": 6.3,
+    "runnerUp": {
+     "name": "Rajesh Kumar Singh",
+     "party": "RJD"
+    },
+    "turnout": 67.34
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 2,
+     "candidates": 15,
+     "sourceId": "eci-bihar-2020",
+     "votes": 56204,
+     "voteShare": 32.29,
+     "turnout": 57.24
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:105",
+   "member": "Mangal Pandey",
+   "listedAs": "Mangal Pandey",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 92379,
+    "voteShare": 48.47,
+    "margin": 9370,
+    "marginPct": 4.92,
+    "runnerUp": {
+     "name": "Awadh Bihari Choudhary",
+     "party": "RJD"
+    },
+    "turnout": 59.71
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:106",
+   "member": "Bhism Pratap Singh",
+   "listedAs": "Bhism Pratap Singh",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 66227,
+    "voteShare": 41.94,
+    "margin": 2626,
+    "marginPct": 1.66,
+    "runnerUp": {
+     "name": "Amarjeet Kushwaha",
+     "party": "CPI(ML)(L)"
+    },
+    "turnout": 57.13
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:107",
+   "member": "Vishnu Deo Paswan",
+   "listedAs": "Vishnu Deo Paswan",
+   "last": {
+    "year": 2025,
+    "party": "LJSP(RV)",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-bihar-2025",
+    "votes": 83014,
+    "voteShare": 47.38,
+    "margin": 9572,
+    "marginPct": 5.46,
+    "runnerUp": {
+     "name": "Satyadeo Ram",
+     "party": "CPI(ML)(L)"
+    },
+    "turnout": 56.88
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:108",
+   "member": "Osama Shahab",
+   "listedAs": "Osama Shahab",
+   "last": {
+    "year": 2025,
+    "party": "RJD",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-bihar-2025",
+    "votes": 88278,
+    "voteShare": 48.81,
+    "margin": 9248,
+    "marginPct": 5.11,
+    "runnerUp": {
+     "name": "Vikash Kumar Singh",
+     "party": "JD(U)"
+    },
+    "turnout": 61.38
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:109",
+   "member": "Karnjeet Singh alias Vyas Singh",
+   "listedAs": "Karnjeet Singh Alias Vyas Singh",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-bihar-2025",
+    "votes": 87047,
+    "voteShare": 47.02,
+    "margin": 18367,
+    "marginPct": 9.92,
+    "runnerUp": {
+     "name": "Amarnath Yadav",
+     "party": "CPI(ML)(L)"
+    },
+    "turnout": 58.64
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-bihar-2020",
+     "votes": 71934,
+     "voteShare": 44.09,
+     "margin": 11320,
+     "marginPct": 6.94,
+     "runnerUp": {
+      "name": "Amarnath Yadav",
+      "party": "CPI(ML)(L)"
+     },
+     "turnout": 51.11
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:110",
+   "member": "Indradev Singh",
+   "listedAs": "Indradev Singh",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-bihar-2025",
+    "votes": 93600,
+    "voteShare": 47.51,
+    "margin": 12136,
+    "marginPct": 6.16,
+    "runnerUp": {
+     "name": "Arun Kumar Gupta",
+     "party": "RJD"
+    },
+    "turnout": 63.53
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:111",
+   "member": "Devesh Kant Singh",
+   "listedAs": "Devesh Kant Singh",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 105909,
+    "voteShare": 49.64,
+    "margin": 12385,
+    "marginPct": 5.81,
+    "runnerUp": {
+     "name": "Anwarul Haque",
+     "party": "RJD"
+    },
+    "turnout": 64.42
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 24,
+     "sourceId": "eci-bihar-2020",
+     "votes": 87368,
+     "voteShare": 45.66,
+     "margin": 11891,
+     "marginPct": 6.21,
+     "runnerUp": {
+      "name": "Nutan Devi",
+      "party": "RJD"
+     },
+     "turnout": 57.8
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:112",
+   "member": "Hem Narayan Sah",
+   "listedAs": "Hem Narayan Sah",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-bihar-2025",
+    "votes": 86813,
+    "voteShare": 46.22,
+    "margin": 21099,
+    "marginPct": 11.23,
+    "runnerUp": {
+     "name": "Vishal Kumar Jaiswal",
+     "party": "RJD"
+    },
+    "turnout": 62.11
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 2,
+     "candidates": 27,
+     "sourceId": "eci-bihar-2020",
+     "votes": 46849,
+     "voteShare": 28.86,
+     "turnout": 53.62
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:113",
+   "member": "Manoranjan Singh",
+   "listedAs": "Manoranjan Singh",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 84077,
+    "voteShare": 49.16,
+    "margin": 22708,
+    "marginPct": 13.28,
+    "runnerUp": {
+     "name": "Srikant Yadav",
+     "party": "RJD"
+    },
+    "turnout": 58.64
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:114",
+   "member": "Randhir Kumar Singh",
+   "listedAs": "Randhir Kumar Singh",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-bihar-2025",
+    "votes": 68455,
+    "voteShare": 38.53,
+    "margin": 9787,
+    "marginPct": 5.51,
+    "runnerUp": {
+     "name": "Dr. Satyendra Yadav",
+     "party": "CPI(M)"
+    },
+    "turnout": 60.31
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:115",
+   "member": "Kedar Nath Singh",
+   "listedAs": "Kedar Nath Singh",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-bihar-2025",
+    "votes": 95606,
+    "voteShare": 47.7,
+    "margin": 15436,
+    "marginPct": 7.7,
+    "runnerUp": {
+     "name": "Chandni Devi",
+     "party": "RJD"
+    },
+    "turnout": 63.14
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "RJD",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-bihar-2020",
+     "votes": 65194,
+     "voteShare": 38.74,
+     "margin": 27789,
+     "marginPct": 16.51,
+     "runnerUp": {
+      "name": "Virendra Kumar Ojha",
+      "party": "VIP"
+     },
+     "turnout": 52.84
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:116",
+   "member": "Janak Singh",
+   "listedAs": "Janak Singh",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-bihar-2025",
+    "votes": 85564,
+    "voteShare": 44.21,
+    "margin": 1329,
+    "marginPct": 0.69,
+    "runnerUp": {
+     "name": "Shailendra Pratap",
+     "party": "RJD"
+    },
+    "turnout": 64.83
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 17,
+     "sourceId": "eci-bihar-2020",
+     "votes": 53430,
+     "voteShare": 32.15,
+     "margin": 11307,
+     "marginPct": 6.8,
+     "runnerUp": {
+      "name": "Sipahi Lal Mahto",
+      "party": "RJD"
+     },
+     "turnout": 54.9
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:117",
+   "member": "Jitendra Kumar Rai",
+   "listedAs": "Jitendra Kumar Rai",
+   "last": {
+    "year": 2025,
+    "party": "RJD",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-bihar-2025",
+    "votes": 86118,
+    "voteShare": 47.97,
+    "margin": 27928,
+    "marginPct": 15.56,
+    "runnerUp": {
+     "name": "Naveen Kumar Singh Uraf Abhay Singh",
+     "party": "JSRJ"
+    },
+    "turnout": 66.11
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "RJD",
+     "position": 1,
+     "candidates": 22,
+     "sourceId": "eci-bihar-2020",
+     "votes": 59812,
+     "voteShare": 39.44,
+     "margin": 11385,
+     "marginPct": 7.51,
+     "runnerUp": {
+      "name": "Altaf Alam",
+      "party": "JD(U)"
+     },
+     "turnout": 56.61
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:118",
+   "member": "Chhoti Kumari",
+   "listedAs": "Chhoti Kumari",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 86845,
+    "voteShare": 45.86,
+    "margin": 7600,
+    "marginPct": 4.01,
+    "runnerUp": {
+     "name": "Shatrughan Yadav",
+     "party": "RJD"
+    },
+    "turnout": 58.25
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:119",
+   "member": "Surendra Ram",
+   "listedAs": "Surendra Ram",
+   "last": {
+    "year": 2025,
+    "party": "RJD",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 91134,
+    "voteShare": 44.78,
+    "margin": 12804,
+    "marginPct": 6.29,
+    "runnerUp": {
+     "name": "Simant Mrinal",
+     "party": "LJSP(RV)"
+    },
+    "turnout": 65.4
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "RJD",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-bihar-2020",
+     "votes": 83412,
+     "voteShare": 47.21,
+     "margin": 9937,
+     "marginPct": 5.62,
+     "runnerUp": {
+      "name": "Gyanchand Manjhi",
+      "party": "BJP"
+     },
+     "turnout": 57.53
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:120",
+   "member": "Krishan Kumar Mantoo",
+   "listedAs": "Krishan Kumar Mantoo",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-bihar-2025",
+    "votes": 75525,
+    "voteShare": 44.52,
+    "margin": 3808,
+    "marginPct": 2.24,
+    "runnerUp": {
+     "name": "Sunil Kumar",
+     "party": "RJD"
+    },
+    "turnout": 67.65
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-bihar-2020",
+     "votes": 63316,
+     "voteShare": 42.29,
+     "margin": 3681,
+     "marginPct": 2.46,
+     "runnerUp": {
+      "name": "Sunil Kumar",
+      "party": "RJD"
+     },
+     "turnout": 56.77
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:121",
+   "member": "Karishma",
+   "listedAs": "Karishma",
+   "last": {
+    "year": 2025,
+    "party": "RJD",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-bihar-2025",
+    "votes": 89093,
+    "voteShare": 49.16,
+    "margin": 25772,
+    "marginPct": 14.22,
+    "runnerUp": {
+     "name": "Chhote Lal Rai",
+     "party": "JD(U)"
+    },
+    "turnout": 66.98
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:122",
+   "member": "Vinay Kumar Singh",
+   "listedAs": "Vinay Kumar Singh",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-bihar-2025",
+    "votes": 90842,
+    "voteShare": 45.59,
+    "margin": 4767,
+    "marginPct": 2.39,
+    "runnerUp": {
+     "name": "Dr. Ramanuj Prasad",
+     "party": "RJD"
+    },
+    "turnout": 68.7
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 15,
+     "sourceId": "eci-bihar-2020",
+     "votes": 66561,
+     "voteShare": 39.18,
+     "turnout": 58.96
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:123",
+   "member": "Awadhesh Singh",
+   "listedAs": "Awadhesh Singh",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-bihar-2025",
+    "votes": 113221,
+    "voteShare": 50.27,
+    "margin": 18509,
+    "marginPct": 8.22,
+    "runnerUp": {
+     "name": "Deo Kumar Chaurasia",
+     "party": "RJD"
+    },
+    "turnout": 67.06
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 18,
+     "sourceId": "eci-bihar-2020",
+     "votes": 85552,
+     "voteShare": 44.55,
+     "margin": 2990,
+     "marginPct": 1.56,
+     "runnerUp": {
+      "name": "Deo Kumar Chaurasia",
+      "party": "RJD"
+     },
+     "turnout": 57.2
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:124",
+   "member": "Sanjay Kumar Singh",
+   "listedAs": "Sanjay Kumar Singh",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 127650,
+    "voteShare": 53.14,
+    "margin": 32167,
+    "marginPct": 13.39,
+    "runnerUp": {
+     "name": "Shivani Shukla",
+     "party": "RJD"
+    },
+    "turnout": 69.8
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:125",
+   "member": "Siddharth Patel",
+   "listedAs": "Siddharth Patel",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 108377,
+    "voteShare": 45.6,
+    "margin": 32590,
+    "marginPct": 13.71,
+    "runnerUp": {
+     "name": "Ajay Kumar Kushwaha",
+     "party": "RJD"
+    },
+    "turnout": 70.41
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-bihar-2020",
+     "votes": 69780,
+     "voteShare": 35.96,
+     "margin": 7413,
+     "marginPct": 3.82,
+     "runnerUp": {
+      "name": "Sanjeev Singh",
+      "party": "INC"
+     },
+     "turnout": 59.01
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:126",
+   "member": "Sanjay Kumar Singh",
+   "listedAs": "Sanjay Kumar Singh",
+   "last": {
+    "year": 2025,
+    "party": "LJSP(RV)",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-bihar-2025",
+    "votes": 87641,
+    "voteShare": 41.47,
+    "margin": 44997,
+    "marginPct": 21.29,
+    "runnerUp": {
+     "name": "Mukesh Kumar Raushan",
+     "party": "RJD"
+    },
+    "turnout": 71.34
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "LJP",
+     "position": 3,
+     "candidates": 23,
+     "sourceId": "eci-bihar-2020",
+     "votes": 25198,
+     "voteShare": 14.65,
+     "turnout": 60.04
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:127",
+   "member": "Mahendra Ram",
+   "listedAs": "Mahendra Ram",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-bihar-2025",
+    "votes": 96258,
+    "voteShare": 52.31,
+    "margin": 48189,
+    "marginPct": 26.19,
+    "runnerUp": {
+     "name": "Pratima Kumari",
+     "party": "INC"
+    },
+    "turnout": 65.35
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 2,
+     "candidates": 14,
+     "sourceId": "eci-bihar-2020",
+     "votes": 52503,
+     "voteShare": 34.49,
+     "turnout": 55.91
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:128",
+   "member": "Tejashwi Prasad Yadav",
+   "listedAs": "Tejashwi Prasad Yadav",
+   "last": {
+    "year": 2025,
+    "party": "RJD",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 118597,
+    "voteShare": 49.74,
+    "margin": 14532,
+    "marginPct": 6.09,
+    "runnerUp": {
+     "name": "Satish Kumar",
+     "party": "BJP"
+    },
+    "turnout": 69.02
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "RJD",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-bihar-2020",
+     "votes": 97404,
+     "voteShare": 48.74,
+     "margin": 38174,
+     "marginPct": 19.1,
+     "runnerUp": {
+      "name": "Satish Kumar",
+      "party": "BJP"
+     },
+     "turnout": 58.03
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:129",
+   "member": "Umesh Singh Kushwaha",
+   "listedAs": "Umesh Singh Kushwaha",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-bihar-2025",
+    "votes": 98050,
+    "voteShare": 48.59,
+    "margin": 38558,
+    "marginPct": 19.11,
+    "runnerUp": {
+     "name": "Ravindra Kumar Singh",
+     "party": "RJD"
+    },
+    "turnout": 66.94
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 2,
+     "candidates": 13,
+     "sourceId": "eci-bihar-2020",
+     "votes": 53774,
+     "voteShare": 32.54,
+     "turnout": 54.38
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:130",
+   "member": "Lakhendra Kumar Raushan",
+   "listedAs": "Lakhendra Kumar Raushan",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 108356,
+    "voteShare": 51.71,
+    "margin": 22380,
+    "marginPct": 10.68,
+    "runnerUp": {
+     "name": "Prema Chaudhary",
+     "party": "RJD"
+    },
+    "turnout": 69.62
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-bihar-2020",
+     "votes": 86509,
+     "voteShare": 52.15,
+     "margin": 25839,
+     "marginPct": 15.58,
+     "runnerUp": {
+      "name": "Shiv Chandra Ram",
+      "party": "RJD"
+     },
+     "turnout": 57.07
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:131",
+   "member": "Maheshwar Hazari",
+   "listedAs": "Maheshwar Hazari",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-bihar-2025",
+    "votes": 118162,
+    "voteShare": 49.3,
+    "margin": 38586,
+    "marginPct": 16.1,
+    "runnerUp": {
+     "name": "Ranjeet Kumar Ram",
+     "party": "CPI(ML)(L)"
+    },
+    "turnout": 73.76
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-bihar-2020",
+     "votes": 72279,
+     "voteShare": 38.46,
+     "margin": 10251,
+     "marginPct": 5.45,
+     "runnerUp": {
+      "name": "Ranjeet Kumar Ram",
+      "party": "CPI(ML)(L)"
+     },
+     "turnout": 57.93
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:132",
+   "member": "Manjarik Mrinal",
+   "listedAs": "Manjarik Mrinal",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 108968,
+    "voteShare": 46.41,
+    "margin": 34436,
+    "marginPct": 14.67,
+    "runnerUp": {
+     "name": "Phoolbabu Singh",
+     "party": "CPI(ML)(L)"
+    },
+    "turnout": 72.26
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:133",
+   "member": "Ashwamedh Devi",
+   "listedAs": "Ashwamedh Devi",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-bihar-2025",
+    "votes": 95728,
+    "voteShare": 48.14,
+    "margin": 13875,
+    "marginPct": 6.98,
+    "runnerUp": {
+     "name": "Akhtarul Islam Shahin",
+     "party": "RJD"
+    },
+    "turnout": 72.25
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 2,
+     "candidates": 26,
+     "sourceId": "eci-bihar-2020",
+     "votes": 63793,
+     "voteShare": 38.37,
+     "turnout": 59.55
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:134",
+   "member": "Alok Kumar Mehta",
+   "listedAs": "Alok Kumar Mehta",
+   "last": {
+    "year": 2025,
+    "party": "RJD",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-bihar-2025",
+    "votes": 102707,
+    "voteShare": 44.66,
+    "margin": 16283,
+    "marginPct": 7.08,
+    "runnerUp": {
+     "name": "Prashant Kumar Pankaj",
+     "party": "RLM"
+    },
+    "turnout": 74.13
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "RJD",
+     "position": 1,
+     "candidates": 20,
+     "sourceId": "eci-bihar-2020",
+     "votes": 90601,
+     "voteShare": 48.81,
+     "margin": 23268,
+     "marginPct": 12.53,
+     "runnerUp": {
+      "name": "Sheel Kumar Roy",
+      "party": "BJP"
+     },
+     "turnout": 62.05
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:135",
+   "member": "Ranvijay Sahu",
+   "listedAs": "Ranvijay Sahu",
+   "last": {
+    "year": 2025,
+    "party": "RJD",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-bihar-2025",
+    "votes": 77770,
+    "voteShare": 39.53,
+    "margin": 8671,
+    "marginPct": 4.41,
+    "runnerUp": {
+     "name": "Vidya Sagar Singh Nishad",
+     "party": "JD(U)"
+    },
+    "turnout": 73.12
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "RJD",
+     "position": 1,
+     "candidates": 19,
+     "sourceId": "eci-bihar-2020",
+     "votes": 59554,
+     "voteShare": 37.06,
+     "margin": 10671,
+     "marginPct": 6.64,
+     "runnerUp": {
+      "name": "Vidya Sagar Singh Nishad",
+      "party": "JD(U)"
+     },
+     "turnout": 59.42
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:136",
+   "member": "Vijay Kumar Choudhary",
+   "listedAs": "Vijay Kumar Choudhary",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-bihar-2025",
+    "votes": 102792,
+    "voteShare": 49.37,
+    "margin": 20798,
+    "marginPct": 9.99,
+    "runnerUp": {
+     "name": "Arbind Kumar Sahani",
+     "party": "RJD"
+    },
+    "turnout": 73.51
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 11,
+     "sourceId": "eci-bihar-2020",
+     "votes": 72666,
+     "voteShare": 42.48,
+     "margin": 3624,
+     "marginPct": 2.12,
+     "runnerUp": {
+      "name": "Arbind Kumar Sahni",
+      "party": "RJD"
+     },
+     "turnout": 60.86
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:137",
+   "member": "Rajesh Kumar Singh",
+   "listedAs": "Rajesh Kumar Singh",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-bihar-2025",
+    "votes": 89208,
+    "voteShare": 48.68,
+    "margin": 11682,
+    "marginPct": 6.38,
+    "runnerUp": {
+     "name": "Ejya Yadav",
+     "party": "RJD"
+    },
+    "turnout": 70.33
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 19,
+     "sourceId": "eci-bihar-2020",
+     "votes": 70385,
+     "voteShare": 47.51,
+     "margin": 15114,
+     "marginPct": 10.2,
+     "runnerUp": {
+      "name": "Ejya Yadav",
+      "party": "RJD"
+     },
+     "turnout": 56.02
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:138",
+   "member": "Ajay Kumar",
+   "listedAs": "Ajay Kumar",
+   "last": {
+    "year": 2025,
+    "party": "CPI(M)",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-bihar-2025",
+    "votes": 79246,
+    "voteShare": 40.37,
+    "margin": 10281,
+    "marginPct": 5.24,
+    "runnerUp": {
+     "name": "Ravina Kushwaha",
+     "party": "JD(U)"
+    },
+    "turnout": 71.31
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "CPI(M)",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-bihar-2020",
+     "votes": 73822,
+     "voteShare": 45,
+     "margin": 40496,
+     "marginPct": 24.69,
+     "runnerUp": {
+      "name": "Ram Balak Singh",
+      "party": "JD(U)"
+     },
+     "turnout": 60.89
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:139",
+   "member": "Birendra Kumar",
+   "listedAs": "Birendra Kumar",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-bihar-2025",
+    "votes": 122773,
+    "voteShare": 55.02,
+    "margin": 50533,
+    "marginPct": 22.65,
+    "runnerUp": {
+     "name": "Braj Kishore Ravi",
+     "party": "INC"
+    },
+    "turnout": 67.32
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-bihar-2020",
+     "votes": 87163,
+     "voteShare": 47.93,
+     "margin": 35744,
+     "marginPct": 19.65,
+     "runnerUp": {
+      "name": "Nagendra Kumar Vikal",
+      "party": "INC"
+     },
+     "turnout": 55.08
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:140",
+   "member": "Raj Kumar Ray",
+   "listedAs": "Raj Kumar Ray",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-bihar-2025",
+    "votes": 90961,
+    "voteShare": 44.43,
+    "margin": 7914,
+    "marginPct": 3.87,
+    "runnerUp": {
+     "name": "Mala Pushpam",
+     "party": "RJD"
+    },
+    "turnout": 70.65
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 2,
+     "candidates": 8,
+     "sourceId": "eci-bihar-2020",
+     "votes": 59852,
+     "voteShare": 34.93,
+     "turnout": 58.64
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:141",
+   "member": "Abhishek Anand",
+   "listedAs": "Abhishek Anand",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-bihar-2025",
+    "votes": 75081,
+    "voteShare": 39.24,
+    "margin": 4119,
+    "marginPct": 2.15,
+    "runnerUp": {
+     "name": "Sushil Kumar",
+     "party": "RJD"
+    },
+    "turnout": 70.33
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:142",
+   "member": "Surendra Mehta",
+   "listedAs": "Surendra Mehta",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-bihar-2025",
+    "votes": 100343,
+    "voteShare": 45.03,
+    "margin": 15841,
+    "marginPct": 7.11,
+    "runnerUp": {
+     "name": "Shiv Prakash Garib Das",
+     "party": "INC"
+    },
+    "turnout": 71.4
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 19,
+     "sourceId": "eci-bihar-2020",
+     "votes": 54738,
+     "voteShare": 30.21,
+     "margin": 484,
+     "marginPct": 0.27,
+     "runnerUp": {
+      "name": "Abdhesh Kumar Rai",
+      "party": "CPI"
+     },
+     "turnout": 60.87
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:143",
+   "member": "Rajnish Kumar",
+   "listedAs": "Rajnish Kumar",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 112770,
+    "voteShare": 53.04,
+    "margin": 35364,
+    "marginPct": 16.63,
+    "runnerUp": {
+     "name": "Ram Ratan Singh",
+     "party": "CPI"
+    },
+    "turnout": 70.28
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:144",
+   "member": "Narendra Kumar Singh alias Bogo Singh",
+   "listedAs": "Narendra Kumar Singh Alias Bogo Singh",
+   "last": {
+    "year": 2025,
+    "party": "RJD",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-bihar-2025",
+    "votes": 117789,
+    "voteShare": 47.66,
+    "margin": 5290,
+    "marginPct": 2.14,
+    "runnerUp": {
+     "name": "Raj Kumar Singh",
+     "party": "JD(U)"
+    },
+    "turnout": 69.77
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 2,
+     "candidates": 13,
+     "sourceId": "eci-bihar-2020",
+     "votes": 61031,
+     "voteShare": 29.48,
+     "turnout": 61.1
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:145",
+   "member": "Sattanand Sambuddha alias Lalan Jee",
+   "listedAs": "Sattanand Sambuddha Alias Lalan Jee",
+   "last": {
+    "year": 2025,
+    "party": "RJD",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-bihar-2025",
+    "votes": 76798,
+    "voteShare": 40.49,
+    "margin": 15721,
+    "marginPct": 8.29,
+    "runnerUp": {
+     "name": "Surendra Kumar Alias Surendra Vivek",
+     "party": "LJSP(RV)"
+    },
+    "turnout": 72.04
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "RJD",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-bihar-2020",
+     "votes": 64888,
+     "voteShare": 41.45,
+     "margin": 14225,
+     "marginPct": 9.09,
+     "runnerUp": {
+      "name": "Shashikant Kumar Shashi Alias Amar Kumar Singh",
+      "party": "JD(U)"
+     },
+     "turnout": 62.77
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:146",
+   "member": "Kundan Kumar",
+   "listedAs": "Kundan Kumar",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-bihar-2025",
+    "votes": 119506,
+    "voteShare": 52.31,
+    "margin": 30632,
+    "marginPct": 13.41,
+    "runnerUp": {
+     "name": "Amita Bhushan",
+     "party": "INC"
+    },
+    "turnout": 66.76
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 18,
+     "sourceId": "eci-bihar-2020",
+     "votes": 74217,
+     "voteShare": 39.66,
+     "margin": 4554,
+     "marginPct": 2.43,
+     "runnerUp": {
+      "name": "Amita Bhushan",
+      "party": "INC"
+     },
+     "turnout": 55.6
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:147",
+   "member": "Sanjay Kumar",
+   "listedAs": "Sanjay Kumar",
+   "last": {
+    "year": 2025,
+    "party": "LJSP(RV)",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-bihar-2025",
+    "votes": 98511,
+    "voteShare": 47.67,
+    "margin": 17318,
+    "marginPct": 8.38,
+    "runnerUp": {
+     "name": "Suryakant Paswan",
+     "party": "CPI"
+    },
+    "turnout": 70.15
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:148",
+   "member": "Ram Chandra Sada",
+   "listedAs": "Ram Chandra Sada",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-bihar-2025",
+    "votes": 93208,
+    "voteShare": 51.94,
+    "margin": 35732,
+    "marginPct": 19.91,
+    "runnerUp": {
+     "name": "Rambriksh Sada",
+     "party": "RJD"
+    },
+    "turnout": 67.29
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "LJP",
+     "position": 3,
+     "candidates": 14,
+     "sourceId": "eci-bihar-2020",
+     "votes": 26386,
+     "voteShare": 18.28,
+     "turnout": 57.08
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:149",
+   "member": "Bablu Kumar",
+   "listedAs": "Bablu Kumar",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 93988,
+    "voteShare": 51.29,
+    "margin": 23415,
+    "marginPct": 12.78,
+    "runnerUp": {
+     "name": "Chandan Kumar Alias Dr. Chandan Yadav",
+     "party": "INC"
+    },
+    "turnout": 70.08
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:150",
+   "member": "Panna Lal Singh Patel",
+   "listedAs": "Panna Lal Singh Patel",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-bihar-2025",
+    "votes": 106262,
+    "voteShare": 48.87,
+    "margin": 35175,
+    "marginPct": 16.18,
+    "runnerUp": {
+     "name": "Mithilesh Kumar Nishad",
+     "party": "INC"
+    },
+    "turnout": 67.16
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 17,
+     "sourceId": "eci-bihar-2020",
+     "votes": 56541,
+     "voteShare": 31.95,
+     "margin": 5108,
+     "marginPct": 2.89,
+     "runnerUp": {
+      "name": "Chandan Kumar Alias Dr. Chandan Yadav",
+      "party": "INC"
+     },
+     "turnout": 57.72
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:151",
+   "member": "Babulal Shorya",
+   "listedAs": "Babulal Shorya",
+   "last": {
+    "year": 2025,
+    "party": "LJSP(RV)",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-bihar-2025",
+    "votes": 118677,
+    "voteShare": 55.18,
+    "margin": 34039,
+    "marginPct": 15.83,
+    "runnerUp": {
+     "name": "Doctor Sanjeev Kumar",
+     "party": "RJD"
+    },
+    "turnout": 67.71
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:152",
+   "member": "Kumar Shailendra",
+   "listedAs": "Kumar Shailendra",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 91458,
+    "voteShare": 52.39,
+    "margin": 30025,
+    "marginPct": 17.2,
+    "runnerUp": {
+     "name": "Arpana Kumari",
+     "party": "VIP"
+    },
+    "turnout": 65.51
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-bihar-2020",
+     "votes": 72938,
+     "voteShare": 48.53,
+     "margin": 6129,
+     "marginPct": 4.08,
+     "runnerUp": {
+      "name": "Shailesh Kumar",
+      "party": "RJD"
+     },
+     "turnout": 58.05
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:153",
+   "member": "Shailesh Kumar alias Bulo Mandal",
+   "listedAs": "Shailesh Kumar Alias Bulo Mandal",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 108630,
+    "voteShare": 56.75,
+    "margin": 58135,
+    "marginPct": 30.37,
+    "runnerUp": {
+     "name": "Prem Sagar Alias Dablu Yadav",
+     "party": "VIP"
+    },
+    "turnout": 69.1
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:154",
+   "member": "Murari Pasavan",
+   "listedAs": "Murari Pasavan",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 140608,
+    "voteShare": 56.81,
+    "margin": 53107,
+    "marginPct": 21.46,
+    "runnerUp": {
+     "name": "Ram Vilash Pasavan",
+     "party": "RJD"
+    },
+    "turnout": 71.62
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:155",
+   "member": "Shubhanand Mukesh",
+   "listedAs": "Shubhanand Mukesh",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 130767,
+    "voteShare": 51.9,
+    "margin": 50112,
+    "marginPct": 19.89,
+    "runnerUp": {
+     "name": "Rajnish Bharti",
+     "party": "RJD"
+    },
+    "turnout": 73.1
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "INC",
+     "position": 2,
+     "candidates": 14,
+     "sourceId": "eci-bihar-2020",
+     "votes": 72645,
+     "voteShare": 35.36,
+     "turnout": 62
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:156",
+   "member": "Rohit Pandey",
+   "listedAs": "Rohit Pandey",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-bihar-2025",
+    "votes": 100770,
+    "voteShare": 51.11,
+    "margin": 13474,
+    "marginPct": 6.83,
+    "runnerUp": {
+     "name": "Ajeet Sharma",
+     "party": "INC"
+    },
+    "turnout": 57.21
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 16,
+     "sourceId": "eci-bihar-2020",
+     "votes": 64389,
+     "voteShare": 39.83,
+     "turnout": 48.43
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:157",
+   "member": "Lalit Narayan Mandal",
+   "listedAs": "Lalit Narayan Mandal",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-bihar-2025",
+    "votes": 108712,
+    "voteShare": 51.81,
+    "margin": 31136,
+    "marginPct": 14.84,
+    "runnerUp": {
+     "name": "Chandan Kumar Alias Chandan Kumar Sinha",
+     "party": "RJD"
+    },
+    "turnout": 65.57
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-bihar-2020",
+     "votes": 72823,
+     "voteShare": 42.58,
+     "margin": 11565,
+     "marginPct": 6.76,
+     "runnerUp": {
+      "name": "Lalan Kumar",
+      "party": "INC"
+     },
+     "turnout": 52.1
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:158",
+   "member": "Mithun Kumar",
+   "listedAs": "Mithun Kumar",
+   "last": {
+    "year": 2025,
+    "party": "LJSP(RV)",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-bihar-2025",
+    "votes": 118143,
+    "voteShare": 48.92,
+    "margin": 25424,
+    "marginPct": 10.53,
+    "runnerUp": {
+     "name": "Sheikh Zeyaul Hassan",
+     "party": "RJD"
+    },
+    "turnout": 71.46
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:159",
+   "member": "Jayant Raj",
+   "listedAs": "Jayant Raj",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-bihar-2025",
+    "votes": 103944,
+    "voteShare": 53.51,
+    "margin": 33221,
+    "marginPct": 17.1,
+    "runnerUp": {
+     "name": "Jitendra Singh",
+     "party": "INC"
+    },
+    "turnout": 65
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 12,
+     "sourceId": "eci-bihar-2020",
+     "votes": 54308,
+     "voteShare": 33.13,
+     "margin": 3114,
+     "marginPct": 1.9,
+     "runnerUp": {
+      "name": "Jitendra Singh",
+      "party": "INC"
+     },
+     "turnout": 55.46
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:160",
+   "member": "Manish Kumar",
+   "listedAs": "Manish Kumar",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-bihar-2025",
+    "votes": 113011,
+    "voteShare": 51.21,
+    "margin": 22426,
+    "marginPct": 10.16,
+    "runnerUp": {
+     "name": "Tribhuwan Prasad",
+     "party": "RJD"
+    },
+    "turnout": 71.83
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 2,
+     "candidates": 11,
+     "sourceId": "eci-bihar-2020",
+     "votes": 76264,
+     "voteShare": 42.17,
+     "turnout": 60.95
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:161",
+   "member": "Ram Narayan Mandal",
+   "listedAs": "Ram Narayan Mandal",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-bihar-2025",
+    "votes": 95588,
+    "voteShare": 49.58,
+    "margin": 23764,
+    "marginPct": 12.33,
+    "runnerUp": {
+     "name": "Sanjay Kumar",
+     "party": "CPI"
+    },
+    "turnout": 74.07
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 19,
+     "sourceId": "eci-bihar-2020",
+     "votes": 69762,
+     "voteShare": 43.8,
+     "margin": 16828,
+     "marginPct": 10.57,
+     "runnerUp": {
+      "name": "Javed Iqbal Ansari",
+      "party": "RJD"
+     },
+     "turnout": 62.59
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:162",
+   "member": "Puran Lal Tudu",
+   "listedAs": "Puran Lal Tudu",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 94260,
+    "voteShare": 48.07,
+    "margin": 10986,
+    "marginPct": 5.6,
+    "runnerUp": {
+     "name": "Sweety Sima Hembrom",
+     "party": "RJD"
+    },
+    "turnout": 72.55
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:163",
+   "member": "Manoj Yadav",
+   "listedAs": "Manoj Yadav",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-bihar-2025",
+    "votes": 115393,
+    "voteShare": 50.66,
+    "margin": 37206,
+    "marginPct": 16.33,
+    "runnerUp": {
+     "name": "Chanakya Prakash Ranjan",
+     "party": "RJD"
+    },
+    "turnout": 71.24
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-bihar-2020",
+     "votes": 73589,
+     "voteShare": 40.16,
+     "margin": 2473,
+     "marginPct": 1.35,
+     "runnerUp": {
+      "name": "Ramdeo Yadav",
+      "party": "RJD"
+     },
+     "turnout": 59.6
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:164",
+   "member": "Samrat Choudhary",
+   "listedAs": "Samrat Choudhary",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 122480,
+    "voteShare": 56.77,
+    "margin": 45843,
+    "marginPct": 21.25,
+    "runnerUp": {
+     "name": "Arun Kumar",
+     "party": "RJD"
+    },
+    "turnout": 65.12
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:165",
+   "member": "Kumar Pranay",
+   "listedAs": "Kumar Pranay",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-bihar-2025",
+    "votes": 108028,
+    "voteShare": 51.12,
+    "margin": 18750,
+    "marginPct": 8.87,
+    "runnerUp": {
+     "name": "Avinash Kumar Vidyarthi",
+     "party": "RJD"
+    },
+    "turnout": 61.8
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:166",
+   "member": "Nachiketa",
+   "listedAs": "Nachiketa",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-bihar-2025",
+    "votes": 96683,
+    "voteShare": 48,
+    "margin": 36228,
+    "marginPct": 17.99,
+    "runnerUp": {
+     "name": "Narendra Kumar",
+     "party": "IIP"
+    },
+    "turnout": 60.93
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:167",
+   "member": "Ramanand Mandal",
+   "listedAs": "Ramanand Mandal",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-bihar-2025",
+    "votes": 101968,
+    "voteShare": 42.75,
+    "margin": 23861,
+    "marginPct": 10,
+    "runnerUp": {
+     "name": "Premsagar Choudhary",
+     "party": "RJD"
+    },
+    "turnout": 66.62
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 2,
+     "candidates": 19,
+     "sourceId": "eci-bihar-2020",
+     "votes": 52717,
+     "voteShare": 27.77,
+     "turnout": 56.03
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:168",
+   "member": "Vijay Kumar Sinha",
+   "listedAs": "Vijay Kumar Sinha",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 122408,
+    "voteShare": 49.2,
+    "margin": 24940,
+    "marginPct": 10.02,
+    "runnerUp": {
+     "name": "Amaresh Kumar",
+     "party": "INC"
+    },
+    "turnout": 63.48
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 18,
+     "sourceId": "eci-bihar-2020",
+     "votes": 74212,
+     "voteShare": 38.2,
+     "margin": 10483,
+     "marginPct": 5.4,
+     "runnerUp": {
+      "name": "Amaresh Kumar",
+      "party": "INC"
+     },
+     "turnout": 52.78
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:169",
+   "member": "Randhir Kumar Soni",
+   "listedAs": "Randhir Kumar Soni",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-bihar-2025",
+    "votes": 82922,
+    "voteShare": 50.77,
+    "margin": 22547,
+    "marginPct": 13.8,
+    "runnerUp": {
+     "name": "Vijay Kumar",
+     "party": "RJD"
+    },
+    "turnout": 62
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 2,
+     "candidates": 11,
+     "sourceId": "eci-bihar-2020",
+     "votes": 50249,
+     "voteShare": 34.78,
+     "turnout": 56.26
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:170",
+   "member": "Dr. Kumar Puspanjay",
+   "listedAs": "Dr. Kumar Puspanjay",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-bihar-2025",
+    "votes": 61882,
+    "voteShare": 42.85,
+    "margin": 25493,
+    "marginPct": 17.65,
+    "runnerUp": {
+     "name": "Trishuldhari Singh",
+     "party": "INC"
+    },
+    "turnout": 62.09
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:171",
+   "member": "Jitendra Kumar",
+   "listedAs": "Jitendra Kumar",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-bihar-2025",
+    "votes": 90542,
+    "voteShare": 52.13,
+    "margin": 40708,
+    "marginPct": 23.44,
+    "runnerUp": {
+     "name": "Ravi Ranjan Kumar",
+     "party": "RJD"
+    },
+    "turnout": 56.95
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 19,
+     "sourceId": "eci-bihar-2020",
+     "votes": 51525,
+     "voteShare": 35.75,
+     "margin": 11600,
+     "marginPct": 8.05,
+     "runnerUp": {
+      "name": "Anil Kumar",
+      "party": "RJD"
+     },
+     "turnout": 49.48
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:172",
+   "member": "Dr. Sunil Kumar",
+   "listedAs": "Dr. Sunil Kumar",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 109304,
+    "voteShare": 50.83,
+    "margin": 29168,
+    "marginPct": 13.57,
+    "runnerUp": {
+     "name": "Omair Khan",
+     "party": "INC"
+    },
+    "turnout": 55.17
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 23,
+     "sourceId": "eci-bihar-2020",
+     "votes": 81888,
+     "voteShare": 44.55,
+     "margin": 15102,
+     "marginPct": 8.22,
+     "runnerUp": {
+      "name": "Sunil Kumar",
+      "party": "RJD"
+     },
+     "turnout": 48.51
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:173",
+   "member": "Kaushal Kishor",
+   "listedAs": "Kaushal Kishore",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-bihar-2025",
+    "votes": 107811,
+    "voteShare": 57.87,
+    "margin": 55428,
+    "marginPct": 29.75,
+    "runnerUp": {
+     "name": "Bishwanath Chaudhary",
+     "party": "CPI(ML)(L)"
+    },
+    "turnout": 62.13
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 22,
+     "sourceId": "eci-bihar-2020",
+     "votes": 67191,
+     "voteShare": 42.58,
+     "margin": 16048,
+     "marginPct": 10.17,
+     "runnerUp": {
+      "name": "Ravi Joyti Kumar",
+      "party": "INC"
+     },
+     "turnout": 53.66
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:174",
+   "member": "Ruhail Ranjan",
+   "listedAs": "Ruhail Ranjan",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 100487,
+    "voteShare": 53.55,
+    "margin": 32239,
+    "marginPct": 17.18,
+    "runnerUp": {
+     "name": "Rakesh Kumar Raushan",
+     "party": "RJD"
+    },
+    "turnout": 61.89
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:175",
+   "member": "Krishna Murari Sharan Allias Prem Mukhiya",
+   "listedAs": "Krishana Murari Sharan Urf Prem Mukhiya",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 96009,
+    "voteShare": 49.73,
+    "margin": 16012,
+    "marginPct": 8.29,
+    "runnerUp": {
+     "name": "Atri Muni Urf Shakti Singh Yadav",
+     "party": "RJD"
+    },
+    "turnout": 63.33
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 19,
+     "sourceId": "eci-bihar-2020",
+     "votes": 61848,
+     "voteShare": 37.35,
+     "margin": 12,
+     "marginPct": 0.01,
+     "runnerUp": {
+      "name": "Atri Muni Urf Shakti Singh Yadav",
+      "party": "RJD"
+     },
+     "turnout": 54.79
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:176",
+   "member": "Shrawon Kumar",
+   "listedAs": "Shrawon Kumar",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 105432,
+    "voteShare": 52.77,
+    "margin": 33008,
+    "marginPct": 16.52,
+    "runnerUp": {
+     "name": "Kaushalendra Kumar",
+     "party": "INC"
+    },
+    "turnout": 61.29
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 20,
+     "sourceId": "eci-bihar-2020",
+     "votes": 66066,
+     "voteShare": 38.97,
+     "margin": 16077,
+     "marginPct": 9.48,
+     "runnerUp": {
+      "name": "Kaushlendra Kumar",
+      "party": "Jantantrik Vikas Party"
+     },
+     "turnout": 54.68
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:177",
+   "member": "Hari Narayan Singh",
+   "listedAs": "Hari Narayan Singh",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-bihar-2025",
+    "votes": 106954,
+    "voteShare": 55.66,
+    "margin": 48335,
+    "marginPct": 25.15,
+    "runnerUp": {
+     "name": "Arun Kumar",
+     "party": "INC"
+    },
+    "turnout": 60.08
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 24,
+     "sourceId": "eci-bihar-2020",
+     "votes": 65404,
+     "voteShare": 41.24,
+     "margin": 27241,
+     "marginPct": 17.18,
+     "runnerUp": {
+      "name": "Mamta Devi",
+      "party": "LJP"
+     },
+     "turnout": 51.47
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:178",
+   "member": "Anant Kumar Singh",
+   "listedAs": "Anant Kumar Singh",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-bihar-2025",
+    "votes": 91416,
+    "voteShare": 49.44,
+    "margin": 28206,
+    "marginPct": 15.25,
+    "runnerUp": {
+     "name": "Veena Devi",
+     "party": "RJD"
+    },
+    "turnout": 64.65
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "RJD",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-bihar-2020",
+     "votes": 78721,
+     "voteShare": 52.99,
+     "margin": 35757,
+     "marginPct": 24.07,
+     "runnerUp": {
+      "name": "Rajeev Lochan Narayan Singh",
+      "party": "JD(U)"
+     },
+     "turnout": 54.01
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:179",
+   "member": "Siyaram Singh",
+   "listedAs": "Siyaram Singh",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-bihar-2025",
+    "votes": 99446,
+    "voteShare": 52.51,
+    "margin": 24813,
+    "marginPct": 13.1,
+    "runnerUp": {
+     "name": "Karnveer Singh Yadav",
+     "party": "RJD"
+    },
+    "turnout": 64.66
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:180",
+   "member": "Arun Kumar",
+   "listedAs": "Arun Kumar",
+   "last": {
+    "year": 2025,
+    "party": "LJSP(RV)",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-bihar-2025",
+    "votes": 88520,
+    "voteShare": 45.14,
+    "margin": 981,
+    "marginPct": 0.5,
+    "runnerUp": {
+     "name": "Aniruddh Kumar",
+     "party": "RJD"
+    },
+    "turnout": 65.79
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:181",
+   "member": "Sanjiv Chaurasia",
+   "listedAs": "Sanjiv Chaurasia",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-bihar-2025",
+    "votes": 111001,
+    "voteShare": 56.59,
+    "margin": 59079,
+    "marginPct": 30.12,
+    "runnerUp": {
+     "name": "Divya Gautam",
+     "party": "CPI(ML)(L)"
+    },
+    "turnout": 42.79
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 18,
+     "sourceId": "eci-bihar-2020",
+     "votes": 97318,
+     "voteShare": 57.09,
+     "margin": 46234,
+     "marginPct": 27.12,
+     "runnerUp": {
+      "name": "Shashi Yadav",
+      "party": "CPI(ML)(L)"
+     },
+     "turnout": 36.99
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:182",
+   "member": "Prashant Kishor",
+   "listedAs": "Prashant Kishor",
+   "last": {
+    "year": 2026,
+    "byElection": true,
+    "date": "2026-08-03",
+    "party": "JSRJ",
+    "position": 1,
+    "candidates": 25,
+    "sourceId": "eci-by-bihar-182-2026-08",
+    "votes": 64151,
+    "voteShare": 49.23,
+    "margin": 19324,
+    "marginPct": 14.83,
+    "runnerUp": {
+     "name": "Neeraj Kumar",
+     "party": "BJP"
+    },
+    "turnout": 34.3
+   },
+   "sourceId": "eci-by-bihar-182-2026-08"
+  },
+  {
+   "seat": "bihar:183",
+   "member": "Sanjay Kumar",
+   "listedAs": "Sanjay Kumar",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 100485,
+    "voteShare": 57.91,
+    "margin": 47524,
+    "marginPct": 27.39,
+    "runnerUp": {
+     "name": "Indradeep Kumar Chandravanshi",
+     "party": "INC"
+    },
+    "turnout": 40.22
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:184",
+   "member": "Ratnesh Kumar",
+   "listedAs": "Ratnesh Kumar",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 130366,
+    "voteShare": 55.44,
+    "margin": 38900,
+    "marginPct": 16.54,
+    "runnerUp": {
+     "name": "Shashant Shekhar",
+     "party": "INC"
+    },
+    "turnout": 60.31
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:185",
+   "member": "Dr. Ramanand Yadav",
+   "listedAs": "Dr. Ramanand Yadav",
+   "last": {
+    "year": 2025,
+    "party": "RJD",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-bihar-2025",
+    "votes": 90558,
+    "voteShare": 45.69,
+    "margin": 7992,
+    "marginPct": 4.03,
+    "runnerUp": {
+     "name": "Rupa Kumari",
+     "party": "LJSP(RV)"
+    },
+    "turnout": 69.22
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "RJD",
+     "position": 1,
+     "candidates": 19,
+     "sourceId": "eci-bihar-2020",
+     "votes": 85769,
+     "voteShare": 50.87,
+     "margin": 19370,
+     "marginPct": 11.49,
+     "runnerUp": {
+      "name": "Satyendra Kumar Singh",
+      "party": "BJP"
+     },
+     "turnout": 62.16
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:186",
+   "member": "Ram Kripal Yadav",
+   "listedAs": "Ram Kripal Yadav",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-bihar-2025",
+    "votes": 119877,
+    "voteShare": 54.41,
+    "margin": 29133,
+    "marginPct": 13.22,
+    "runnerUp": {
+     "name": "Rit Lal Roy",
+     "party": "RJD"
+    },
+    "turnout": 58.47
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:187",
+   "member": "Bhai Virendra",
+   "listedAs": "Bhai Birendra",
+   "last": {
+    "year": 2025,
+    "party": "RJD",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 110798,
+    "voteShare": 48.99,
+    "margin": 20034,
+    "marginPct": 8.86,
+    "runnerUp": {
+     "name": "Jitendra Yadav",
+     "party": "LJSP(RV)"
+    },
+    "turnout": 67.66
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "RJD",
+     "position": 1,
+     "candidates": 22,
+     "sourceId": "eci-bihar-2020",
+     "votes": 94223,
+     "voteShare": 47.44,
+     "margin": 32917,
+     "marginPct": 16.57,
+     "runnerUp": {
+      "name": "Nikhil Anand",
+      "party": "BJP"
+     },
+     "turnout": 61
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:188",
+   "member": "Shyam Rajak",
+   "listedAs": "Shyam Rajak",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-bihar-2025",
+    "votes": 126470,
+    "voteShare": 49.18,
+    "margin": 32657,
+    "marginPct": 12.7,
+    "runnerUp": {
+     "name": "Gopal Ravi Das",
+     "party": "CPI(ML)(L)"
+    },
+    "turnout": 66.55
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:189",
+   "member": "Arun Manjhi",
+   "listedAs": "Arun Manjhi",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-bihar-2025",
+    "votes": 106505,
+    "voteShare": 47.16,
+    "margin": 7643,
+    "marginPct": 3.38,
+    "runnerUp": {
+     "name": "Rekha Devi",
+     "party": "RJD"
+    },
+    "turnout": 69.08
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:190",
+   "member": "Sandeep Saurav",
+   "listedAs": "Sandeep Saurav",
+   "last": {
+    "year": 2025,
+    "party": "CPI(ML)(L)",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-bihar-2025",
+    "votes": 81105,
+    "voteShare": 44.48,
+    "margin": 6655,
+    "marginPct": 3.65,
+    "runnerUp": {
+     "name": "Sunil Kumar",
+     "party": "LJSP(RV)"
+    },
+    "turnout": 63.8
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "CPI(ML)(L)",
+     "position": 1,
+     "candidates": 25,
+     "sourceId": "eci-bihar-2020",
+     "votes": 67917,
+     "voteShare": 43.73,
+     "margin": 30915,
+     "marginPct": 19.91,
+     "runnerUp": {
+      "name": "Jay Vardhan Yadav @ Bachcha Yadav",
+      "party": "JD(U)"
+     },
+     "turnout": 54.71
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:191",
+   "member": "Siddharth Saurav",
+   "listedAs": "Siddharth Saurav",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 101189,
+    "voteShare": 47.02,
+    "margin": 5601,
+    "marginPct": 2.6,
+    "runnerUp": {
+     "name": "Anil Kumar",
+     "party": "INC"
+    },
+    "turnout": 69.4
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "INC",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-bihar-2020",
+     "votes": 86177,
+     "voteShare": 47.71,
+     "margin": 35460,
+     "marginPct": 19.63,
+     "runnerUp": {
+      "name": "Anil Kumar",
+      "party": "IND"
+     },
+     "turnout": 58.57
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:192",
+   "member": "Radha Charan Sah",
+   "listedAs": "Radha Charan Sah",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-bihar-2025",
+    "votes": 80598,
+    "voteShare": 43.99,
+    "margin": 27,
+    "marginPct": 0.01,
+    "runnerUp": {
+     "name": "Dipu Singh",
+     "party": "RJD"
+    },
+    "turnout": 62.78
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:193",
+   "member": "Raghvendra Pratap Singh",
+   "listedAs": "Raghvendra Pratap Singh",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 79593,
+    "voteShare": 43.71,
+    "margin": 14403,
+    "marginPct": 7.91,
+    "runnerUp": {
+     "name": "Ashok Kumar Singh",
+     "party": "RJD"
+    },
+    "turnout": 58.34
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-bihar-2020",
+     "votes": 76182,
+     "voteShare": 46.15,
+     "margin": 4973,
+     "marginPct": 3.01,
+     "runnerUp": {
+      "name": "Saroj Yadav",
+      "party": "RJD"
+     },
+     "turnout": 52.6
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:194",
+   "member": "Sanjay Singh (Tiger)",
+   "listedAs": "Sanjay Singh (Tiger)",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 94201,
+    "voteShare": 50.98,
+    "margin": 19581,
+    "marginPct": 10.6,
+    "runnerUp": {
+     "name": "Quyamuddin Ansari",
+     "party": "CPI(ML)(L)"
+    },
+    "turnout": 56.41
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:195",
+   "member": "Mahesh Paswan",
+   "listedAs": "Mahesh Paswan",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-bihar-2025",
+    "votes": 69412,
+    "voteShare": 45.2,
+    "margin": 95,
+    "marginPct": 0.06,
+    "runnerUp": {
+     "name": "Shiv Prakash Ranjan",
+     "party": "CPI(ML)(L)"
+    },
+    "turnout": 58.2
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:196",
+   "member": "Vishal Prashant",
+   "listedAs": "Vishal Prashant",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-bihar-2025",
+    "votes": 96887,
+    "voteShare": 49.59,
+    "margin": 11464,
+    "marginPct": 5.87,
+    "runnerUp": {
+     "name": "Madan Singh",
+     "party": "CPI(ML)(L)"
+    },
+    "turnout": 64.26
+   },
+   "earlier": [
+    {
+     "year": 2024,
+     "byElection": true,
+     "date": "2024-11-23",
+     "party": "BJP",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-by-bihar-196-2024-11",
+     "votes": 78755,
+     "voteShare": 48.7,
+     "margin": 10612,
+     "marginPct": 6.56,
+     "runnerUp": {
+      "name": "Raju Yadav",
+      "party": "CPI(ML)(L)"
+     },
+     "turnout": 52.34
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:197",
+   "member": "Shribhagwan Singh Kushwaha",
+   "listedAs": "Sribhagwan Singh Kushwaha",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 92974,
+    "voteShare": 49.39,
+    "margin": 18193,
+    "marginPct": 9.66,
+    "runnerUp": {
+     "name": "Kishore Kunal",
+     "party": "RJD"
+    },
+    "turnout": 61.04
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "LJP",
+     "position": 2,
+     "candidates": 18,
+     "sourceId": "eci-bihar-2020",
+     "votes": 44525,
+     "voteShare": 26.51,
+     "turnout": 54.39
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:198",
+   "member": "Rakesh Ranjan",
+   "listedAs": "Rakesh Ranjan",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-bihar-2025",
+    "votes": 88655,
+    "voteShare": 49.69,
+    "margin": 15225,
+    "marginPct": 8.53,
+    "runnerUp": {
+     "name": "Rahul Tiwary",
+     "party": "RJD"
+    },
+    "turnout": 57.89
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:199",
+   "member": "Shambhu Nath Yadav",
+   "listedAs": "Shambhu Nath Yadav",
+   "last": {
+    "year": 2025,
+    "party": "RJD",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-bihar-2025",
+    "votes": 95828,
+    "voteShare": 46.43,
+    "margin": 3220,
+    "marginPct": 1.56,
+    "runnerUp": {
+     "name": "Hulas Pande",
+     "party": "LJSP(RV)"
+    },
+    "turnout": 59.62
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "RJD",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-bihar-2020",
+     "votes": 90176,
+     "voteShare": 48.64,
+     "margin": 51141,
+     "marginPct": 27.58,
+     "runnerUp": {
+      "name": "Hulas Pandey",
+      "party": "LJP"
+     },
+     "turnout": 54.39
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:200",
+   "member": "Anand Mishra",
+   "listedAs": "Anand Mishra",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-bihar-2025",
+    "votes": 84901,
+    "voteShare": 45.01,
+    "margin": 28353,
+    "marginPct": 15.03,
+    "runnerUp": {
+     "name": "Sanjay Kumar Tiwari Urf Munna Tiwari",
+     "party": "INC"
+    },
+    "turnout": 65.46
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:201",
+   "member": "Rahul Kumar Singh",
+   "listedAs": "Rahul Kumar Singh",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 16,
+    "sourceId": "eci-bihar-2025",
+    "votes": 79411,
+    "voteShare": 40.37,
+    "margin": 2105,
+    "marginPct": 1.07,
+    "runnerUp": {
+     "name": "Dr. Ajit Kumar Singh",
+     "party": "CPI(ML)(L)"
+    },
+    "turnout": 60.57
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:202",
+   "member": "Santosh Kumar Nirala",
+   "listedAs": "Santosh Kumar Nirala",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 80701,
+    "voteShare": 38.19,
+    "margin": 9136,
+    "marginPct": 4.32,
+    "runnerUp": {
+     "name": "Vishwanath Ram",
+     "party": "INC"
+    },
+    "turnout": 62.76
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:203",
+   "member": "Satish Kumar Singh Yadav",
+   "listedAs": "Satish Kumar Singh Yadav",
+   "last": {
+    "year": 2025,
+    "party": "BSP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-bihar-2025",
+    "votes": 72689,
+    "voteShare": 37.31,
+    "margin": 30,
+    "marginPct": 0.02,
+    "runnerUp": {
+     "name": "Ashok Kumar Singh",
+     "party": "BJP"
+    },
+    "turnout": 67.92
+   },
+   "earlier": [
+    {
+     "year": 2024,
+     "byElection": true,
+     "date": "2024-11-23",
+     "party": "BSP",
+     "position": 2,
+     "candidates": 5,
+     "sourceId": "eci-by-bihar-203-2024-11",
+     "votes": 60895,
+     "voteShare": 36.18,
+     "turnout": 57.88
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:204",
+   "member": "Sangita Kumari",
+   "listedAs": "Sangita Kumari",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-bihar-2025",
+    "votes": 76290,
+    "voteShare": 39.98,
+    "margin": 18752,
+    "marginPct": 9.83,
+    "runnerUp": {
+     "name": "Ravi Shankar Paswan",
+     "party": "IND"
+    },
+    "turnout": 68.68
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "RJD",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-bihar-2020",
+     "votes": 61235,
+     "voteShare": 37.84,
+     "margin": 12054,
+     "marginPct": 7.45,
+     "runnerUp": {
+      "name": "Niranjan Ram",
+      "party": "BJP"
+     },
+     "turnout": 59.89
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:205",
+   "member": "Bharat Bind",
+   "listedAs": "Bharat Bind",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-bihar-2025",
+    "votes": 80039,
+    "voteShare": 41.48,
+    "margin": 24415,
+    "marginPct": 12.65,
+    "runnerUp": {
+     "name": "Birendra Kumar Singh",
+     "party": "RJD"
+    },
+    "turnout": 68.78
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "RJD",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-bihar-2020",
+     "votes": 57561,
+     "voteShare": 32.98,
+     "margin": 10045,
+     "marginPct": 5.76,
+     "runnerUp": {
+      "name": "Rinki Rani Pandey",
+      "party": "BJP"
+     },
+     "turnout": 63.53
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:206",
+   "member": "Md. Zama Khan",
+   "listedAs": "Md. Zama Khan",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 22,
+    "sourceId": "eci-bihar-2025",
+    "votes": 70876,
+    "voteShare": 30.94,
+    "margin": 8362,
+    "marginPct": 3.65,
+    "runnerUp": {
+     "name": "Brij Kishor Bind",
+     "party": "RJD"
+    },
+    "turnout": 69.62
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BSP",
+     "position": 1,
+     "candidates": 19,
+     "sourceId": "eci-bihar-2020",
+     "votes": 95245,
+     "voteShare": 46.24,
+     "margin": 24294,
+     "marginPct": 11.79,
+     "runnerUp": {
+      "name": "Brij Kishor Bind",
+      "party": "BJP"
+     },
+     "turnout": 64.72
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:207",
+   "member": "Murari Prasad Gautam",
+   "listedAs": "Murari Prasad Gautam",
+   "last": {
+    "year": 2025,
+    "party": "LJSP(RV)",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-bihar-2025",
+    "votes": 95579,
+    "voteShare": 46.44,
+    "margin": 21988,
+    "marginPct": 10.68,
+    "runnerUp": {
+     "name": "Mangal Ram",
+     "party": "INC"
+    },
+    "turnout": 65.89
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "INC",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-bihar-2020",
+     "votes": 71701,
+     "voteShare": 41.25,
+     "margin": 18003,
+     "marginPct": 10.36,
+     "runnerUp": {
+      "name": "Lalan Paswan",
+      "party": "JD(U)"
+     },
+     "turnout": 57.25
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:208",
+   "member": "Snehlata",
+   "listedAs": "Snehlata",
+   "last": {
+    "year": 2025,
+    "party": "RLM",
+    "position": 1,
+    "candidates": 22,
+    "sourceId": "eci-bihar-2025",
+    "votes": 105006,
+    "voteShare": 47.49,
+    "margin": 25443,
+    "marginPct": 11.51,
+    "runnerUp": {
+     "name": "Satendra Sah",
+     "party": "RJD"
+    },
+    "turnout": 62.24
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:209",
+   "member": "Bashisth Singh",
+   "listedAs": "Bashisth Singh",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-bihar-2025",
+    "votes": 92485,
+    "voteShare": 42.12,
+    "margin": 35676,
+    "marginPct": 16.25,
+    "runnerUp": {
+     "name": "Uday Pratap Singh",
+     "party": "BSP"
+    },
+    "turnout": 66.16
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 2,
+     "candidates": 20,
+     "sourceId": "eci-bihar-2020",
+     "votes": 55680,
+     "voteShare": 28.66,
+     "turnout": 59.8
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:210",
+   "member": "Alok Kumar Singh",
+   "listedAs": "Alok Kumar Singh",
+   "last": {
+    "year": 2025,
+    "party": "RLM",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-bihar-2025",
+    "votes": 78338,
+    "voteShare": 41.88,
+    "margin": 10834,
+    "marginPct": 5.79,
+    "runnerUp": {
+     "name": "Shashi Shankar Kumar Alias Rajesh Yadav",
+     "party": "RJD"
+    },
+    "turnout": 60.72
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:211",
+   "member": "Nagendra Chandravanshi",
+   "listedAs": "Nagendra Chandravanshi",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-bihar-2025",
+    "votes": 93193,
+    "voteShare": 51.12,
+    "margin": 24054,
+    "marginPct": 13.19,
+    "runnerUp": {
+     "name": "Anita Devi",
+     "party": "RJD"
+    },
+    "turnout": 61.21
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:212",
+   "member": "Rajeev Ranjan Singh Allias Sonu Singh",
+   "listedAs": "Rajeev Ranjan Singh Alias Sonu Singh",
+   "last": {
+    "year": 2025,
+    "party": "LJSP(RV)",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 104022,
+    "voteShare": 54.29,
+    "margin": 35968,
+    "marginPct": 18.77,
+    "runnerUp": {
+     "name": "Guddu Kumar Chandrawansi",
+     "party": "RJD"
+    },
+    "turnout": 63.91
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:213",
+   "member": "Arun Singh",
+   "listedAs": "Arun Singh (Vill-Ajnap Tola)",
+   "last": {
+    "year": 2025,
+    "party": "CPI(ML)(L)",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 74157,
+    "voteShare": 37.51,
+    "margin": 2836,
+    "marginPct": 1.43,
+    "runnerUp": {
+     "name": "Mahabali Singh",
+     "party": "JD(U)"
+    },
+    "turnout": 59.33
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "CPI(ML)(L)",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-bihar-2020",
+     "votes": 82700,
+     "voteShare": 48.19,
+     "margin": 18189,
+     "marginPct": 10.6,
+     "runnerUp": {
+      "name": "Rajeshwar Raj",
+      "party": "BJP"
+     },
+     "turnout": 52.22
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:214",
+   "member": "Manoj Kumar",
+   "listedAs": "Manoj Kumar",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-bihar-2025",
+    "votes": 79854,
+    "voteShare": 46.66,
+    "margin": 14093,
+    "marginPct": 8.24,
+    "runnerUp": {
+     "name": "Mahanand Singh",
+     "party": "CPI(ML)(L)"
+    },
+    "turnout": 63.76
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:215",
+   "member": "Pappu Kumar Verma",
+   "listedAs": "Pappu Kumar Verma",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 74466,
+    "voteShare": 44.9,
+    "margin": 5481,
+    "marginPct": 3.3,
+    "runnerUp": {
+     "name": "Kumar Krishna Mohan Urf Suday Yadav",
+     "party": "RJD"
+    },
+    "turnout": 64.03
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "RLSP",
+     "position": 4,
+     "candidates": 19,
+     "sourceId": "eci-bihar-2020",
+     "votes": 16158,
+     "voteShare": 11.78,
+     "turnout": 55.13
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:216",
+   "member": "Rahul Kumar",
+   "listedAs": "Rahul Kumar",
+   "last": {
+    "year": 2025,
+    "party": "RJD",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-bihar-2025",
+    "votes": 86402,
+    "voteShare": 44.64,
+    "margin": 793,
+    "marginPct": 0.41,
+    "runnerUp": {
+     "name": "Chandeshwar Prasad",
+     "party": "JD(U)"
+    },
+    "turnout": 63.94
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:217",
+   "member": "Rituraj Kumar",
+   "listedAs": "Rituraj Kumar",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-bihar-2025",
+    "votes": 80740,
+    "voteShare": 47.05,
+    "margin": 11929,
+    "marginPct": 6.95,
+    "runnerUp": {
+     "name": "Rambali Singh Yadav",
+     "party": "CPI(ML)(L)"
+    },
+    "turnout": 65.76
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:218",
+   "member": "Subedar Das",
+   "listedAs": "Subedar Das",
+   "last": {
+    "year": 2025,
+    "party": "RJD",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-bihar-2025",
+    "votes": 74769,
+    "voteShare": 44.93,
+    "margin": 1830,
+    "marginPct": 1.1,
+    "runnerUp": {
+     "name": "Rani Kumari",
+     "party": "LJSP(RV)"
+    },
+    "turnout": 66.82
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:219",
+   "member": "Amrendra Kumar",
+   "listedAs": "Amrendra Kumar",
+   "last": {
+    "year": 2025,
+    "party": "RJD",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-bihar-2025",
+    "votes": 93624,
+    "voteShare": 44.23,
+    "margin": 4041,
+    "marginPct": 1.91,
+    "runnerUp": {
+     "name": "Dr. Ranvijay Kumar",
+     "party": "BJP"
+    },
+    "turnout": 67.5
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:220",
+   "member": "Dr. Prakash Chandra",
+   "listedAs": "Prakash Chandra",
+   "last": {
+    "year": 2025,
+    "party": "LJSP(RV)",
+    "position": 1,
+    "candidates": 18,
+    "sourceId": "eci-bihar-2025",
+    "votes": 91638,
+    "voteShare": 44.83,
+    "margin": 12013,
+    "marginPct": 5.88,
+    "runnerUp": {
+     "name": "Rishi Kumar",
+     "party": "RJD"
+    },
+    "turnout": 63.9
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "LJP",
+     "position": 2,
+     "candidates": 10,
+     "sourceId": "eci-bihar-2020",
+     "votes": 40994,
+     "voteShare": 23.34,
+     "turnout": 55.22
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:221",
+   "member": "Chetan Anand",
+   "listedAs": "Chetan Anand",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-bihar-2025",
+    "votes": 80380,
+    "voteShare": 42.29,
+    "margin": 112,
+    "marginPct": 0.06,
+    "runnerUp": {
+     "name": "Amod Kumar Singh",
+     "party": "RJD"
+    },
+    "turnout": 66.95
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:222",
+   "member": "Lalan Ram",
+   "listedAs": "Lalan Ram",
+   "last": {
+    "year": 2025,
+    "party": "HAM (S)",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-bihar-2025",
+    "votes": 84727,
+    "voteShare": 48.79,
+    "margin": 21525,
+    "marginPct": 12.4,
+    "runnerUp": {
+     "name": "Rajesh Kumar",
+     "party": "INC"
+    },
+    "turnout": 63.69
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "IND",
+     "position": 3,
+     "candidates": 14,
+     "sourceId": "eci-bihar-2020",
+     "votes": 20433,
+     "voteShare": 14.72,
+     "turnout": 52
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:223",
+   "member": "Trivikram Narayan Singh",
+   "listedAs": "Trivikram Narayan Singh",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 15,
+    "sourceId": "eci-bihar-2025",
+    "votes": 87200,
+    "voteShare": 43.38,
+    "margin": 6794,
+    "marginPct": 3.38,
+    "runnerUp": {
+     "name": "Anand Shankar Singh",
+     "party": "INC"
+    },
+    "turnout": 64.26
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:224",
+   "member": "Pramod Kumar Singh",
+   "listedAs": "Pramod Kumar Singh",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-bihar-2025",
+    "votes": 107515,
+    "voteShare": 47.95,
+    "margin": 11956,
+    "marginPct": 5.33,
+    "runnerUp": {
+     "name": "Ghulam Shahid",
+     "party": "RJD"
+    },
+    "turnout": 67.16
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "IND",
+     "position": 2,
+     "candidates": 15,
+     "sourceId": "eci-bihar-2020",
+     "votes": 53896,
+     "voteShare": 29.12,
+     "turnout": 55.97
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:225",
+   "member": "Upendra Prasad",
+   "listedAs": "Upendra Prasad",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 13,
+    "sourceId": "eci-bihar-2025",
+    "votes": 99758,
+    "voteShare": 49.02,
+    "margin": 24194,
+    "marginPct": 11.89,
+    "runnerUp": {
+     "name": "Vinay Kumar",
+     "party": "RJD"
+    },
+    "turnout": 71.16
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:226",
+   "member": "Uday Kumar Singh",
+   "listedAs": "Uday Kumar Singh",
+   "last": {
+    "year": 2025,
+    "party": "LJSP(RV)",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-bihar-2025",
+    "votes": 77270,
+    "voteShare": 38.13,
+    "margin": 13524,
+    "marginPct": 6.67,
+    "runnerUp": {
+     "name": "Pramod Kumar Verma",
+     "party": "RJD"
+    },
+    "turnout": 72.49
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:227",
+   "member": "Deepa Kumari",
+   "listedAs": "Deepa Kumari",
+   "last": {
+    "year": 2025,
+    "party": "HAM (S)",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-bihar-2025",
+    "votes": 104861,
+    "voteShare": 50.83,
+    "margin": 25856,
+    "marginPct": 12.53,
+    "runnerUp": {
+     "name": "Ritu Priya Chaudhary",
+     "party": "RJD"
+    },
+    "turnout": 67.75
+   },
+   "earlier": [
+    {
+     "year": 2024,
+     "byElection": true,
+     "date": "2024-11-23",
+     "party": "HAM (S)",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-by-bihar-227-2024-11",
+     "votes": 53435,
+     "voteShare": 32.59,
+     "margin": 5945,
+     "marginPct": 3.63,
+     "runnerUp": {
+      "name": "Raushan Kumar",
+      "party": "RJD"
+     },
+     "turnout": 51.95
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:228",
+   "member": "Jyoti Devi",
+   "listedAs": "Jyoti Devi",
+   "last": {
+    "year": 2025,
+    "party": "HAM (S)",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-bihar-2025",
+    "votes": 108271,
+    "voteShare": 47.44,
+    "margin": 8893,
+    "marginPct": 3.9,
+    "runnerUp": {
+     "name": "Tanushree Kumari",
+     "party": "RJD"
+    },
+    "turnout": 73.4
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "HAM (S)",
+     "position": 1,
+     "candidates": 13,
+     "sourceId": "eci-bihar-2020",
+     "votes": 72491,
+     "voteShare": 39.21,
+     "margin": 6318,
+     "marginPct": 3.42,
+     "runnerUp": {
+      "name": "Samata Devi",
+      "party": "RJD"
+     },
+     "turnout": 60.75
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:229",
+   "member": "Kumar Sarbjit",
+   "listedAs": "Kumar Sarvjeet",
+   "last": {
+    "year": 2025,
+    "party": "RJD",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 100236,
+    "voteShare": 43.38,
+    "margin": 881,
+    "marginPct": 0.38,
+    "runnerUp": {
+     "name": "Shyamdeo Paswan",
+     "party": "LJSP(RV)"
+    },
+    "turnout": 70.06
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "RJD",
+     "position": 1,
+     "candidates": 17,
+     "sourceId": "eci-bihar-2020",
+     "votes": 80926,
+     "voteShare": 41.84,
+     "margin": 4708,
+     "marginPct": 2.43,
+     "runnerUp": {
+      "name": "Hari Manjhi",
+      "party": "BJP"
+     },
+     "turnout": 61.33
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:230",
+   "member": "Dr. Prem Kumar",
+   "listedAs": "Prem Kumar",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 22,
+    "sourceId": "eci-bihar-2025",
+    "votes": 90878,
+    "voteShare": 54.43,
+    "margin": 26423,
+    "marginPct": 15.83,
+    "runnerUp": {
+     "name": "Akhaury Onkar Nath",
+     "party": "INC"
+    },
+    "turnout": 59.56
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 27,
+     "sourceId": "eci-bihar-2020",
+     "votes": 66932,
+     "voteShare": 49.89,
+     "margin": 11898,
+     "marginPct": 8.87,
+     "runnerUp": {
+      "name": "Akhauri Onkar Nath",
+      "party": "INC"
+     },
+     "turnout": 49.73
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:231",
+   "member": "Ajay Kumar",
+   "listedAs": "Ajay Kumar",
+   "last": {
+    "year": 2025,
+    "party": "RJD",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-bihar-2025",
+    "votes": 97550,
+    "voteShare": 45.79,
+    "margin": 2058,
+    "marginPct": 0.97,
+    "runnerUp": {
+     "name": "Anil Kumar",
+     "party": "HAM (S)"
+    },
+    "turnout": 70.31
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:232",
+   "member": "Manorama Devi",
+   "listedAs": "Manorma Devi",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-bihar-2025",
+    "votes": 95685,
+    "voteShare": 46.67,
+    "margin": 2882,
+    "marginPct": 1.41,
+    "runnerUp": {
+     "name": "Vishvanath Kumar Singh",
+     "party": "RJD"
+    },
+    "turnout": 73.26
+   },
+   "earlier": [
+    {
+     "year": 2024,
+     "byElection": true,
+     "date": "2024-11-23",
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-by-bihar-232-2024-11",
+     "votes": 73334,
+     "voteShare": 45.23,
+     "margin": 21391,
+     "marginPct": 13.19,
+     "runnerUp": {
+      "name": "Vishwanath Kumar Singh",
+      "party": "RJD"
+     },
+     "turnout": 55.92
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:233",
+   "member": "Romit Kumar",
+   "listedAs": "Romit Kumar",
+   "last": {
+    "year": 2025,
+    "party": "HAM (S)",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-bihar-2025",
+    "votes": 102102,
+    "voteShare": 51.66,
+    "margin": 25777,
+    "marginPct": 13.04,
+    "runnerUp": {
+     "name": "Baijayanti Devi",
+     "party": "RJD"
+    },
+    "turnout": 64.06
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:234",
+   "member": "Birendra Singh",
+   "listedAs": "Birendra Singh",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-bihar-2025",
+    "votes": 94574,
+    "voteShare": 44.99,
+    "margin": 12733,
+    "marginPct": 6.06,
+    "runnerUp": {
+     "name": "Awadhesh Kumar Singh",
+     "party": "INC"
+    },
+    "turnout": 66.62
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 22,
+     "sourceId": "eci-bihar-2020",
+     "votes": 70713,
+     "voteShare": 40.23,
+     "margin": 22430,
+     "marginPct": 12.76,
+     "runnerUp": {
+      "name": "Shashi Shekhar Singh",
+      "party": "INC"
+     },
+     "turnout": 56.07
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:235",
+   "member": "Vimal Rajbanshi",
+   "listedAs": "Vimal Rajbanshi",
+   "last": {
+    "year": 2025,
+    "party": "LJSP(RV)",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-bihar-2025",
+    "votes": 90272,
+    "voteShare": 44.98,
+    "margin": 3953,
+    "marginPct": 1.97,
+    "runnerUp": {
+     "name": "Pinki Bharti",
+     "party": "RJD"
+    },
+    "turnout": 60.58
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:236",
+   "member": "Anil Singh",
+   "listedAs": "Anil Singh",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 14,
+    "sourceId": "eci-bihar-2025",
+    "votes": 95885,
+    "voteShare": 44.4,
+    "margin": 27849,
+    "marginPct": 12.9,
+    "runnerUp": {
+     "name": "Nitu Kumari",
+     "party": "INC"
+    },
+    "turnout": 58.6
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 8,
+     "sourceId": "eci-bihar-2020",
+     "votes": 77839,
+     "voteShare": 40.84,
+     "turnout": 50.45
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:237",
+   "member": "Vibha Devi",
+   "listedAs": "Vibha Devi",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-bihar-2025",
+    "votes": 87423,
+    "voteShare": 43.39,
+    "margin": 27594,
+    "marginPct": 13.69,
+    "runnerUp": {
+     "name": "Kaushal Yadav",
+     "party": "RJD"
+    },
+    "turnout": 55.23
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "RJD",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-bihar-2020",
+     "votes": 72435,
+     "voteShare": 40.06,
+     "margin": 26310,
+     "marginPct": 14.55,
+     "runnerUp": {
+      "name": "Sharwan Kumar",
+      "party": "IND"
+     },
+     "turnout": 51.25
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:238",
+   "member": "Binita Mehta",
+   "listedAs": "Binita Mehta",
+   "last": {
+    "year": 2025,
+    "party": "LJSP(RV)",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-bihar-2025",
+    "votes": 72581,
+    "voteShare": 40.12,
+    "margin": 22906,
+    "marginPct": 12.66,
+    "runnerUp": {
+     "name": "Purnima Yadav",
+     "party": "RJD"
+    },
+    "turnout": 57.39
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:239",
+   "member": "Anita",
+   "listedAs": "Anita",
+   "last": {
+    "year": 2025,
+    "party": "RJD",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-bihar-2025",
+    "votes": 97833,
+    "voteShare": 48.72,
+    "margin": 7543,
+    "marginPct": 3.76,
+    "runnerUp": {
+     "name": "Aruna Devi",
+     "party": "BJP"
+    },
+    "turnout": 58.11
+   },
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:240",
+   "member": "Praphull Kumar Manjhi",
+   "listedAs": "Praphull Kumar Manjhi",
+   "last": {
+    "year": 2025,
+    "party": "HAM (S)",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 91603,
+    "voteShare": 47.16,
+    "margin": 23907,
+    "marginPct": 12.31,
+    "runnerUp": {
+     "name": "Uday Narain Choudhary",
+     "party": "RJD"
+    },
+    "turnout": 64.42
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "HAM (S)",
+     "position": 1,
+     "candidates": 15,
+     "sourceId": "eci-bihar-2020",
+     "votes": 47061,
+     "voteShare": 30.67,
+     "margin": 5505,
+     "marginPct": 3.59,
+     "runnerUp": {
+      "name": "Sudhir Kumar @ Banty Choudhry",
+      "party": "INC"
+     },
+     "turnout": 53.13
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:241",
+   "member": "Shu Shree Shreyasi Singh",
+   "listedAs": "Shreyasi Singh",
+   "last": {
+    "year": 2025,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 12,
+    "sourceId": "eci-bihar-2025",
+    "votes": 123868,
+    "voteShare": 57.02,
+    "margin": 54498,
+    "marginPct": 25.09,
+    "runnerUp": {
+     "name": "Mohammad Shamsad Alam",
+     "party": "RJD"
+    },
+    "turnout": 69.4
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 14,
+     "sourceId": "eci-bihar-2020",
+     "votes": 79603,
+     "voteShare": 43.89,
+     "margin": 41049,
+     "marginPct": 22.63,
+     "runnerUp": {
+      "name": "Vijay Prakash",
+      "party": "RJD"
+     },
+     "turnout": 61.44
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:242",
+   "member": "Damodar Rawat",
+   "listedAs": "Damodar Rawat",
+   "last": {
+    "year": 2025,
+    "party": "JD(U)",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-bihar-2025",
+    "votes": 108317,
+    "voteShare": 44.42,
+    "margin": 4262,
+    "marginPct": 1.75,
+    "runnerUp": {
+     "name": "Jay Prakash Narayan Yadav",
+     "party": "RJD"
+    },
+    "turnout": 71.75
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "JD(U)",
+     "position": 1,
+     "candidates": 10,
+     "sourceId": "eci-bihar-2020",
+     "votes": 76972,
+     "voteShare": 39.55,
+     "margin": 1679,
+     "marginPct": 0.86,
+     "runnerUp": {
+      "name": "Rajendra Prasad",
+      "party": "RJD"
+     },
+     "turnout": 61.58
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  },
+  {
+   "seat": "bihar:243",
+   "member": "Savitri Devi",
+   "listedAs": "Savitri Devi",
+   "last": {
+    "year": 2025,
+    "party": "RJD",
+    "position": 1,
+    "candidates": 10,
+    "sourceId": "eci-bihar-2025",
+    "votes": 80357,
+    "voteShare": 34.51,
+    "margin": 12972,
+    "marginPct": 5.57,
+    "runnerUp": {
+     "name": "Sumit Kumar Singh",
+     "party": "JD(U)"
+    },
+    "turnout": 72.81
+   },
+   "earlier": [
+    {
+     "year": 2020,
+     "party": "RJD",
+     "position": 2,
+     "candidates": 13,
+     "sourceId": "eci-bihar-2020",
+     "votes": 44967,
+     "voteShare": 23.71,
+     "turnout": 66.07
+    }
+   ],
+   "sourceId": "eci-bihar-2025"
+  }
+ ],
+ "unmatched": []
+}

@@ -1,0 +1,2418 @@
+{
+ "id": "elections-himachal-pradesh-assembly-14",
+ "house": "Himachal Pradesh Legislative Assembly",
+ "state": "himachal-pradesh",
+ "asOf": "2026-12-23",
+ "generalElections": [
+  2022,
+  2017
+ ],
+ "byElectionsSince": "2022-01",
+ "note": "The Commission compiles these reports from the index cards filled in for each seat, and says the returning officers' statutory forms are final.",
+ "sources": [
+  {
+   "id": "eci-by-himachal-pradesh-10-2024-07",
+   "title": "Dehra (assembly), by-election of July 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/31",
+   "retrievedAt": "2026-12-23",
+   "sha256": "9311ebe505baf4a3aabb3e130f5773219378a5ddb8a22ead0d305e4972704271"
+  },
+  {
+   "id": "eci-by-himachal-pradesh-18-2024-06",
+   "title": "Dharamshala (assembly), by-election of June 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/30",
+   "retrievedAt": "2026-12-23",
+   "sha256": "69fb6dcace0ab17ea4d44e0631bb903718ac01908949ce8638470832a9f4bb6e"
+  },
+  {
+   "id": "eci-by-himachal-pradesh-21-2024-06",
+   "title": "Lahaul & Spiti (assembly), by-election of June 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/30",
+   "retrievedAt": "2026-12-23",
+   "sha256": "a22d6722d1ea3335cafcf15f5c73cf5f18c2f27258fcec7f1bc551fdd23dfc46"
+  },
+  {
+   "id": "eci-by-himachal-pradesh-37-2024-06",
+   "title": "Sujanpur (assembly), by-election of June 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/30",
+   "retrievedAt": "2026-12-23",
+   "sha256": "95d0c51e24bc8909501fb7fb39a58aee28aafd29fa95bd9dda5314e1a3cbcb3e"
+  },
+  {
+   "id": "eci-by-himachal-pradesh-38-2024-07",
+   "title": "Hamirpur (assembly), by-election of July 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/31",
+   "retrievedAt": "2026-12-23",
+   "sha256": "92f5ebe17a4b91aa8b04d908f30766fcc785cde8c2a3e959af042ba3cc6b4c27"
+  },
+  {
+   "id": "eci-by-himachal-pradesh-39-2024-06",
+   "title": "Barsar (assembly), by-election of June 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/30",
+   "retrievedAt": "2026-12-23",
+   "sha256": "75e6e630ed14b9914903abadd90f96f6165c1e878c1309de03720b07e8c49e39"
+  },
+  {
+   "id": "eci-by-himachal-pradesh-42-2024-06",
+   "title": "Gagret (assembly), by-election of June 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/30",
+   "retrievedAt": "2026-12-23",
+   "sha256": "9147a4c64040c750cc86ef5be0deb426401255151fee0792336267e8bb5d9864"
+  },
+  {
+   "id": "eci-by-himachal-pradesh-45-2024-06",
+   "title": "Kutlehar (assembly), by-election of June 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/30",
+   "retrievedAt": "2026-12-23",
+   "sha256": "60e6c7e202feb0456fc4ad400b6eb016fbc97f4d0dbd99fb9ff2056813a1f147"
+  },
+  {
+   "id": "eci-by-himachal-pradesh-51-2024-07",
+   "title": "Nalagarh (assembly), by-election of July 2024: index card",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/be/2024/31",
+   "retrievedAt": "2026-12-23",
+   "sha256": "8769dd0f47cef0f9e7b55648573d6d1f1217bddcd66e4c60a87e79fb1fe8965a"
+  },
+  {
+   "id": "eci-himachal-pradesh-2017",
+   "title": "Himachal Pradesh Legislative Assembly, general election 2017: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2017/doc/3815",
+   "retrievedAt": "2026-12-23",
+   "sha256": "22f6216b3aea74376ae56814283af309b8b7f4791efdfbe031c20228cd7421c4"
+  },
+  {
+   "id": "eci-himachal-pradesh-2022",
+   "title": "Himachal Pradesh Legislative Assembly, general election 2022: detailed results",
+   "publisher": "Election Commission of India",
+   "type": "statistics",
+   "url": "https://www.eci.gov.in/statistical-report/ae/2022/doc/14751",
+   "retrievedAt": "2026-12-23",
+   "sha256": "f8263b6b9f78dde2da0af307318f157403a6fd3d0e1c1e178b06c8f2fc9a70bb"
+  }
+ ],
+ "seats": [
+  {
+   "seat": "himachal-pradesh:1",
+   "member": "Dr. Hans Raj",
+   "listedAs": "Hans Raj",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 32095,
+    "voteShare": 51.49,
+    "margin": 2642,
+    "marginPct": 4.24,
+    "runnerUp": {
+     "name": "Yashwant Singh",
+     "party": "INC"
+    },
+    "turnout": 79.07
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 28293,
+     "voteShare": 53.37,
+     "margin": 4944,
+     "marginPct": 9.33,
+     "runnerUp": {
+      "name": "Surender Bhardwaj",
+      "party": "INC"
+     },
+     "turnout": 77.25
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:2",
+   "member": "Dr. Janak Raj",
+   "listedAs": "Dr. Janak Raj",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 30336,
+    "voteShare": 53.68,
+    "margin": 5172,
+    "marginPct": 9.15,
+    "runnerUp": {
+     "name": "Thakur Singh Bharmouri",
+     "party": "INC"
+    },
+    "turnout": 71.53
+   },
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:3",
+   "member": "Neeraj Nayar",
+   "listedAs": "Neeraj Nayar",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 32783,
+    "voteShare": 53.28,
+    "margin": 7782,
+    "marginPct": 12.65,
+    "runnerUp": {
+     "name": "Neelam Nayyar",
+     "party": "BJP"
+    },
+    "turnout": 72.71
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 2,
+     "candidates": 5,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 24884,
+     "voteShare": 45.86,
+     "turnout": 72.06
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:4",
+   "member": "D.S. Thakur",
+   "listedAs": "D. S. Thakur",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 33488,
+    "voteShare": 57.49,
+    "margin": 9918,
+    "marginPct": 17.03,
+    "runnerUp": {
+     "name": "Asha Kumari",
+     "party": "INC"
+    },
+    "turnout": 76.93
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 4,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 23668,
+     "voteShare": 47.65,
+     "turnout": 74.5
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:5",
+   "member": "Kuldeep Singh Pathania",
+   "listedAs": "Kuldeep Singh Pathania",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 25989,
+    "voteShare": 43.73,
+    "margin": 1567,
+    "marginPct": 2.64,
+    "runnerUp": {
+     "name": "Bikram Singh Jaryal",
+     "party": "BJP"
+    },
+    "turnout": 72.83
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 2,
+     "candidates": 4,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 22234,
+     "voteShare": 41.86,
+     "turnout": 74.24
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:6",
+   "member": "Ranbir Singh (Nikka)",
+   "listedAs": "Ranbir Singh (Nikka)",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 44132,
+    "voteShare": 62.45,
+    "margin": 18752,
+    "marginPct": 26.54,
+    "runnerUp": {
+     "name": "Ajay Mahajan",
+     "party": "INC"
+    },
+    "turnout": 75.4
+   },
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:7",
+   "member": "Malender Rajan",
+   "listedAs": "Malender Rajan",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 30797,
+    "voteShare": 45.55,
+    "margin": 2250,
+    "marginPct": 3.33,
+    "runnerUp": {
+     "name": "Reeta Devi",
+     "party": "BJP"
+    },
+    "turnout": 72.52
+   },
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:8",
+   "member": "Bhawani Singh Pathania",
+   "listedAs": "Bhawani Singh Pathania",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 33238,
+    "voteShare": 51.83,
+    "margin": 7354,
+    "marginPct": 11.47,
+    "runnerUp": {
+     "name": "Rakesh Pathania",
+     "party": "BJP"
+    },
+    "turnout": 71.1
+   },
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:9",
+   "member": "Chander Kumar",
+   "listedAs": "Chander Kumar",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 38243,
+    "voteShare": 51.22,
+    "margin": 3031,
+    "marginPct": 4.06,
+    "runnerUp": {
+     "name": "Sanjay Guleria",
+     "party": "BJP"
+    },
+    "turnout": 73.32
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 2,
+     "candidates": 6,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 28786,
+     "voteShare": 42.69,
+     "turnout": 74.67
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:10",
+   "member": "Kamlesh Thakur",
+   "listedAs": "Kamlesh Thakur",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-07-13",
+    "party": "INC",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-by-himachal-pradesh-10-2024-07",
+    "votes": 32737,
+    "voteShare": 57.94,
+    "margin": 9399,
+    "marginPct": 16.63,
+    "runnerUp": {
+     "name": "Hoshyar Singh",
+     "party": "BJP"
+    },
+    "turnout": 65.4
+   },
+   "sourceId": "eci-by-himachal-pradesh-10-2024-07"
+  },
+  {
+   "seat": "himachal-pradesh:11",
+   "member": "Bikram Singh",
+   "listedAs": "Bikram Singh",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 22658,
+    "voteShare": 38.27,
+    "margin": 1789,
+    "marginPct": 3.02,
+    "runnerUp": {
+     "name": "Surinder Singh Mankotia",
+     "party": "INC"
+    },
+    "turnout": 74.13
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 23583,
+     "voteShare": 46.31,
+     "margin": 1862,
+     "marginPct": 3.66,
+     "runnerUp": {
+      "name": "Surinder Singh Mankotia",
+      "party": "INC"
+     },
+     "turnout": 69.51
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:12",
+   "member": "Sanjay Rattan",
+   "listedAs": "Sanjay Rattan",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 27827,
+    "voteShare": 46.48,
+    "margin": 6404,
+    "marginPct": 10.7,
+    "runnerUp": {
+     "name": "Ravinder Singh",
+     "party": "BJP"
+    },
+    "turnout": 74.71
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 2,
+     "candidates": 4,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 21450,
+     "voteShare": 39.94,
+     "turnout": 74.28
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:13",
+   "member": "Yadvinder Goma",
+   "listedAs": "Yadvinder Goma",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 28058,
+    "voteShare": 50.43,
+    "margin": 2696,
+    "marginPct": 4.85,
+    "runnerUp": {
+     "name": "Ravinder Kumar Dhiman",
+     "party": "BJP"
+    },
+    "turnout": 65.32
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 2,
+     "candidates": 5,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 18647,
+     "voteShare": 37.18,
+     "turnout": 64.74
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:14",
+   "member": "Vipin Singh Parmar",
+   "listedAs": "Vipin Singh Parmar",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 36670,
+    "voteShare": 48.35,
+    "margin": 7112,
+    "marginPct": 9.38,
+    "runnerUp": {
+     "name": "Jagjiwan Paul",
+     "party": "IND"
+    },
+    "turnout": 70.9
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 38173,
+     "voteShare": 55.06,
+     "margin": 10291,
+     "marginPct": 14.84,
+     "runnerUp": {
+      "name": "Jagjiwan Paul",
+      "party": "INC"
+     },
+     "turnout": 72.1
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:15",
+   "member": "R.S. Bali",
+   "listedAs": "R.S. Bali",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 42079,
+    "voteShare": 59.88,
+    "margin": 15892,
+    "marginPct": 22.61,
+    "runnerUp": {
+     "name": "Arun Kumar (Kuka)",
+     "party": "BJP"
+    },
+    "turnout": 77.26
+   },
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:16",
+   "member": "Pawan Kumar Kajal",
+   "listedAs": "Pawan Kumar Kajal",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 35239,
+    "voteShare": 55.64,
+    "margin": 19834,
+    "marginPct": 31.31,
+    "runnerUp": {
+     "name": "Choudhary Surinder Kaku",
+     "party": "INC"
+    },
+    "turnout": 75.81
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 25549,
+     "voteShare": 43.7,
+     "margin": 6208,
+     "marginPct": 10.62,
+     "runnerUp": {
+      "name": "Sanjay Chaudhary",
+      "party": "BJP"
+     },
+     "turnout": 77.03
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:17",
+   "member": "Kewal Singh Pathania",
+   "listedAs": "Kewal Singh",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 36603,
+    "voteShare": 55.39,
+    "margin": 12243,
+    "marginPct": 18.53,
+    "runnerUp": {
+     "name": "Sarveen Choudhary",
+     "party": "BJP"
+    },
+    "turnout": 73.45
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 3,
+     "candidates": 6,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 16333,
+     "voteShare": 27.16,
+     "turnout": 75.08
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:18",
+   "member": "Sudhir Sharma",
+   "listedAs": "Sudhir Sharma",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-06-04",
+    "party": "BJP",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-by-himachal-pradesh-18-2024-06",
+    "votes": 28066,
+    "voteShare": 45.06,
+    "margin": 5526,
+    "marginPct": 8.87,
+    "runnerUp": {
+     "name": "Devinder Singh (Jaggi)",
+     "party": "INC"
+    },
+    "turnout": 72.07
+   },
+   "earlier": [
+    {
+     "year": 2022,
+     "party": "INC",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-himachal-pradesh-2022",
+     "votes": 27323,
+     "voteShare": 45.53,
+     "margin": 3285,
+     "marginPct": 5.47,
+     "runnerUp": {
+      "name": "Rakesh Choudhary",
+      "party": "BJP"
+     },
+     "turnout": 71.59
+    },
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 2,
+     "candidates": 12,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 23053,
+     "voteShare": 40.43,
+     "turnout": 76.16
+    }
+   ],
+   "sourceId": "eci-by-himachal-pradesh-18-2024-06"
+  },
+  {
+   "seat": "himachal-pradesh:19",
+   "member": "Ashish Butail",
+   "listedAs": "Ashish Butail",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 30874,
+    "voteShare": 53.72,
+    "margin": 5328,
+    "marginPct": 9.27,
+    "runnerUp": {
+     "name": "Trilok Kapoor",
+     "party": "BJP"
+    },
+    "turnout": 73.27
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 8,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 24252,
+     "voteShare": 47.92,
+     "margin": 4324,
+     "marginPct": 8.54,
+     "runnerUp": {
+      "name": "Indu Goswami",
+      "party": "BJP"
+     },
+     "turnout": 72.49
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:20",
+   "member": "Kishori Lal",
+   "listedAs": "Kishori Lal",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 29338,
+    "voteShare": 50.32,
+    "margin": 3446,
+    "marginPct": 5.91,
+    "runnerUp": {
+     "name": "Mulkh Raj Premi",
+     "party": "BJP"
+    },
+    "turnout": 63.82
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 2,
+     "candidates": 4,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 19433,
+     "voteShare": 36.7,
+     "turnout": 66.06
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:21",
+   "member": "Anuradha Rana",
+   "listedAs": "Anuradha Rana",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-06-04",
+    "party": "INC",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-by-himachal-pradesh-21-2024-06",
+    "votes": 9414,
+    "voteShare": 47.09,
+    "margin": 1960,
+    "marginPct": 9.8,
+    "runnerUp": {
+     "name": "Dr. Ram Lal Markanda",
+     "party": "IND"
+    },
+    "turnout": 77.6
+   },
+   "sourceId": "eci-by-himachal-pradesh-21-2024-06"
+  },
+  {
+   "seat": "himachal-pradesh:22",
+   "member": "Bhuvneshwar Gaur",
+   "listedAs": "Bhuvneshwar Gaur",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 29892,
+    "voteShare": 49.46,
+    "margin": 2957,
+    "marginPct": 4.89,
+    "runnerUp": {
+     "name": "Govind Singh Thakur",
+     "party": "BJP"
+    },
+    "turnout": 80.69
+   },
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:23",
+   "member": "Sunder Singh Thakur",
+   "listedAs": "Sunder Singh Thakur",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 30286,
+    "voteShare": 42.56,
+    "margin": 4103,
+    "marginPct": 5.77,
+    "runnerUp": {
+     "name": "Narotam Singh",
+     "party": "BJP"
+    },
+    "turnout": 77.31
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 31423,
+     "voteShare": 50.34,
+     "margin": 1538,
+     "marginPct": 2.46,
+     "runnerUp": {
+      "name": "Maheshwar Singh",
+      "party": "BJP"
+     },
+     "turnout": 76.45
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:24",
+   "member": "Surender Shourie",
+   "listedAs": "Surender Shourie",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 25038,
+    "voteShare": 40.44,
+    "margin": 4334,
+    "marginPct": 7,
+    "runnerUp": {
+     "name": "Khimi Ram",
+     "party": "INC"
+    },
+    "turnout": 81.9
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 28007,
+     "voteShare": 51.87,
+     "margin": 3240,
+     "marginPct": 6,
+     "runnerUp": {
+      "name": "Aditya Vikram Singh",
+      "party": "INC"
+     },
+     "turnout": 81.65
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:25",
+   "member": "Lokender Kumar",
+   "listedAs": "Lokender Kumar",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 24133,
+    "voteShare": 35.77,
+    "margin": 6778,
+    "marginPct": 10.05,
+    "runnerUp": {
+     "name": "Paras Ram",
+     "party": "IND"
+    },
+    "turnout": 75.85
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "CPI(M)",
+     "position": 3,
+     "candidates": 3,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 4704,
+     "voteShare": 7.74,
+     "turnout": 78.19
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:26",
+   "member": "Deep Raj",
+   "listedAs": "Deep Raj",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 34512,
+    "voteShare": 57.36,
+    "margin": 10534,
+    "marginPct": 17.51,
+    "runnerUp": {
+     "name": "Mahesh Raj",
+     "party": "INC"
+    },
+    "turnout": 78.54
+   },
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:27",
+   "member": "Rakesh Jamwal",
+   "listedAs": "Rakesh Jamwal",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 29432,
+    "voteShare": 44.16,
+    "margin": 8125,
+    "marginPct": 12.19,
+    "runnerUp": {
+     "name": "Sohan Lal",
+     "party": "INC"
+    },
+    "turnout": 79.64
+   },
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:28",
+   "member": "Vinod Kumar",
+   "listedAs": "Vinod Kumar",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 33200,
+    "voteShare": 46.4,
+    "margin": 8956,
+    "marginPct": 12.52,
+    "runnerUp": {
+     "name": "Naresh Kumar",
+     "party": "INC"
+    },
+    "turnout": 80.87
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 38154,
+     "voteShare": 61.85,
+     "margin": 15896,
+     "marginPct": 25.77,
+     "runnerUp": {
+      "name": "Lal Singh Kaushal",
+      "party": "INC"
+     },
+     "turnout": 79.31
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:29",
+   "member": "Jai Ram Thakur",
+   "listedAs": "Jai Ram Thakur",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 53562,
+    "voteShare": 75.7,
+    "margin": 38183,
+    "marginPct": 53.97,
+    "runnerUp": {
+     "name": "Chet Ram",
+     "party": "INC"
+    },
+    "turnout": 83.91
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 35519,
+     "voteShare": 56.27,
+     "margin": 11254,
+     "marginPct": 17.83,
+     "runnerUp": {
+      "name": "Chet Ram",
+      "party": "INC"
+     },
+     "turnout": 84.36
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:30",
+   "member": "Puran Chand Thakur",
+   "listedAs": "Puran Chand Thakur",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 36572,
+    "voteShare": 49.76,
+    "margin": 618,
+    "marginPct": 0.84,
+    "runnerUp": {
+     "name": "Kaul Singh",
+     "party": "INC"
+    },
+    "turnout": 80.3
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "IND",
+     "position": 3,
+     "candidates": 6,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 7672,
+     "voteShare": 11.75,
+     "turnout": 81.42
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:31",
+   "member": "Prakash Rana",
+   "listedAs": "Prakash Rana",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 11,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 33782,
+    "voteShare": 47.87,
+    "margin": 4339,
+    "marginPct": 6.15,
+    "runnerUp": {
+     "name": "Thakur Surender Paul",
+     "party": "INC"
+    },
+    "turnout": 69.83
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "IND",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 31214,
+     "voteShare": 46.88,
+     "margin": 6635,
+     "marginPct": 9.96,
+     "runnerUp": {
+      "name": "Gulab Singh Thakur",
+      "party": "BJP"
+     },
+     "turnout": 73.37
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:32",
+   "member": "Chander Shekhar",
+   "listedAs": "Chander Shekhar",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 31063,
+    "voteShare": 51.9,
+    "margin": 3026,
+    "marginPct": 5.06,
+    "runnerUp": {
+     "name": "Rajat Thakur",
+     "party": "BJP"
+    },
+    "turnout": 72.35
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 2,
+     "candidates": 7,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 15967,
+     "voteShare": 32.97,
+     "turnout": 65.39
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:33",
+   "member": "Anil Sharma",
+   "listedAs": "Anil Sharma",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 31303,
+    "voteShare": 53.37,
+    "margin": 10006,
+    "marginPct": 17.06,
+    "runnerUp": {
+     "name": "Champa Thakur",
+     "party": "INC"
+    },
+    "turnout": 75.08
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 31282,
+     "voteShare": 58.12,
+     "margin": 10257,
+     "marginPct": 19.06,
+     "runnerUp": {
+      "name": "Champa Thakur",
+      "party": "INC"
+     },
+     "turnout": 77.25
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:34",
+   "member": "Inder Singh Gandhi",
+   "listedAs": "Inder Singh",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 31792,
+    "voteShare": 49.12,
+    "margin": 1307,
+    "marginPct": 2.02,
+    "runnerUp": {
+     "name": "Prakash Chaudhary",
+     "party": "INC"
+    },
+    "turnout": 79.32
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 34704,
+     "voteShare": 60.13,
+     "margin": 12811,
+     "marginPct": 22.2,
+     "runnerUp": {
+      "name": "Prakash Chaudhary",
+      "party": "INC"
+     },
+     "turnout": 81
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:35",
+   "member": "Dalip Thakur",
+   "listedAs": "Dalip Thakur",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 27346,
+    "voteShare": 42.89,
+    "margin": 1807,
+    "marginPct": 2.83,
+    "runnerUp": {
+     "name": "Pawan Kumar",
+     "party": "INC"
+    },
+    "turnout": 69.15
+   },
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:36",
+   "member": "Suresh Kumar",
+   "listedAs": "Suresh Kumar",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 24779,
+    "voteShare": 43.16,
+    "margin": 60,
+    "marginPct": 0.1,
+    "runnerUp": {
+     "name": "Dr. Anil Dhiman",
+     "party": "BJP"
+    },
+    "turnout": 69.4
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 2,
+     "candidates": 5,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 21069,
+     "voteShare": 41.76,
+     "turnout": 66.65
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:37",
+   "member": "Capt. Ranjit Singh Rana",
+   "listedAs": "Captain Ranjit Singh",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-06-04",
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-by-himachal-pradesh-37-2024-06",
+    "votes": 29529,
+    "voteShare": 51.4,
+    "margin": 2440,
+    "marginPct": 4.25,
+    "runnerUp": {
+     "name": "Rajinder Rana",
+     "party": "BJP"
+    },
+    "turnout": 74.56
+   },
+   "earlier": [
+    {
+     "year": 2022,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 5,
+     "sourceId": "eci-himachal-pradesh-2022",
+     "votes": 27280,
+     "voteShare": 49.07,
+     "turnout": 73.74
+    }
+   ],
+   "sourceId": "eci-by-himachal-pradesh-37-2024-06"
+  },
+  {
+   "seat": "himachal-pradesh:38",
+   "member": "Ashish Sharma",
+   "listedAs": "Ashish Sharma",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-07-13",
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-by-himachal-pradesh-38-2024-07",
+    "votes": 27041,
+    "voteShare": 51.23,
+    "margin": 1571,
+    "marginPct": 2.98,
+    "runnerUp": {
+     "name": "Dr. Pushpinder Verma",
+     "party": "INC"
+    },
+    "turnout": 67.71
+   },
+   "earlier": [
+    {
+     "year": 2022,
+     "party": "IND",
+     "position": 1,
+     "candidates": 9,
+     "sourceId": "eci-himachal-pradesh-2022",
+     "votes": 25916,
+     "voteShare": 47.09,
+     "margin": 12899,
+     "marginPct": 23.44,
+     "runnerUp": {
+      "name": "Dr. Pushpinder Verma",
+      "party": "INC"
+     },
+     "turnout": 71.81
+    }
+   ],
+   "sourceId": "eci-by-himachal-pradesh-38-2024-07"
+  },
+  {
+   "seat": "himachal-pradesh:39",
+   "member": "Inder Dutt Lakhanpal",
+   "listedAs": "Inder Dutt Lakhanpal",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-06-04",
+    "party": "BJP",
+    "position": 1,
+    "candidates": 3,
+    "sourceId": "eci-by-himachal-pradesh-39-2024-06",
+    "votes": 33086,
+    "voteShare": 51.04,
+    "margin": 2125,
+    "marginPct": 3.28,
+    "runnerUp": {
+     "name": "Subhash Chand",
+     "party": "INC"
+    },
+    "turnout": 73.04
+   },
+   "earlier": [
+    {
+     "year": 2022,
+     "party": "INC",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-himachal-pradesh-2022",
+     "votes": 30293,
+     "voteShare": 48.16,
+     "margin": 13792,
+     "marginPct": 21.92,
+     "runnerUp": {
+      "name": "Maya Sharma",
+      "party": "BJP"
+     },
+     "turnout": 71.89
+    },
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 25679,
+     "voteShare": 45.06,
+     "margin": 439,
+     "marginPct": 0.77,
+     "runnerUp": {
+      "name": "Baldev Sharma",
+      "party": "BJP"
+     },
+     "turnout": 70.6
+    }
+   ],
+   "sourceId": "eci-by-himachal-pradesh-39-2024-06"
+  },
+  {
+   "seat": "himachal-pradesh:40",
+   "member": "Sukhvinder Singh Sukhu",
+   "listedAs": "Sukhvinder Singh Sukhu",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 36142,
+    "voteShare": 50.88,
+    "margin": 3363,
+    "marginPct": 4.73,
+    "runnerUp": {
+     "name": "Vijay Agnihotri",
+     "party": "BJP"
+    },
+    "turnout": 74.83
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 6,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 30980,
+     "voteShare": 49.41,
+     "margin": 2349,
+     "marginPct": 3.75,
+     "runnerUp": {
+      "name": "Vijay Agnihotri",
+      "party": "BJP"
+     },
+     "turnout": 72.67
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:41",
+   "member": "Sudarshan Singh (Babloo)",
+   "listedAs": "Sudarshan Singh Babloo",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 32712,
+    "voteShare": 52.7,
+    "margin": 4858,
+    "marginPct": 7.83,
+    "runnerUp": {
+     "name": "Balbir Singh",
+     "party": "BJP"
+    },
+    "turnout": 73.88
+   },
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:42",
+   "member": "Rakesh Kalia",
+   "listedAs": "Rakesh Kalia",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-06-04",
+    "party": "INC",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-by-himachal-pradesh-42-2024-06",
+    "votes": 35768,
+    "voteShare": 55.17,
+    "margin": 8487,
+    "marginPct": 13.09,
+    "runnerUp": {
+     "name": "Chaitanya Sharma",
+     "party": "BJP"
+    },
+    "turnout": 75.67
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 2,
+     "candidates": 4,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 24657,
+     "voteShare": 41.33,
+     "turnout": 77.95
+    }
+   ],
+   "sourceId": "eci-by-himachal-pradesh-42-2024-06"
+  },
+  {
+   "seat": "himachal-pradesh:43",
+   "member": "Mukesh Agnihotri",
+   "listedAs": "Mukesh Agnihotri",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 38652,
+    "voteShare": 55.33,
+    "margin": 9148,
+    "marginPct": 13.1,
+    "runnerUp": {
+     "name": "Ram Kumar",
+     "party": "BJP"
+    },
+    "turnout": 78.54
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 35095,
+     "voteShare": 54.44,
+     "margin": 7377,
+     "marginPct": 11.44,
+     "runnerUp": {
+      "name": "Ram Kumar",
+      "party": "BJP"
+     },
+     "turnout": 79.4
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:44",
+   "member": "Satpal Singh Satti",
+   "listedAs": "Satpal Singh Satti",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 33974,
+    "voteShare": 50.05,
+    "margin": 1736,
+    "marginPct": 2.56,
+    "runnerUp": {
+     "name": "Satpal Singh Raizada",
+     "party": "INC"
+    },
+    "turnout": 77.9
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 5,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 28164,
+     "voteShare": 45.09,
+     "turnout": 78.56
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:45",
+   "member": "Vivek Sharma (Vicku)",
+   "listedAs": "Vivek Sharma (Vicku)",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-06-04",
+    "party": "INC",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-by-himachal-pradesh-45-2024-06",
+    "votes": 36853,
+    "voteShare": 53.24,
+    "margin": 5356,
+    "marginPct": 7.74,
+    "runnerUp": {
+     "name": "Davinder Kumar (Bhutto)",
+     "party": "BJP"
+    },
+    "turnout": 77.75
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 2,
+     "candidates": 6,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 25495,
+     "voteShare": 43.05,
+     "turnout": 74.31
+    }
+   ],
+   "sourceId": "eci-by-himachal-pradesh-45-2024-06"
+  },
+  {
+   "seat": "himachal-pradesh:46",
+   "member": "Jeet Ram Katwal",
+   "listedAs": "Jeet Ram Katwal",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 28268,
+    "voteShare": 46.72,
+    "margin": 5799,
+    "marginPct": 9.58,
+    "runnerUp": {
+     "name": "Vivek Kumar",
+     "party": "INC"
+    },
+    "turnout": 74.71
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 2,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 29030,
+     "voteShare": 54.04,
+     "margin": 4962,
+     "marginPct": 9.24,
+     "runnerUp": {
+      "name": "Beeru Ram Kishore",
+      "party": "INC"
+     },
+     "turnout": 74.25
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:47",
+   "member": "Rajesh Dharmani",
+   "listedAs": "Rajesh Dharmani",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 35378,
+    "voteShare": 51.96,
+    "margin": 5611,
+    "marginPct": 8.24,
+    "runnerUp": {
+     "name": "Rajinder Garg",
+     "party": "BJP"
+    },
+    "turnout": 75.54
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 2,
+     "candidates": 3,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 24411,
+     "voteShare": 40.6,
+     "turnout": 73.81
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:48",
+   "member": "Trilok Jamwal",
+   "listedAs": "Trilok Jamwal",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 30988,
+    "voteShare": 47.76,
+    "margin": 276,
+    "marginPct": 0.43,
+    "runnerUp": {
+     "name": "Bumber Thakur",
+     "party": "INC"
+    },
+    "turnout": 77.32
+   },
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:49",
+   "member": "Randhir Sharma",
+   "listedAs": "Randhir Sharma",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 29403,
+    "voteShare": 47.23,
+    "margin": 171,
+    "marginPct": 0.27,
+    "runnerUp": {
+     "name": "Ram Lal Thakur",
+     "party": "INC"
+    },
+    "turnout": 82.81
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 2,
+     "candidates": 5,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 27077,
+     "voteShare": 47.73,
+     "turnout": 83.71
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:50",
+   "member": "Sanjay Awasthy",
+   "listedAs": "Sanjay",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 30897,
+    "voteShare": 42.02,
+    "margin": 4822,
+    "marginPct": 6.56,
+    "runnerUp": {
+     "name": "Rajender",
+     "party": "IND"
+    },
+    "turnout": 76.77
+   },
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:51",
+   "member": "Hardeep Singh Bawa",
+   "listedAs": "Hardeep Singh Bawa",
+   "last": {
+    "year": 2024,
+    "byElection": true,
+    "date": "2024-07-13",
+    "party": "INC",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-by-himachal-pradesh-51-2024-07",
+    "votes": 34608,
+    "voteShare": 46.43,
+    "margin": 8990,
+    "marginPct": 12.06,
+    "runnerUp": {
+     "name": "K. L. Thakur",
+     "party": "BJP"
+    },
+    "turnout": 78.7
+   },
+   "earlier": [
+    {
+     "year": 2022,
+     "party": "INC",
+     "position": 2,
+     "candidates": 8,
+     "sourceId": "eci-himachal-pradesh-2022",
+     "votes": 20163,
+     "voteShare": 26.85,
+     "turnout": 81.67
+    },
+    {
+     "year": 2017,
+     "party": "IND",
+     "position": 3,
+     "candidates": 5,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 13095,
+     "voteShare": 18.62,
+     "turnout": 85.04
+    }
+   ],
+   "sourceId": "eci-by-himachal-pradesh-51-2024-07"
+  },
+  {
+   "seat": "himachal-pradesh:52",
+   "member": "Ram Kumar",
+   "listedAs": "Ram Kumar",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 32038,
+    "voteShare": 51.89,
+    "margin": 6811,
+    "marginPct": 11.03,
+    "runnerUp": {
+     "name": "Paramjeet Singh Pammi",
+     "party": "BJP"
+    },
+    "turnout": 85.82
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 2,
+     "candidates": 3,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 25382,
+     "voteShare": 45.44,
+     "turnout": 89.27
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:53",
+   "member": "Dr. (Col.) Dhani Ram Shandil",
+   "listedAs": "Dhani Ram Shandil",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 30089,
+    "voteShare": 51.54,
+    "margin": 3858,
+    "marginPct": 6.61,
+    "runnerUp": {
+     "name": "Rajesh Kashyap",
+     "party": "BJP"
+    },
+    "turnout": 67.63
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 26200,
+     "voteShare": 48.16,
+     "margin": 671,
+     "marginPct": 1.23,
+     "runnerUp": {
+      "name": "Rajesh Kashyap",
+      "party": "BJP"
+     },
+     "turnout": 66.96
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:54",
+   "member": "Vinod Sultanpuri",
+   "listedAs": "Vinod Sultanpuri",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 28200,
+    "voteShare": 52.1,
+    "margin": 6768,
+    "marginPct": 12.5,
+    "runnerUp": {
+     "name": "Rajiv Saizal",
+     "party": "BJP"
+    },
+    "turnout": 78.52
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 2,
+     "candidates": 5,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 23214,
+     "voteShare": 47.69,
+     "turnout": 75.76
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:55",
+   "member": "Reena Kashyap",
+   "listedAs": "Reena",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 21215,
+    "voteShare": 34.52,
+    "margin": 3857,
+    "marginPct": 6.28,
+    "runnerUp": {
+     "name": "Dayal Pyari",
+     "party": "INC"
+    },
+    "turnout": 79.62
+   },
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:56",
+   "member": "Ajay Solanki",
+   "listedAs": "Ajay Solanki",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 35291,
+    "voteShare": 50.08,
+    "margin": 1639,
+    "marginPct": 2.33,
+    "runnerUp": {
+     "name": "Dr. Rajeev Bindal",
+     "party": "BJP"
+    },
+    "turnout": 82.12
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 2,
+     "candidates": 5,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 27573,
+     "voteShare": 44.81,
+     "turnout": 82.01
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:57",
+   "member": "Vinay Kumar",
+   "listedAs": "Vinay Kumar",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 28642,
+    "voteShare": 47.99,
+    "margin": 860,
+    "marginPct": 1.44,
+    "runnerUp": {
+     "name": "Narain Singh",
+     "party": "BJP"
+    },
+    "turnout": 80.26
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 3,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 22028,
+     "voteShare": 42.48,
+     "margin": 5160,
+     "marginPct": 9.95,
+     "runnerUp": {
+      "name": "Balbir Singh",
+      "party": "BJP"
+     },
+     "turnout": 78.9
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:58",
+   "member": "Sukh Ram Chaudhary",
+   "listedAs": "Sukh Ram Chaudhary",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 9,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 31008,
+    "voteShare": 46.93,
+    "margin": 8596,
+    "marginPct": 13.01,
+    "runnerUp": {
+     "name": "Kirnesh Jung",
+     "party": "INC"
+    },
+    "turnout": 77.24
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 36011,
+     "voteShare": 59.11,
+     "margin": 12619,
+     "marginPct": 20.71,
+     "runnerUp": {
+      "name": "Kirnesh Jung",
+      "party": "INC"
+     },
+     "turnout": 80.9
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:59",
+   "member": "Harshwardhan Chauhan",
+   "listedAs": "Harshwardhan Chauhan",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 4,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 32093,
+    "voteShare": 49.17,
+    "margin": 382,
+    "marginPct": 0.59,
+    "runnerUp": {
+     "name": "Baldev Singh",
+     "party": "BJP"
+    },
+    "turnout": 85.5
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 29171,
+     "voteShare": 52.09,
+     "margin": 4125,
+     "marginPct": 7.37,
+     "runnerUp": {
+      "name": "Baldev Singh",
+      "party": "BJP"
+     },
+     "turnout": 85.14
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:60",
+   "member": "Balbir Singh Verma",
+   "listedAs": "Sh. Balbir Singh Verma",
+   "last": {
+    "year": 2022,
+    "party": "BJP",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 25873,
+    "voteShare": 41.58,
+    "margin": 5033,
+    "marginPct": 8.09,
+    "runnerUp": {
+     "name": "Sh. Rajneesh Kimta",
+     "party": "INC"
+    },
+    "turnout": 76.09
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "BJP",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 29537,
+     "voteShare": 52.96,
+     "margin": 4587,
+     "marginPct": 8.22,
+     "runnerUp": {
+      "name": "Dr.Subhash Chand Manglate",
+      "party": "INC"
+     },
+     "turnout": 76.25
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:61",
+   "member": "Kuldeep Singh Rathore",
+   "listedAs": "Kuldeep Singh Rathore",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 8,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 19447,
+    "voteShare": 29.47,
+    "margin": 5269,
+    "marginPct": 7.99,
+    "runnerUp": {
+     "name": "Ajay Shyam",
+     "party": "BJP"
+    },
+    "turnout": 76.51
+   },
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:62",
+   "member": "Anirudh Singh",
+   "listedAs": "Anirudh Singh",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 25759,
+    "voteShare": 55.43,
+    "margin": 8655,
+    "marginPct": 18.62,
+    "runnerUp": {
+     "name": "Suresh Bhardwaj",
+     "party": "BJP"
+    },
+    "turnout": 69.34
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 7,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 22061,
+     "voteShare": 53.52,
+     "margin": 9397,
+     "marginPct": 22.8,
+     "runnerUp": {
+      "name": "Vijay Jyoti",
+      "party": "BJP"
+     },
+     "turnout": 67.37
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:63",
+   "member": "Harish Janartha",
+   "listedAs": "Harish Janartha",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 7,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 15803,
+    "voteShare": 51.35,
+    "margin": 3037,
+    "marginPct": 9.87,
+    "runnerUp": {
+     "name": "Sanjay Sood",
+     "party": "BJP"
+    },
+    "turnout": 63.32
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "IND",
+     "position": 2,
+     "candidates": 6,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 12109,
+     "voteShare": 37.37,
+     "turnout": 64.26
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:64",
+   "member": "Vikramaditya Singh",
+   "listedAs": "Vikramaditya Singh",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 35269,
+    "voteShare": 60.19,
+    "margin": 13860,
+    "marginPct": 23.65,
+    "runnerUp": {
+     "name": "Ravi Kumar Mehta",
+     "party": "BJP"
+    },
+    "turnout": 74.84
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 28275,
+     "voteShare": 53.27,
+     "margin": 4880,
+     "marginPct": 9.19,
+     "runnerUp": {
+      "name": "Dr. Pramod Sharma",
+      "party": "BJP"
+     },
+     "turnout": 73.81
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:65",
+   "member": "Rohit Thakur",
+   "listedAs": "Rohit Thakur",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 31393,
+    "voteShare": 52.65,
+    "margin": 5069,
+    "marginPct": 8.5,
+    "runnerUp": {
+     "name": "Chetan Singh Bragta",
+     "party": "BJP"
+    },
+    "turnout": 81.28
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 2,
+     "candidates": 3,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 26404,
+     "voteShare": 48.42,
+     "turnout": 81.04
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:67",
+   "member": "Mohan Lal Brakta",
+   "listedAs": "Mohan Lal Brakta",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 6,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 34327,
+    "voteShare": 61.9,
+    "margin": 19339,
+    "marginPct": 34.87,
+    "runnerUp": {
+     "name": "Shashi Bala",
+     "party": "BJP"
+    },
+    "turnout": 73.69
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 4,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 29134,
+     "voteShare": 58.12,
+     "margin": 9408,
+     "marginPct": 18.77,
+     "runnerUp": {
+      "name": "Shashi Bala",
+      "party": "BJP"
+     },
+     "turnout": 72.48
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  },
+  {
+   "seat": "himachal-pradesh:68",
+   "member": "Jagat Singh Negi",
+   "listedAs": "Jagat Singh Negi",
+   "last": {
+    "year": 2022,
+    "party": "INC",
+    "position": 1,
+    "candidates": 5,
+    "sourceId": "eci-himachal-pradesh-2022",
+    "votes": 20696,
+    "voteShare": 46.95,
+    "margin": 6964,
+    "marginPct": 15.8,
+    "runnerUp": {
+     "name": "Surat Negi",
+     "party": "BJP"
+    },
+    "turnout": 73.12
+   },
+   "earlier": [
+    {
+     "year": 2017,
+     "party": "INC",
+     "position": 1,
+     "candidates": 5,
+     "sourceId": "eci-himachal-pradesh-2017",
+     "votes": 20029,
+     "voteShare": 47.89,
+     "margin": 120,
+     "marginPct": 0.29,
+     "runnerUp": {
+      "name": "Tejwant Singh Negi",
+      "party": "BJP"
+     },
+     "turnout": 75.51
+    }
+   ],
+   "sourceId": "eci-himachal-pradesh-2022"
+  }
+ ],
+ "unmatched": []
+}
