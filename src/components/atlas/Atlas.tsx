@@ -216,7 +216,7 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
         ...roads.map(r => ({ type: 'road' as const, label: shortName(r.name), sub: `Toll road · ${r.regionIds.map(placeName).join(', ')}`, extra: [r.name, r.officialName ?? '', r.operatorCompany ?? ''], slug: r.slug })),
         ...people.map(p => ({ type: 'person' as const, label: p.name, sub: [ROLE[p.role] || p.role, p.party].filter(Boolean).join(' · '), extra: [p.party ?? '', p.role], slug: p.slug })),
         ...places.map(p => {
-            const aka = p.kind === 'district' ? PLACE_ALIASES[`${p.stateSlug}/${p.name}`] ?? [] : [];
+            const aka = p.kind === 'district' ? PLACE_ALIASES[`${p.stateSlug}/${p.name}`] ?? [] : regions[p.stateSlug]?.formerNames ?? [];
             return {
                 type: 'place' as const, label: p.name, extra: aka, place: p,
                 sub: p.kind === 'district'

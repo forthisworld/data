@@ -13,7 +13,7 @@
  */
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { execFileSync } from 'node:child_process';
+import { getText } from './lib/get-text.mjs';
 
 const ROOT = resolve(import.meta.dirname, '..');
 const URL = 'https://kla.kar.nic.in/assembly/member/16assemblymemberslist.htm';
@@ -23,23 +23,8 @@ const SEATS = 224;
 const OUT = resolve(ROOT, `data/in/representatives/${STATE}-assembly-16.json`);
 const today = new Date().toISOString().slice(0, 10);
 
-/**
- * The Assembly's server sends an incomplete certificate chain, which Node rejects. curl (with the
- * operating system's certificate store) completes and verifies the chain, so fall back to it rather
- * than switching verification off.
- */
-async function get(url) {
-    try {
-        const res = await fetch(url, { headers: { 'user-agent': 'data-ftw-fetch-assembly' } });
-        if (!res.ok) throw new Error(`${url}: ${res.status}`);
-        return await res.text();
-    } catch (e) {
-        if (!/certificate/i.test(String(e?.cause?.message ?? e))) throw e;
-        return execFileSync('curl', ['-fsS', '--max-time', '60', '-A', 'data-ftw-fetch-assembly', url], { encoding: 'utf8', maxBuffer: 20e6 });
-    }
-}
 // Only what the page displays: the Assembly comments rows out rather than deleting them.
-const html = (await get(URL)).replace(/<!--[\s\S]*?-->/g, '');
+const html = (await getText(URL, 'data-ftw-fetch-assembly')).replace(/<!--[\s\S]*?-->/g, '');
 
 const text = s => s.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/[​-‍]/g, '').replace(/\s+/g, ' ').trim();
 /** The Latin part of a bilingual cell ("NAME ಹೆಸರು [remark]" → "NAME"). */

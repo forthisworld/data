@@ -2,7 +2,7 @@
  "id": "lok-sabha-18",
  "house": "Lok Sabha",
  "term": 18,
- "asOf": "2026-11-17",
+ "asOf": "2026-12-22",
  "sources": [
   {
    "id": "sansad-ls18-members",
@@ -10,7 +10,7 @@
    "publisher": "Lok Sabha Secretariat (sansad.in)",
    "type": "government_portal",
    "url": "https://sansad.in/ls/members",
-   "retrievedAt": "2026-11-17",
+   "retrievedAt": "2026-12-22",
    "note": "Read from the member list's JSON API (https://sansad.in/api_ls/member?loksabha=18&locale=en&page=1&size=600). Only each seat's member, party, terms and status are kept."
   }
  ],
@@ -9210,14 +9210,10 @@
    "state": "west-bengal",
    "name": "Tamluk",
    "drawn": true,
-   "status": "sitting",
-   "member": {
+   "status": "vacant",
+   "vacatedBy": {
     "name": "Abhijit Gangopadhyay",
-    "party": "Bharatiya Janata Party",
-    "partyShort": "BJP",
-    "lokSabhaTerms": [
-     18
-    ]
+    "reason": "died"
    },
    "sourceId": "sansad-ls18-members"
   },
@@ -9240,5 +9236,5 @@
    "sourceId": "sansad-ls18-members"
   }
  ],
- "lastVerified": "2026-11-17"
+ "lastVerified": "2026-12-22"
 }

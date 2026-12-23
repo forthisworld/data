@@ -18,6 +18,7 @@
  */
 import { readFileSync, writeFileSync, mkdirSync, existsSync, statSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { renamedSlug } from './lib/state-names.mjs';
 
 const ROOT = resolve(import.meta.dirname, '..');
 const TERM = 18;
@@ -34,7 +35,7 @@ const PAGE = 1000;
 
 const SIGNED = new Set(['S', 'S*', 'S#']);
 const STATE = { 'NCT of Delhi': 'delhi', 'Andaman and Nicobar Islands': 'andaman-and-nicobar' };
-const stateSlug = name => STATE[name] ?? name.toLowerCase().replace(/ /g, '-');
+const stateSlug = name => STATE[name] ?? renamedSlug(name) ?? name.toLowerCase().replace(/ /g, '-');
 const norm = s => s.toLowerCase().replace(/[^a-z]/g, '');
 const clean = s => (s ?? '').replace(/\s+/g, ' ').trim();
 const sleep = ms => new Promise(r => setTimeout(r, ms));

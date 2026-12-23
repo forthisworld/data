@@ -25,6 +25,8 @@ export type EntityType = 'region' | 'person' | 'infrastructure' | 'organization'
 export interface Region extends Entity {
   type: 'region';
   level: RegionLevel;
+  /** Names it had before an official renaming, so people can still search for them. The slug keeps the oldest. */
+  formerNames?: string[];
   parentId?: string; // Reference to parent region
   code?: string; // ISO 3166-2:IN subdivision code (without the "IN-" prefix)
   /** State/district code used in Census 2011 tables. */

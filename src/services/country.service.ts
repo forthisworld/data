@@ -51,6 +51,7 @@ export async function getOverview(countryCode: string, regionPath?: string[]): P
 export interface AtlasRegion {
     slug: string;
     name: string;
+    formerNames?: string[];
     level: string;
     capital?: string;
     population?: number;
@@ -76,6 +77,7 @@ export async function getAtlasRegions(countryCode: string): Promise<Record<strin
                 {
                     slug: r.slug,
                     name: r.name,
+                    formerNames: r.formerNames,
                     level: r.level,
                     capital: r.capital,
                     population: src ? r.population : undefined,
@@ -152,6 +154,8 @@ export async function getAtlasData(countryCode: string): Promise<AtlasData> {
     const mp = d?.mplads.find(m => m.house === 'Lok Sabha' && m.term === ls?.term);
     const act = d?.activity.find(a => a.house === 'Lok Sabha' && a.term === ls?.term);
     const fin = d?.finances[0];
+    // Attendance belongs to the person, not the seat: once they leave, a vacant seat or a by-election winner must not show it.
+    const holder = new Map(ls?.seats.map(s => [s.id, s.member?.name]));
     return {
         regions: await getAtlasRegions(countryCode),
         roads: d?.tollRoads ?? [],
@@ -178,7 +182,7 @@ export async function getAtlasData(countryCode: string): Promise<AtlasData> {
                 signedShare: Math.round(median(act.seats.flatMap(x => (x.attendance?.sittingDays ? [(x.attendance.signedDays / x.attendance.sittingDays) * 100] : [])))),
                 questions: median(act.seats.flatMap(x => (x.questions ? [x.questions.total] : []))),
             },
-            bySeat: Object.fromEntries(act.seats.map(x => [x.seat, x.notApplicable ? { na: x.notApplicableReason } : {
+            bySeat: Object.fromEntries(act.seats.filter(x => holder.get(x.seat) === x.memberName).map(x => [x.seat, x.notApplicable ? { na: x.notApplicableReason } : {
                 signed: x.attendance?.signedDays, sitting: x.attendance?.sittingDays, notRequired: x.attendance?.notRequiredDays || undefined,
                 questions: x.questions?.total, starred: x.questions?.starred,
             }])),
