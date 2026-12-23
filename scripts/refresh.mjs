@@ -2,7 +2,7 @@
 /**
  * Read the official lists again and say what changed:  node scripts/refresh.mjs [--monthly] [--report <file>]
  *
- * Reads the Lok Sabha and Karnataka Assembly member lists. With --monthly it also reads the local-fund (MPLADS)
+ * Reads the member lists of the Lok Sabha and the state assemblies on record. With --monthly it also reads the local-fund (MPLADS)
  * figures, about 300 MB, and MPs' attendance and questions when a sitting of Parliament has ended since they were last
  * read, about 1,300 slow requests. A source that fails keeps its published files, and the report says so.
  *
@@ -35,6 +35,7 @@ async function sittingEnded(record) {
 const SOURCES = [
     { title: 'Lok Sabha members', script: 'data:lok-sabha', paths: [`data/in/representatives/lok-sabha-${TERM}.json`], compare: memberChanges, people: true },
     { title: 'Karnataka MLAs', script: 'data:karnataka-assembly', paths: ['data/in/representatives/karnataka-assembly-16.json'], compare: memberChanges, people: true },
+    { title: 'Tamil Nadu MLAs', script: 'data:tamil-nadu-assembly', paths: ['data/in/representatives/tamil-nadu-assembly-17.json'], compare: memberChanges, people: true },
     { title: 'Local fund (MPLADS)', script: 'data:mplads', paths: [`data/in/mplads/lok-sabha-${TERM}.json`, 'public/data/mplads'], compare: fundChanges, monthly: true },
     { title: 'Attendance and questions', script: 'data:activity', paths: [`data/in/activity/lok-sabha-${TERM}.json`, 'public/data/activity'], compare: attendanceChanges, monthly: true, due: sittingEnded },
 ];

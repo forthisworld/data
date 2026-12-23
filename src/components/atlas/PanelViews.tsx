@@ -61,7 +61,7 @@ const BASIS: Record<FactBasis, { label: string; title: string; tone: 'firm' | 'p
     audit_finding: { label: 'Audit finding', title: 'Found by the CAG or another statutory auditor', tone: 'firm' },
     official_record: { label: 'Official record', title: 'Gazette, census, legislature or other government record', tone: 'firm' },
     company_filing: { label: 'Company filing', title: "The company's own audited or legal disclosure", tone: 'firm' },
-    reported: { label: 'Press report', title: 'Reported by the press; not yet confirmed by a primary source', tone: 'press' },
+    reported: { label: 'Reported', title: 'Reported by the press or a credit rating agency; not yet confirmed by a primary source', tone: 'press' },
     claim: { label: 'Claim', title: 'Asserted by a named party; not confirmed', tone: 'claim' },
 };
 const TONE = {
@@ -275,7 +275,7 @@ export function RoadView({ road, country, stateNames }: { road: TollRoad; countr
                 ) : (
                     <ul className="space-y-2">
                         <Gap><b>Project cost:</b> no established figure on record here yet.</Gap>
-                        <Gap><b>Toll collected:</b> no established figure on record here yet{road.claims?.length ? '; the figures below are claims, not findings' : ''}.</Gap>
+                        <Gap><b>Toll collected in all:</b> no established figure on record here yet{road.annualRevenue?.length ? '; some single years are below' : road.claims?.length ? '; the figures below are claims, not findings' : ''}.</Gap>
                     </ul>
                 )}
             </Section>
@@ -629,7 +629,7 @@ export function RoadsView({ roads, placeName, onRoad }: { roads: TollRoad[]; pla
 
 export type Seat = Omit<LegislatureSeat, 'sourceId'>;
 /** A house, as the panel needs it. */
-export interface HouseInfo { house: string; term: number; asOf: string; source: SourceCitation }
+export interface HouseInfo { house: string; term: number; asOf: string; source: SourceCitation; otherSources?: SourceCitation[] }
 export type LokSabhaInfo = HouseInfo;
 const isAssembly = (h: HouseInfo) => h.house !== 'Lok Sabha';
 
@@ -637,7 +637,7 @@ const ordinal = (n: number) => `${n}${n % 100 >= 11 && n % 100 <= 13 ? 'th' : ['
 
 /** A person's initials on their party's colour. */
 function Avatar({ name, party, large }: { name?: string; party?: string; large?: boolean }) {
-    const words = (name ?? '').replace(/\(.*?\)/g, '').split(/\s+/).filter(w => /[A-Za-z]/.test(w));
+    const words = (name ?? '').replace(/\(.*?\)|^Dr\b\.?/g, '').split(/\s+/).filter(w => /[A-Za-z]/.test(w));
     const initials = words.length > 1 ? words[0][0] + words[words.length - 1][0] : (words[0] ?? '').slice(0, 2);
     const colour = party ? partyColour(party) : undefined;
     return (
@@ -813,7 +813,8 @@ export function SeatView({ seat, house, stateName, districts, parent, parentHous
     const m = seat.member;
     const assembly = isAssembly(house);
     const terms = m?.lokSabhaTerms ?? [];
-    const sources = [house.source, ...(parent && parentHouse ? [parentHouse.source] : []), ...(inside?.length && insideHouse ? [insideHouse.source] : []), ...(mplads ? [mplads.source] : []), ...(activity ? [activity.source, activity.questionsSource] : []), ...(election ? [election.source] : []), ...cities.flatMap(c => c.sources)];
+    const bySource = m?.sinceSourceId ? house.otherSources?.find(s => s.id === m.sinceSourceId) : undefined;
+    const sources = [house.source, ...(bySource ? [bySource] : []), ...(parent && parentHouse ? [parentHouse.source] : []), ...(inside?.length && insideHouse ? [insideHouse.source] : []), ...(mplads ? [mplads.source] : []), ...(activity ? [activity.source, activity.questionsSource] : []), ...(election ? [election.source] : []), ...cities.flatMap(c => c.sources)];
     const cite = <Cite ids={[house.source.id]} sources={sources} />;
     // The holder of this seat, on its own rung of the ladder.
     const holder = m ? (
@@ -827,7 +828,7 @@ export function SeatView({ seat, house, stateName, districts, parent, parentHous
                 <p className="mt-1 text-xs text-ftw-muted">
                     {assembly ? 'MLA' : 'MP'} for {seat.name}
                     {terms.length > 0 && <> · {terms.length === 1 ? 'first term' : `${terms.length} terms (${terms.map(ordinal).join(', ')} Lok Sabha)`}</>}
-                    {m.since && <> · won a by-election, member since {fmtDate(m.since)}</>}
+                    {m.since && <> · won a by-election, member since {fmtDate(m.since)}<Cite ids={[bySource?.id]} sources={sources} /></>}
                 </p>
             </div>
         </div>
@@ -892,7 +893,7 @@ export function SeatView({ seat, house, stateName, districts, parent, parentHous
                 ...cities.flatMap(c => c.openQuestions),
             ]} />
             <Sources fold sources={sources} lastVerified={house.asOf}
-                note={assembly ? 'The member list marks by-election winners and members who left.' : 'A by-election held since the member list was read may not be reflected yet.'} />
+                note="A by-election held since the member list was read may not be reflected yet." />
         </article>
     );
 }

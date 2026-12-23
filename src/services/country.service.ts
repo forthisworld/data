@@ -141,11 +141,11 @@ export interface MemberActivityBrief {
 
 const median = (xs: number[]) => { const a = [...xs].sort((x, y) => x - y); return a.length ? a[Math.floor((a.length - 1) / 2)] : 0; };
 
-/** A house's seats for the atlas; every seat cites the same list, so the source is sent once. */
-export interface HouseData { house: string; term: number; asOf: string; source: SourceCitation; seats: Omit<LegislatureSeat, 'sourceId'>[] }
+/** A house's seats for the atlas; every seat cites the same list, so the source is sent once, with any others apart. */
+export interface HouseData { house: string; term: number; asOf: string; source: SourceCitation; otherSources: SourceCitation[]; seats: Omit<LegislatureSeat, 'sourceId'>[] }
 
 function houseData(l: { house: string; term: number; asOf: string; sources: SourceCitation[]; seats: LegislatureSeat[] }): HouseData {
-    return { house: l.house, term: l.term, asOf: l.asOf, source: l.sources[0], seats: l.seats.map(seat => { const { sourceId, ...rest } = seat; void sourceId; return rest; }) };
+    return { house: l.house, term: l.term, asOf: l.asOf, source: l.sources[0], otherSources: l.sources.slice(1), seats: l.seats.map(seat => { const { sourceId, ...rest } = seat; void sourceId; return rest; }) };
 }
 
 export async function getAtlasData(countryCode: string): Promise<AtlasData> {

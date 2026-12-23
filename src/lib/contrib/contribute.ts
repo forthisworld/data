@@ -209,7 +209,7 @@ export const ContributionSchema = z.object({
     patch: z.record(z.string(), z.unknown()),
     sources: z.array(z.object({
         id: z.string(), title: z.string(), publisher: z.string(),
-        type: z.enum(['gazette', 'concession_agreement', 'court_order', 'audit_report', 'legislative_record', 'statistics', 'rti_response', 'annual_report', 'company_filing', 'government_portal', 'news']),
+        type: z.enum(['gazette', 'concession_agreement', 'court_order', 'audit_report', 'legislative_record', 'statistics', 'rti_response', 'annual_report', 'company_filing', 'credit_rating', 'government_portal', 'news']),
         url: z.string().url().regex(/^https?:\/\//i, 'must be a web address (http or https)'), retrievedAt: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
         date: z.string().optional(), note: z.string().optional(), locator: z.string().optional(),
     }).passthrough()).min(1),

@@ -125,7 +125,7 @@ function interpolate(
  * marking each year as reported or estimated.
  *
  * Methodology:
- * - Reported revenue figures are used as-is.
+ * - Established revenue figures (court, audit, official record, filing) are used as-is. Press reports and claims never are.
  * - Otherwise, revenue = interpolated traffic x rate-adjusted average trip
  *   rate x 365 x collection efficiency.
  * - Historical rates are discounted at RATE_GROWTH/year relative to the
@@ -151,8 +151,8 @@ export function buildRevenueSeries(road: TollRoad, currentYear = new Date().getF
     for (let year = start; year <= currentYear; year++) {
         const entry = known.find(e => toIntYear(e.year) === year);
 
-        // Reported revenue wins outright
-        if (entry?.revenue?.value) {
+        // An established figure wins outright
+        if (entry?.revenue?.value && isEstablished(entry.revenue.basis)) {
             series.push({
                 year,
                 revenue: entry.revenue.value,
@@ -293,8 +293,12 @@ export function getDataGaps(road: TollRoad): DataGap[] {
     const operator = road.concession?.operator ?? road.operatorCompany ?? 'the concessionaire';
     const authority = road.concession?.grantingAuthority ?? 'the competent authority';
 
+    // A few known years do not close the gap: every completed year since opening has to be on record.
+    const known = new Set((road.annualRevenue ?? []).filter(e => e.revenue?.value && isEstablished(e.revenue.basis)).map(e => toIntYear(e.year)));
+    const opened = openingYear(road);
+    const completedYears = Math.max(1, new Date().getFullYear() - 1 - opened);
     const hasReportedRevenue =
-        (road.annualRevenue ?? []).some(e => e.revenue?.value && isEstablished(e.revenue.basis)) ||
+        Array.from({ length: completedYears }, (_, i) => opened + i).every(y => known.has(y)) ||
         (road.collections ?? []).some(c => /toll/i.test(c.label) && isEstablished(c.amount.basis));
     if (!hasReportedRevenue) {
         gaps.push({
