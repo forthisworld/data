@@ -20,6 +20,8 @@ The owner's plan is `PLAN.md`; it is personal, kept on their machines only, and 
   new party), confirm it in a second, independent source before publishing.
 - Refresh with the scripts, never by hand, in this order: `data:lok-sabha`, `data:karnataka-assembly`, `data:mplads`,
   `data:activity` (about 1,300 requests; run it after a session of Parliament ends). Read the diff before committing.
+- `.github/workflows/refresh.yml` does this on a schedule (`scripts/refresh.mjs`): member lists every Monday, the rest on the
+  2nd of each month. It opens an issue with what changed; a person opens and merges the pull request into `data`.
 - Office-holders must have been read in the last six months, or `data:validate` fails for everyone.
 - A renamed state goes in `scripts/lib/state-names.mjs` and, with its gazette source, in `data/in/regions/states.json`.
   Its slug stays the same, so links keep working.
