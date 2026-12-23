@@ -18,6 +18,7 @@
  */
 import { readFileSync, writeFileSync, mkdirSync, existsSync, statSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { renamedSlug } from './lib/state-names.mjs';
 
 const ROOT = resolve(import.meta.dirname, '..');
 const API = 'https://mplads.mospi.gov.in/rest/PreLoginDashboardData/getTilesReportData';
@@ -68,7 +69,7 @@ for (const [name, field] of [['paid', 'FUND_DISBURSED_AMT'], ['recommended', 'RE
 // ---- join to our Lok Sabha seats
 const ls = JSON.parse(readFileSync(resolve(ROOT, `data/in/representatives/lok-sabha-${TERM}.json`), 'utf8'));
 const norm = s => s.toLowerCase().replace(/\((sc|st)\)/g, '').replace(/_[a-z]{2}$/, '').replace(/[^a-z]/g, '');
-const stateSlug = s => s.toLowerCase().replace(/ and /g, ' and ').replace(/\s+/g, '-').replace('andaman-and-nicobar-islands', 'andaman-and-nicobar').replace('nct-of-delhi', 'delhi').replace(/^the-/, '');
+const stateSlug = s => renamedSlug(s) ?? s.toLowerCase().replace(/ and /g, ' and ').replace(/\s+/g, '-').replace('andaman-and-nicobar-islands', 'andaman-and-nicobar').replace('nct-of-delhi', 'delhi').replace(/^the-/, '');
 /** eSAKSHI spelling → the Lok Sabha Secretariat's (our seat names). Filled from the misses the join reports. */
 const ALIAS = JSON.parse(readFileSync(resolve(import.meta.dirname, 'mplads-aliases.json'), 'utf8'));
 const seatIndex = new Map(ls.seats.map(s => [`${s.state}|${norm(s.name)}`, s]));

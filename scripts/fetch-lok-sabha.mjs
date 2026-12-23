@@ -14,6 +14,7 @@
  */
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { renamedSlug } from './lib/state-names.mjs';
 
 const ROOT = resolve(import.meta.dirname, '..');
 const TERM = 18;
@@ -22,7 +23,7 @@ const OUT = resolve(ROOT, `data/in/representatives/lok-sabha-${TERM}.json`);
 const today = new Date().toISOString().slice(0, 10);
 
 const STATE = { 'NCT of Delhi': 'delhi', 'Andaman and Nicobar Islands': 'andaman-and-nicobar' };
-const stateSlug = name => STATE[name] ?? name.toLowerCase().replace(/ /g, '-');
+const stateSlug = name => STATE[name] ?? renamedSlug(name) ?? name.toLowerCase().replace(/ /g, '-');
 const UNDRAWN = new Set(['assam', 'jammu-and-kashmir']);
 
 /** The Secretariat's spelling → the boundary file's spelling. */

@@ -212,7 +212,10 @@
     {
         "id": "kerala",
         "type": "region",
-        "name": "Kerala",
+        "name": "Keralam",
+        "formerNames": [
+            "Kerala"
+        ],
         "slug": "kerala",
         "level": "state",
         "parentId": "in",
@@ -235,9 +238,31 @@
                 "url": "https://censusindia.gov.in/nada/index.php/catalog/42555/download/46181/2011-IndiaState-0000.xlsx",
                 "locator": "TOT_P, state Total rows",
                 "retrievedAt": "2026-11-17"
+            },
+            {
+                "id": "kerala-name-act-2026",
+                "title": "The Kerala (Alteration of Name) Act, 2026 (No. 18 of 2026)",
+                "publisher": "Ministry of Law and Justice, Gazette of India Extraordinary, Part II Section 1, No. 34",
+                "date": "2026-08-14",
+                "type": "gazette",
+                "url": "https://egazette.gov.in/WriteReadData/2026/275472.pdf",
+                "sha256": "f2e63944a70a7d6f5f330f35efd635608537f2ab5c52b30b5635e4c2dfd47aa2",
+                "locator": "Section 3: \"the State of Kerala shall be known as the State of Keralam\"",
+                "retrievedAt": "2026-12-22"
+            },
+            {
+                "id": "kerala-name-commencement-2026",
+                "title": "S.O. 4712(E): the Act comes into force on 25 August 2026",
+                "publisher": "Ministry of Home Affairs, Gazette of India Extraordinary, Part II Section 3(ii), No. 4527",
+                "date": "2026-08-25",
+                "type": "gazette",
+                "url": "https://egazette.gov.in/WriteReadData/2026/275738.pdf",
+                "sha256": "cf5b8144a31cc50c0872f6b5f9ab2464df0f000a149e218769da8a52bb1348b3",
+                "locator": "Page 2",
+                "retrievedAt": "2026-12-22"
             }
         ],
-        "lastVerified": "2026-11-17"
+        "lastVerified": "2026-12-22"
     },
     {
         "id": "west-bengal",

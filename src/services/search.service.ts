@@ -63,7 +63,7 @@ function indexOf(countryCode: string): Entry[] {
             id: r.id, type: 'region', name: r.name, slug: r.slug,
             description: r.level === 'union_territory' ? 'Union territory' : r.level === 'state' ? 'State' : r.level,
             path: `/${countryCode}/${r.slug}`,
-        }, [], [r.name, r.capital, r.code]);
+        }, [], [r.name, ...(r.formerNames ?? []), r.capital, r.code]);
     }
 
     for (const [code, [name, state]] of Object.entries(known?.districts ?? {})) {

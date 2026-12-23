@@ -35,6 +35,7 @@ import { mkdirSync, mkdtempSync, writeFileSync, readFileSync, rmSync } from 'fs'
 import { join } from 'path';
 import { tmpdir } from 'os';
 import mapshaper from 'mapshaper';
+import { RENAMED } from './lib/state-names.mjs';
 
 const COMMIT = 'b3fbbde595310b397a55d718e0958ce249a4fa1f'; // datameet/maps master, 2022-05-11
 const BASE = `https://raw.githubusercontent.com/datameet/maps/${COMMIT}`;
@@ -101,6 +102,7 @@ try {
         `-clean ` +
         `-simplify ${SIMPLIFY} keep-shapes ` +
         `-each "stateSlug = (${slugify.toString()})(state)" ` +
+        `-each "state = (${JSON.stringify(RENAMED).replace(/"/g, "'")})[stateSlug] || state" ` +
         `-dissolve stateSlug copy-fields=state + name=states ` +
         `-each target=states "name = state, slug = stateSlug, areaKm2 = Math.round(this.area / 1e6)" ` +
         `-dissolve target=all + name=india ` +

@@ -131,3 +131,19 @@ test('every address in the sitemap is unique and opens a page with its own title
     }
     assert.ok(checked > 1000);
 });
+
+test('a renamed state is found by its old name, and the map shows the record\'s name', async () => {
+    for (const r of india.regions.filter(x => x.formerNames?.length)) {
+        for (const old of r.formerNames!) assert.ok((await paths(old)).includes(`/in/${r.slug}`), old);
+        assert.equal(places.in.states[r.slug], r.name);
+    }
+});
+
+test('attendance is shown only for the member who holds the seat now', async () => {
+    const shown = (await getAtlasData('in')).activity!.bySeat;
+    for (const x of india.activity[0].seats) {
+        const member = lokSabha.seats.find(s => s.id === x.seat)?.member?.name;
+        assert.equal(x.seat in shown, member === x.memberName, x.seat);
+    }
+    for (const s of lokSabha.seats.filter(v => v.status === 'vacant')) assert.equal((await getRepresentative('in', pathOf(s.id, 'lok-sabha')))!.inTheHouse, undefined, s.id);
+});

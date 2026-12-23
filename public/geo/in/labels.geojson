@@ -4,7 +4,7 @@
 {"type":"Feature","geometry":{"type":"Point","coordinates":[75.728,19.418]},"properties":{"name":"Maharashtra","kind":"state","stateSlug":"maharashtra","areaKm2":309281}},
 {"type":"Feature","geometry":{"type":"Point","coordinates":[92.857,23.441]},"properties":{"name":"Mizoram","kind":"state","stateSlug":"mizoram","areaKm2":21217}},
 {"type":"Feature","geometry":{"type":"Point","coordinates":[73.813,26.676]},"properties":{"name":"Rajasthan","kind":"state","stateSlug":"rajasthan","areaKm2":343844}},
-{"type":"Feature","geometry":{"type":"Point","coordinates":[76.684,9.888]},"properties":{"name":"Kerala","kind":"state","stateSlug":"kerala","areaKm2":39066}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[76.684,9.888]},"properties":{"name":"Keralam","kind":"state","stateSlug":"kerala","areaKm2":39066}},
 {"type":"Feature","geometry":{"type":"Point","coordinates":[78.2,22.972]},"properties":{"name":"Madhya Pradesh","kind":"state","stateSlug":"madhya-pradesh","areaKm2":309561}},
 {"type":"Feature","geometry":{"type":"Point","coordinates":[79.211,30.174]},"properties":{"name":"Uttarakhand","kind":"state","stateSlug":"uttarakhand","areaKm2":53879}},
 {"type":"Feature","geometry":{"type":"Point","coordinates":[76.363,29.164]},"properties":{"name":"Haryana","kind":"state","stateSlug":"haryana","areaKm2":44290}},
