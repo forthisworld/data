@@ -666,7 +666,7 @@
    "state": "gujarat",
    "name": "Ellisbridge",
    "number": 44,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Amitbhai Popatlal Shah",
@@ -674,10 +674,6 @@
     "partyShort": "BJP"
    },
    "lokSabhaSeat": "gujarat:24-8",
-   "undrawnIn": {
-    "area": "Ahmedabad city",
-    "district": "474"
-   },
    "sourceId": "neva-gujarat-15"
   },
   {
@@ -685,7 +681,7 @@
    "state": "gujarat",
    "name": "Naranpura",
    "number": 45,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Jitendrakumar Ramanlal Patel",
@@ -693,10 +689,6 @@
     "partyShort": "BJP"
    },
    "lokSabhaSeat": "gujarat:24-6",
-   "undrawnIn": {
-    "area": "Ahmedabad city",
-    "district": "474"
-   },
    "sourceId": "neva-gujarat-15"
   },
   {
@@ -704,7 +696,7 @@
    "state": "gujarat",
    "name": "Nikol",
    "number": 46,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Jagdish Vishwakarma",
@@ -712,10 +704,6 @@
     "partyShort": "BJP"
    },
    "lokSabhaSeat": "gujarat:24-7",
-   "undrawnIn": {
-    "area": "Ahmedabad city",
-    "district": "474"
-   },
    "sourceId": "neva-gujarat-15"
   },
   {
@@ -723,7 +711,7 @@
    "state": "gujarat",
    "name": "Naroda",
    "number": 47,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Dr. Payal Manojkumar Kukrani",
@@ -731,10 +719,6 @@
     "partyShort": "BJP"
    },
    "lokSabhaSeat": "gujarat:24-7",
-   "undrawnIn": {
-    "area": "Ahmedabad city",
-    "district": "474"
-   },
    "sourceId": "neva-gujarat-15"
   },
   {
@@ -742,7 +726,7 @@
    "state": "gujarat",
    "name": "Thakkarbapanagar",
    "number": 48,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Kanchanben Vinubhai Radadiya",
@@ -750,10 +734,6 @@
     "partyShort": "BJP"
    },
    "lokSabhaSeat": "gujarat:24-7",
-   "undrawnIn": {
-    "area": "Ahmedabad city",
-    "district": "474"
-   },
    "sourceId": "neva-gujarat-15"
   },
   {
@@ -761,7 +741,7 @@
    "state": "gujarat",
    "name": "Bapunagar",
    "number": 49,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Dineshsinh Rajendrasinh Kushwaha",
@@ -769,10 +749,6 @@
     "partyShort": "BJP"
    },
    "lokSabhaSeat": "gujarat:24-7",
-   "undrawnIn": {
-    "area": "Ahmedabad city",
-    "district": "474"
-   },
    "sourceId": "neva-gujarat-15"
   },
   {
@@ -780,7 +756,7 @@
    "state": "gujarat",
    "name": "Amraiwadi",
    "number": 50,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Dr. Hasmukh Patel",
@@ -788,10 +764,6 @@
     "partyShort": "BJP"
    },
    "lokSabhaSeat": "gujarat:24-8",
-   "undrawnIn": {
-    "area": "Ahmedabad city",
-    "district": "474"
-   },
    "sourceId": "neva-gujarat-15"
   },
   {
@@ -799,7 +771,7 @@
    "state": "gujarat",
    "name": "Dariapur",
    "number": 51,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Kaushikbhai Sukhlal Jain",
@@ -807,10 +779,6 @@
     "partyShort": "BJP"
    },
    "lokSabhaSeat": "gujarat:24-8",
-   "undrawnIn": {
-    "area": "Ahmedabad city",
-    "district": "474"
-   },
    "sourceId": "neva-gujarat-15"
   },
   {
@@ -818,7 +786,7 @@
    "state": "gujarat",
    "name": "Jamalpur-Khadiya",
    "number": 52,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Imran Yusufbhai Khedawala",
@@ -826,10 +794,6 @@
     "partyShort": "INC"
    },
    "lokSabhaSeat": "gujarat:24-8",
-   "undrawnIn": {
-    "area": "Ahmedabad city",
-    "district": "474"
-   },
    "sourceId": "neva-gujarat-15"
   },
   {
@@ -837,7 +801,7 @@
    "state": "gujarat",
    "name": "Maninagar",
    "number": 53,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Amul Bhatt",
@@ -845,10 +809,6 @@
     "partyShort": "BJP"
    },
    "lokSabhaSeat": "gujarat:24-8",
-   "undrawnIn": {
-    "area": "Ahmedabad city",
-    "district": "474"
-   },
    "sourceId": "neva-gujarat-15"
   },
   {
@@ -856,7 +816,7 @@
    "state": "gujarat",
    "name": "Danilimda",
    "number": 54,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Shailesh Manubhai Parmar",
@@ -864,10 +824,6 @@
     "partyShort": "INC"
    },
    "lokSabhaSeat": "gujarat:24-8",
-   "undrawnIn": {
-    "area": "Ahmedabad city",
-    "district": "474"
-   },
    "sourceId": "neva-gujarat-15"
   },
   {
@@ -875,7 +831,7 @@
    "state": "gujarat",
    "name": "Sabarmati",
    "number": 55,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Harshadbhai Ranchhodbhai Patel",
@@ -883,10 +839,6 @@
     "partyShort": "BJP"
    },
    "lokSabhaSeat": "gujarat:24-6",
-   "undrawnIn": {
-    "area": "Ahmedabad city",
-    "district": "474"
-   },
    "sourceId": "neva-gujarat-15"
   },
   {
@@ -894,7 +846,7 @@
    "state": "gujarat",
    "name": "Asarwa",
    "number": 56,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Darshna M. Vaghela",
@@ -902,10 +854,6 @@
     "partyShort": "BJP"
    },
    "lokSabhaSeat": "gujarat:24-8",
-   "undrawnIn": {
-    "area": "Ahmedabad city",
-    "district": "474"
-   },
    "sourceId": "neva-gujarat-15"
   },
   {
@@ -2443,7 +2391,7 @@
    "state": "gujarat",
    "name": "Surat East",
    "number": 159,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Arvind Shantilal Rana",
@@ -2451,10 +2399,6 @@
     "partyShort": "BJP"
    },
    "lokSabhaSeat": "gujarat:24-24",
-   "undrawnIn": {
-    "area": "Surat city",
-    "district": "492"
-   },
    "sourceId": "neva-gujarat-15"
   },
   {
@@ -2462,7 +2406,7 @@
    "state": "gujarat",
    "name": "Surat North",
    "number": 160,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Kantibhai Himmatbhai Balar",
@@ -2470,10 +2414,6 @@
     "partyShort": "BJP"
    },
    "lokSabhaSeat": "gujarat:24-24",
-   "undrawnIn": {
-    "area": "Surat city",
-    "district": "492"
-   },
    "sourceId": "neva-gujarat-15"
   },
   {
@@ -2481,7 +2421,7 @@
    "state": "gujarat",
    "name": "Varachha Road",
    "number": 161,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Kishor Kanani (Kumar)",
@@ -2489,10 +2429,6 @@
     "partyShort": "BJP"
    },
    "lokSabhaSeat": "gujarat:24-24",
-   "undrawnIn": {
-    "area": "Surat city",
-    "district": "492"
-   },
    "sourceId": "neva-gujarat-15"
   },
   {
@@ -2500,7 +2436,7 @@
    "state": "gujarat",
    "name": "Karanj",
    "number": 162,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Pravinbhai Manjibhai Ghoghari",
@@ -2508,10 +2444,6 @@
     "partyShort": "BJP"
    },
    "lokSabhaSeat": "gujarat:24-24",
-   "undrawnIn": {
-    "area": "Surat city",
-    "district": "492"
-   },
    "sourceId": "neva-gujarat-15"
   },
   {
@@ -2519,7 +2451,7 @@
    "state": "gujarat",
    "name": "Limbayat",
    "number": 163,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Sangitaben Rajendrabhai Patil",
@@ -2527,10 +2459,6 @@
     "partyShort": "BJP"
    },
    "lokSabhaSeat": "gujarat:24-25",
-   "undrawnIn": {
-    "area": "Surat city",
-    "district": "492"
-   },
    "sourceId": "neva-gujarat-15"
   },
   {
@@ -2538,7 +2466,7 @@
    "state": "gujarat",
    "name": "Udhna",
    "number": 164,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Manubhai M. Patel",
@@ -2546,10 +2474,6 @@
     "partyShort": "BJP"
    },
    "lokSabhaSeat": "gujarat:24-25",
-   "undrawnIn": {
-    "area": "Surat city",
-    "district": "492"
-   },
    "sourceId": "neva-gujarat-15"
   },
   {
@@ -2557,7 +2481,7 @@
    "state": "gujarat",
    "name": "Majura",
    "number": 165,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Harsh Sanghavi",
@@ -2565,10 +2489,6 @@
     "partyShort": "BJP"
    },
    "lokSabhaSeat": "gujarat:24-25",
-   "undrawnIn": {
-    "area": "Surat city",
-    "district": "492"
-   },
    "sourceId": "neva-gujarat-15"
   },
   {
@@ -2576,7 +2496,7 @@
    "state": "gujarat",
    "name": "Katargam",
    "number": 166,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Vinodbhai Amarshibhai Moradiya",
@@ -2584,10 +2504,6 @@
     "partyShort": "BJP"
    },
    "lokSabhaSeat": "gujarat:24-24",
-   "undrawnIn": {
-    "area": "Surat city",
-    "district": "492"
-   },
    "sourceId": "neva-gujarat-15"
   },
   {
@@ -2595,7 +2511,7 @@
    "state": "gujarat",
    "name": "Surat West",
    "number": 167,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Purnesh Modi",
@@ -2603,10 +2519,6 @@
     "partyShort": "BJP"
    },
    "lokSabhaSeat": "gujarat:24-24",
-   "undrawnIn": {
-    "area": "Surat city",
-    "district": "492"
-   },
    "sourceId": "neva-gujarat-15"
   },
   {

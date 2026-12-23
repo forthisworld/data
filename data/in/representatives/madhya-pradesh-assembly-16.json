@@ -3077,7 +3077,7 @@
    "state": "madhya-pradesh",
    "name": "Indore-1",
    "number": 204,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Kailash Vijayvargiya",
@@ -3085,10 +3085,6 @@
     "partyShort": "BJP"
    },
    "lokSabhaSeat": "madhya-pradesh:23-26",
-   "undrawnIn": {
-    "area": "Indore city",
-    "district": "439"
-   },
    "sourceId": "neva-mpla-16"
   },
   {
@@ -3096,7 +3092,7 @@
    "state": "madhya-pradesh",
    "name": "Indore-2",
    "number": 205,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Ramesh Mendola",
@@ -3104,10 +3100,6 @@
     "partyShort": "BJP"
    },
    "lokSabhaSeat": "madhya-pradesh:23-26",
-   "undrawnIn": {
-    "area": "Indore city",
-    "district": "439"
-   },
    "sourceId": "neva-mpla-16"
   },
   {
@@ -3115,7 +3107,7 @@
    "state": "madhya-pradesh",
    "name": "Indore-3",
    "number": 206,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Golu Rakesh Shukla",
@@ -3123,10 +3115,6 @@
     "partyShort": "BJP"
    },
    "lokSabhaSeat": "madhya-pradesh:23-26",
-   "undrawnIn": {
-    "area": "Indore city",
-    "district": "439"
-   },
    "sourceId": "neva-mpla-16"
   },
   {
@@ -3134,7 +3122,7 @@
    "state": "madhya-pradesh",
    "name": "Indore-4",
    "number": 207,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Malini Laxman Singh Gaur",
@@ -3142,10 +3130,6 @@
     "partyShort": "BJP"
    },
    "lokSabhaSeat": "madhya-pradesh:23-26",
-   "undrawnIn": {
-    "area": "Indore city",
-    "district": "439"
-   },
    "sourceId": "neva-mpla-16"
   },
   {
@@ -3153,7 +3137,7 @@
    "state": "madhya-pradesh",
    "name": "Indore-5",
    "number": 208,
-   "drawn": false,
+   "drawn": true,
    "status": "sitting",
    "member": {
     "name": "Mahendra Hardia",
@@ -3161,10 +3145,6 @@
     "partyShort": "BJP"
    },
    "lokSabhaSeat": "madhya-pradesh:23-26",
-   "undrawnIn": {
-    "area": "Indore city",
-    "district": "439"
-   },
    "sourceId": "neva-mpla-16"
   },
   {

@@ -157,7 +157,7 @@ test('a by-election the house\'s own list does not mark comes with the source it
 test('every assembly seat whose place is known lies in a Lok Sabha seat of its own state', () => {
     const known = new Set(lokSabha.seats.map(s => s.id));
     for (const s of india.legislatures.filter(l => l.state).flatMap(l => l.seats)) {
-        if (!s.drawn && !s.undrawnIn) { assert.equal(s.lokSabhaSeat, undefined, s.id); continue; }
+        if (!s.drawn) { assert.equal(s.lokSabhaSeat, undefined, s.id); continue; }
         assert.ok(known.has(s.lokSabhaSeat!) && s.lokSabhaSeat!.startsWith(`${s.state}:`), s.id);
     }
     assert.equal(india.legislatures.find(l => l.state === 'tamil-nadu')!.seats.find(s => s.name === 'Alangulam')!.lokSabhaSeat, 'tamil-nadu:33-38');

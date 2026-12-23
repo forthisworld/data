@@ -64,7 +64,7 @@ npm test
 npm run build
 ```
 
-- Map boundaries are built from DataMeet's open data by `npm run geo:build`; toll roads are drawn from OpenStreetMap
+- Map boundaries are built from open government maps by `npm run geo:build`; toll roads are drawn from OpenStreetMap
   by `npm run geo:routes` (to draw a new road, add its OSM ways to `scripts/routes.json`). See
   `public/geo/in/ATTRIBUTION.md`.
 - The atlas is `src/components/atlas/`: `Atlas.tsx` (map, search, URL state), `PanelViews.tsx` (what the panel shows),

@@ -26,7 +26,6 @@
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { ASSEMBLIES } from './lib/assemblies.mjs';
-import { undrawnSeats } from './lib/assembly-seats.mjs';
 import { getText } from './lib/get-text.mjs';
 import { peopleAlike, placesAlike } from './lib/alike.mjs';
 import { fetchMembers, listedKey, memberName, readCards } from './lib/neva.mjs';
@@ -117,7 +116,6 @@ async function read(state) {
 
     const geoFile = resolve(ROOT, `public/geo/in/ac/${state}.geojson`);
     const geo = new Map(existsSync(geoFile) ? JSON.parse(readFileSync(geoFile, 'utf8')).features.map(f => [f.properties.acNo, f.properties]) : []);
-    const undrawn = new Map(undrawnSeats(state).map(s => [s.acNo, s]));
     const sources = [source, ...more];
     const cite = s => { if (!sources.some(x => x.id === s.id)) sources.push(s); return s.id; };
     const seats = seatList.map(({ number, name }) => {
@@ -144,8 +142,7 @@ async function read(state) {
             ...(member ? { member } : {}),
             ...(left ? { vacatedBy: left } : {}),
             ...(applies ? { vacatedBy: { name: holder.name, reason: fix.reason, date: fix.date, sourceId: fix.source.id } } : {}),
-            ...(geo.has(number) || undrawn.has(number) ? { lokSabhaSeat: (geo.get(number) ?? undrawn.get(number)).pcKey } : {}),
-            ...(undrawn.has(number) && !geo.has(number) ? { undrawnIn: { area: undrawn.get(number).area, district: undrawn.get(number).district } } : {}),
+            ...(geo.has(number) ? { lokSabhaSeat: geo.get(number).pcKey } : {}),
             ...(cfg.noArea?.[number] ? { noArea: { text: cfg.noArea[number].text, sourceId: cite(cfg.noArea[number].source) } } : {}),
             sourceId: sources[0].id,
         };
