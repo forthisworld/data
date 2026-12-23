@@ -29,6 +29,12 @@ const ELECTION_CAVEATS = [
 
 const stateName = (country: string, slug: string) => places[country]?.states[slug] ?? slug;
 
+/** The states whose assembly is on record, in words: "Karnataka and Tamil Nadu". */
+export function assembliesOnRecord(country: string): string {
+    const names = (getCountryData(country)?.legislatures ?? []).filter(l => l.state).map(l => stateName(country, l.state!)).sort();
+    return names.length > 1 ? `${names.slice(0, -1).join(', ')} and ${names[names.length - 1]}` : names[0] ?? 'no state';
+}
+
 function seatPath(country: string, house: Legislature, seat: LegislatureSeat): string {
     const key = seat.id.slice(seat.id.indexOf(':') + 1);
     return atlasPath(country, house.state ? { kind: 'assembly', state: seat.state, number: key } : { kind: 'seat', state: seat.state, seat: key });
@@ -79,6 +85,7 @@ export async function getRepresentative(country: string, path: string) {
         seat: seat.name, state: stateName(country, seat.state),
         status: seat.status, member: seat.member ?? null, vacatedBy: seat.vacatedBy,
         memberList: { readOn: house.asOf, source: house.sources.find(s => s.id === seat.sourceId) },
+        byElectionSource: house.sources.find(s => s.id === seat.member?.sinceSourceId),
         localFund: fund && {
             scheme: 'MPLADS', currency: 'INR', asOf: fund.asOf,
             allocated: fund.seat.allocated, proposed: fund.seat.recommended, sanctioned: fund.seat.sanctioned, completed: fund.seat.completed, paid: fund.seat.paid,
@@ -114,10 +121,7 @@ export async function listRepresentatives(country: string, state: string, house:
     const d = getCountryData(country);
     if (!d || !places[country]?.states[state]) return { error: `Unknown state '${state}'. Use the slug from search, e.g. "karnataka".` };
     const h = d.legislatures.find(l => (house === 'assembly' ? l.state === state : !l.state));
-    if (!h) {
-        const have = d.legislatures.filter(l => l.state).map(l => stateName(country, l.state!));
-        return { error: `The ${stateName(country, state)} assembly is not on record yet. Assemblies on record: ${have.join(', ') || 'none'}.` };
-    }
+    if (!h) return { error: `The ${stateName(country, state)} assembly is not on record yet. Assemblies on record: ${assembliesOnRecord(country)}.` };
     const data = await getAtlasData(country);
     const p = party?.trim().toLowerCase();
     const seats = h.seats.filter(s => s.state === state && (!p || s.member?.party.toLowerCase() === p || s.member?.partyShort?.toLowerCase() === p));

@@ -1,0 +1,3583 @@
+{
+ "id": "tamil-nadu-assembly-17",
+ "house": "Tamil Nadu Legislative Assembly",
+ "state": "tamil-nadu",
+ "term": 17,
+ "asOf": "2026-12-23",
+ "sources": [
+  {
+   "id": "tnla-members-17",
+   "title": "Seventeenth Tamil Nadu Legislative Assembly: members",
+   "publisher": "Tamil Nadu Legislative Assembly Secretariat (assembly.tn.gov.in)",
+   "type": "government_portal",
+   "url": "https://assembly.tn.gov.in/17thassembly/members.php",
+   "retrievedAt": "2026-12-23",
+   "note": "Seat numbers are from the Assembly's list by constituency (https://assembly.tn.gov.in/17thassembly_members.php), and the dates members left from its party position (https://assembly.tn.gov.in/17thassembly/partyposition.php)."
+  },
+  {
+   "id": "air-bypolls-2026-10",
+   "title": "Tamil Nadu bypoll results: TVK wins Madurantakam, Dharapuram seats",
+   "publisher": "Akashvani News (All India Radio)",
+   "type": "news_article",
+   "url": "https://newsonair.gov.in/tamil-nadu-bypoll-results-tvk-wins-madurantakam-dharapuram-seats/",
+   "publishedDate": "2026-10-09",
+   "retrievedAt": "2026-12-23",
+   "note": "Both had been elected for AIADMK in May 2026, resigned, and won the seat again for TVK."
+  }
+ ],
+ "seats": [
+  {
+   "id": "tamil-nadu:1",
+   "state": "tamil-nadu",
+   "name": "Gummidipoondi",
+   "number": 1,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S. Vijayakumar",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-1",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:2",
+   "state": "tamil-nadu",
+   "name": "Ponneri",
+   "number": 2,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. M.S. Ravi",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-1",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:3",
+   "state": "tamil-nadu",
+   "name": "Tiruttani",
+   "number": 3,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "G. Hari",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-7",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:4",
+   "state": "tamil-nadu",
+   "name": "Thiruvallur",
+   "number": 4,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. T. Arunkumar",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-1",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:5",
+   "state": "tamil-nadu",
+   "name": "Poonamallee",
+   "number": 5,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "R. Prakasam",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-1",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:6",
+   "state": "tamil-nadu",
+   "name": "Avadi",
+   "number": 6,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "R. Ramesh Kumar",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-1",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:7",
+   "state": "tamil-nadu",
+   "name": "Maduravoyal",
+   "number": 7,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P. Rhevanth Charan",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-5",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:8",
+   "state": "tamil-nadu",
+   "name": "Ambattur",
+   "number": 8,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "G. Balamurugan",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-5",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:9",
+   "state": "tamil-nadu",
+   "name": "Madavaram",
+   "number": 9,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M.L. Vijayprabhu",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-1",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:10",
+   "state": "tamil-nadu",
+   "name": "Tiruvottiyur",
+   "number": 10,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "N. Senthil Kumar",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-2",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:11",
+   "state": "tamil-nadu",
+   "name": "Dr. Radhakrishnan Nagar",
+   "number": 11,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. N. Marie Wilson",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-2",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:12",
+   "state": "tamil-nadu",
+   "name": "Perambur",
+   "number": 12,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "C. Joseph Vijay",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Chief Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-2",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:13",
+   "state": "tamil-nadu",
+   "name": "Kolathur",
+   "number": 13,
+   "drawn": true,
+   "status": "vacant",
+   "vacatedBy": {
+    "name": "V.S. Babu",
+    "reason": "died",
+    "date": "2026-11-19"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-2",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:14",
+   "state": "tamil-nadu",
+   "name": "Villivakkam",
+   "number": 14,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Aadhav Arjuna",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-4",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:15",
+   "state": "tamil-nadu",
+   "name": "Thiru-Vi-Ka-Nagar",
+   "number": 15,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M.R. Pallavi",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-2",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:16",
+   "state": "tamil-nadu",
+   "name": "Egmore",
+   "number": 16,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Rajmohan",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-4",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:17",
+   "state": "tamil-nadu",
+   "name": "Royapuram",
+   "number": 17,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K.V. Vijaydhamu",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-2",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:18",
+   "state": "tamil-nadu",
+   "name": "Harbour",
+   "number": 18,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P.K. Sekarbabu",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-4",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:19",
+   "state": "tamil-nadu",
+   "name": "Chepauk-Thiruvallikeni",
+   "number": 19,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Udhayanidhi Stalin",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-4",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:20",
+   "state": "tamil-nadu",
+   "name": "Thousand Lights",
+   "number": 20,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "J.C.D. Prabhakar",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Speaker"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-4",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:21",
+   "state": "tamil-nadu",
+   "name": "Anna Nagar",
+   "number": 21,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "V.K. Ramkumar",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-4",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:22",
+   "state": "tamil-nadu",
+   "name": "Virugampakkam",
+   "number": 22,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "R. Sabarinathan",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Chief Government Whip"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-3",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:23",
+   "state": "tamil-nadu",
+   "name": "Saidapet",
+   "number": 23,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M. Arul Prakasam",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-3",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:24",
+   "state": "tamil-nadu",
+   "name": "Thiyagarayanagar",
+   "number": 24,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "N. Anand",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-3",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:25",
+   "state": "tamil-nadu",
+   "name": "Mylapore",
+   "number": 25,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P. Venkataramanan",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-3",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:26",
+   "state": "tamil-nadu",
+   "name": "Velachery",
+   "number": 26,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. R. Kumar",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-3",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:27",
+   "state": "tamil-nadu",
+   "name": "Shozhinganallur",
+   "number": 27,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "ECR.P. Saravanan",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-3",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:28",
+   "state": "tamil-nadu",
+   "name": "Alandur",
+   "number": 28,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M. Harish",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-5",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:29",
+   "state": "tamil-nadu",
+   "name": "Sriperumbudur",
+   "number": 29,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Thennarasu",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-5",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:30",
+   "state": "tamil-nadu",
+   "name": "Pallavaram",
+   "number": 30,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "J. Kamatchi",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-5",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:31",
+   "state": "tamil-nadu",
+   "name": "Tambaram",
+   "number": 31,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "D. Sarathkumar",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-5",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:32",
+   "state": "tamil-nadu",
+   "name": "Chengalpattu",
+   "number": 32,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S. Thiyagarajan",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-6",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:33",
+   "state": "tamil-nadu",
+   "name": "Thiruporur",
+   "number": 33,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "B. Vijayaraj",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-6",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:34",
+   "state": "tamil-nadu",
+   "name": "Cheyyur",
+   "number": 34,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "E. Rajasekar",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-6",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:35",
+   "state": "tamil-nadu",
+   "name": "Madurantakam",
+   "number": 35,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Maragatham Kumaravel",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "since": "2026-10-09",
+    "sinceSourceId": "air-bypolls-2026-10"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-6",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:36",
+   "state": "tamil-nadu",
+   "name": "Uthiramerur",
+   "number": 36,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "J. Munirathinam",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-6",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:37",
+   "state": "tamil-nadu",
+   "name": "Kancheepuram",
+   "number": 37,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "R.V. Ranjith Kumar",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-6",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:38",
+   "state": "tamil-nadu",
+   "name": "Arakkonam",
+   "number": 38,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "V. Gandhiraj",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-7",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:39",
+   "state": "tamil-nadu",
+   "name": "Sholingur",
+   "number": 39,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. G. Kapil",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-7",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:40",
+   "state": "tamil-nadu",
+   "name": "Katpadi",
+   "number": 40,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. M. Sudhakar",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-7",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:41",
+   "state": "tamil-nadu",
+   "name": "Ranipet",
+   "number": 41,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Thahira",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-7",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:42",
+   "state": "tamil-nadu",
+   "name": "Arcot",
+   "number": 42,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S.M. Sukumar",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-7",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:43",
+   "state": "tamil-nadu",
+   "name": "Vellore",
+   "number": 43,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M.M. Vinoth Kannan",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-8",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:44",
+   "state": "tamil-nadu",
+   "name": "Anaikattu",
+   "number": 44,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "D. Velazhagan",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-8",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:45",
+   "state": "tamil-nadu",
+   "name": "Kilvaithinankuppam",
+   "number": 45,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "E. Thenral Kumar",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-8",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:46",
+   "state": "tamil-nadu",
+   "name": "Gudiyattam",
+   "number": 46,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Sindu",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-8",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:47",
+   "state": "tamil-nadu",
+   "name": "Vaniyambadi",
+   "number": 47,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "SSB. Syed Farooq Basha",
+    "party": "Indian Union Muslim League",
+    "partyShort": "IUML"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-8",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:48",
+   "state": "tamil-nadu",
+   "name": "Ambur",
+   "number": 48,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "A.C. Vilwanathan",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-8",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:49",
+   "state": "tamil-nadu",
+   "name": "Jolarpet",
+   "number": 49,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K.C. Veeramani",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-11",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:50",
+   "state": "tamil-nadu",
+   "name": "Tiruppattur",
+   "number": 50,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. N. Thirupathi",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-11",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:51",
+   "state": "tamil-nadu",
+   "name": "Uthangarai",
+   "number": 51,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. N. Elaiyaraja",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-9",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:52",
+   "state": "tamil-nadu",
+   "name": "Bargur",
+   "number": 52,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "E.C. Govindarasan",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-9",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:53",
+   "state": "tamil-nadu",
+   "name": "Krishnagiri",
+   "number": 53,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P. Mukundhan",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-9",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:54",
+   "state": "tamil-nadu",
+   "name": "Veppanahalli",
+   "number": 54,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P.S. Srinivasan",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-9",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:55",
+   "state": "tamil-nadu",
+   "name": "Hosur",
+   "number": 55,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P. Balakrishnareddy",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-9",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:56",
+   "state": "tamil-nadu",
+   "name": "Thalli",
+   "number": 56,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "T. Ramachandran",
+    "party": "Communist Party of India",
+    "partyShort": "CPI"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-9",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:57",
+   "state": "tamil-nadu",
+   "name": "Palacodu",
+   "number": 57,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K.P. Anbalagan",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-10",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:58",
+   "state": "tamil-nadu",
+   "name": "Pennagaram",
+   "number": 58,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S. Gajendran",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-10",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:59",
+   "state": "tamil-nadu",
+   "name": "Dharmapuri",
+   "number": 59,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Sowmiya Anbumani",
+    "party": "Pattali Makkal Katchi",
+    "partyShort": "PMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-10",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:60",
+   "state": "tamil-nadu",
+   "name": "Pappireddippatti",
+   "number": 60,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Maragatham Vetrivel",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-10",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:61",
+   "state": "tamil-nadu",
+   "name": "Harur",
+   "number": 61,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "V. Sampathkumar",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-10",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:62",
+   "state": "tamil-nadu",
+   "name": "Chengam",
+   "number": 62,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S. Velu",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-11",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:63",
+   "state": "tamil-nadu",
+   "name": "Tiruvannamalai",
+   "number": 63,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "E.V. Velu",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-11",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:64",
+   "state": "tamil-nadu",
+   "name": "Kilpennathur",
+   "number": 64,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S. Ramachandran",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-11",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:65",
+   "state": "tamil-nadu",
+   "name": "Kalasapakkam",
+   "number": 65,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S.S. Agri Krishnamurthy",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-11",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:66",
+   "state": "tamil-nadu",
+   "name": "Polur",
+   "number": 66,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "R. Abishek",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-12",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:67",
+   "state": "tamil-nadu",
+   "name": "Arani",
+   "number": 67,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "L. Jayasudha Lakshmikanthan",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-12",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:68",
+   "state": "tamil-nadu",
+   "name": "Cheyyar",
+   "number": 68,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Mukkur N. Subramanian",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-12",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:69",
+   "state": "tamil-nadu",
+   "name": "Vandavasi",
+   "number": 69,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S. Ambethkumar",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-12",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:70",
+   "state": "tamil-nadu",
+   "name": "Gingee",
+   "number": 70,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "A. Ganeshkumar",
+    "party": "Pattali Makkal Katchi",
+    "partyShort": "PMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-12",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:71",
+   "state": "tamil-nadu",
+   "name": "Mailam",
+   "number": 71,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "C.Ve. Shanmugam",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-12",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:72",
+   "state": "tamil-nadu",
+   "name": "Tindivanam",
+   "number": 72,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vanni Arasu",
+    "party": "Viduthalai Chiruthaigal Katchi",
+    "partyShort": "VCK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-13",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:73",
+   "state": "tamil-nadu",
+   "name": "Vanur",
+   "number": 73,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "D. Gowtham",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-13",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:74",
+   "state": "tamil-nadu",
+   "name": "Viluppuram",
+   "number": 74,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "R. Lakshmanan",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-13",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:75",
+   "state": "tamil-nadu",
+   "name": "Vikravandi",
+   "number": 75,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "C. Sivakumar",
+    "party": "Pattali Makkal Katchi",
+    "partyShort": "PMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-13",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:76",
+   "state": "tamil-nadu",
+   "name": "Tirukkoyilur",
+   "number": 76,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S. Palanisamy",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-13",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:77",
+   "state": "tamil-nadu",
+   "name": "Ulundurpettai",
+   "number": 77,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "G.R. Vasanthavel",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-13",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:78",
+   "state": "tamil-nadu",
+   "name": "Rishivandiyam",
+   "number": 78,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Karthikeyan",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-14",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:79",
+   "state": "tamil-nadu",
+   "name": "Sankarapuram",
+   "number": 79,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "R. Rakesh",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-14",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:80",
+   "state": "tamil-nadu",
+   "name": "Kallakurichi",
+   "number": 80,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "C. Arul Vignesh",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-14",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:81",
+   "state": "tamil-nadu",
+   "name": "Gangavalli",
+   "number": 81,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "A. Nallathambi",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-14",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:82",
+   "state": "tamil-nadu",
+   "name": "Attur",
+   "number": 82,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "A.P. Jayasankaran",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-14",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:83",
+   "state": "tamil-nadu",
+   "name": "Yercaud",
+   "number": 83,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P. Usharani",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-14",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:84",
+   "state": "tamil-nadu",
+   "name": "Omalur",
+   "number": 84,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "R. Mani",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-15",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:85",
+   "state": "tamil-nadu",
+   "name": "Mettur",
+   "number": 85,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "G. Venkatachalam",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-10",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:86",
+   "state": "tamil-nadu",
+   "name": "Edappadi",
+   "number": 86,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Edappadi Palaniswami",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-15",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:87",
+   "state": "tamil-nadu",
+   "name": "Sankari",
+   "number": 87,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S. Vetrivel",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-16",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:88",
+   "state": "tamil-nadu",
+   "name": "Salem (West)",
+   "number": 88,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S. Lakshmanan",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-15",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:89",
+   "state": "tamil-nadu",
+   "name": "Salem (North)",
+   "number": 89,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Sivakumar",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-15",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:90",
+   "state": "tamil-nadu",
+   "name": "Salem (South)",
+   "number": 90,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "A. Vijay Tamilan Parthiban",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-15",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:91",
+   "state": "tamil-nadu",
+   "name": "Veerapandi",
+   "number": 91,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M.S. Palanivel",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-15",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:92",
+   "state": "tamil-nadu",
+   "name": "Rasipuram",
+   "number": 92,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "D. Logesh Tamilselvan",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-16",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:93",
+   "state": "tamil-nadu",
+   "name": "Senthamangalam",
+   "number": 93,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P. Chandrasekar",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-16",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:94",
+   "state": "tamil-nadu",
+   "name": "Namakkal",
+   "number": 94,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "C.S. Dilip",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-16",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:95",
+   "state": "tamil-nadu",
+   "name": "Paramathi-Velur",
+   "number": 95,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S. Sekar",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-16",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:96",
+   "state": "tamil-nadu",
+   "name": "Tiruchengodu",
+   "number": 96,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. K.G. Arunraj",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-16",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:97",
+   "state": "tamil-nadu",
+   "name": "Kumarapalayam",
+   "number": 97,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "C. Vijayalakshmi",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-17",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:98",
+   "state": "tamil-nadu",
+   "name": "Erode (East)",
+   "number": 98,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M. Vijay Balaji",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-17",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:99",
+   "state": "tamil-nadu",
+   "name": "Erode (West)",
+   "number": 99,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K.K. Ananth Moghan",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-17",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:100",
+   "state": "tamil-nadu",
+   "name": "Modakkurichi",
+   "number": 100,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "D. Shanmugan",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-17",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:101",
+   "state": "tamil-nadu",
+   "name": "Dharapuram",
+   "number": 101,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P. Sathyabama",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "since": "2026-10-09",
+    "sinceSourceId": "air-bypolls-2026-10"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-17",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:102",
+   "state": "tamil-nadu",
+   "name": "Kangayam",
+   "number": 102,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "NSN. Nataraj",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-17",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:103",
+   "state": "tamil-nadu",
+   "name": "Perundurai",
+   "number": 103,
+   "drawn": true,
+   "status": "vacant",
+   "vacatedBy": {
+    "name": "S. Jayakumar",
+    "reason": "resigned",
+    "date": "2026-05-25"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-18",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:104",
+   "state": "tamil-nadu",
+   "name": "Bhavani",
+   "number": 104,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K.C. Karuppanan",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-18",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:105",
+   "state": "tamil-nadu",
+   "name": "Anthiyur",
+   "number": 105,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P. Haribaskar",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-18",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:106",
+   "state": "tamil-nadu",
+   "name": "Gobichettipalayam",
+   "number": 106,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K.A. Sengottaiyan",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-18",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:107",
+   "state": "tamil-nadu",
+   "name": "Bhavanisagar",
+   "number": 107,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "V.P. Tamilselvi",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-19",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:108",
+   "state": "tamil-nadu",
+   "name": "Udhagamandalam",
+   "number": 108,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M. Bhojarajan",
+    "party": "Bharatiya Janata Party",
+    "partyShort": "BJP"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-19",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:109",
+   "state": "tamil-nadu",
+   "name": "Gudalur",
+   "number": 109,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M. Dhravidamani",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-19",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:110",
+   "state": "tamil-nadu",
+   "name": "Coonoor",
+   "number": 110,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M. Raju",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-19",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:111",
+   "state": "tamil-nadu",
+   "name": "Mettuppalayam",
+   "number": 111,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Sunilanand",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-19",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:112",
+   "state": "tamil-nadu",
+   "name": "Avanashi",
+   "number": 112,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S. Kamali",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-19",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:113",
+   "state": "tamil-nadu",
+   "name": "Tiruppur (North)",
+   "number": 113,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "V. Sathyabama",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-18",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:114",
+   "state": "tamil-nadu",
+   "name": "Tiruppur (South)",
+   "number": 114,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S. Balamurugan",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-18",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:115",
+   "state": "tamil-nadu",
+   "name": "Palladam",
+   "number": 115,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Ramkumar",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-20",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:116",
+   "state": "tamil-nadu",
+   "name": "Sulur",
+   "number": 116,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "NM. Sukumar",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-20",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:117",
+   "state": "tamil-nadu",
+   "name": "Kavundampalayam",
+   "number": 117,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Kanimozhi Santhosh",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-20",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:118",
+   "state": "tamil-nadu",
+   "name": "Coimbatore (North)",
+   "number": 118,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "V. Sampathkumar",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-20",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:119",
+   "state": "tamil-nadu",
+   "name": "Thondamuthur",
+   "number": 119,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S.P. Velumani",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-21",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:120",
+   "state": "tamil-nadu",
+   "name": "Coimbatore (South)",
+   "number": 120,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "V. Senthilbalaji",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-20",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:121",
+   "state": "tamil-nadu",
+   "name": "Singanallur",
+   "number": 121,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K.S. Sri Giri Prasath",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-20",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:122",
+   "state": "tamil-nadu",
+   "name": "Kinathukadavu",
+   "number": 122,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Vignesh",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-21",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:123",
+   "state": "tamil-nadu",
+   "name": "Pollachi",
+   "number": 123,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Nithyanandhan",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-21",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:124",
+   "state": "tamil-nadu",
+   "name": "Valparai",
+   "number": 124,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "A. Kutty alias Sudhakar",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-21",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:125",
+   "state": "tamil-nadu",
+   "name": "Udumalaipettai",
+   "number": 125,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M. Jayakumar",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-21",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:126",
+   "state": "tamil-nadu",
+   "name": "Madathukulam",
+   "number": 126,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Jayaramakrishnan",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-21",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:127",
+   "state": "tamil-nadu",
+   "name": "Palani",
+   "number": 127,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Ravi Manoharan",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-22",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:128",
+   "state": "tamil-nadu",
+   "name": "Oddanchatram",
+   "number": 128,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "R. Sakkarapani",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-22",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:129",
+   "state": "tamil-nadu",
+   "name": "Athoor",
+   "number": 129,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "I. Periasamy",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-22",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:130",
+   "state": "tamil-nadu",
+   "name": "Nilakkottai",
+   "number": 130,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "R. Ayyanar",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-22",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:131",
+   "state": "tamil-nadu",
+   "name": "Natham",
+   "number": 131,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "R. Natham Viswanathan",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-22",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:132",
+   "state": "tamil-nadu",
+   "name": "Dindigul",
+   "number": 132,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "I.P. Senthilkumar",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-22",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:133",
+   "state": "tamil-nadu",
+   "name": "Vedasandur",
+   "number": 133,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "T. Saminathan",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-23",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:134",
+   "state": "tamil-nadu",
+   "name": "Aravakurichi",
+   "number": 134,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "R. Elango",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-23",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:135",
+   "state": "tamil-nadu",
+   "name": "Karur",
+   "number": 135,
+   "drawn": true,
+   "status": "vacant",
+   "vacatedBy": {
+    "name": "M.R. Vijayabhaskar",
+    "reason": "resigned",
+    "date": "2026-06-29"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-23",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:136",
+   "state": "tamil-nadu",
+   "name": "Krishnarayapuram",
+   "number": 136,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M. Sathya",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-23",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:137",
+   "state": "tamil-nadu",
+   "name": "Kulithalai",
+   "number": 137,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "A. Suriyanur Chandran",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-25",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:138",
+   "state": "tamil-nadu",
+   "name": "Manapparai",
+   "number": 138,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "R. Kathiravan",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-23",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:139",
+   "state": "tamil-nadu",
+   "name": "Srirangam",
+   "number": 139,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S. Ramesh",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-24",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:140",
+   "state": "tamil-nadu",
+   "name": "Tiruchirappalli (West)",
+   "number": 140,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K.N. Nehru",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-24",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:141",
+   "state": "tamil-nadu",
+   "name": "Tiruchirappalli (East)",
+   "number": 141,
+   "drawn": true,
+   "status": "vacant",
+   "vacatedBy": {
+    "name": "C. Joseph Vijay",
+    "reason": "resigned",
+    "date": "2026-05-10"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-24",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:142",
+   "state": "tamil-nadu",
+   "name": "Thiruverumbur",
+   "number": 142,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Vijayakumar alias Navalpattu S. Viji",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-24",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:143",
+   "state": "tamil-nadu",
+   "name": "Lalgudi",
+   "number": 143,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Leemarose Martin",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-25",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:144",
+   "state": "tamil-nadu",
+   "name": "Manachanallur",
+   "number": 144,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S. Kathiravan",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-25",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:145",
+   "state": "tamil-nadu",
+   "name": "Musiri",
+   "number": 145,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M. Vignesh",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-25",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:146",
+   "state": "tamil-nadu",
+   "name": "Thuraiyur",
+   "number": 146,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M. Ravisankar",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Deputy Speaker"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-25",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:147",
+   "state": "tamil-nadu",
+   "name": "Perambalur",
+   "number": 147,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Sivakumar",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-25",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:148",
+   "state": "tamil-nadu",
+   "name": "Kunnam",
+   "number": 148,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S.S. Sivasankar",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-27",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:149",
+   "state": "tamil-nadu",
+   "name": "Ariyalur",
+   "number": 149,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S. Rajendran",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-27",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:150",
+   "state": "tamil-nadu",
+   "name": "Jayankondam",
+   "number": 150,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "G. Vaithilingam",
+    "party": "Pattali Makkal Katchi",
+    "partyShort": "PMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-27",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:151",
+   "state": "tamil-nadu",
+   "name": "Tittakudi",
+   "number": 151,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "C.V. Ganesan",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-26",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:152",
+   "state": "tamil-nadu",
+   "name": "Vriddhachalam",
+   "number": 152,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Premallatha Vijayakant",
+    "party": "Desiya Murpokku Dravida Kazhagam",
+    "partyShort": "DMDK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-26",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:153",
+   "state": "tamil-nadu",
+   "name": "Neyveli",
+   "number": 153,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "R. Rajendran",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-26",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:154",
+   "state": "tamil-nadu",
+   "name": "Panruti",
+   "number": 154,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Mohan",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-26",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:155",
+   "state": "tamil-nadu",
+   "name": "Cuddalore",
+   "number": 155,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "B. Rajkumar",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-26",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:156",
+   "state": "tamil-nadu",
+   "name": "Kurinjipadi",
+   "number": 156,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M.R.K. Panneerselvam",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-26",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:157",
+   "state": "tamil-nadu",
+   "name": "Bhuvanagiri",
+   "number": 157,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "A. Arunmozhithevan",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-27",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:158",
+   "state": "tamil-nadu",
+   "name": "Chidambaram",
+   "number": 158,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M. Thamimun Ansari",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-27",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:159",
+   "state": "tamil-nadu",
+   "name": "Kattumannarkoil",
+   "number": 159,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "L.E. Jothimani",
+    "party": "Viduthalai Chiruthaigal Katchi",
+    "partyShort": "VCK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-27",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:160",
+   "state": "tamil-nadu",
+   "name": "Sirkazhi",
+   "number": 160,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "R. Senthil Selvan",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-28",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:161",
+   "state": "tamil-nadu",
+   "name": "Mayiladuthurai",
+   "number": 161,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Y.N. Jamal Mohamed Younoos",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-28",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:162",
+   "state": "tamil-nadu",
+   "name": "Poompuhar",
+   "number": 162,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Nivedha M. Murugan",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-28",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:163",
+   "state": "tamil-nadu",
+   "name": "Nagapattinam",
+   "number": 163,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. M.H. Jawahirullah",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-29",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:164",
+   "state": "tamil-nadu",
+   "name": "Kilvelur",
+   "number": 164,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "T. Latha",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-29",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:165",
+   "state": "tamil-nadu",
+   "name": "Vedaranyam",
+   "number": 165,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "O.S. Manian",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-29",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:166",
+   "state": "tamil-nadu",
+   "name": "Thiruthuraipoondi",
+   "number": 166,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Marimuthu",
+    "party": "Communist Party of India",
+    "partyShort": "CPI"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-29",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:167",
+   "state": "tamil-nadu",
+   "name": "Mannargudi",
+   "number": 167,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S. Kamaraj",
+    "party": "Amma Makkal Munnetra Kazhagam",
+    "partyShort": "AMMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-30",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:168",
+   "state": "tamil-nadu",
+   "name": "Thiruvarur",
+   "number": 168,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Poondi Kalaivanan",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-29",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:169",
+   "state": "tamil-nadu",
+   "name": "Nannilam",
+   "number": 169,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "R. Kamaraj",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-29",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:170",
+   "state": "tamil-nadu",
+   "name": "Thiruvidaimarudur",
+   "number": 170,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Govi. Chezhiaan",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-28",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:171",
+   "state": "tamil-nadu",
+   "name": "Kumbakonam",
+   "number": 171,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "R. Vinoth",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-28",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:172",
+   "state": "tamil-nadu",
+   "name": "Papanasam",
+   "number": 172,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "A.M. Shahjahan",
+    "party": "Indian Union Muslim League",
+    "partyShort": "IUML",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-28",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:173",
+   "state": "tamil-nadu",
+   "name": "Thiruvaiyaru",
+   "number": 173,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Durai. Chandrasekaran",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-30",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:174",
+   "state": "tamil-nadu",
+   "name": "Thanjavur",
+   "number": 174,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "R. Vijaysaravanan",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-30",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:175",
+   "state": "tamil-nadu",
+   "name": "Orathanadu",
+   "number": 175,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "R. Vaithilingam",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-30",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:176",
+   "state": "tamil-nadu",
+   "name": "Pattukkottai",
+   "number": 176,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Annadurai",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-30",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:177",
+   "state": "tamil-nadu",
+   "name": "Peravurani",
+   "number": 177,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "N. Ashokkumar",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-30",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:178",
+   "state": "tamil-nadu",
+   "name": "Gandharvakottai",
+   "number": 178,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "N. Subramanian",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-24",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:179",
+   "state": "tamil-nadu",
+   "name": "Viralimalai",
+   "number": 179,
+   "drawn": true,
+   "status": "vacant",
+   "vacatedBy": {
+    "name": "Dr. C. Vijayabaskar",
+    "reason": "resigned",
+    "date": "2026-06-16"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-23",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:180",
+   "state": "tamil-nadu",
+   "name": "Pudukkottai",
+   "number": 180,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. V. Muthuraja",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-24",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:181",
+   "state": "tamil-nadu",
+   "name": "Thirumayam",
+   "number": 181,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S. Regupathy",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-31",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:182",
+   "state": "tamil-nadu",
+   "name": "Alangudi",
+   "number": 182,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Siva.V. Meyyanathan",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-31",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:183",
+   "state": "tamil-nadu",
+   "name": "Aranthangi",
+   "number": 183,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "J. Mohamed Farvas",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-35",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:184",
+   "state": "tamil-nadu",
+   "name": "Karaikudi",
+   "number": 184,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. TK. Prabhu",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-31",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:185",
+   "state": "tamil-nadu",
+   "name": "Tiruppattur",
+   "number": 185,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "R. Seenivasa Sethupathy",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-31",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:186",
+   "state": "tamil-nadu",
+   "name": "Sivaganga",
+   "number": 186,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "A. Kulanthai Rani Nachiyar",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-31",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:187",
+   "state": "tamil-nadu",
+   "name": "Manamadurai",
+   "number": 187,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "D. Elangovan",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-31",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:188",
+   "state": "tamil-nadu",
+   "name": "Melur",
+   "number": 188,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P. Viswanathan",
+    "party": "Indian National Congress",
+    "partyShort": "INC",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-32",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:189",
+   "state": "tamil-nadu",
+   "name": "Madurai East",
+   "number": 189,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S. Karthikeyan",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-32",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:190",
+   "state": "tamil-nadu",
+   "name": "Sholavandan",
+   "number": 190,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M.V. Karuppiah",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-33",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:191",
+   "state": "tamil-nadu",
+   "name": "Madurai North",
+   "number": 191,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "A. Kallanai",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-32",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:192",
+   "state": "tamil-nadu",
+   "name": "Madurai South",
+   "number": 192,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M.M. Gopison",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-32",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:193",
+   "state": "tamil-nadu",
+   "name": "Madurai Central",
+   "number": 193,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Madhar Badhurudeen",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-32",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:194",
+   "state": "tamil-nadu",
+   "name": "Madurai West",
+   "number": 194,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S.R. Thangapandi",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-32",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:195",
+   "state": "tamil-nadu",
+   "name": "Thiruparankundram",
+   "number": 195,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "R. Nirmalkumar",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-34",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:196",
+   "state": "tamil-nadu",
+   "name": "Thirumangalam",
+   "number": 196,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M. Manimaran",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-34",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:197",
+   "state": "tamil-nadu",
+   "name": "Usilampatti",
+   "number": 197,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M. Vijay",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-33",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:198",
+   "state": "tamil-nadu",
+   "name": "Andipatti",
+   "number": 198,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "A. Maharajan",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-33",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:199",
+   "state": "tamil-nadu",
+   "name": "Periyakulam",
+   "number": 199,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "G. Sabari Iyngaran",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-33",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:200",
+   "state": "tamil-nadu",
+   "name": "Bodinayakanur",
+   "number": 200,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "O. Panneerselvam",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-33",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:201",
+   "state": "tamil-nadu",
+   "name": "Cumbum",
+   "number": 201,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "PLA. Jeganathmishra",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-33",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:202",
+   "state": "tamil-nadu",
+   "name": "Rajapalayam",
+   "number": 202,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Jagadeshwari",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-37",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:203",
+   "state": "tamil-nadu",
+   "name": "Srivilliputhur",
+   "number": 203,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "A. Karthik",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-37",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:204",
+   "state": "tamil-nadu",
+   "name": "Sattur",
+   "number": 204,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "A. Kadarkarairaj",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-34",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:205",
+   "state": "tamil-nadu",
+   "name": "Sivakasi",
+   "number": 205,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S. Keerthana",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-34",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:206",
+   "state": "tamil-nadu",
+   "name": "Virudhunagar",
+   "number": 206,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P. Selvam",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-34",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:207",
+   "state": "tamil-nadu",
+   "name": "Aruppukkottai",
+   "number": 207,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K.K.S.S.R. Ramachandran",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-34",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:208",
+   "state": "tamil-nadu",
+   "name": "Tiruchuli",
+   "number": 208,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Thangam Thenarasu",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-35",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:209",
+   "state": "tamil-nadu",
+   "name": "Paramakudi",
+   "number": 209,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K.K. Kathiravan",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-35",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:210",
+   "state": "tamil-nadu",
+   "name": "Tiruvadanai",
+   "number": 210,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. V.K. Rajeev",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-35",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:211",
+   "state": "tamil-nadu",
+   "name": "Ramanathapuram",
+   "number": 211,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Katharbatcha Muthuramalingam",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-35",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:212",
+   "state": "tamil-nadu",
+   "name": "Mudhukulathur",
+   "number": 212,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "R.S. Rajakannappan",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-35",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:213",
+   "state": "tamil-nadu",
+   "name": "Vilathikulam",
+   "number": 213,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "G.V. Markandayan",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-36",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:214",
+   "state": "tamil-nadu",
+   "name": "Thoothukkudi",
+   "number": 214,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "A. Srinath",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-36",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:215",
+   "state": "tamil-nadu",
+   "name": "Tiruchendur",
+   "number": 215,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "R. Anitha Radhakrishnan",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-36",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:216",
+   "state": "tamil-nadu",
+   "name": "Srivaikuntam",
+   "number": 216,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "G. Saravanan",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-36",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:217",
+   "state": "tamil-nadu",
+   "name": "Ottapidaram",
+   "number": 217,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "P. Mathan Raja",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-36",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:218",
+   "state": "tamil-nadu",
+   "name": "Kovilpatti",
+   "number": 218,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "K. Karunanithi",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-36",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:219",
+   "state": "tamil-nadu",
+   "name": "Sankarankovil",
+   "number": 219,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. J. Dhilipan Jaishankar",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-37",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:220",
+   "state": "tamil-nadu",
+   "name": "Vasudevanallur",
+   "number": 220,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "E. Raja",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-37",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:221",
+   "state": "tamil-nadu",
+   "name": "Kadayanallur",
+   "number": 221,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "T.M. Rajendran",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-37",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:222",
+   "state": "tamil-nadu",
+   "name": "Tenkasi",
+   "number": 222,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Kalai Kathiravan",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-37",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:223",
+   "state": "tamil-nadu",
+   "name": "Alangulam",
+   "number": 223,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Paul Manoj Pandian",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-38",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:224",
+   "state": "tamil-nadu",
+   "name": "Tirunelveli",
+   "number": 224,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "R.S. Murughan",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-38",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:225",
+   "state": "tamil-nadu",
+   "name": "Ambasamudram",
+   "number": 225,
+   "drawn": true,
+   "status": "vacant",
+   "vacatedBy": {
+    "name": "Dr. Esakki Subaya",
+    "reason": "resigned",
+    "date": "2026-05-26"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-38",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:226",
+   "state": "tamil-nadu",
+   "name": "Palayamkottai",
+   "number": 226,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "M. Abdul Wahab",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-38",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:227",
+   "state": "tamil-nadu",
+   "name": "Nanguneri",
+   "number": 227,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "V. Reddiarpatti Narayanan",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-38",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:228",
+   "state": "tamil-nadu",
+   "name": "Radhapuram",
+   "number": 228,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Sathish Christopher",
+    "party": "Tamilaga Vettri Kazhagam",
+    "partyShort": "TVK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-38",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:229",
+   "state": "tamil-nadu",
+   "name": "Kanniyakumari",
+   "number": 229,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "N. Thalavai Sundaram",
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "partyShort": "AIADMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-39",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:230",
+   "state": "tamil-nadu",
+   "name": "Nagercoil",
+   "number": 230,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S. Austin",
+    "party": "Dravida Munnetra Kazhagam",
+    "partyShort": "DMK"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-39",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:231",
+   "state": "tamil-nadu",
+   "name": "Colachel",
+   "number": 231,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "Dr. Tharahai Cuthbert",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-39",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:232",
+   "state": "tamil-nadu",
+   "name": "Padmanabhapuram",
+   "number": 232,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "R. Chellaswamy",
+    "party": "Communist Party of India (Marxist)",
+    "partyShort": "CPI(M)"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-39",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:233",
+   "state": "tamil-nadu",
+   "name": "Vilavancode",
+   "number": 233,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "T.T. Praveen",
+    "party": "Indian National Congress",
+    "partyShort": "INC"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-39",
+   "sourceId": "tnla-members-17"
+  },
+  {
+   "id": "tamil-nadu:234",
+   "state": "tamil-nadu",
+   "name": "Killiyoor",
+   "number": 234,
+   "drawn": true,
+   "status": "sitting",
+   "member": {
+    "name": "S. Rajesh Kumar",
+    "party": "Indian National Congress",
+    "partyShort": "INC",
+    "note": "Minister"
+   },
+   "lokSabhaSeat": "tamil-nadu:33-39",
+   "sourceId": "tnla-members-17"
+  }
+ ],
+ "lastVerified": "2026-12-23"
+}

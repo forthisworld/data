@@ -31,7 +31,7 @@ entry in Cursor's `mcp.json`. The site's `/connect` page has the details and sta
 | `data/in/` | The published record: reviewed JSON, each fact with its citation. Rules in [data/SOURCING.md](data/SOURCING.md) |
 | `public/geo/in/` | Map boundaries built from DataMeet by `npm run geo:build`, Lok Sabha seats by `npm run geo:pc`, toll roads from OpenStreetMap by `npm run geo:routes`; licences in its ATTRIBUTION.md |
 | `data/in/mplads/`, `public/data/mplads/` | MPLADS for the current Lok Sabha: per-seat totals (the record) and per-work lists for Karnataka, from MoSPI's eSAKSHI dashboard (`npm run data:mplads`) |
-| `data/in/representatives/` | Who holds each Lok Sabha seat (`npm run data:lok-sabha`) and each Karnataka assembly seat (`npm run data:karnataka-assembly`), from the houses' own member lists; must be refreshed at least every six months |
+| `data/in/representatives/` | Who holds each Lok Sabha seat (`npm run data:lok-sabha`) and each assembly seat of Karnataka (`npm run data:karnataka-assembly`) and Tamil Nadu (`npm run data:tamil-nadu-assembly`), from the houses' own member lists; must be refreshed at least every six months |
 | `scripts/scrapers/` | Source adapters (NHAI TIS, data.gov.in, Gazette, MCA); they write overlays for review, never the published files |
 | `mcp-server/` | A local (stdio) MCP server over a clone's `data/`; contributions go to the site's `/api/contributions` |
 

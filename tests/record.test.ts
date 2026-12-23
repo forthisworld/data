@@ -67,7 +67,7 @@ test('every seat has a full answer, and its figures are the record\'s', async ()
             assert.deepEqual(r.localFund.rankInStateByShareProposed, fundStanding(data.mplads, s)!.rank);
         }
     }
-    for (const s of india.legislatures.find(l => l.state === 'karnataka')!.seats) {
+    for (const s of india.legislatures.filter(l => l.state).flatMap(l => l.seats)) {
         const r = await getRepresentative('in', pathOf(s.id, 'assembly'));
         assert.equal(r?.role, 'MLA');
         assert.equal(r?.localFund, undefined);
@@ -146,4 +146,18 @@ test('attendance is shown only for the member who holds the seat now', async () 
         assert.equal(x.seat in shown, member === x.memberName, x.seat);
     }
     for (const s of lokSabha.seats.filter(v => v.status === 'vacant')) assert.equal((await getRepresentative('in', pathOf(s.id, 'lok-sabha')))!.inTheHouse, undefined, s.id);
+});
+
+test('a by-election the house\'s own list does not mark comes with the source it was read in', async () => {
+    const seats = india.legislatures.flatMap(l => l.seats.filter(s => s.member?.sinceSourceId));
+    assert.ok(seats.length);
+    for (const s of seats) assert.ok((await getRepresentative('in', pathOf(s.id, 'assembly')))?.byElectionSource?.url, s.id);
+});
+
+test('every assembly seat lies in a Lok Sabha seat of its own state', () => {
+    const known = new Set(lokSabha.seats.map(s => s.id));
+    for (const s of india.legislatures.filter(l => l.state).flatMap(l => l.seats)) {
+        assert.ok(known.has(s.lokSabhaSeat!) && s.lokSabhaSeat!.startsWith(`${s.state}:`), s.id);
+    }
+    assert.equal(india.legislatures.find(l => l.state === 'tamil-nadu')!.seats.find(s => s.name === 'Alangulam')!.lokSabhaSeat, 'tamil-nadu:33-38');
 });
