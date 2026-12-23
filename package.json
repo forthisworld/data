@@ -13,7 +13,7 @@
     "test": "node --import tsx --test \"tests/*.test.ts\"",
     "typecheck": "npm run -s data:index && tsc --noEmit",
     "postinstall": "npm run -s data:index",
-    "data:index": "tsx scripts/gen-data-index.ts",
+    "data:index": "tsx scripts/gen-data-index.ts && tsx scripts/gen-record-files.ts",
     "data:validate": "tsx scripts/validate-data.ts",
     "geo:build": "node scripts/build-geo.mjs",
     "geo:routes": "node scripts/build-routes.mjs",

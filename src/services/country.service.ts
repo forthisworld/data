@@ -92,9 +92,8 @@ export async function getAtlasRegions(countryCode: string): Promise<Record<strin
 }
 
 /**
- * Everything the atlas needs to work on its own (search, panel, offline): the
- * regions, and the full published road and people records. Small for now; split
- * per state and load on demand once it grows.
+ * Everything on record that the atlas shows. The server uses it whole (page titles, the AI tools);
+ * the browser gets it in parts, so pages stay small as states are added (src/lib/atlas-files.ts).
  */
 export interface AtlasData {
     regions: Record<string, AtlasRegion>;

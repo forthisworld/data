@@ -1,12 +1,12 @@
 /*
  * data.ftw service worker: makes the atlas installable and usable offline.
- *  - map boundaries, icons and built assets: cache first. Map files carry a hash of their content
- *    in the URL (src/lib/geo-url.ts), so a rebuilt file is a new URL and is fetched again.
+ *  - map boundaries, the record's files, icons and built assets: cache first. Map and record files carry
+ *    a hash of their content in the URL (src/lib/geo-url.ts), so a rebuilt file is a new URL and is fetched again.
  *  - pages: network first, falling back to the last cached copy, then to the cached atlas
  *  - API calls: network only (search, MCP, contributions must be live)
  * Bump VERSION to drop old caches.
  */
-const VERSION = 'v8';
+const VERSION = 'v9';
 const STATIC = `ftw-static-${VERSION}`;
 const PAGES = `ftw-pages-${VERSION}`;
 const PRECACHE = [
@@ -41,6 +41,7 @@ self.addEventListener('fetch', event => {
     const isStatic =
         url.pathname.startsWith('/_next/static/') ||
         url.pathname.startsWith('/geo/') ||
+        url.pathname.startsWith('/record/') ||
         url.pathname.startsWith('/icons/');
 
     if (isStatic) {

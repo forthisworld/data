@@ -8,7 +8,10 @@
  *     whichever lines are showing. (At country zoom the first tap opens the state.)
  *   - Selecting a place, road or person opens the panel: a tall card on the left on wide
  *     screens, a drawer from the bottom on phones. The selection is kept in the URL (?v=...).
- *   - Search at the bottom covers places, roads and people, client-side, so it works offline.
+ *   - Search at the bottom covers places, roads and people, in the browser: what is typed is not sent anywhere.
+ *
+ * `data` holds what every view needs. A state's assembly (its members and seat shapes) is read when that state
+ * is opened or its seats come into view, and the list of all MLAs when the search box is first used.
  *
  * Boundaries come from one official-outline topology (public/geo/in/ATTRIBUTION.md). From city
  * zoom, streets, water and local names come from OpenStreetMap tiles with every border and
@@ -21,7 +24,7 @@ import maplibregl, { type LngLatBoundsLike, type MapGeoJSONFeature } from 'mapli
 import 'maplibre-gl/dist/maplibre-gl.css';
 import Fuse from 'fuse.js';
 import { Search, X, MapPin, User, Route as RouteIcon, Plus, Minus, LocateFixed } from 'lucide-react';
-import type { AtlasData } from '@/services/country.service';
+import { isAssemblySeat, stateOfSeat, type AssemblyFile, type AssemblySearch, type AtlasCore } from '@/lib/atlas-files';
 import CompassMark from '@/components/CompassMark';
 import { useTheme } from '@/lib/theme';
 import Sheet, { PEEK_PX, useWide, type Snap } from './Sheet';
@@ -138,10 +141,16 @@ function applyPalette(map: maplibregl.Map, p: Palette) {
     set('routes-selected', 'line-color', road);
 }
 
+async function getJson<T>(url: string): Promise<T> {
+    const res = await fetch(url);
+    if (!res.ok) throw new Error(`${url}: ${res.status}`);
+    return res.json();
+}
+
 interface AtlasProps {
     countryCode: string;
     countryName: string;
-    data: AtlasData;
+    data: AtlasCore;
     /** The view named by the URL the page was opened at. */
     initial?: AtlasRoute;
 }
@@ -178,8 +187,15 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
     modeRef.current = mode;
     // Bounds, districts and Lok Sabha seat of every seat loaded so far (both houses; ids do not clash).
     const [seatGeo, setSeatGeo] = useState<Map<string, SeatGeo> | null>(null);
-    const [acLoaded, setAcLoaded] = useState(false);
-    const seatLoad = useRef<Partial<Record<SeatPrefix, Promise<Map<string, SeatGeo>>>>>({});
+    const pcLoad = useRef<Promise<Map<string, SeatGeo>> | null>(null);
+    // The assemblies read so far, by state, and how each one that was asked for stands.
+    const [houses, setHouses] = useState<Record<string, AssemblyFile>>({});
+    const [houseStatus, setHouseStatus] = useState<Record<string, 'loading' | 'ready' | 'failed'>>({});
+    const acLoad = useRef<Record<string, Promise<{ house: AssemblyFile; geo: Map<string, SeatGeo> }>>>({});
+    const inViewRun = useRef(0);
+    const [searchIndex, setSearchIndex] = useState<AssemblySearch | null>(null);
+    /** Counts selections, so a seat that finishes loading after the reader has moved on is not marked. */
+    const selection = useRef(0);
     const relayout = useRef<() => void>(() => {});
     // Per kind of seat, once loaded: the fill layers to hit-test and the states that have seat shapes.
     const seatHit = useRef<Partial<Record<SeatPrefix, { layers: string[]; states: Set<string> }>>>({});
@@ -193,10 +209,7 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
     const roadBySlug = useMemo(() => new Map(roads.map(r => [r.slug, r])), [roads]);
     const personBySlug = useMemo(() => new Map(people.map(p => [p.slug, p])), [people]);
     const seats = useMemo(() => lokSabha?.seats ?? [], [lokSabha]);
-    const acSeats = useMemo(() => Object.values(assemblies).flatMap(h => h.seats), [assemblies]);
-    const seatById = useMemo(() => new Map([...seats, ...acSeats].map(x => [x.id, x])), [seats, acSeats]);
-    const acIds = useMemo(() => new Set(acSeats.map(x => x.id)), [acSeats]);
-    const isAc = useCallback((id: string) => acIds.has(id), [acIds]);
+    const seatById = useMemo(() => new Map([...seats, ...Object.values(houses).flatMap(h => h.seats)].map(x => [x.id, x])), [seats, houses]);
     const placeName = useCallback((slug: string) => regions[slug]?.name ?? places.find(p => p.kind === 'state' && p.stateSlug === slug)?.name ?? slug, [regions, places]);
 
     // ---------- search (all client-side) ----------
@@ -208,10 +221,13 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
             sub: `MP for ${x.name}, ${placeName(x.state)}${x.member ? ` · ${x.member.partyShort ?? x.member.party}` : ''}`,
             extra: [x.name, ...seatSpellings(x.state, x.name), x.member?.party ?? '', x.member?.partyShort ?? ''],
         })),
-        ...acSeats.map(x => ({
-            type: 'seat' as const, label: x.member?.name ?? `${x.name} (vacant)`, slug: x.id,
-            sub: `MLA for ${x.name}, ${placeName(x.state)}${x.member ? ` · ${x.member.partyShort ?? x.member.party}` : ''}`,
-            extra: [x.name, ...seatSpellings(x.state, x.name), x.member?.party ?? '', x.member?.partyShort ?? ''],
+        ...Object.entries(searchIndex?.states ?? {}).flatMap(([state, rows]) => rows.map(([no, seat, member, party]) => {
+            const [short, full] = searchIndex!.parties[party] ?? ['', ''];
+            return {
+                type: 'seat' as const, label: member || `${seat} (vacant)`, slug: `${state}:${no}`,
+                sub: `MLA for ${seat}, ${placeName(state)}${short ? ` · ${short}` : ''}`,
+                extra: [seat, ...seatSpellings(state, seat), full, short],
+            };
         })),
         ...roads.map(r => ({ type: 'road' as const, label: shortName(r.name), sub: `Toll road · ${r.regionIds.map(placeName).join(', ')}`, extra: [r.name, r.officialName ?? '', r.operatorCompany ?? ''], slug: r.slug })),
         ...people.map(p => ({ type: 'person' as const, label: p.name, sub: [ROLE[p.role] || p.role, p.party].filter(Boolean).join(' · '), extra: [p.party ?? '', p.role], slug: p.slug })),
@@ -224,9 +240,17 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
                     : regions[p.stateSlug]?.level === 'union_territory' ? 'Union territory' : 'State',
             };
         }),
-    ], [roads, people, places, regions, placeName, seats, acSeats]);
+    ], [roads, people, places, regions, placeName, seats, searchIndex]);
     const fuse = useMemo(() => new Fuse(items, { keys: [{ name: 'label', weight: 3 }, { name: 'extra', weight: 1 }], threshold: 0.25, ignoreLocation: true }), [items]);
     const matches = query.trim().length >= 2 ? fuse.search(query.trim(), { limit: 8 }).map(r => r.item) : [];
+
+    // The list of all MLAs is read when the search box is first used.
+    useEffect(() => {
+        if (!searchOpen || searchIndex) return;
+        let gone = false;
+        getJson<AssemblySearch>(data.assemblySearch).then(x => { if (!gone) setSearchIndex(x); }).catch(e => console.error('The list of MLAs could not be loaded', e));
+        return () => { gone = true; };
+    }, [searchOpen, searchIndex, data.assemblySearch]);
 
     // ---------- selection ----------
     const padding = useCallback(() => {
@@ -239,6 +263,7 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
     const clearHighlights = useCallback(() => {
         const map = mapRef.current;
         if (!map) return;
+        selection.current++;
         if (selectedRef.current) map.setFeatureState(selectedRef.current, { selected: false });
         selectedRef.current = null;
         if (map.getLayer('routes-selected')) map.setFilter('routes-selected', ['==', ['get', 'slug'], '']);
@@ -289,50 +314,92 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
         }
     }, [clearHighlights, padding, personBySlug, places]);
 
-    /**
-     * Loads one kind of seat layer once, when first needed: Lok Sabha seats (~2 MB, the whole country) or
-     * the assembly seats of every state whose assembly we have (one file per state).
-     */
-    const ensureSeats = useCallback((prefix: SeatPrefix) => {
+    /** Adds seat shapes that have just been loaded to the map, whichever lines are showing. */
+    const seatsAdded = useCallback((map: maplibregl.Map, prefix: SeatPrefix, geo: Map<string, SeatGeo>) => {
+        const states = [...geo.keys()].map(stateOfSeat);
+        seatHit.current[prefix] = { layers: seatFillLayers(map, prefix), states: new Set([...(seatHit.current[prefix]?.states ?? []), ...states]) };
+        showLines(map, modeRef.current);
+        setSeatGeo(prev => new Map([...(prev ?? []), ...geo]));
+    }, []);
+
+    /** The Lok Sabha seats of the whole country (one file, about 0.6 MB to download), once. */
+    const ensurePc = useCallback(() => {
         const map = mapRef.current;
         if (!map) return Promise.reject(new Error('no map'));
-        const pal = SEAT_PALETTE[darkRef.current ? 'dark' : 'light'];
-        const merge = (geo: Map<string, SeatGeo>) => { setSeatGeo(prev => new Map([...(prev ?? []), ...geo])); return geo; };
-        const names = new Map([...seatById].map(([id, x]) => [id, x.name]));
-        seatLoad.current[prefix] ??= (prefix === 'pc'
-            ? loadSeats(map, 'pc', { polys: geoUrl(countryCode, 'pc.geojson'), lines: geoUrl(countryCode, 'pc-lines.geojson') }, pal, 'states-line', 'pc', names)
-            : Promise.all(Object.keys(assemblies).map(st => loadSeats(map, 'ac', { polys: geoUrl(countryCode, `ac/${st}.geojson`), lines: geoUrl(countryCode, `ac/${st}-lines.geojson`) }, pal, 'states-line', `ac-${st}`, names)))
-                .then(all => { setAcLoaded(true); return new Map(all.flatMap(g => [...g])); })
-        ).then(geo => {
-            seatHit.current[prefix] = { layers: seatFillLayers(map, prefix), states: new Set([...geo.keys()].map(k => k.slice(0, k.indexOf(':')))) };
-            return merge(geo);
-        });
-        return seatLoad.current[prefix]!;
-    }, [countryCode, assemblies, seatById]);
+        return pcLoad.current ??= loadSeats(map, 'pc', { polys: geoUrl(countryCode, 'pc.geojson'), lines: geoUrl(countryCode, 'pc-lines.geojson') },
+            SEAT_PALETTE[darkRef.current ? 'dark' : 'light'], 'states-line', 'pc', new Map(seats.map(x => [x.id, x.name])))
+            .then(geo => { seatsAdded(map, 'pc', geo); return geo; })
+            .catch(e => { pcLoad.current = null; throw e; });
+    }, [countryCode, seats, seatsAdded]);
+
+    /** One state's assembly, once: its members, and its seat shapes if we have them. */
+    const ensureAssembly = useCallback((state: string) => {
+        const map = mapRef.current;
+        const ref = assemblies[state];
+        if (!map || !ref) return Promise.reject(new Error(`no map, or no assembly for ${state}`));
+        if (state in acLoad.current) return acLoad.current[state];
+        const status = (v: 'loading' | 'ready' | 'failed') => setHouseStatus(prev => ({ ...prev, [state]: v }));
+        status('loading');
+        const members = getJson<AssemblyFile>(ref.file).then(house => { setHouses(prev => ({ ...prev, [state]: house })); return house; });
+        const shapesOf = ref.drawn
+            ? loadSeats(map, 'ac', { polys: geoUrl(countryCode, `ac/${state}.geojson`), lines: geoUrl(countryCode, `ac/${state}-lines.geojson`) },
+                SEAT_PALETTE[darkRef.current ? 'dark' : 'light'], 'states-line', `ac-${state}`, members.then(h => new Map(h.seats.map(x => [x.id, x.name]))))
+                .then(geo => { seatsAdded(map, 'ac', geo); return geo; })
+            : Promise.resolve(new Map<string, SeatGeo>());
+        return acLoad.current[state] = Promise.all([members, shapesOf])
+            .then(([house, geo]) => { status('ready'); return { house, geo }; })
+            .catch(e => { delete acLoad.current[state]; status('failed'); throw e; });
+    }, [assemblies, countryCode, seatsAdded]);
+
+    /** With assembly seats showing: reads the states in view, nearest to the middle first, three at a time. */
+    const loadInView = useCallback(() => {
+        const map = mapRef.current;
+        const run = ++inViewRun.current;
+        if (!map || modeRef.current !== 'ac' || map.getZoom() < SEAT_ZOOM.ac) return;
+        const b = map.getBounds(), c = map.getCenter();
+        const away = ([[x0, y0], [x1, y1]]: Bounds) => Math.hypot((x0 + x1) / 2 - c.lng, (y0 + y1) / 2 - c.lat);
+        const wanted = shapes.current.states
+            .filter(s => assemblies[s.f.properties.slug]?.drawn && !(s.f.properties.slug in acLoad.current))
+            .filter(s => s.b[0][0] < b.getEast() && s.b[1][0] > b.getWest() && s.b[0][1] < b.getNorth() && s.b[1][1] > b.getSouth())
+            .sort((p, q) => away(p.b) - away(q.b)).map(s => s.f.properties.slug);
+        const next = async () => {
+            while (wanted.length && run === inViewRun.current) await ensureAssembly(wanted.shift()!).catch(e => console.error('Assembly seats could not be loaded', e));
+        };
+        for (let i = 0; i < 3; i++) void next();
+    }, [assemblies, ensureAssembly]);
+
+    const closeView = useCallback(() => {
+        clearHighlights();
+        setView(null);
+    }, [clearHighlights]);
 
     const openSeat = useCallback((id: string, fly = true) => {
         const map = mapRef.current;
-        const seat = seatById.get(id);
-        if (!map || !seat) return;
-        const prefix: SeatPrefix = isAc(id) ? 'ac' : 'pc';
+        const ac = isAssemblySeat(id);
+        const state = stateOfSeat(id);
+        if (!map || (ac ? !assemblies[state] : !seatById.has(id))) return;
         clearHighlights();
+        const mine = selection.current;
         setView({ kind: 'seat', id });
-        setMode(prefix);
+        setMode(ac ? 'ac' : 'pc');
         setSnap('half');
         setQuery('');
         setSearchOpen(false);
-        ensureSeats(prefix).then(geo => {
+        const load = ac ? ensureAssembly(state).then(({ house, geo }) => ({ geo, exists: house.seats.some(x => x.id === id) })) : ensurePc().then(geo => ({ geo, exists: true }));
+        load.then(({ geo, exists }) => {
+            if (mine !== selection.current) return; // something else has been opened since
+            if (!exists) return closeView();
             const g = geo.get(id);
             if (g) {
-                selectedRef.current = { source: prefix === 'pc' ? 'pc' : `ac-${seat.state}`, id };
+                selectedRef.current = { source: ac ? `ac-${state}` : 'pc', id };
                 map.setFeatureState(selectedRef.current, { selected: true });
-                if (fly) map.fitBounds(g.bounds, { padding: padding(), maxZoom: prefix === 'ac' ? 12 : 10.5, duration: 900 });
+                if (fly) map.fitBounds(g.bounds, { padding: padding(), maxZoom: ac ? 12 : 10.5, duration: 900 });
             } else if (fly) {
-                const st = places.find(p => p.kind === 'state' && p.stateSlug === seat.state);
+                const st = places.find(p => p.kind === 'state' && p.stateSlug === state);
                 if (st) map.fitBounds(st.bounds, { padding: padding(), maxZoom: 7, duration: 900 });
             }
         }).catch(() => {});
-    }, [clearHighlights, ensureSeats, isAc, padding, places, seatById]);
+    }, [assemblies, clearHighlights, closeView, ensureAssembly, ensurePc, padding, places, seatById]);
 
     /** "This spot": who governs the point. Coordinates are kept to 4 decimals (about 11 m). */
     const openSpot = useCallback((at: [number, number], fly = true) => {
@@ -369,14 +436,9 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
         setSearchOpen(false);
     }, [clearHighlights]);
 
-    const closeView = useCallback(() => {
-        clearHighlights();
-        setView(null);
-    }, [clearHighlights]);
-
     // Map callbacks are bound once; route them to the latest handlers.
-    const handlers = useRef({ openPlace, openRoad, openSeat, openSpot, closeView });
-    handlers.current = { openPlace, openRoad, openSeat, openSpot, closeView };
+    const handlers = useRef({ openPlace, openRoad, openSeat, openSpot, closeView, loadInView });
+    handlers.current = { openPlace, openRoad, openSeat, openSpot, closeView, loadInView };
 
     // ---------- the map ----------
     useEffect(() => {
@@ -552,6 +614,7 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
                 }
             };
             map.on('moveend', layoutLabels);
+            map.on('moveend', () => handlers.current.loadInView());
             // Also while the map moves (a few times a second), so names keep up instead of jumping in at the end.
             let lastLayout = 0;
             map.on('move', () => {
@@ -639,18 +702,19 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
     useEffect(() => {
         const map = mapRef.current;
         if (!map || !ready) return;
-        if (mode !== 'districts') {
-            ensureSeats(mode).then(() => { showLines(map, mode); relayout.current(); })
-                .catch(e => { console.error('Seats could not be loaded', e); setMode('districts'); });
-        } else { showLines(map, 'districts'); relayout.current(); }
-    }, [mode, ready, ensureSeats]);
+        showLines(map, mode);
+        relayout.current();
+        if (mode === 'ac') loadInView();
+        if (mode === 'pc') ensurePc().catch(e => { console.error('Seats could not be loaded', e); setMode('districts'); });
+    }, [mode, ready, ensurePc, loadInView]);
 
-    // Place and seat panels list the representatives whose seats cover them, so they need the seat files.
+    // Place and seat panels list the representatives whose seats cover them, so they need the seats of their state.
     useEffect(() => {
         if (!ready || !view || (view.kind !== 'place' && view.kind !== 'seat' && view.kind !== 'spot')) return;
-        ensureSeats('pc').catch(() => {});
-        if (Object.keys(assemblies).length) ensureSeats('ac').catch(() => {});
-    }, [view, ready, ensureSeats, assemblies]);
+        ensurePc().catch(() => {});
+        const state = view.kind === 'place' ? view.place.stateSlug : view.kind === 'seat' ? stateOfSeat(view.id) : shapeAt(shapes.current.states, view.at)?.properties.slug;
+        if (state && assemblies[state]) ensureAssembly(state).catch(() => {});
+    }, [view, ready, ensurePc, ensureAssembly, assemblies]);
 
     // ---------- this spot ----------
     // Every level of government for the tapped point. The MP comes from the assembly seat's own Lok Sabha
@@ -660,11 +724,11 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
         const at = view.at;
         const state = shapeAt(shapes.current.states, at)?.properties;
         const district = shapeAt(shapes.current.districts, at)?.properties;
-        const acKey = seatGeo ? seatAt(seatGeo, at, isAc) : undefined;
+        const acKey = seatGeo ? seatAt(seatGeo, at, isAssemblySeat) : undefined;
         const ac = acKey ? seatById.get(acKey) : undefined;
-        const pcKey = ac?.lokSabhaSeat ?? (seatGeo ? seatAt(seatGeo, at, k => !isAc(k)) : undefined);
+        const pcKey = ac?.lokSabhaSeat ?? (seatGeo ? seatAt(seatGeo, at, k => !isAssemblySeat(k)) : undefined);
         return { at, stateSlug: state?.slug, stateName: state?.name, districtCode: district?.census2011Code, districtName: district?.name, ac, pc: pcKey ? seatById.get(pcKey) : undefined };
-    }, [view, ready, seatGeo, isAc, seatById]);
+    }, [view, ready, seatGeo, seatById]);
 
     // Mark the spot, and outline the most local seat it lies in (the Lok Sabha seat when those lines show).
     useEffect(() => {
@@ -680,10 +744,10 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
         const seat = mode === 'pc' ? spot.pc : spot.ac ?? spot.pc;
         const target = !seat
             ? (spot.districtCode ? { source: 'districts', id: spot.districtCode } : null)
-            : { source: isAc(seat.id) ? `ac-${seat.state}` : 'pc', id: seat.id };
+            : { source: isAssemblySeat(seat.id) ? `ac-${seat.state}` : 'pc', id: seat.id };
         selectedRef.current = target && map.getSource(target.source) ? target : null;
         if (selectedRef.current) map.setFeatureState(selectedRef.current, { selected: true });
-    }, [spot, mode, ready, isAc]);
+    }, [spot, mode, ready]);
 
     // Shares, ranks and middle values are worked out in src/lib/standing.ts, which the AI tools use too.
     const fundOf = useCallback((seat: { id: string; state: string }): MpladsInfo | undefined => fundStanding(mplads, seat), [mplads]);
@@ -692,11 +756,11 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
 
     // A sitting member's election record, where they are matched to a person in the results archive.
     const electionOf = useCallback((seat: { id: string; state: string; number?: number }): ElectionInfo | undefined => {
-        const summary = elections?.bySeat[seat.id];
+        const summary = isAssemblySeat(seat.id) ? houses[seat.state]?.elections[seat.id] : elections?.bySeat[seat.id];
         if (!elections || !summary) return undefined;
-        const file = isAc(seat.id) ? `ac-${seat.number}` : `pc-${seat.id.slice(seat.id.lastIndexOf('-') + 1)}`;
+        const file = isAssemblySeat(seat.id) ? `ac-${seat.number}` : `pc-${seat.id.slice(seat.id.lastIndexOf('-') + 1)}`;
         return { summary, source: elections.source, url: `/data/elections/${seat.state}/${file}.json` };
-    }, [elections, isAc]);
+    }, [elections, houses]);
 
     // Theme: repaint, don't rebuild.
     useEffect(() => {
@@ -718,13 +782,13 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
         !v ? { kind: 'home' }
             : v.kind === 'roads' ? { kind: 'roads' }
             : v.kind === 'spot' ? { kind: 'spot', lat: v.at[1], lng: v.at[0] }
-            : v.kind === 'seat' ? (isAc(v.id)
-                ? { kind: 'assembly', state: v.id.slice(0, v.id.indexOf(':')), number: v.id.slice(v.id.indexOf(':') + 1) }
-                : { kind: 'seat', state: v.id.slice(0, v.id.indexOf(':')), seat: v.id.slice(v.id.indexOf(':') + 1) })
+            : v.kind === 'seat' ? (isAssemblySeat(v.id)
+                ? { kind: 'assembly', state: stateOfSeat(v.id), number: v.id.slice(v.id.indexOf(':') + 1) }
+                : { kind: 'seat', state: stateOfSeat(v.id), seat: v.id.slice(v.id.indexOf(':') + 1) })
             : v.kind === 'road' ? { kind: 'road', slug: v.slug }
             : v.kind === 'person' ? { kind: 'person', slug: v.slug }
             : v.place.kind === 'state' ? { kind: 'state', slug: v.place.stateSlug }
-            : { kind: 'district', state: v.place.stateSlug, code: v.place.code! }, [isAc]);
+            : { kind: 'district', state: v.place.stateSlug, code: v.place.code! }, []);
 
     const applyRoute = useCallback((r: AtlasRoute) => {
         fromUrl.current = true;
@@ -788,18 +852,22 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
     // ---------- what the panel shows ----------
     const panel = (() => {
         if (!view) return null;
+        // While a state's assembly is on its way, or if it did not arrive, panels say so instead of "not on record".
+        const assemblyNote = (state: string) => !assemblies[state] || houseStatus[state] === 'ready' ? undefined
+            : houseStatus[state] === 'failed' ? `The members of the ${assemblies[state].house} could not be loaded. Check your connection and open this again.`
+            : `Loading the members of the ${assemblies[state].house}…`;
         if (view.kind === 'roads') {
             return { key: 'roads', body: <RoadsView roads={roads} placeName={placeName} onRoad={s => openRoad(s)} /> };
         }
         if (view.kind === 'spot') {
             if (!spot?.stateSlug) return null;
             const district = spot.districtCode ? places.find(p => p.kind === 'district' && p.code === spot.districtCode) : undefined;
-            const house = assemblies[spot.stateSlug];
+            const house = houses[spot.stateSlug];
             return {
                 key: `spot:${spot.at.join(',')}`,
                 body: <SpotView stateName={spot.stateName ?? placeName(spot.stateSlug)} districtName={spot.districtName}
                     mp={spot.pc} mpHouse={lokSabha ?? undefined} fund={spot.pc ? fundOf(spot.pc) : undefined}
-                    mla={spot.ac} mlaHouse={house} mlaElection={spot.ac ? electionOf(spot.ac) : undefined} loading={!seatGeo || (!!house && !acLoaded)}
+                    mla={spot.ac} mlaHouse={house} mlaElection={spot.ac ? electionOf(spot.ac) : undefined} loading={!seatGeo} mlaNote={assemblyNote(spot.stateSlug)} mlaUndrawn={!!assemblies[spot.stateSlug] && !assemblies[spot.stateSlug].drawn}
                     cities={spot.ac ? localBodies.filter(b => b.seats.ids.includes(spot.ac!.id)) : []}
                     country={countryCode} onSeat={id => openSeat(id)}
                     onDistrict={district ? () => openPlace(district) : undefined}
@@ -808,13 +876,15 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
         }
         if (view.kind === 'seat') {
             const seat = seatById.get(view.id);
-            const ac = isAc(view.id);
-            const house = ac ? assemblies[seat?.state ?? ''] : lokSabha;
+            const ac = isAssemblySeat(view.id);
+            const house = ac ? houses[stateOfSeat(view.id)] : lokSabha;
+            const note = assemblyNote(stateOfSeat(view.id));
+            if (!seat && ac && note) return { key: `seat:${view.id}`, body: <p className="px-5 py-6 text-sm text-ftw-muted">{note}</p> };
             if (!seat || !house) return null;
             const codes = seatGeo?.get(seat.id)?.districts ?? [];
             const districts = codes.map(c => places.find(p => p.kind === 'district' && p.code === c)).filter((p): p is Place => !!p);
             const parent = ac && seat.lokSabhaSeat ? seatById.get(seat.lokSabhaSeat) : undefined;
-            const inside = ac ? undefined : (assemblies[seat.state]?.seats ?? []).filter(x => x.lokSabhaSeat === seat.id);
+            const inside = ac ? undefined : (houses[seat.state]?.seats ?? []).filter(x => x.lokSabhaSeat === seat.id);
             // Cities are tied to assembly seats until ward boundaries are drawn.
             const acHere = ac ? [seat.id] : (inside ?? []).map(x => x.id);
             const cities = localBodies.filter(b => acHere.some(id => b.seats.ids.includes(id)));
@@ -822,7 +892,7 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
                 key: `seat:${seat.id}`,
                 body: <SeatView seat={seat} house={house} stateName={placeName(seat.state)} country={countryCode}
                     districts={districts.map(d => ({ code: d.code!, name: d.name }))}
-                    parent={parent} parentHouse={lokSabha ?? undefined} inside={inside} insideHouse={assemblies[seat.state]} cities={cities}
+                    parent={parent} parentHouse={lokSabha ?? undefined} inside={inside} insideHouse={houses[seat.state]} insideNote={note} cities={cities}
                     mplads={ac ? undefined : fundOf(seat)} activity={ac ? undefined : activityOf(seat)} election={electionOf(seat)}
                     onPlace={c => { const d = districts.find(x => x.code === c); if (d) openPlace(d); }} onSeat={id => openSeat(id)} />,
             };
@@ -844,13 +914,14 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
         const seatsHere = pl.kind === 'state'
             ? seats.filter(x => x.state === pl.stateSlug)
             : seats.filter(x => seatGeo?.get(x.id)?.districts.includes(pl.code!));
-        const assembly = assemblies[pl.stateSlug] ?? null;
+        const assembly = houses[pl.stateSlug] ?? null;
         const mlasHere = !assembly ? [] : pl.kind === 'state'
             ? assembly.seats
             : assembly.seats.filter(x => seatGeo?.get(x.id)?.districts.includes(pl.code!));
         return {
             key: `place:${pl.kind}:${pl.code ?? pl.stateSlug}`,
-            body: <PlaceView place={pl} region={regions[pl.stateSlug]} roads={inPlace} people={here} seats={seatsHere} seatsLoading={pl.kind === 'district' && (!seatGeo || (!!assembly && !acLoaded))}
+            body: <PlaceView place={pl} region={regions[pl.stateSlug]} roads={inPlace} people={here} seats={seatsHere} seatsLoading={pl.kind === 'district' && !seatGeo} mlasNote={assemblyNote(pl.stateSlug)}
+                undrawn={pl.kind === 'district' && !!assemblies[pl.stateSlug] && !assemblies[pl.stateSlug].drawn}
                 lokSabha={lokSabha} mlas={mlasHere} assembly={assembly} country={countryCode} finances={pl.kind === 'state' ? financeOf(pl.stateSlug) : undefined}
                 cities={pl.kind === 'district' ? localBodies.filter(b => mlasHere.some(x => b.seats.ids.includes(x.id))) : []} onRoad={s => openRoad(s)} onPerson={s => openPerson(s)} onSeat={id => openSeat(id)} />,
         };
@@ -858,7 +929,7 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
 
     focusState.current = !view ? null
         : view.kind === 'place' ? view.place.stateSlug
-        : view.kind === 'seat' ? seatById.get(view.id)?.state ?? null
+        : view.kind === 'seat' ? stateOfSeat(view.id)
         : view.kind === 'spot' ? spot?.stateSlug ?? null
         : null;
 
@@ -960,7 +1031,7 @@ export default function Atlas({ countryCode, countryName, data, initial }: Atlas
                                             <span className="block truncate text-xs text-ftw-muted">{m.sub}</span>
                                         </span>
                                     </button>
-                                )) : <p className="px-4 py-3 text-ftw-muted">Nothing found for “{query.trim()}”.</p>}
+                                )) : <p className="px-4 py-3 text-ftw-muted">{searchIndex ? '' : 'Still reading the list of MLAs. '}Nothing found for “{query.trim()}”.</p>}
                             </div>
                         )}
                         <div className="relative">
